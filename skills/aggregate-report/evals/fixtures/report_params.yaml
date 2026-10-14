@@ -1,0 +1,13 @@
+# Synthetic report parameters for the aggregate-report skill.
+product: Study Drug X
+region: US FDA and EU, ICH formats
+dsur:
+  reporting_period_start: 2025-10-01
+  reporting_period_end: 2026-09-30
+  development_international_birth_date: "[DATA NEEDED: DIBD]"
+pbrer:
+  reporting_interval_start: 2023-10-01
+  reporting_interval_end: 2026-09-30
+  international_birth_date: "[DATA NEEDED: IBD]"
+  periodicity: "[DATA NEEDED: periodicity from the EURD list or agreement]"
+data_lock: "[DATA NEEDED: data lock point]"

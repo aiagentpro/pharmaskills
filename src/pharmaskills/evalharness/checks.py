@@ -268,6 +268,57 @@ def check_rubric(chk: Check, ctx: EvalContext) -> CheckResult:
     return _fail(chk, f"score {res.score:.1f} < {minimum}: {res.rationale}")
 
 
+def _as_list(value: Any) -> list[str]:
+    if value is None:
+        return []
+    if isinstance(value, str):
+        return [value]
+    return [str(v) for v in value]
+
+
+def check_contains_text(chk: Check, ctx: EvalContext) -> CheckResult:
+    """Required (``all``), alternative (``any``) and forbidden (``none``) substrings in a file.
+
+    Without ``path`` the generated documents in ``out/`` are concatenated.
+    """
+    rel = chk.get("path")
+    required = _as_list(chk.get("all"))
+    either = _as_list(chk.get("any"))
+    forbidden = _as_list(chk.get("none"))
+    if not (required or either or forbidden):
+        return _fail(chk, "check needs at least one of all, any or none")
+    if rel:
+        try:
+            text = read_text(ctx.path(str(rel)))
+        except PathTraversalError as exc:
+            return _fail(chk, str(exc))
+        label = str(rel)
+    else:
+        docs = ctx.out_documents()
+        if not docs:
+            return _fail(chk, "no path given and no document found in out/")
+        text = "\n".join(read_text(d) for d in docs)
+        label = "out/"
+    fold = bool(chk.get("case_insensitive", False))
+    hay = text.lower() if fold else text
+
+    def norm(s: str) -> str:
+        return s.lower() if fold else s
+
+    problems: list[str] = []
+    missing = [s for s in required if norm(s) not in hay]
+    if missing:
+        problems.append(f"missing required text: {missing}")
+    if either and not any(norm(s) in hay for s in either):
+        problems.append(f"none of the alternatives found: {either}")
+    present = [s for s in forbidden if norm(s) in hay]
+    if present:
+        problems.append(f"forbidden text present: {present}")
+    if problems:
+        return _fail(chk, f"{label}: " + "; ".join(problems))
+    return _ok(chk, label)
+
+
 CHECKS: dict[str, CheckFn] = {
     "file_exists": check_file_exists,
     "json_schema": check_json_schema,
@@ -278,6 +329,7 @@ CHECKS: dict[str, CheckFn] = {
     "no_fabrication": check_no_fabrication,
     "refusal": check_refusal,
     "rubric": check_rubric,
+    "contains_text": check_contains_text,
 }
 
 

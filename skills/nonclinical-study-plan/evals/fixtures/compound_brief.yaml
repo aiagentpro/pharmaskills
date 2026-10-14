@@ -1,0 +1,8 @@
+# Synthetic compound brief for nonclinical-study-plan evals. Not a real program.
+compound: Compound X (synthetic)
+modality: small-molecule
+route: oral
+indication: type 2 diabetes mellitus
+population: healthy adult volunteers of both sexes, women of non-childbearing potential only
+first_in_human: single and multiple ascending dose, up to 4 weeks dosing
+intended_later_duration_weeks: 52

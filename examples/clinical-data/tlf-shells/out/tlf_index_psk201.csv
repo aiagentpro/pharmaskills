@@ -1,0 +1,14 @@
+table_id,type,title,population,source_dataset,sap_section,file
+14.1.1,Table,Subject disposition (all randomised),All randomised,ADSL,16,table_14_1_1
+14.1.2,Table,Demographic and baseline characteristics,Full analysis set,ADSL,5,table_14_1_2
+14.1.3,Table,Exposure to study drug,Safety set,"ADSL, ADEX",14,table_14_1_3
+14.2.1,Table,"Change from baseline in HbA1c at week 12, MMRM",Full analysis set,ADLB,7,table_14_2_1
+14.2.2,Table,"Proportion of participants with HbA1c below 7.0 percent at week 12, key secondary",Full analysis set,ADLB,8,table_14_2_2
+14.2.3,Table,Change from baseline in fasting plasma glucose at week 12,Full analysis set,ADLB,8,table_14_2_3
+14.2.4,Table,Sensitivity analyses of the primary endpoint,Full analysis set,ADLB,9,table_14_2_4
+14.2.5,Figure,Least squares mean HbA1c by visit and treatment,Full analysis set,ADLB,7,figure_14_2_5
+14.3.1,Table,Overview of adverse events,Safety set,ADAE,14,table_14_3_1
+14.3.2,Table,Treatment-emergent adverse events by SOC and PT,Safety set,ADAE,14,table_14_3_2
+14.3.3,Table,Serious adverse events by SOC and PT,Safety set,ADAE,14,table_14_3_3
+16.2.1,Listing,Participants who discontinued study drug,All randomised,ADSL,16,listing_16_2_1
+16.2.2,Listing,Use of rescue medicine,Full analysis set,ADCM,16,listing_16_2_2

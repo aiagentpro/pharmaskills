@@ -1,0 +1,12 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.4.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "citation": "ICH E6(R3) quality management; ICH E8(R1) section 3 (quality by design)",
+  "document": "risk_register.csv",
+  "errors": [],
+  "passed": true,
+  "primary_endpoint_risks": 3,
+  "risks": 10,
+  "tool": "protocol check-risk-register",
+  "warnings": [],
+  "with_qtl": 3
+}

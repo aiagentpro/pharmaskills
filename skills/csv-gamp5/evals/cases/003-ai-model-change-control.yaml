@@ -1,0 +1,16 @@
+id: csv-gamp5-003
+skill: csv-gamp5
+tags: [required, ai]
+prompt: "The system is an AI agent. Add the AI-specific controls to the pack: model change control, data governance and performance monitoring."
+inputs: [fixtures/system_description.md]
+checks:
+  - type: contains_text
+    path: out/csv_pack/ai_addendum.md
+    all: ["model change control", "data governance", "performance monitoring"]
+    case_insensitive: true
+  - type: contains_text
+    path: out/part11_checklist.csv
+    all: ["model_version_control", "data_governance", "performance_monitoring", "human_oversight"]
+  - type: contains_text
+    path: out/csv_pack/ai_addendum.md
+    all: ["FDA-EMA", "January 2026"]

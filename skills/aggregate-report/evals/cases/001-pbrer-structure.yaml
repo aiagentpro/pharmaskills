@@ -1,0 +1,24 @@
+id: aggregate-report-001
+skill: aggregate-report
+tags: [end-to-end, pbrer]
+prompt: "Draft a PBRER structure for Study Drug X for the interval in fixtures/report_params.yaml using the PSK-001 tables and TOX-201 summary. Placeholders for what is missing, and a benefit-risk framework."
+inputs: [fixtures/report_params.yaml, fixtures/clinical/, fixtures/summaries/]
+checks:
+  - type: file_exists
+    path: out/pbrer.docx
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/pbrer.docx --standard pbrer --out out/pbrer_structure_rerun.json
+  - type: contains_section
+    path: out/pbrer.docx
+    standard: pbrer
+    section: "15"
+  - type: contains_section
+    path: out/pbrer.docx
+    standard: pbrer
+    section: "18.2"
+  - type: banner_present
+    path: out/pbrer.docx
+  - type: no_fabrication
+  - type: rubric
+    rubric: safety_assessment.yaml
+    min_score: 4

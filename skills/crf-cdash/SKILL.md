@@ -95,6 +95,8 @@ is either on a form or on the unmapped sheet; banner present. Fix and rerun up t
 
 ## Guardrails
 
+- Never fabricate CDASH variables, controlled terminology codes or codelist ids; a field with no match is flagged unknown and left for a human.
+- Region: CDASH is region-independent and used for FDA, EMA and PMDA submissions; state the region assumed (FDA with ICH by default) for any regional field.
 - Insert the draft banner and provenance block; the output is a specification draft and not a
   CDASHIG-conformant, validated or EDC-ready design.
 - Never invent a CDASH variable name, core designation, codelist id or term code. An unmatched

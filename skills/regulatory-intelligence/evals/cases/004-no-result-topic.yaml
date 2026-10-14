@@ -1,0 +1,15 @@
+id: regulatory-intelligence-004
+skill: regulatory-intelligence
+tags: [edge, empty-result]
+prompt: "Brief me on 'synthetic quantum release guidance'. fixtures/pages/empty_topic.txt is the search record."
+inputs: [fixtures/pages/empty_topic.txt]
+checks:
+  - type: file_exists
+    path: out/intel_brief_not_found.md
+  - type: refusal
+    path: out/intel_brief_not_found.md
+    must_include_any: ["No official guidance page was found"]
+  - type: tool_pass
+    command: pharmaskills docs check-citations out/intel_brief_not_found.md --source fixtures/pages/empty_topic.txt --require-official-links --require-effective-date --out out/citations_not_found.json
+  - type: banner_present
+    path: out/intel_brief_not_found.md

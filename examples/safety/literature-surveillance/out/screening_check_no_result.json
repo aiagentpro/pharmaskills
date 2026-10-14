@@ -1,0 +1,10 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.4.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "errors": [],
+  "excluded": 0,
+  "included": 0,
+  "message": "no records in the screening log (header only)",
+  "ok": true,
+  "records": 0,
+  "tool": "lit check-screening-log"
+}

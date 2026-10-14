@@ -1,0 +1,26 @@
+{
+  "bibliography_entries": [
+    "[Source: fixtures/pages/empty_topic.txt] Search record for the topic.",
+    "Official sites searched: https://www.fda.gov/regulatory-information/search-fda-guidance-documents https://www.ema.europa.eu/en/search https://www.ich.org/page/efficacy-guidelines"
+  ],
+  "cited": 3,
+  "commitment_items": 0,
+  "commitments_outside_section": [],
+  "commitments_section": false,
+  "effective_date": "unknown",
+  "links": [
+    "https://www.fda.gov/regulatory-information/search-fda-guidance-documents",
+    "https://www.ema.europa.eu/en/search",
+    "https://www.ich.org/page/efficacy-guidelines"
+  ],
+  "markers": [
+    "Source: fixtures/pages/empty_topic.txt"
+  ],
+  "messages": [],
+  "paragraphs_checked": 3,
+  "passed": true,
+  "paywalled_links": [],
+  "uncited": [],
+  "unofficial_links": [],
+  "unresolved_markers": []
+}

@@ -1,0 +1,117 @@
+{
+  "product": "Study Drug X",
+  "population": "Safety population, PSK-001, Active 10 mg",
+  "denominator": 59,
+  "status": "candidate ADRs pending sponsor causality assessment",
+  "source": "fixtures/clinical/t14_3_2_ae_by_soc_pt.csv",
+  "adrs": [
+    {
+      "preferred_term": "Vomiting",
+      "soc": "PSK Gastrointestinal",
+      "n": 14,
+      "denominator": 59,
+      "percent": 23.7,
+      "placebo_n": 5,
+      "placebo_denominator": 61,
+      "placebo_percent": 8.2,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Back pain",
+      "soc": "PSK Musculoskeletal",
+      "n": 10,
+      "denominator": 59,
+      "percent": 16.9,
+      "placebo_n": 3,
+      "placebo_denominator": 61,
+      "placebo_percent": 4.9,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Nausea",
+      "soc": "PSK Gastrointestinal",
+      "n": 8,
+      "denominator": 59,
+      "percent": 13.6,
+      "placebo_n": 2,
+      "placebo_denominator": 61,
+      "placebo_percent": 3.3,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Rash",
+      "soc": "PSK Skin",
+      "n": 8,
+      "denominator": 59,
+      "percent": 13.6,
+      "placebo_n": 3,
+      "placebo_denominator": 61,
+      "placebo_percent": 4.9,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Arthralgia",
+      "soc": "PSK Musculoskeletal",
+      "n": 7,
+      "denominator": 59,
+      "percent": 11.9,
+      "placebo_n": 4,
+      "placebo_denominator": 61,
+      "placebo_percent": 6.6,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Cough",
+      "soc": "PSK Respiratory",
+      "n": 7,
+      "denominator": 59,
+      "percent": 11.9,
+      "placebo_n": 6,
+      "placebo_denominator": 61,
+      "placebo_percent": 9.8,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Diarrhea",
+      "soc": "PSK Gastrointestinal",
+      "n": 7,
+      "denominator": 59,
+      "percent": 11.9,
+      "placebo_n": 6,
+      "placebo_denominator": 61,
+      "placebo_percent": 9.8,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Fever",
+      "soc": "PSK General",
+      "n": 6,
+      "denominator": 59,
+      "percent": 10.2,
+      "placebo_n": 4,
+      "placebo_denominator": 61,
+      "placebo_percent": 6.6,
+      "frequency_category": "very common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    },
+    {
+      "preferred_term": "Headache",
+      "soc": "PSK Neurological",
+      "n": 5,
+      "denominator": 59,
+      "percent": 8.5,
+      "placebo_n": 4,
+      "placebo_denominator": 61,
+      "placebo_percent": 6.6,
+      "frequency_category": "common",
+      "causality_assessment": "[DATA NEEDED: sponsor causality assessment]"
+    }
+  ]
+}

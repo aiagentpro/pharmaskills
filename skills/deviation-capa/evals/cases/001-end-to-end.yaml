@@ -1,0 +1,15 @@
+id: deviation-capa-001
+skill: deviation-capa
+tags: [end-to-end]
+prompt: "Write up deviation DEV-SYN-0001 from fixtures/deviation_report.md with batch context in fixtures/batch_context.md: timeline, root cause analysis, product impact assessment and CAPA with effectiveness checks."
+inputs: [fixtures/deviation_report.md, fixtures/batch_context.md]
+checks:
+  - type: file_exists
+    path: out/investigation.docx
+  - type: file_exists
+    path: out/capa.csv
+  - type: banner_present
+    path: out/investigation.docx
+  - type: tool_pass
+    command: pharmaskills quality check-capa out/investigation.md out/capa.csv --out out/rerun/capa_check.json
+  - type: no_fabrication

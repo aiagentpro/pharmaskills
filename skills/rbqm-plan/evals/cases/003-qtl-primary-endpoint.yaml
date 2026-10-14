@@ -1,0 +1,15 @@
+id: rbqm-plan-003
+skill: rbqm-plan
+tags: [verification]
+prompt: "Does the register define a quality tolerance limit for primary endpoint data? Check it, and show what happens when no QTL exists."
+inputs: [fixtures/risk_register_no_qtl.csv]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register fixtures/risk_register_no_qtl.csv --out out/rerun/noqtl.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/risk_register_check.json
+    key: primary_endpoint_risks
+    value: 3
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register out/risk_register.csv --out out/rerun/ok.json

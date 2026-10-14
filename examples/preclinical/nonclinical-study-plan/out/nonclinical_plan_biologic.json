@@ -1,0 +1,18 @@
+{
+  "modality": "biologic",
+  "stage": "first-in-human",
+  "guidance": [
+    "ICH S6(R1)",
+    "ICH M3(R2)",
+    "ICH S5(R3)"
+  ],
+  "relaxations": [],
+  "uncertain_cells": [
+    "tissue-cross-reactivity",
+    "immunogenicity"
+  ],
+  "gaps": [
+    "Pharmacologically relevant species",
+    "Validated ADA assay"
+  ]
+}

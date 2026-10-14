@@ -1,0 +1,8 @@
+# Synthetic surveillance plan. The product is a real, long-established generic substance, so the
+# search returns real PubMed records; no sponsor data are implied.
+product: metformin
+synonyms: [metformin hydrochloride]
+safety_terms: ["lactic acidosis", overdose, poisoning, "case report", hypoglycemia, "adverse event", "adverse reaction"]
+window: {start: "2026-10-05", end: "2026-10-11", date_field: EDAT}
+region: EU (GVP Module VI.B.1.1.2) with US awareness
+screener: "[DATA NEEDED: reviewer name]"

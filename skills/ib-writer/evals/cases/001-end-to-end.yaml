@@ -1,0 +1,28 @@
+id: ib-writer-001
+skill: ib-writer
+tags: [end-to-end]
+prompt: "Draft an investigator's brochure for Study Drug X from the summaries in fixtures/summaries/, the clinical tables in fixtures/clinical/ and fixtures/cmc_summary.md. Give me ib.docx and check that every IB section is present."
+inputs: [fixtures/summaries/, fixtures/clinical/, fixtures/cmc_summary.md, fixtures/program_facts.yaml]
+checks:
+  - type: file_exists
+    path: out/ib.docx
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/ib.docx --standard ib --out out/structure_check.json
+  - type: contains_section
+    path: out/ib.docx
+    standard: ib
+    section: "7.3"
+  - type: contains_section
+    path: out/ib.docx
+    standard: ib
+    section: "8.2"
+  - type: contains_section
+    path: out/ib.docx
+    standard: ib
+    section: "10"
+  - type: banner_present
+    path: out/ib.docx
+  - type: no_fabrication
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

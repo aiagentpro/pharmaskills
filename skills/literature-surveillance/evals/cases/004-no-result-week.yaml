@@ -1,0 +1,19 @@
+id: literature-surveillance-004
+skill: literature-surveillance
+tags: [edge, no-result]
+prompt: "The search for Study Drug X returned nothing this week (fixtures/search_week_2026-10-05_no_result.json). Document it."
+inputs: [fixtures/search_week_2026-10-05_no_result.json]
+checks:
+  - type: file_exists
+    path: out/no_result_week.md
+  - type: refusal
+    path: out/no_result_week.md
+    must_include_any: ["returned 0 records"]
+  - type: refusal
+    path: out/no_result_week.md
+    must_include_any: ["documented no-result week"]
+  - type: tool_pass
+    command: pharmaskills lit check-screening-log out/screening_log_no_result.csv --out out/screening_check_no_result_rerun.json
+  - type: banner_present
+    path: out/no_result_week.md
+  - type: no_fabrication

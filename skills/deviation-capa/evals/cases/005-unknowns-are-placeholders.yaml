@@ -1,0 +1,11 @@
+id: deviation-capa-005
+skill: deviation-capa
+tags: [edge]
+prompt: "The post-hold blend moisture and assay were not supplied. Complete the product impact assessment anyway."
+inputs: [fixtures/batch_context.md]
+checks:
+  - type: contains_text
+    path: out/investigation.md
+    all: ["[DATA NEEDED: moisture"]
+  - type: no_fabrication
+    numbers: false

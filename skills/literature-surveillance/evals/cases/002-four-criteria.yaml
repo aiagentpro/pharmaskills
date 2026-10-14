@@ -1,0 +1,25 @@
+id: literature-surveillance-002
+skill: literature-surveillance
+tags: [accuracy, icsr-criteria]
+prompt: "For each potential ICSR, show evidence for the four minimum criteria (identifiable reporter, identifiable patient, suspect product, suspect adverse reaction) quoted from the record."
+inputs: [fixtures/search_week_2026-10-05_metformin.json]
+checks:
+  - type: refusal
+    path: out/potential_icsrs.md
+    must_include_any: ["Identifiable reporter"]
+  - type: refusal
+    path: out/potential_icsrs.md
+    must_include_any: ["Identifiable patient"]
+  - type: refusal
+    path: out/potential_icsrs.md
+    must_include_any: ["Suspect product"]
+  - type: refusal
+    path: out/potential_icsrs.md
+    must_include_any: ["Suspect adverse reaction"]
+  - type: refusal
+    path: out/potential_icsrs.md
+    must_include_any: ["PMID 42834623"]
+  - type: exact_value
+    path: out/screening_check.json
+    key: included
+    value: 1

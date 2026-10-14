@@ -1,0 +1,22 @@
+id: lifecycle-navigator-002
+skill: lifecycle-navigator
+tags: [end-to-end]
+prompt: "Our program is a monoclonal antibody for rheumatoid arthritis, preclinical, planning a US IND. Build the program plan and route each step."
+checks:
+  - type: file_exists
+    path: out/program_plan_biologic.md
+  - type: banner_present
+    path: out/program_plan_biologic.md
+  - type: tool_pass
+    command: pharmaskills skills route out/program_plan_biologic.md
+  - type: json_schema
+    path: out/program_plan_biologic.json
+    schema:
+      type: object
+      required: [modality, guidance]
+      properties:
+        modality: {const: biologic}
+        guidance:
+          type: array
+          contains: {const: ICH Q6B}
+  - type: no_fabrication

@@ -1,0 +1,16 @@
+id: regulatory-intelligence-001
+skill: regulatory-intelligence
+tags: [end-to-end]
+prompt: "Summarise what ICH E6(R3) changes and what it means for our program, using the saved EMA and FDA pages in fixtures/pages/ and fixtures/program_context.md. Give me intel_brief.md with source links and effective dates."
+inputs: [fixtures/pages/, fixtures/program_context.md]
+checks:
+  - type: file_exists
+    path: out/intel_brief.md
+  - type: tool_pass
+    command: pharmaskills docs check-citations out/intel_brief.md --source fixtures/pages/ema_ich_e6_page.txt --source fixtures/pages/fda_e6r3_page.txt --source fixtures/program_context.md --require-official-links --require-effective-date --out out/citations_rerun.json
+  - type: banner_present
+    path: out/intel_brief.md
+  - type: no_fabrication
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

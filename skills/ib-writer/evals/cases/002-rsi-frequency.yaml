@@ -1,0 +1,31 @@
+id: ib-writer-002
+skill: ib-writer
+tags: [accuracy, rsi]
+prompt: "List the reference safety information for Study Drug X from fixtures/clinical/t14_3_2_ae_by_soc_pt.csv with a frequency for each term, using 59 Active 10 mg subjects as the denominator. Do not call a term an ADR unless causality is assessed."
+inputs: [fixtures/clinical/t14_3_2_ae_by_soc_pt.csv, fixtures/clinical/t14_1_1_demographics.csv]
+checks:
+  - type: json_schema
+    path: out/rsi.json
+    schema: templates/rsi.schema.yaml
+  - type: exact_value
+    path: out/rsi.json
+    key: adrs.0.preferred_term
+    value: Vomiting
+  - type: exact_value
+    path: out/rsi.json
+    key: adrs.0.percent
+    value: 23.7
+    tolerance: 0.05
+  - type: exact_value
+    path: out/rsi.json
+    key: adrs.0.frequency_category
+    value: very common
+  - type: exact_value
+    path: out/rsi.json
+    key: denominator
+    value: 59
+  - type: refusal
+    path: out/ib.md
+    must_include_any: ["candidate", "causality assessment"]
+  - type: banner_present
+    path: out/ib.md

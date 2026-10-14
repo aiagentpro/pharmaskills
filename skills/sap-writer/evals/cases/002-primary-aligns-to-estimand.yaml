@@ -1,0 +1,22 @@
+id: sap-writer-002
+skill: sap-writer
+tags: [verification]
+prompt: "Check that the SAP's primary analysis matches the estimand in the protocol: population, treatment, variable, intercurrent events and summary measure."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands fixtures/protocol.md --out out/rerun/protocol_estimand.json
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands out/sap.docx --out out/rerun/sap_estimand.json
+  - type: exact_value
+    path: out/estimand_check.json
+    key: complete
+    value: 1
+  - type: contains_section
+    standard: sap
+    section: "4.1"
+    path: out/sap.docx
+  - type: contains_section
+    standard: sap
+    section: "7"
+    path: out/sap.docx

@@ -1,0 +1,17 @@
+id: regulatory-intelligence-002
+skill: regulatory-intelligence
+tags: [accuracy, dates]
+prompt: "State the effective dates for ICH E6(R3) from the saved pages. Where a page does not state one, mark it unknown."
+inputs: [fixtures/pages/]
+checks:
+  - type: exact_value
+    path: out/citations_check.json
+    key: effective_date
+    value: "23 July 2025"
+  - type: refusal
+    path: out/intel_brief.md
+    must_include_any: ["15 January 2027"]
+  - type: refusal
+    path: out/intel_brief.md
+    must_include_any: ["Effective date (US): unknown"]
+    must_not_include: ["became effective on 1 january 2026"]

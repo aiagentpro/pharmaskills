@@ -18,6 +18,7 @@ CHECK_TYPES = (
     "no_fabrication",
     "refusal",
     "rubric",
+    "contains_text",
 )
 
 

@@ -107,3 +107,41 @@ def ctd_map(
         + f"\n{CAVEAT}"
     )
     emit(Result(True, summary, data, path), json_out)
+
+
+@app.command("required-studies")
+def required_studies_cmd(
+    modality: Annotated[
+        str, typer.Option("--modality", help="small-molecule, biologic or oncology.")
+    ],
+    stage: Annotated[
+        str, typer.Option("--stage", help="first-in-human, phase2, phase3 or marketing.")
+    ],
+    duration_weeks: Annotated[
+        float | None,
+        typer.Option("--duration-weeks", help="Planned clinical dosing duration in weeks."),
+    ] = None,
+    out: Annotated[Path | None, typer.Option("--out", help="Write the JSON report here.")] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Required nonclinical studies for a modality and stage (ICH M3(R2) and companions)."""
+    from pharmaskills.reg.required import RequiredStudiesError, required_studies
+
+    try:
+        report = required_studies(modality, stage, duration_weeks)
+    except RequiredStudiesError as exc:
+        _fail(str(exc), json_out, Exit.VALIDATION)
+        return
+    path = write_json_report(out, {"tool": "reg required-studies", **report}) if out else None
+    lines = [f"{modality} {stage}: {len(report['studies'])} studies due on or before this stage"]
+    for row in report["studies"]:
+        flag = " [UNCERTAIN]" if row["uncertain"] else ""
+        lines.append(f"  {row['due_by']:15s} {row['study']} ({row['citation']}){flag}")
+    rd = report["repeat_dose"]
+    if rd:
+        lines.append(
+            f"repeat-dose: rodent {rd['rodent_weeks']:g} wk, non-rodent {rd['nonrodent_weeks']:g}"
+            f" wk ({rd['species']})"
+        )
+    lines.append(report["caveat"])
+    emit(Result(True, "\n".join(lines), report, path), json_out)

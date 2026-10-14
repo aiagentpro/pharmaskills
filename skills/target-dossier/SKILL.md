@@ -103,6 +103,7 @@ copied unrounded to three decimals; low-evidence targets carry the warning; vers
 
 ## Guardrails
 
+- Region: the dossier is region-independent (public target and disease evidence); state the region only for competitive or regulatory remarks (FDA with ICH by default).
 - Insert the draft banner and a provenance block in every generated document.
 - Never fabricate identifiers, scores, PMIDs, NCT ids, drug names or safety statements. Use
   `[DATA NEEDED: ...]` for anything the connectors did not return.

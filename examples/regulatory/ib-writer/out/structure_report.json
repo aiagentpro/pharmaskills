@@ -1,0 +1,33 @@
+{
+  "document": "ib.docx",
+  "headings_found": 20,
+  "missing_optional": [],
+  "missing_optional_detail": [],
+  "missing_required": [],
+  "missing_required_detail": [],
+  "out_of_order": [],
+  "out_of_order_detail": [],
+  "passed": true,
+  "present": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "7.1",
+    "7.2",
+    "7.3",
+    "8",
+    "8.1",
+    "8.2",
+    "8.3",
+    "9",
+    "10",
+    "11"
+  ],
+  "source_url": "https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf",
+  "standard": "ib",
+  "standard_title": "Investigator's brochure content"
+}

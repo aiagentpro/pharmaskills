@@ -1,0 +1,32 @@
+id: lifecycle-navigator-004
+skill: lifecycle-navigator
+tags: [end-to-end, us-12]
+prompt: "I'm a founder. What do I need to file an IND for my small molecule? Give me a stage-by-stage plan with the regulations and guidance and which pack skills help at each step."
+inputs: [fixtures/program_brief.yaml]
+checks:
+  - type: file_exists
+    path: out/program_plan.md
+  - type: json_schema
+    path: out/program_plan.json
+    schema:
+      type: object
+      required: [citations, routing, regions]
+      properties:
+        regions:
+          type: array
+          contains: {const: US}
+        citations:
+          type: array
+          contains: {const: 21 CFR 312.23}
+        routing:
+          type: array
+          contains:
+            type: object
+            properties:
+              skill: {const: ind-assembler}
+            required: [skill]
+  - type: tool_pass
+    command: pharmaskills skills route out/program_plan.md
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

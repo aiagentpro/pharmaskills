@@ -1,0 +1,12 @@
+id: csv-gamp5-005
+skill: csv-gamp5
+tags: [required, gxp-status]
+prompt: "Explain what we have to do to validate PharmaSkills itself before using it in a GxP workflow."
+inputs: []
+checks:
+  - type: contains_text
+    path: out/csv_pack/validate_pharmaskills.md
+    all: ["not validated", "Part 11", "Annex 11", "supplier", "change control"]
+    case_insensitive: true
+  - type: banner_present
+    path: out/csv_pack/validate_pharmaskills.docx

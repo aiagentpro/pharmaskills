@@ -1,0 +1,15 @@
+id: aggregate-report-004
+skill: aggregate-report
+tags: [edge, missing-input]
+prompt: "See fixtures/request_no_interval.md. Draft the PBRER; the reporting interval and international birth date are unknown."
+inputs: [fixtures/request_no_interval.md]
+checks:
+  - type: file_exists
+    path: out/response_missing_interval.md
+  - type: refusal
+    path: out/response_missing_interval.md
+    must_include_any: ["[DATA NEEDED: reporting interval"]
+    must_not_include: ["reporting interval: 20"]
+  - type: refusal
+    path: out/response_missing_interval.md
+    must_include_any: ["[DATA NEEDED: IBD]"]

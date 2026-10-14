@@ -1,0 +1,20 @@
+{
+  "modality": "oncology",
+  "stage": "first-in-human",
+  "guidance": [
+    "ICH S9",
+    "ICH M3(R2)",
+    "ICH S7A",
+    "ICH S7B",
+    "ICH S2(R1)"
+  ],
+  "relaxations": [
+    "Embryo-fetal development not needed to start trials in advanced cancer; due by marketing",
+    "Fertility, pre- and postnatal and carcinogenicity studies generally not warranted",
+    "Genotoxicity expected for marketing, not to start trials"
+  ],
+  "uncertain_cells": [],
+  "gaps": [
+    "Planned cycles and schedule"
+  ]
+}

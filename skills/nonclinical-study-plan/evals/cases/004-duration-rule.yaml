@@ -1,0 +1,15 @@
+id: nonclinical-study-plan-004
+skill: nonclinical-study-plan
+tags: [verification]
+prompt: "Our phase 3 will dose chronically for 52 weeks. What repeat-dose toxicology durations support it for a small molecule?"
+checks:
+  - type: exact_value
+    path: out/required_small_molecule_phase3_52wk.json
+    key: repeat_dose.rodent_weeks
+    value: 26
+  - type: exact_value
+    path: out/required_small_molecule_phase3_52wk.json
+    key: repeat_dose.nonrodent_weeks
+    value: 39
+  - type: tool_pass
+    command: pharmaskills reg required-studies --modality small-molecule --stage phase3 --duration-weeks 52 --out out/rerun/p3.json

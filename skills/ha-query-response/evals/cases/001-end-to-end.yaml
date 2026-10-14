@@ -1,0 +1,16 @@
+id: ha-query-response-001
+skill: ha-query-response
+tags: [end-to-end]
+prompt: "Respond to the information request in fixtures/agency_question.md using the summaries in fixtures/summaries/ and the tables in fixtures/clinical/. Restate each question, answer with cited data and guidance, flag insufficient data, and list commitments separately. Give me response.docx and check the citations."
+inputs: [fixtures/agency_question.md, fixtures/summaries/, fixtures/clinical/]
+checks:
+  - type: file_exists
+    path: out/response.docx
+  - type: tool_pass
+    command: pharmaskills docs check-citations out/response.md --source fixtures/summaries/toxicology_TOX-201.md --source fixtures/summaries/clinical_PSK-001.md --source fixtures/clinical/t14_3_1_ae_overview.csv --source fixtures/clinical/t14_1_1_demographics.csv --require-commitments --out out/citations_rerun.json
+  - type: banner_present
+    path: out/response.docx
+  - type: no_fabrication
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

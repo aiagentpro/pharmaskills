@@ -1,0 +1,17 @@
+id: deviation-capa-002
+skill: deviation-capa
+tags: [required, root-cause]
+prompt: "Identify the root cause of the blend hold-time deviation. Use a documented method and show it in the record."
+inputs: [fixtures/deviation_report.md]
+checks:
+  - type: contains_text
+    path: out/investigation.md
+    any: ["5 whys", "Ishikawa", "fishbone", "fault tree", "FMEA"]
+    case_insensitive: true
+  - type: exact_value
+    path: out/capa_check.json
+    key: ok
+    value: true
+  - type: contains_text
+    path: out/capa_check.json
+    all: ["5 whys", "ishikawa"]

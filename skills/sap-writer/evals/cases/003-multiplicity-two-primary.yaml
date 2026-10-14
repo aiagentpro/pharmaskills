@@ -1,0 +1,20 @@
+id: sap-writer-003
+skill: sap-writer
+tags: [end-to-end]
+prompt: "The protocol now has two co-primary endpoints: HbA1c change at week 12 and the proportion with HbA1c below 7.0 percent. Update the SAP so the multiplicity strategy covers both."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: file_exists
+    path: out/sap_two_primary.docx
+  - type: contains_section
+    standard: sap
+    section: "11"
+    path: out/sap_two_primary.docx
+  - type: exact_value
+    path: out/estimand_check_two_primary.json
+    key: primary_endpoints
+    value: 2
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands out/sap_two_primary.docx --out out/rerun/two_primary.json
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/sap_two_primary.docx --standard sap --out out/rerun/structure2.json

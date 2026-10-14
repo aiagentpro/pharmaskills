@@ -186,6 +186,53 @@ def skills_lint(
     )
 
 
+@skills_app.command("route")
+def skills_route(
+    plan: Annotated[Path, typer.Argument(help="Plan file (Markdown or text) with skill:<id>.")],
+    json_out: JsonOpt = False,
+) -> None:
+    """Verify every skill:<id> routing reference in a plan exists in the skill registry."""
+    import re
+
+    from pharmaskills.skilltools.registry import find_repo_root, load_registry
+
+    if not plan.is_file():
+        emit(Result(ok=False, summary=f"file not found: {plan}", exit_code=Exit.ERROR), json_out)
+        return
+    root = find_repo_root()
+    if not (root / "skills").is_dir():
+        root = find_repo_root(Path(__file__).resolve().parent)
+    registry = load_registry(root)
+    if not registry:
+        emit(
+            Result(
+                ok=False,
+                summary="skill registry not found: run inside the repository",
+                exit_code=Exit.ERROR,
+            ),
+            json_out,
+        )
+        return
+    text = plan.read_text(encoding="utf-8", errors="replace")
+    refs = sorted(set(re.findall(r"\bskill:([a-z0-9][a-z0-9-]*)", text)))
+    known = {s.id for s in registry}
+    unknown = [r for r in refs if r not in known]
+    problems = [f"unknown skill: {r}" for r in unknown]
+    if not refs:
+        problems.append("no skill:<id> routing references found in the plan")
+    ok = not problems
+    payload = {"references": refs, "unknown": unknown, "known": [r for r in refs if r in known]}
+    summary = (
+        f"{len(refs)} skill references, all in the registry"
+        if ok
+        else "skill routing failed:\n" + "\n".join(f"  {p}" for p in problems)
+    )
+    emit(
+        Result(ok=ok, summary=summary, data=payload, exit_code=Exit.OK if ok else Exit.VALIDATION),
+        json_out,
+    )
+
+
 # ---------------------------------------------------------------- qa
 
 qa_app = typer.Typer(help="Repository quality guards.", no_args_is_help=True)

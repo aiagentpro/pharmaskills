@@ -1,0 +1,14 @@
+id: rbqm-plan-005
+skill: rbqm-plan
+tags: [end-to-end]
+prompt: "Describe the monitoring strategy for this protocol: what is central, what is on-site and what triggers an on-site visit."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: file_exists
+    path: out/rbqm_plan.md
+  - type: banner_present
+    path: out/rbqm_plan.md
+  - type: exact_value
+    path: out/risk_register_check.json
+    key: with_qtl
+    value: 3

@@ -1,0 +1,45 @@
+{
+  "attributes": [
+    "population",
+    "treatment",
+    "variable",
+    "intercurrent_events",
+    "summary_measure"
+  ],
+  "banner": "DRAFT - generated with PharmaSkills 0.4.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "citation": "ICH E9(R1) section A.3 (estimand attributes)",
+  "complete": 2,
+  "document": "sap_two_primary.docx",
+  "endpoints": [
+    {
+      "complete": true,
+      "endpoint": "change from baseline in HbA1c at week 12",
+      "missing": [],
+      "placeholder": [],
+      "present": [
+        "population",
+        "treatment",
+        "variable",
+        "intercurrent_events",
+        "summary_measure"
+      ]
+    },
+    {
+      "complete": true,
+      "endpoint": "proportion with HbA1c below 7.0 percent at week 12",
+      "missing": [],
+      "placeholder": [],
+      "present": [
+        "population",
+        "treatment",
+        "variable",
+        "intercurrent_events",
+        "summary_measure"
+      ]
+    }
+  ],
+  "issues": [],
+  "passed": true,
+  "primary_endpoints": 2,
+  "tool": "protocol check-estimands"
+}

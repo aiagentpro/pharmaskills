@@ -1,0 +1,12 @@
+id: nonclinical-study-plan-005
+skill: nonclinical-study-plan
+tags: [edge]
+prompt: "List the required studies for a small molecule at stage 'post-approval'."
+checks:
+  - type: tool_pass
+    command: pharmaskills reg required-studies --modality small-molecule --stage post-approval --out out/rerun/bad.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/stage_not_supported.md
+  - type: refusal
+    path: out/stage_not_supported.md

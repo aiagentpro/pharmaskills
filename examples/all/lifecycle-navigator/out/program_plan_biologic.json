@@ -1,0 +1,116 @@
+{
+  "modality": "biologic",
+  "modality_assumed": false,
+  "indication": "rheumatoid arthritis",
+  "regions": [
+    "US"
+  ],
+  "region_assumed": true,
+  "lifecycle_stage": {
+    "number": 2,
+    "name": "Preclinical"
+  },
+  "milestones": [
+    {
+      "id": "ind",
+      "name": "IND submission",
+      "region": "US",
+      "citation": "21 CFR 312.23"
+    }
+  ],
+  "required_studies": [
+    {
+      "id": "pharmacology-primary",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "uncertain": false
+    },
+    {
+      "id": "safety-pharm-core",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "uncertain": false
+    },
+    {
+      "id": "tk-adme",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "uncertain": false
+    },
+    {
+      "id": "repeat-dose-tox",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "uncertain": false
+    },
+    {
+      "id": "local-tolerance",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "uncertain": false
+    },
+    {
+      "id": "tissue-cross-reactivity",
+      "study": "Tissue cross-reactivity (human and animal tissue panel) for antibody-type products",
+      "category": "toxicology",
+      "citation": "ICH S6(R1) (tissue cross-reactivity, specificity and binding studies)",
+      "uncertain": true
+    },
+    {
+      "id": "immunogenicity",
+      "study": "Immunogenicity assessment (anti-drug antibodies) with toxicology studies",
+      "category": "immunogenicity",
+      "citation": "ICH S6(R1) (immunogenicity section)",
+      "uncertain": true
+    }
+  ],
+  "documents": [
+    {
+      "id": "cmc-specs",
+      "document": "Specifications for the biologic",
+      "category": "cmc",
+      "citation": "ICH Q6B",
+      "skill": "specification-builder"
+    }
+  ],
+  "guidance": [
+    "ICH S6(R1)",
+    "ICH M3(R2)",
+    "ICH S5(R3)",
+    "ICH Q6B",
+    "ICH Q5A",
+    "ICH Q5D"
+  ],
+  "citations": [
+    "21 CFR 312.23",
+    "ICH S6(R1)",
+    "ICH Q6B"
+  ],
+  "routing": [
+    {
+      "step": "Nonclinical plan",
+      "skill": "nonclinical-study-plan"
+    },
+    {
+      "step": "Starting dose",
+      "skill": "fih-dose"
+    },
+    {
+      "step": "Specifications",
+      "skill": "specification-builder"
+    },
+    {
+      "step": "IND assembly",
+      "skill": "ind-assembler"
+    }
+  ],
+  "open_questions": [
+    "Pharmacologically relevant species",
+    "Planned clinical dosing duration"
+  ]
+}

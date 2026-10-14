@@ -1,0 +1,311 @@
+# Authored requirement table for `pharmaskills quality part11-checklist`.
+# Requirements are paraphrased (not quoted) from 21 CFR Part 11, EU GMP Annex 11 and public AI
+# guidance. Clause numbers are given for navigation; verify them against the current official text.
+# systems: which system types the row applies to (standalone, saas, ai-agent).
+# core: true rows stay in the checklist at low and none GxP impact.
+version: "1"
+requirements:
+  - id: P11-10A
+    framework: 21 CFR Part 11
+    citation: 11.10(a)
+    topic: validation
+    requirement: The system is validated to ensure accuracy, reliability, consistent intended performance and the ability to discern invalid or altered records.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Validation plan, protocols, results and summary report approved by quality.
+  - id: P11-10B
+    framework: 21 CFR Part 11
+    citation: 11.10(b)
+    topic: record_copies
+    requirement: Accurate and complete copies of records can be generated in human readable and electronic form for inspection and review.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Demonstrated export of a record with its audit trail and metadata.
+  - id: P11-10C
+    framework: 21 CFR Part 11
+    citation: 11.10(c)
+    topic: data_integrity
+    requirement: Records are protected to enable accurate and ready retrieval throughout the retention period.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Retention rule, retrieval test and archive procedure.
+  - id: P11-10D
+    framework: 21 CFR Part 11
+    citation: 11.10(d)
+    topic: access_control
+    requirement: System access is limited to authorised individuals.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: User and role list, access review record and password or single sign-on settings.
+  - id: P11-10E
+    framework: 21 CFR Part 11
+    citation: 11.10(e)
+    topic: audit_trail
+    requirement: Secure, computer-generated, time-stamped audit trail records the date and time of operator entries and actions that create, modify or delete records, without obscuring previous values, and is retained at least as long as the record.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Audit trail configuration, test that an edit records who, when, old value, new value and reason.
+  - id: P11-10F
+    framework: 21 CFR Part 11
+    citation: 11.10(f)
+    topic: operational_checks
+    requirement: Operational system checks enforce permitted sequencing of steps and events where appropriate.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Workflow test showing out-of-sequence steps are blocked.
+  - id: P11-10G
+    framework: 21 CFR Part 11
+    citation: 11.10(g)
+    topic: access_control
+    requirement: Authority checks ensure only authorised individuals can use the system, sign a record, access an operation or alter a record.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Role permission matrix and negative tests for each privileged action.
+  - id: P11-10H
+    framework: 21 CFR Part 11
+    citation: 11.10(h)
+    topic: device_checks
+    requirement: Device checks determine the validity of the source of data input or operational instruction where appropriate.
+    systems: [standalone, saas]
+    core: false
+    evidence: Interface specification and test of input source verification.
+  - id: P11-10I
+    framework: 21 CFR Part 11
+    citation: 11.10(i)
+    topic: training
+    requirement: Persons who develop, maintain or use the system have the education, training and experience for their tasks, and this is documented.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Training records and role descriptions.
+  - id: P11-10J
+    framework: 21 CFR Part 11
+    citation: 11.10(j)
+    topic: electronic_signature
+    requirement: Written policies hold individuals accountable for actions initiated under their electronic signatures.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Signed accountability policy and acknowledgement by each signer.
+  - id: P11-10K
+    framework: 21 CFR Part 11
+    citation: 11.10(k)
+    topic: documentation_control
+    requirement: Controls over system documentation cover distribution, access and use, and revision and change control with an audit trail of changes.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Document control procedure and version history of system documents.
+  - id: P11-50
+    framework: 21 CFR Part 11
+    citation: "11.50"
+    topic: electronic_signature
+    requirement: Signed records show the printed name of the signer, the date and time of signing and the meaning of the signature (review, approval, responsibility, authorship).
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Screenshot or export of a signed record showing name, date, time and meaning.
+  - id: P11-70
+    framework: 21 CFR Part 11
+    citation: "11.70"
+    topic: electronic_signature
+    requirement: Electronic signatures are linked to their records so they cannot be excised, copied or transferred to falsify a record.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Test that a signature cannot be removed or reused on another record.
+  - id: P11-100
+    framework: 21 CFR Part 11
+    citation: "11.100"
+    topic: electronic_signature
+    requirement: Each electronic signature is unique to one individual and not reused or reassigned, and the identity of the individual is verified before the signature is assigned.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Identity verification procedure and uniqueness test of user identifiers.
+  - id: P11-200
+    framework: 21 CFR Part 11
+    citation: "11.200"
+    topic: electronic_signature
+    requirement: Non-biometric signatures use at least two distinct identification components and are used only by their genuine owner; continuous and non-continuous signing sessions follow the stated rules.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Signing test showing two components are required on each signing outside a continuous session.
+  - id: P11-300
+    framework: 21 CFR Part 11
+    citation: "11.300"
+    topic: access_control
+    requirement: Identification codes and passwords are unique, periodically reviewed, revoked when lost or compromised, and protected with detection of unauthorised use attempts.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Password policy, lockout test and lost-credential procedure.
+  - id: A11-1
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 1
+    topic: risk_management
+    requirement: Risk management is applied throughout the lifecycle of the computerised system, with validation and data integrity effort based on documented risk to patient safety, data integrity and product quality.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Risk assessment linked to the validation plan.
+  - id: A11-3
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 3
+    topic: supplier_assessment
+    requirement: Suppliers and service providers are assessed, a formal agreement states responsibilities, and supplier documentation is evaluated for its fitness for the intended use.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Supplier assessment or audit report and quality or service agreement.
+  - id: A11-4
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 4
+    topic: validation
+    requirement: Validation documentation covers the lifecycle (user requirements, traceability, test evidence and a validation report), with a current inventory of systems.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Requirements traceability matrix and validation summary report.
+  - id: A11-5
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 5
+    topic: data_integrity
+    requirement: Electronic data exchange with other systems includes appropriate built-in checks for correct and secure entry and processing.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Interface test with deliberate bad input.
+  - id: A11-6
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 6
+    topic: data_integrity
+    requirement: Critical data entered manually receives an additional accuracy check by a second person or a validated electronic means.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Procedure and test showing the second check.
+  - id: A11-7
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 7
+    topic: backup
+    requirement: Data are secured against damage by physical and electronic means, and stored data are checked for accessibility, readability and accuracy; regular backups are made and restoration is tested.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Backup schedule and a documented restore test.
+  - id: A11-8
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 8
+    topic: record_copies
+    requirement: Clear printed copies of electronically stored data can be obtained, with an indication of whether the data were changed since original entry.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Printout showing change indicator.
+  - id: A11-9
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 9
+    topic: audit_trail
+    requirement: Based on risk assessment, an audit trail records all GMP-relevant changes and deletions with the reason, and is available, convertible to a generally intelligible form and regularly reviewed.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Audit trail review procedure and a completed review record.
+  - id: A11-10
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 10
+    topic: change_control
+    requirement: Changes, including configuration changes, are made in a controlled manner under a defined procedure, with impact assessment and revalidation where needed.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Change control procedure and sample change records.
+  - id: A11-11
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 11
+    topic: periodic_review
+    requirement: Systems are periodically evaluated to confirm they remain in a validated state, covering functionality, deviations, incidents, upgrades, performance and security.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Periodic review schedule and report.
+  - id: A11-12
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 12
+    topic: access_control
+    requirement: Physical and logical controls restrict access to authorised persons, and creation, change and cancellation of access authorisations are recorded.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Access request and revocation records.
+  - id: A11-13
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 13
+    topic: incident_management
+    requirement: All incidents are reported and assessed, with root cause analysis and corrective and preventive action where appropriate.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Incident procedure and sample incident record.
+  - id: A11-14
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 14
+    topic: electronic_signature
+    requirement: Electronic signatures have the same impact as handwritten signatures within the company, are permanently linked to their record and include the time and date.
+    systems: [standalone, saas, ai-agent]
+    core: true
+    evidence: Signature policy and a signed record example.
+  - id: A11-16
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 16
+    topic: business_continuity
+    requirement: Business continuity arrangements allow for a manual or alternative process during system failure, tested and documented.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Continuity plan and test record.
+  - id: A11-17
+    framework: EU GMP Annex 11
+    citation: Annex 11 clause 17
+    topic: archiving
+    requirement: Archived data are checked for accessibility, readability and integrity, and remain so after system changes.
+    systems: [standalone, saas, ai-agent]
+    core: false
+    evidence: Archive retrieval test after a system change.
+  - id: SAAS-1
+    framework: Cloud and SaaS responsibilities
+    citation: Annex 11 clause 3 (service providers); verify scope
+    topic: supplier_assessment
+    requirement: The shared responsibility split between customer and SaaS vendor is documented for backup, audit trail retention, release management and data location, and vendor release notes are assessed before each upgrade is accepted.
+    systems: [saas]
+    core: true
+    evidence: Responsibility matrix, vendor release assessment records.
+  - id: SAAS-2
+    framework: Cloud and SaaS responsibilities
+    citation: Annex 11 clause 7 and 17 (data storage, archiving); verify scope
+    topic: backup
+    requirement: Data export and exit arrangements allow records and audit trails to be retrieved in a readable form if the service ends.
+    systems: [saas]
+    core: false
+    evidence: Tested export and exit clause in the agreement.
+  - id: STAND-1
+    framework: Local installation
+    citation: Annex 11 clause 12 (security); verify scope
+    topic: access_control
+    requirement: The host computer, operating system and local storage are access controlled, patched and clock-synchronised so time stamps are reliable.
+    systems: [standalone]
+    core: true
+    evidence: Host hardening and time synchronisation evidence.
+  - id: AI-MVC
+    framework: AI-specific controls
+    citation: GAMP 5 second edition change control principles; FDA-EMA AI principles (Jan 2026); EU GMP draft Annex 22 (verify status)
+    topic: model_version_control
+    requirement: The model, prompt set, retrieval sources and tool configuration are identified by version, changes follow model change control with impact assessment and regression testing, and the version used is recorded in each output.
+    systems: [ai-agent]
+    core: true
+    evidence: Model and prompt inventory, change records, version recorded in the run manifest.
+  - id: AI-DG
+    framework: AI-specific controls
+    citation: FDA-EMA AI principles (Jan 2026); EU GMP draft Annex 22 (verify status)
+    topic: data_governance
+    requirement: Data used for configuration, grounding, testing and any fine-tuning are identified, are relevant and representative for the intended use, are access controlled and are separated between test and operational use.
+    systems: [ai-agent]
+    core: true
+    evidence: Data inventory, provenance record and test dataset description.
+  - id: AI-PM
+    framework: AI-specific controls
+    citation: FDA-EMA AI principles (Jan 2026); EU GMP draft Annex 22 (verify status)
+    topic: performance_monitoring
+    requirement: Performance against the acceptance criteria is monitored during operation, with defined metrics, drift and failure triggers, and a documented response when thresholds are crossed.
+    systems: [ai-agent]
+    core: true
+    evidence: Monitoring plan, metric definitions and review records.
+  - id: AI-HO
+    framework: AI-specific controls
+    citation: FDA-EMA AI principles (Jan 2026); EU GMP draft Annex 22 (verify status)
+    topic: human_oversight
+    requirement: A qualified person reviews and approves outputs that feed GxP decisions, the system cannot take a GxP-relevant action autonomously, and the intended use and limits are documented.
+    systems: [ai-agent]
+    core: true
+    evidence: Review and approval records and the documented intended use.

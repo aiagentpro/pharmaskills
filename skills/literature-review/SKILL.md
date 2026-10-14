@@ -99,6 +99,7 @@ equals `studies_included` when screening ends at the abstract stage.
 
 ## Guardrails
 
+- Region: the method is region-independent (PRISMA 2020); state the regulatory region only when the review supports a submission (FDA with ICH by default).
 - Insert the draft banner and a provenance block in every generated document.
 - Never fabricate PMIDs, NCT ids, DOIs, titles, authors, effect sizes or counts. Missing
   information becomes `[DATA NEEDED: ...]`.

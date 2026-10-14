@@ -1,0 +1,18 @@
+id: tlf-shells-002
+skill: tlf-shells
+tags: [verification]
+prompt: "The SAP (fixtures/sap_psk201.md) plans demographics, disposition, exposure, efficacy and AE tables, one figure and two listings. Produce shells for every planned analysis."
+inputs: [fixtures/sap_psk201.md]
+checks:
+  - type: file_exists
+    path: out/tlf_shells_psk201.docx
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index_psk201.csv --sap fixtures/sap_psk201.md --shells out/tlf_shells_psk201.docx --out out/rerun/psk201.json
+  - type: exact_value
+    path: out/tlf_shell_check_psk201.json
+    key: sap_analyses
+    value: 13
+  - type: exact_value
+    path: out/tlf_shell_check_psk201.json
+    key: passed
+    value: true

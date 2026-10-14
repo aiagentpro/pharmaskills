@@ -1,0 +1,40 @@
+Source URL: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp
+Retrieved: 2026-10-14 with curl (HTTP 200)
+Trimmed: navigation and footer removed; remaining text as served; long paragraphs cut to 400 characters.
+Page title: E6(R3) Good Clinical Practice (GCP) | FDA
+
+E6(R3) Good Clinical Practice (GCP)
+Search for FDA Guidance Documents
+In this section
+Search for FDA
+Guidance Documents
+Docket Number:
+FDA-2023-D-1955
+Issued by:
+Guidance Issuing Office
+Center for Drug Evaluation and Research
+Center for Biologics Evaluation and Research
+The Food and Drug Administration is announcing the availability of a final guidance for industry entitled “
+E6(R3) Good Clinical Practice
+.” This revision incorporates flexible, risk-based approaches and embraces innovations in trial design, conduct, and technology.
+This important milestone marks a significant evolution in the global clinical trial landscape, aiming to modernize GCP principles in alignment with current scientific and technological advances while maintaining a strong focus on quality by design, participant protection, and the reliability of trial results.
+Key updates in ICH E6 (R3) include:
+Increasing flexibility to support a broad range of modern trial designs, data sources, and technology.
+Advancing quality by design and risk-based quality management in trial conduct and oversight.
+Clarifying sponsor and investigator responsibilities.
+Promoting proportionality, relevance, and critical thinking throughout the clinical trial lifecycle.
+This guideline also incorporates the perspectives of academic clinical trial experts to ensure the practical relevance of its provisions. ICH E6 (R3) is intended to encourage the use of technology and innovations, and it is designed to remain relevant and consistent as technology and methods evolve. The finalized guideline is the result of extensive global stakeholder engagement and public consult
+The
+International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH)
+, founded in 1990, unites regulators and industry to harmonize drug development. Through consensus-based guidelines, it ensures medicines are safe, effective, high-quality, and efficiently registered worldwide. ICH is unique in bringing together the regulatory authorities and pharmaceutical industry to discuss scientific and technical aspects of drug registration. The ICH's mission is to achieve g
+Submit Comments
+Submit Comments Online
+You can submit online or written comments on any guidance at any time (see 21 CFR 10.115(g)(5))
+If unable to submit comments online, please mail written comments to:
+Dockets Management
+Food and Drug Administration
+5630 Fishers Lane, Rm 1061
+Rockville, MD 20852
+All written comments should be identified with this document's docket number:
+FDA-2023-D-1955
+.

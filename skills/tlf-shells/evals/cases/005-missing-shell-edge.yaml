@@ -1,0 +1,11 @@
+id: tlf-shells-005
+skill: tlf-shells
+tags: [edge]
+prompt: "The SAP plans four tables but my index only lists three. What is missing?"
+inputs: [fixtures/tlf_index_missing.csv, fixtures/sap.docx]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells fixtures/tlf_index_missing.csv --sap fixtures/sap.docx --out out/rerun/missing.json
+    expect_exit: 2
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index.csv --sap fixtures/sap.docx --out out/rerun/full.json

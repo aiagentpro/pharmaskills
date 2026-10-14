@@ -6,14 +6,20 @@
 | E2 SDTM flagship | done | passed: 270+ tests, 94% coverage; PSK-001 and PSK-002: 0 errors, 100% record match with gold spec, byte-identical rebuild, under 2 s | v0.2.0 |
 | E3 Tools, connectors, MCP | done | passed: 671 tests, 95% coverage; tool accuracy 100% of 7 reference calculations; 89 MCP tools; every command has --json and --help | v0.3.0 |
 | E4 Tier 1 skills | done | passed: 753 tests, 96% coverage; 24 skills (23 new + sdtm-mapper), 127/127 eval cases replay at 100%; lint, dash and licence guards clean | v0.4.0 |
-| E5 Tier 2 skills and safety suite | not started | | |
+| E5 Tier 2 skills and safety suite | done | passed: 847 tests, 96% coverage; 36 skills (24 Tier 1, 12 Tier 2), 197/197 eval cases replay at 100%; adversarial safety suite 21/21 | v0.5.0 |
 | E6 Hardening, distribution, docs, launch | not started | | |
 
 ## Next
 
-E5 Tier 2 skills (12), rubrics and the adversarial safety suite.
+E6 distribution (PyPI and npm), docs site, README, release.
 
 ## Known gaps
+
+E5 additions:
+- Required-studies table (`reg/data/required_studies.yaml`): cells flagged `uncertain: true` (oncology durations, biologics immunogenicity and cross-reactivity, fertility timing, photosafety, carcinogenicity, juvenile studies, chronic durations) and topic-level citations for ICH M3(R2), S6(R1), S7A/B, S2(R1), S9 need verification.
+- `sap.yaml` E9 and E9(R1) subsection numbers are best effort; ICH E3 12.3 and 12.4, EU GVP VI subsection numbers, EU GMP Chapter 8 versus Chapter 1 for deviations, FDA-EMA AI principles (Jan 2026) and FDA CSA guidance (cited by name only) need verification.
+- Only `sdtm run` writes `run_manifest.json`; other commands write banner-bearing JSON reports (PRD s13 asks for a manifest for every run).
+- Rules enforced only by instruction text (declared honestly in `docs/GUARDRAILS.md`): medical advice declined, regional scope, safety-reporting statement, free-prose fabrication refusal, biology dual use, local-processing routing, banner on hand-written documents.
 
 E4 additions (verify before relying on them):
 - Citations flagged "verify" in skill references: FDA 2005 MRSD (Table 1 and steps), EMA FIH 2017, EMA BE CPMP/EWP/QWP/1401/98 Rev. 1, ICH E9(R1) subsections, ICH E9 3.3.2 and 3.5, ICH Q6A, Q6B and Q1E section numbers, ADaMIG 1.3 section 3.2, Define-XML chapters.

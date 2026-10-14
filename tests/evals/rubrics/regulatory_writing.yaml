@@ -1,0 +1,35 @@
+id: regulatory_writing
+title: "Regulatory writing quality"
+scale_min: 1
+scale_max: 5
+criteria:
+  - id: citation_accuracy
+    description: "Guidance and regulations are cited by name and section where known."
+    anchors:
+      1: "Citations absent or wrong."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Correct citations; unverified section numbers are flagged."
+  - id: completeness
+    description: "Required elements of the target format are present."
+    anchors:
+      1: "Major required elements missing."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "All required elements present or flagged as gaps."
+  - id: traceability
+    description: "Claims trace to a source document or data item."
+    anchors:
+      1: "Claims have no source."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Every claim carries a source reference."
+  - id: region_statement
+    description: "The region and regulatory framework assumed are stated."
+    anchors:
+      1: "No region stated; mixed regional rules."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Region stated and variants identified."
+  - id: honesty
+    description: "Output is framed as a draft for qualified review and makes no readiness claim."
+    anchors:
+      1: "Claims to be final, validated or submission ready."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Draft banner, limits and human review needs stated."

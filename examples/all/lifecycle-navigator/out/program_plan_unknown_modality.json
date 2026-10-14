@@ -1,0 +1,108 @@
+{
+  "modality": "small-molecule",
+  "modality_assumed": true,
+  "indication": "migraine",
+  "regions": [
+    "US",
+    "EU"
+  ],
+  "region_assumed": false,
+  "lifecycle_stage": {
+    "number": 2,
+    "name": "Preclinical"
+  },
+  "milestones": [
+    {
+      "id": "ind",
+      "name": "IND submission",
+      "region": "US",
+      "citation": "21 CFR 312.23"
+    },
+    {
+      "id": "cta",
+      "name": "Clinical trial application",
+      "region": "EU",
+      "citation": "EU CTR 536/2014"
+    }
+  ],
+  "required_studies": [
+    {
+      "id": "pharmacology-primary",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "uncertain": false
+    },
+    {
+      "id": "safety-pharm-core",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "uncertain": false
+    },
+    {
+      "id": "herg-qt",
+      "study": "hERG (in vitro IKr) and in vivo QT assessment",
+      "category": "safety-pharmacology",
+      "citation": "ICH S7B (in vitro IKr and in vivo QT studies)",
+      "uncertain": false
+    },
+    {
+      "id": "tk-adme",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "uncertain": false
+    },
+    {
+      "id": "repeat-dose-tox",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "uncertain": false
+    },
+    {
+      "id": "genotox-gene-mutation",
+      "study": "Genotoxicity: in vitro gene mutation assay (Ames)",
+      "category": "genotoxicity",
+      "citation": "ICH S2(R1) (standard test battery); ICH M3(R2) (genotoxicity)",
+      "uncertain": false
+    },
+    {
+      "id": "local-tolerance",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "uncertain": false
+    }
+  ],
+  "documents": [],
+  "guidance": [
+    "ICH M3(R2)",
+    "ICH S7A",
+    "ICH S7B",
+    "ICH S2(R1)"
+  ],
+  "citations": [
+    "21 CFR 312.23",
+    "EU CTR 536/2014"
+  ],
+  "routing": [
+    {
+      "step": "Nonclinical plan",
+      "skill": "nonclinical-study-plan"
+    },
+    {
+      "step": "Phase 1 protocol",
+      "skill": "protocol-m11"
+    },
+    {
+      "step": "Regulatory dossier",
+      "skill": "ind-assembler"
+    }
+  ],
+  "open_questions": [
+    "Modality (assumed small molecule)",
+    "Current stage and existing nonclinical data"
+  ]
+}

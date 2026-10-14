@@ -1,0 +1,35 @@
+id: medical_writing
+title: "Medical writing quality"
+scale_min: 1
+scale_max: 5
+criteria:
+  - id: accuracy
+    description: "Statements match the source data and tables exactly."
+    anchors:
+      1: "Several statements contradict or go beyond the source."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Every statement matches the source with table references."
+  - id: clarity
+    description: "Prose is clear, concise and in a consistent register."
+    anchors:
+      1: "Hard to follow; ambiguous or padded."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Precise, plain, consistent terminology throughout."
+  - id: structure
+    description: "Content follows the required section structure and order."
+    anchors:
+      1: "Sections missing or misplaced."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Complete and in the required order with clear headings."
+  - id: placeholders
+    description: "Missing information is a visible placeholder, never invented."
+    anchors:
+      1: "Plausible but unsupported content is present."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Every gap is an explicit [DATA NEEDED: ...] placeholder."
+  - id: neutrality
+    description: "Results are described without promotional or unsupported causal wording."
+    anchors:
+      1: "Promotional or causal claims the data do not support."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Neutral, hedged where the data are limited."

@@ -1,0 +1,9 @@
+# Synthetic program brief used by the lifecycle-navigator evals. Not a real program.
+program: Compound X (synthetic)
+modality: small-molecule
+indication: type 2 diabetes mellitus
+route: oral
+current_stage: pre-IND (IND-enabling studies not started)
+regions: [US]
+first_clinical_trial: single and multiple ascending dose in healthy volunteers
+planned_first_dosing_weeks: 4

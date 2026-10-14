@@ -1,0 +1,88 @@
+{
+ "connector": "pubmed",
+ "retrieved_at": "2026-10-14T15:41:25+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=%28metformin%5BTitle%2FAbstract%5D%29+AND+%28%22lactic+acidosis%22+OR+overdose+OR+poisoning+OR+%22case+report%22+OR+hypoglycemia+OR+%22adverse+event%22+OR+%22adverse+reaction%22%29+AND+%28%222026%2F10%2F05%22%5BEDAT%5D+%3A+%222026%2F10%2F11%22%5BEDAT%5D%29&retmax=20&retmode=json&sort=relevance",
+ "command": "pharmaskills connectors pubmed search <query> --limit 20 --json",
+ "count": 3,
+ "pmids": [
+  "42834623",
+  "42835190",
+  "42859665"
+ ],
+ "query_translation": "\"metformin\"[Title/Abstract] AND (\"lactic acidosis\"[All Fields] OR (\"drug overdose\"[MeSH Terms] OR (\"drug\"[All Fields] AND \"overdose\"[All Fields]) OR \"drug overdose\"[All Fields] OR \"overdose\"[All Fields] OR \"overdoses\"[All Fields] OR \"overdosed\"[All Fields] OR \"overdosing\"[All Fields]) OR (\"poisoned\"[All Fields] OR \"poisoning\"[MeSH Terms] OR \"poisoning\"[All Fields] OR \"poisonings\"[All Fields] OR \"poisoning\"[MeSH Subheading] OR \"poisonous\"[All Fields] OR \"poisons\"[Pharmacological Action] OR \"poisons\"[Supplementary Concept] OR \"poisons\"[All Fields] OR \"poison\"[All Fields] OR \"poisons\"[MeSH Terms]) OR \"case report\"[All Fields] OR (\"hypoglycaemia\"[All Fields] OR \"hypoglycemia\"[MeSH Terms] OR \"hypoglycemia\"[All Fields] OR \"hypoglycaemias\"[All Fields] OR \"hypoglycemias\"[All Fields]) OR \"adverse event\"[All Fields] OR \"adverse reaction\"[All Fields]) AND 2026/10/05:2026/10/11[Date - Entry]",
+ "records": [
+  {
+   "abstract": "OBJECTIVES: Metformin-associated lactic acidosis (MALA) is a rare but potentially life-threatening condition. Hemodialysis is often recommended, but evidence of successful nondialytic management in children is limited. We report a girl with MALA successfully treated with supportive medical management without dialysis. CASE PRESENTATION: We report a girl with nondialyzed chronic kidney disease (CKD) and non-insulin-dependent diabetes mellitus (NIDDM), and dyslipidemia who developed MALA after 18 months of metformin, insulin, and sodium bicarbonate therapy. She presented with dyspnea, palpitations, and vomiting. She was lethargic, afebrile, tachypneic, tachycardic, hypertensive, and had Kussmaul breathing. Laboratory results showed blood glucose 55 mg/dL, potassium 6.7 mEq/L, arterial pH 7.038, pCO2 <5 mmHg, and lactate 19.55 (0.56-1.39) mmol/L. She was diagnosed with CKD and NIDDM complicated by acute kidney injury and MALA. She was treated with intravenous glucose, sodium bicarbonate, respiratory support, and rectal calcium polystyrene sulfonate and then referred to our hospital, arriving 9 h after the initial presentation. For MALA, hemodialysis (HD) or continuous renal replacement therapy (CRRT) was considered, but predialysis COVID-19 testing requirements delayed immediate initiation. Intravenous fluids were maintained at 100-150 cc/h with urine output of 200-220 cc/h. Seven hours after arrival, laboratory results improved (pH 7.361, lactate 11.7 mmol/L), so HD/CRRT was deferred. Serum bicarbonate and lactate normalized at 25 and 29 h, respectively. CONCLUSIONS: This report supports that pediatric MALA can be successfully treated without renal replacement therapy, using liberal hydration, alkali therapy, and measures to ensure adequate urine output.",
+   "authors": [
+    "Sophark P",
+    "Jaruratanasirikul S",
+    "Dissaneewate P",
+    "Vachvanichsanong P"
+   ],
+   "doi": "10.1515/jpem-2026-0161",
+   "journal": "Journal of pediatric endocrinology & metabolism : JPEM",
+   "mesh_terms": [],
+   "pmid": "42834623",
+   "publication_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "title": "Successful treatment of metformin-associated lactic acidosis without hemodialysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42834623/",
+   "year": "2026"
+  },
+  {
+   "abstract": "PURPOSE: This study evaluates the efficacy of combination therapy with sodium-glucose cotransporter-2 inhibitors (SGLT-2i) and dipeptidyl peptidase-4 inhibitors (DPP-4i) versus DPP-4i monotherapy in patients with type 2 diabetes mellitus (T2DM) who remained inadequately controlled on metformin. METHODS: Randomized controlled trials (RCTs) investigating adults with T2DM inadequately controlled on metformin, comparing the combination of SGLT-2i plus DPP-4i versus DPP-4i add-on therapy alone were systematically reviewed. PubMed/Medline, Google Scholar, Embase, and CENTRAL were searched without language restriction. The primary outcomes were change in HbA1c and in fasting plasma glucose (FPG) from baseline, proportion of patients attainting HbA1c < 7.0%, and body weight reduction. Secondary outcomes included hypoglycemia risk, genital infection, urinary tract infection (UTI), and overall and serious adverse events (AEs). Pooled analyses were carried out using the random-effects model. RESULTS: Eleven RCTs (3662 patients) were pooled. Compared with DPP-4i alone, adding a combination of SGLT-2i plus DPP-4i after metformin significantly reduced HbA1c (MD: - 0.47%; 95% CI (- 0.54, - 0.41); GRADE: high), increased the proportion of patients attaining HbA1c < 7.0% (RR: 1.71; 95% CI (1.52, 1.93); GRADE: moderate), reduced FPG (MD: - 15.75 mg/dL; 95% CI (- 21.56, - 9.93); GRADE: moderate), increased genital infection (RR: 2.83 (95% CI 1.02, 7.87; GRADE = moderate), and produced greater body weight reduction (MD: - 1.46 kg; 95% CI (- 1.93, - 0.99); GRADE: moderate). The risk of UTI and overall and serious AEs were insignificantly different between arms. CONCLUSION: The combinatorial therapy using SGLT-2i and DPP-4i produces a significantly better glycemic control and body weight compared with DPP-4i therapy alone, without increasing the overall safety burden. SUPPLEMENTARY INFORMATION: The online version contains supplementary material available at https://doi.org/10.1007/s13340-026-00934-1.",
+   "authors": [
+    "Saleem A",
+    "Shinwari H",
+    "Usman M",
+    "Adil K",
+    "Khan A",
+    "Shah H",
+    "Ahmad I"
+   ],
+   "doi": "10.1007/s13340-026-00934-1",
+   "journal": "Diabetology international",
+   "mesh_terms": [],
+   "pmid": "42835190",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "title": "SGLT-2 inhibitor add-on to DPP-4 inhibitor therapy significantly reduces HbA1c and body weight without increasing hypoglycaemia risk in type 2 diabetes inadequately controlled on metformin: a systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42835190/",
+   "year": "2026"
+  },
+  {
+   "abstract": "Euglycemic diabetic ketoacidosis (EDKA) may be overlooked when serum glucose is near normal. A 68-year-old woman with long-standing type 2 diabetes developed approximately three weeks of nausea, intermittent vomiting and diarrhea, and minimal oral intake after semaglutide initiation at 0.25 mg once weekly for four weeks followed by 0.5 mg once weekly. Patient and family medication reconciliation indicated that she had stopped empagliflozin, metformin, and pioglitazone approximately two weeks before presentation but continued semaglutide, with the last dose approximately eight days before admission. She presented with weakness, dyspnea, slowed speech, and disorientation. Initial testing showed glucose 132 mg/dL, venous pH 7.13, bicarbonate 9 mmol/L, anion gap 26 mmol/L, and beta-hydroxybutyrate 99.5 mg/dL. She improved with intravenous crystalloid, dextrose-containing fluids, insulin infusion, and electrolyte replacement. The temporal association is consistent with a clinically plausible contribution from semaglutide-associated gastrointestinal intolerance and carbohydrate depletion to EDKA despite reported prior empagliflozin discontinuation. Normal glucose should not delay ketone and acid-base testing when compatible symptoms and poor intake are present.",
+   "authors": [
+    "Niknam K",
+    "Niknam T"
+   ],
+   "doi": "10.2147/IMCRJ.S650090",
+   "journal": "International medical case reports journal",
+   "mesh_terms": [
+    "Humans",
+    "Female",
+    "Semaglutide",
+    "Aged",
+    "Diabetes Mellitus, Type 2",
+    "Benzhydryl Compounds",
+    "Glucagon-Like Peptides",
+    "Diabetic Ketoacidosis",
+    "Glucosides",
+    "Hypoglycemic Agents",
+    "Insulin"
+   ],
+   "pmid": "42859665",
+   "publication_types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "title": "Severe Euglycemic Diabetic Ketoacidosis After Semaglutide-Associated Poor Intake Despite Empagliflozin Discontinuation: A Case Report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42859665/",
+   "year": "2026"
+  }
+ ]
+}

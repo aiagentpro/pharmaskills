@@ -87,6 +87,7 @@ dominated option is named as dominated. Verify the workbook values equal the JSO
 
 ## Guardrails
 
+- Region: state the payer or HTA perspective and region assumed (for example US payer, NICE in the UK, EU member-state HTA); the model is not region-independent and the default is a US payer perspective.
 - Insert the draft banner in every generated document; never call the output a validated
   economic model or HTA-ready.
 - Never fabricate costs, QALYs, utilities, population, uptake, sources or citations; unknowns

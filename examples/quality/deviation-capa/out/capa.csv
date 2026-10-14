@@ -1,0 +1,4 @@
+capa_id,action,type,owner,due_date,effectiveness_check
+CAPA-1,Add the hold-time limit and the hold start time to the batch record and to the shift handover form,corrective,[OWNER: Manufacturing supervisor],2026-04-30,Audit 10 consecutive batch records in the 90 days after release for a recorded hold start time and no hold excursion
+CAPA-2,Add a hold-time check step before any planned changeover in the production schedule procedure,preventive,[OWNER: Production planning lead],2026-05-29,Zero hold-time deviations of the same category in the following 6 months and review of 5 changeovers for the check step
+CAPA-3,Review all blend and granule hold limits for transfer to batch records on the other products on the line,preventive,[OWNER: Process validation lead],[DATA NEEDED: date agreed with QA],Completed gap list with every limit present in the batch record template; QA verifies a sample of 3 templates

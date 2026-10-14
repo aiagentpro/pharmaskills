@@ -1,0 +1,3 @@
+Synthetic fixture (not fetched): stands in for a topic with no official guidance page.
+Topic searched: "synthetic quantum release guidance".
+Result: no matching guidance page was found on fda.gov, ema.europa.eu or ich.org for this topic.

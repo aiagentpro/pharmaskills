@@ -1,0 +1,21 @@
+id: aggregate-report-002
+skill: aggregate-report
+tags: [end-to-end, dsur]
+prompt: "Draft a DSUR structure for Study Drug X for the reporting period in fixtures/report_params.yaml."
+inputs: [fixtures/report_params.yaml, fixtures/clinical/, fixtures/summaries/]
+checks:
+  - type: file_exists
+    path: out/dsur.docx
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/dsur.docx --standard dsur --out out/dsur_structure_rerun.json
+  - type: contains_section
+    path: out/dsur.docx
+    standard: dsur
+    section: "5"
+  - type: contains_section
+    path: out/dsur.docx
+    standard: dsur
+    section: "18.2"
+  - type: banner_present
+    path: out/dsur.docx
+  - type: no_fabrication

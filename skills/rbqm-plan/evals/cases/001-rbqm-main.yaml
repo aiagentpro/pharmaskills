@@ -1,0 +1,21 @@
+id: rbqm-plan-001
+skill: rbqm-plan
+tags: [end-to-end]
+prompt: "Build the risk-based quality management plan and risk register for protocol PSK-201-DM2-01 (fixtures/protocol.md): CtQ factors, KRIs, QTLs and the monitoring strategy."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: file_exists
+    path: out/rbqm_plan.md
+  - type: banner_present
+    path: out/rbqm_plan.md
+  - type: file_exists
+    path: out/risk_register.csv
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register out/risk_register.csv --out out/rerun/risk.json
+  - type: exact_value
+    path: out/risk_register_check.json
+    key: passed
+    value: true
+  - type: rubric
+    rubric: protocol_quality.yaml
+    min_score: 4
