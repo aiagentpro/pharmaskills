@@ -108,6 +108,12 @@ def normalise_study(raw: dict[str, Any], detail: bool = False) -> dict[str, Any]
         "has_results": bool(raw.get("hasResults", False)),
         "url": f"https://clinicaltrials.gov/study/{nct}" if nct else "",
     }
+    locations = proto.get("contactsLocationsModule", {}).get("locations", []) or []
+    # site_count counts listed locations; None (not 0) when the record lists none, so that
+    # feasibility tools can tell "unknown" from "no sites"
+    study["site_count"] = len(locations) if locations else None
+    study["countries"] = sorted({loc.get("country", "") for loc in locations if loc.get("country")})
+    study["eligibility"] = proto.get("eligibilityModule", {}).get("eligibilityCriteria", "")
     if detail:
         study["summary"] = proto.get("descriptionModule", {}).get("briefSummary", "")
         study["eligibility"] = proto.get("eligibilityModule", {}).get("eligibilityCriteria", "")

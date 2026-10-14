@@ -69,6 +69,8 @@ def _add(
     count: int = 1,
     detail: str = "",
 ) -> None:
+    if count <= 0:
+        return  # a check that found nothing is not an issue
     sev, msg = RULES[rule]
     message = msg + (f": {detail}" if detail else "")
     key = (rule, domain, variable, message)

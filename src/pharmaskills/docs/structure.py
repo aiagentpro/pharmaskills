@@ -57,21 +57,40 @@ class StructureReport:
         }
 
 
+def _match_heading(headings: list[str], used: set[int], sec: Section) -> int | None:
+    """Best unused heading for a section: number match, then exact title, then suffix title.
+
+    Each heading satisfies at most one section, so "Highlights: Indications and usage" cannot
+    also count as section "1" when a heading numbered "1" exists.
+    """
+    want_id = sec.id.lower()
+    title = _norm(sec.title)
+
+    def by_number(h: str) -> bool:
+        return (heading_number(h) or "").lower() == want_id
+
+    def by_title(h: str) -> bool:
+        return bool(title) and _norm(h) == title
+
+    def by_suffix(h: str) -> bool:
+        return bool(title) and _norm(h).endswith(" " + title)
+
+    passes = (by_number, by_title, by_suffix)
+    for test in passes:
+        for i, h in enumerate(headings):
+            if i not in used and test(h):
+                return i
+    return None
+
+
 def check_headings(headings: list[str], standard: Standard) -> StructureReport:
     report = StructureReport(standard=standard.id)
     positions: list[tuple[int, str]] = []
+    used: set[int] = set()
     for sec in standard.sections:
-        idx = next(
-            (
-                i
-                for i, h in enumerate(headings)
-                if (heading_number(h) or "").lower() == sec.id.lower()
-                or _norm(h) == _norm(sec.title)
-                or _norm(h).endswith(_norm(sec.title))
-            ),
-            None,
-        )
+        idx = _match_heading(headings, used, sec)
         if idx is not None:
+            used.add(idx)
             report.present.append(sec.id)
             positions.append((idx, sec.id))
         elif sec.required:

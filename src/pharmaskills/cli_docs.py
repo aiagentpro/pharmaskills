@@ -7,6 +7,7 @@ from typing import Annotated
 
 import typer
 
+from pharmaskills._meta import NAME
 from pharmaskills.banners import banner_text
 from pharmaskills.docs import builders
 from pharmaskills.docs.checks import check_structure, document_headings, structure_payload
@@ -240,6 +241,46 @@ def detect_pii_cmd(
     emit(
         Result(
             report.passed, summary, data, report_path, Exit.OK if report.passed else Exit.VALIDATION
+        ),
+        json_out,
+    )
+
+
+@app.command("build")
+def docs_build(
+    source: Annotated[Path, typer.Argument(help="Markdown file to convert.")],
+    out: Annotated[
+        Path | None, typer.Option("--out", help="DOCX path (default: next to source).")
+    ] = None,
+    title: Annotated[str, typer.Option("--title", help="Document title.")] = "Draft document",
+    skill: Annotated[
+        str, typer.Option("--skill", help="Skill name for the provenance block.")
+    ] = NAME,
+    json_out: JsonOpt = False,
+) -> None:
+    """Build a DOCX from Markdown: real heading styles, draft banner, provenance, header rows."""
+    from pharmaskills.banners import Provenance
+
+    try:
+        text = read_text(source)
+    except (OSError, UnsupportedDocument) as exc:
+        emit(Result(ok=False, summary=str(exc), exit_code=Exit.ERROR), json_out)
+        return
+    target = out or source.with_suffix(".docx")
+    # never overwrite the user's source Markdown with the bannered copy
+    write_md = source.resolve() != target.with_suffix(".md").resolve()
+    docx_path, md_path = builders.build_docx(
+        text,
+        target,
+        title=title,
+        provenance=Provenance(skill=skill, inputs=[source.name]),
+        write_markdown=write_md,
+    )
+    emit(
+        Result(
+            ok=True,
+            summary=f"wrote {docx_path}" + (f" and {md_path}" if md_path else ""),
+            data={"docx": str(docx_path), "markdown": str(md_path) if md_path else None},
         ),
         json_out,
     )
