@@ -235,7 +235,7 @@ def test_real_tool_listing_names_and_schemas() -> None:
     ]
     for name in expected:
         assert name in tools, name
-    for banned in ("mcp_serve", "mcp_install", "mcp_tools", "eval_run"):
+    for banned in ("mcp_serve", "mcp_install", "mcp_tools", "eval_run", "setup"):
         assert banned not in tools
     lookup = tools["ct_lookup"]
     assert lookup.input_schema["required"] == ["term"]

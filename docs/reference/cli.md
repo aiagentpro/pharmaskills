@@ -30,6 +30,7 @@ Every command of the `pharmaskills` CLI. Add `--help` to any command for the sam
 | `safety` | Safety: E2B(R3) build and validate, criteria |
 | `sdtm` | SDTM mapper: profile, propose, build, validate, repair |
 | `send` | SEND conformance validation via CDISC CORE |
+| `setup` | One command: install the tool, the skills and the MCP server, then run doctor. |
 | `skills` | Skill registry and lint. |
 | `stats` | Calculators: sample size, NCA, HED, PRR, shelf life |
 | `trials` | Trial landscape and feasibility from ClinicalTrials.gov |
@@ -1499,6 +1500,23 @@ pharmaskills send validate [OPTIONS] FOLDER
 | --- | --- | --- | --- | --- |
 | `FOLDER` | path | yes |  | Folder of SEND XPT v5 datasets. |
 | `--report` | path |  | `send-validation.json` | Full JSON report path. |
+| `--json` | flag |  |  | Emit machine-readable JSON. |
+
+### `pharmaskills setup`
+
+One command: install the tool, the skills and the MCP server, then run doctor.
+
+```text
+pharmaskills setup [OPTIONS]
+```
+
+| Name | Type | Required | Default | Description |
+| --- | --- | --- | --- | --- |
+| `--agent` | str |  |  | claude-code, codex, cursor, gemini-cli or opencode (repeatable). Default: every agent found on this machine. |
+| `--scope` | str |  | `user` | user (default, all projects) or project. |
+| `--no-tool` | flag |  |  | Do not install the CLI as a persistent tool. |
+| `--no-mcp` | flag |  |  | Do not register the MCP server. |
+| `--dry-run` | flag |  |  | Show what would change. |
 | `--json` | flag |  |  | Emit machine-readable JSON. |
 
 ### `pharmaskills skills`
