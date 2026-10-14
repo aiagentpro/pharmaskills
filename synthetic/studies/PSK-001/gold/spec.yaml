@@ -1,0 +1,866 @@
+spec_version: 1
+studyid: PSK-001
+sdtmig: '3.4'
+ct_version: ''
+domains:
+  DM:
+    source: demog
+    omit:
+      RFPENDTC: end of participation is not collected on a disposition form in this study
+      DTHDTC: no deaths recorded in this study
+      DTHFL: no deaths recorded in this study
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: DM
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      SUBJID:
+        op: direct
+        src: SUBJ
+        status: approved
+      RFSTDTC:
+        op: lookup
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        from: ex.EX_START
+        'on':
+          SITE: SITE
+          SUBJ: SUBJ
+        agg: min
+        status: approved
+      RFENDTC:
+        op: lookup
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        from: ex.EX_END
+        'on':
+          SITE: SITE
+          SUBJ: SUBJ
+        agg: max
+        status: approved
+      RFXSTDTC:
+        op: direct
+        src: RFSTDTC
+        status: approved
+      RFXENDTC:
+        op: direct
+        src: RFENDTC
+        status: approved
+      RFICDTC:
+        op: lookup
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        from: consent.ICF_DT
+        'on':
+          SITE: SITE
+          SUBJ: SUBJ
+        agg: first
+        status: approved
+      SITEID:
+        op: direct
+        src: SITE
+        status: approved
+      BRTHDTC:
+        op: iso8601
+        src:
+        - BRTH_DT
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      AGE:
+        op: expr
+        value: floor(years_between(BRTHDTC, RFICDTC))
+        status: approved
+      AGEU:
+        op: constant
+        value: YEARS
+        status: approved
+      SEX:
+        op: ct_map
+        src: SEX
+        codelist: C66731
+        values:
+          M: M
+          F: F
+          Male: M
+          Female: F
+          '1': M
+          '2': F
+        status: approved
+      RACE:
+        op: ct_map
+        src: RACE
+        values:
+          White: WHITE
+          Caucasian: WHITE
+          WHITE: WHITE
+          Black: BLACK OR AFRICAN AMERICAN
+          African American: BLACK OR AFRICAN AMERICAN
+          BLACK OR AFRICAN AMERICAN: BLACK OR AFRICAN AMERICAN
+          Asian: ASIAN
+          ASIAN: ASIAN
+          Other: OTHER
+          OTHER: OTHER
+        status: approved
+      ETHNIC:
+        op: ct_map
+        src: ETHNICITY
+        values:
+          Not Hispanic or Latino: NOT HISPANIC OR LATINO
+          Non-Hispanic: NOT HISPANIC OR LATINO
+          Hispanic or Latino: HISPANIC OR LATINO
+          Hispanic: HISPANIC OR LATINO
+        status: approved
+      _ARM:
+        op: lookup
+        from: rand.ARM_NAME
+        'on':
+          SITE: SITE
+          SUBJ: SUBJ
+        status: approved
+      _ARMCD:
+        op: ct_map
+        src: _ARM
+        values:
+          Placebo: PBO
+          Active 10 mg: ACT
+        status: approved
+      ARMCD:
+        op: expr
+        value: coalesce(_ARMCD, "SCRNFAIL")
+        status: approved
+      ARM:
+        op: ct_map
+        src: ARMCD
+        values:
+          PBO: Placebo
+          ACT: Active 10 mg
+          SCRNFAIL: Screen Failure
+        status: approved
+      ACTARMCD:
+        op: direct
+        src: ARMCD
+        status: approved
+      ACTARM:
+        op: direct
+        src: ARM
+        status: approved
+      COUNTRY:
+        op: direct
+        src: COUNTRY
+        status: approved
+      DMDTC:
+        op: direct
+        src: RFICDTC
+        status: approved
+      DMDY:
+        op: study_day
+        dtc: DMDTC
+        status: approved
+      _RANDDT:
+        op: lookup
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        from: rand.RAND_DT
+        'on':
+          SITE: SITE
+          SUBJ: SUBJ
+        agg: first
+        status: approved
+    supp:
+    - op: supp
+      src: _RANDDT
+      qnam: RANDDT
+      qlabel: Randomization Date
+      status: approved
+  AE:
+    source: ae
+    distinct:
+    - SITE
+    - SUBJ
+    - AE_ID
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: AE
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      AETERM:
+        op: direct
+        src: AE_VERBATIM
+        status: approved
+      AEDECOD:
+        op: lookup
+        from: psk_dict_ae.PT
+        'on':
+          AETERM: VERBATIM
+        status: approved
+      AEBODSYS:
+        op: lookup
+        from: psk_dict_ae.SOC
+        'on':
+          AETERM: VERBATIM
+        status: approved
+      AESEV:
+        op: ct_map
+        src: SEV
+        codelist: C66769
+        values:
+          Mild: MILD
+          Mod: MODERATE
+          Moderate: MODERATE
+          Severe: SEVERE
+          '1': MILD
+          '2': MODERATE
+          '3': SEVERE
+        status: approved
+      AESER:
+        op: ct_map
+        src: SERIOUS
+        codelist: C66742
+        values:
+          Y: Y
+          N: N
+          'Yes': Y
+          'No': N
+        status: approved
+      AEACN:
+        op: ct_map
+        src: ACTION
+        codelist: C66767
+        values:
+          None: DOSE NOT CHANGED
+          Dose reduced: DOSE REDUCED
+          Drug withdrawn: DRUG WITHDRAWN
+        status: approved
+      AEREL:
+        op: ct_map
+        src: REL
+        values:
+          Related: RELATED
+          Not related: NOT RELATED
+          Possibly related: POSSIBLY RELATED
+        status: approved
+      AEOUT:
+        op: ct_map
+        src: OUTCOME
+        codelist: C66768
+        values:
+          Recovered: RECOVERED/RESOLVED
+          Not recovered: NOT RECOVERED/NOT RESOLVED
+          Recovering: RECOVERING/RESOLVING
+        status: approved
+      AESTDTC:
+        op: iso8601
+        src:
+        - START_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      AEENDTC:
+        op: iso8601
+        src:
+        - END_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      AESEQ:
+        op: seq
+        by:
+        - USUBJID
+        sort:
+        - AESTDTC
+        - AETERM
+        status: approved
+      AESTDY:
+        op: study_day
+        dtc: AESTDTC
+        status: approved
+      AEENDY:
+        op: study_day
+        dtc: AEENDTC
+        status: approved
+      EPOCH:
+        op: epoch
+        dtc: AESTDTC
+        status: approved
+    supp:
+    - op: supp
+      src: OTHER_SPEC
+      qnam: AEOTHSP
+      qlabel: Other Specify
+      status: approved
+  CM:
+    source: cm
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: CM
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      CMTRT:
+        op: direct
+        src: MED_NAME
+        status: approved
+      CMDECOD:
+        op: lookup
+        from: psk_dict_cm.DECOD
+        'on':
+          CMTRT: VERBATIM
+        status: approved
+      CMINDC:
+        op: direct
+        src: INDICATION
+        status: approved
+      CMDOSE:
+        op: direct
+        src: DOSE
+        status: approved
+      CMDOSU:
+        op: ct_map
+        src: DOSE_UNIT
+        codelist: C71620
+        values:
+          mg: mg
+        status: approved
+      CMROUTE:
+        op: ct_map
+        src: ROUTE
+        codelist: C66729
+        values:
+          Oral: ORAL
+          PO: ORAL
+        status: approved
+      CMSTDTC:
+        op: iso8601
+        src:
+        - START_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      CMENDTC:
+        op: iso8601
+        src:
+        - END_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      CMSEQ:
+        op: seq
+        by:
+        - USUBJID
+        sort:
+        - CMSTDTC
+        - CMTRT
+        status: approved
+      CMSTDY:
+        op: study_day
+        dtc: CMSTDTC
+        status: approved
+      CMENDY:
+        op: study_day
+        dtc: CMENDTC
+        status: approved
+      EPOCH:
+        op: epoch
+        dtc: CMSTDTC
+        status: approved
+  VS:
+    source: vs
+    transpose:
+      id:
+      - SITE
+      - SUBJ
+      - VISIT
+      - VISIT_DATE
+      columns:
+        SYSBP:
+          VSTESTCD: SYSBP
+          VSORRESU: mmHg
+        DIABP:
+          VSTESTCD: DIABP
+          VSORRESU: mmHg
+        PULSE:
+          VSTESTCD: PULSE
+          VSORRESU: beats/min
+        TEMP:
+          VSTESTCD: TEMP
+          VSORRESU: C
+        WEIGHT:
+          VSTESTCD: WEIGHT
+          VSORRESU: kg
+      value_column: _VALUE
+      source_column_name: _SOURCE_COLUMN
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: VS
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      VSTEST:
+        op: ct_map
+        src: VSTESTCD
+        codelist: C67153
+        values:
+          SYSBP: Systolic Blood Pressure
+          DIABP: Diastolic Blood Pressure
+          PULSE: Pulse Rate
+          TEMP: Temperature
+          WEIGHT: Weight
+        status: approved
+      VSSTRESN:
+        op: unit_convert
+        src: _VALUE
+        test: VSTESTCD
+        unit: VSORRESU
+        status: approved
+      VSSTRESU:
+        op: unit_convert
+        src: _VALUE
+        test: VSTESTCD
+        unit: VSORRESU
+        output: unit
+        status: approved
+      VSSTRESC:
+        op: expr
+        value: fmt(VSSTRESN)
+        status: approved
+      VISITNUM:
+        op: ct_map
+        src: VISIT
+        values:
+          Screening: 1.0
+          Baseline: 2.0
+          Week 2: 3.0
+          Week 4: 4.0
+          Week 8: 5.0
+          Week 12: 6.0
+          Unscheduled: 99.0
+        status: approved
+      VISIT:
+        op: ct_map
+        src: VISIT
+        values:
+          Screening: SCREENING
+          Baseline: BASELINE
+          Week 2: WEEK 2
+          Week 4: WEEK 4
+          Week 8: WEEK 8
+          Week 12: WEEK 12
+          Unscheduled: UNSCHEDULED
+        status: approved
+      VSDTC:
+        op: iso8601
+        src:
+        - VISIT_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      VSSEQ:
+        op: seq
+        by:
+        - USUBJID
+        sort:
+        - VISITNUM
+        - VSTESTCD
+        status: approved
+      VSLOBXFL:
+        op: baseline_flag
+        dtc: VSDTC
+        result: VSORRES
+        by:
+        - VSTESTCD
+        status: approved
+      VSDY:
+        op: study_day
+        dtc: VSDTC
+        status: approved
+      EPOCH:
+        op: epoch
+        dtc: VSDTC
+        status: approved
+      VSTESTCD:
+        op: direct
+        src: VSTESTCD
+        status: approved
+      VSORRES:
+        op: direct
+        src: _VALUE
+        status: approved
+      VSORRESU:
+        op: ct_map
+        src: VSORRESU
+        codelist: C66770
+        values: {}
+        passthrough: true
+        status: approved
+  LB:
+    source: lb
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: LB
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      LBTEST:
+        op: ct_map
+        src: LBTESTCD
+        codelist: C67154
+        values:
+          GLUC: Glucose
+          ALT: Alanine Aminotransferase
+          AST: Aspartate Aminotransferase
+          ALP: Alkaline Phosphatase
+          BILI: Bilirubin
+          CREAT: Creatinine
+          CHOL: Cholesterol
+          SODIUM: Sodium
+          K: Potassium
+          ALB: Albumin
+          TRIG: Triglycerides
+          HBA1C: Hemoglobin A1C
+          HGB: Hemoglobin
+          WBC: Leukocytes
+          PLAT: Platelets
+        status: approved
+      LBCAT:
+        op: ct_map
+        src: LBTESTCD
+        values:
+          GLUC: CHEMISTRY
+          ALT: CHEMISTRY
+          AST: CHEMISTRY
+          ALP: CHEMISTRY
+          BILI: CHEMISTRY
+          CREAT: CHEMISTRY
+          CHOL: CHEMISTRY
+          SODIUM: CHEMISTRY
+          K: CHEMISTRY
+          ALB: CHEMISTRY
+          TRIG: CHEMISTRY
+          HBA1C: CHEMISTRY
+          HGB: HEMATOLOGY
+          WBC: HEMATOLOGY
+          PLAT: HEMATOLOGY
+        status: approved
+      LBSTRESN:
+        op: unit_convert
+        src: RESULT
+        test: LBTESTCD
+        unit: LBORRESU
+        status: approved
+      LBSTRESU:
+        op: unit_convert
+        src: RESULT
+        test: LBTESTCD
+        unit: LBORRESU
+        output: unit
+        status: approved
+      LBSTRESC:
+        op: expr
+        value: fmt(LBSTRESN)
+        status: approved
+      VISITNUM:
+        op: ct_map
+        src: VISIT
+        values:
+          Screening: 1.0
+          Baseline: 2.0
+          Week 2: 3.0
+          Week 4: 4.0
+          Week 8: 5.0
+          Week 12: 6.0
+          Unscheduled: 99.0
+        status: approved
+      VISIT:
+        op: ct_map
+        src: VISIT
+        values:
+          Screening: SCREENING
+          Baseline: BASELINE
+          Week 2: WEEK 2
+          Week 4: WEEK 4
+          Week 8: WEEK 8
+          Week 12: WEEK 12
+          Unscheduled: UNSCHEDULED
+        status: approved
+      LBDTC:
+        op: iso8601
+        src:
+        - SAMP_DATE
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      LBSEQ:
+        op: seq
+        by:
+        - USUBJID
+        sort:
+        - VISITNUM
+        - LBTESTCD
+        status: approved
+      LBLOBXFL:
+        op: baseline_flag
+        dtc: LBDTC
+        result: LBORRES
+        by:
+        - LBTESTCD
+        status: approved
+      LBDY:
+        op: study_day
+        dtc: LBDTC
+        status: approved
+      EPOCH:
+        op: epoch
+        dtc: LBDTC
+        status: approved
+      LBTESTCD:
+        op: ct_map
+        src: TEST_NAME
+        codelist: C65047
+        values:
+          Glucose: GLUC
+          ALT (SGPT): ALT
+          AST (SGOT): AST
+          Alkaline Phosphatase: ALP
+          Total Bilirubin: BILI
+          Creatinine: CREAT
+          Cholesterol: CHOL
+          Sodium: SODIUM
+          Potassium: K
+          Albumin: ALB
+          Triglycerides: TRIG
+          HbA1c: HBA1C
+          Hemoglobin: HGB
+          White Blood Cells: WBC
+          Platelets: PLAT
+        status: approved
+      LBORRES:
+        op: direct
+        src: RESULT
+        status: approved
+      LBORRESU:
+        op: ct_map
+        src: UNIT
+        codelist: C71620
+        values:
+          10^3/uL: 10^9/L
+        passthrough: true
+        status: approved
+      LBORNRLO:
+        op: direct
+        src: REF_LOW
+        status: approved
+      LBORNRHI:
+        op: direct
+        src: REF_HIGH
+        status: approved
+      LBSTNRLO:
+        op: unit_convert
+        src: REF_LOW
+        test: LBTESTCD
+        unit: LBORRESU
+        status: approved
+      LBSTNRHI:
+        op: unit_convert
+        src: REF_HIGH
+        test: LBTESTCD
+        unit: LBORRESU
+        status: approved
+      LBNRIND:
+        op: expr
+        value: None if isnull(LBSTNRLO) or isnull(LBSTRESN) else ("LOW" if LBSTRESN < LBSTNRLO else ("HIGH"
+          if LBSTRESN > LBSTNRHI else "NORMAL"))
+        status: approved
+  EX:
+    source: ex
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: EX
+        status: approved
+      USUBJID:
+        op: concat
+        src:
+        - STUDYID
+        - SITE
+        - SUBJ
+        sep: '-'
+        status: approved
+      EXTRT:
+        op: ct_map
+        src: PRODUCT
+        values:
+          Placebo tablet: PLACEBO
+          Study Drug X tablet: STUDY DRUG X
+        status: approved
+      EXDOSE:
+        op: direct
+        src: DOSE
+        status: approved
+      EXDOSU:
+        op: ct_map
+        src: DOSE_UNIT
+        codelist: C71620
+        values:
+          mg: mg
+        status: approved
+      EXDOSFRM:
+        op: constant
+        value: TABLET
+        status: approved
+      EXROUTE:
+        op: constant
+        value: ORAL
+        status: approved
+      EXSTDTC:
+        op: iso8601
+        src:
+        - EX_START
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      EXENDTC:
+        op: iso8601
+        src:
+        - EX_END
+        formats:
+        - '%d-%b-%Y'
+        - '%d.%m.%Y'
+        - '%Y-%m-%d'
+        status: approved
+      EXSEQ:
+        op: seq
+        by:
+        - USUBJID
+        sort:
+        - EXSTDTC
+        status: approved
+      EXSTDY:
+        op: study_day
+        dtc: EXSTDTC
+        status: approved
+      EXENDY:
+        op: study_day
+        dtc: EXENDTC
+        status: approved
+      EPOCH:
+        op: epoch
+        dtc: EXSTDTC
+        status: approved
+  TS:
+    source: study.trial_summary
+    omit:
+      TSVALCD: no coded values supplied for these parameters
+      TSVCDREF: no coded values supplied for these parameters
+      TSVCDVER: no coded values supplied for these parameters
+    variables:
+      STUDYID:
+        op: constant
+        value: PSK-001
+        status: approved
+      DOMAIN:
+        op: constant
+        value: TS
+        status: approved
+      TSSEQ:
+        op: seq
+        by: []
+        sort: []
+        status: approved
+      TSPARMCD:
+        op: direct
+        src: TSPARMCD
+        status: approved
+      TSPARM:
+        op: direct
+        src: TSPARM
+        status: approved
+      TSVAL:
+        op: direct
+        src: TSVAL
+        status: approved

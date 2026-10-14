@@ -1,0 +1,5 @@
+table_id,title,file,population
+14.1.1,Demographic characteristics,t14_1_1_demographics.csv,Safety
+14.1.2,Subject disposition,t14_1_2_disposition.csv,All screened
+14.3.1,Overview of adverse events,t14_3_1_ae_overview.csv,Safety
+14.3.2,Adverse events by SOC and PT,t14_3_2_ae_by_soc_pt.csv,Safety

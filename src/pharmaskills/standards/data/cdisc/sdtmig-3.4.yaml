@@ -1,0 +1,223 @@
+# SDTMIG 3.4 variable metadata for the domains PharmaSkills v1 maps (DM, AE, CM, VS, LB, EX, TS)
+# plus SUPPQUAL. Authored for this project from the public SDTMIG 3.4 domain specifications
+# (variable names, labels, types and core status). Replace or extend by running
+# `pharmaskills sdtm metadata-sync` with CDISC_LIBRARY_API_KEY set (see docs/DECISIONS.md D19).
+# Core: Req required, Exp expected, Perm permissible. Type: Char or Num.
+id: sdtmig-3.4
+title: SDTM Implementation Guide 3.4 (SDTM v2.0)
+version: "3.4"
+source: authored-for-this-project
+domains:
+  DM:
+    label: Demographics
+    class: Special-Purpose
+    structure: One record per subject
+    keys: [STUDYID, USUBJID]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: SUBJID, label: Subject Identifier for the Study, type: Char, core: Req}
+      - {name: RFSTDTC, label: Subject Reference Start Date/Time, type: Char, core: Exp}
+      - {name: RFENDTC, label: Subject Reference End Date/Time, type: Char, core: Exp}
+      - {name: RFXSTDTC, label: Date/Time of First Study Treatment, type: Char, core: Exp}
+      - {name: RFXENDTC, label: Date/Time of Last Study Treatment, type: Char, core: Exp}
+      - {name: RFICDTC, label: Date/Time of Informed Consent, type: Char, core: Exp}
+      - {name: RFPENDTC, label: Date/Time of End of Participation, type: Char, core: Exp}
+      - {name: DTHDTC, label: Date/Time of Death, type: Char, core: Exp}
+      - {name: DTHFL, label: Subject Death Flag, type: Char, core: Exp, codelist: C66742}
+      - {name: SITEID, label: Study Site Identifier, type: Char, core: Req}
+      - {name: BRTHDTC, label: Date/Time of Birth, type: Char, core: Perm}
+      - {name: AGE, label: Age, type: Num, core: Exp}
+      - {name: AGEU, label: Age Units, type: Char, core: Exp, codelist: C66781}
+      - {name: SEX, label: Sex, type: Char, core: Req, codelist: C66731}
+      - {name: RACE, label: Race, type: Char, core: Exp}
+      - {name: ETHNIC, label: Ethnicity, type: Char, core: Perm}
+      - {name: ARMCD, label: Planned Arm Code, type: Char, core: Req}
+      - {name: ARM, label: Description of Planned Arm, type: Char, core: Req}
+      - {name: ACTARMCD, label: Actual Arm Code, type: Char, core: Req}
+      - {name: ACTARM, label: Description of Actual Arm, type: Char, core: Req}
+      - {name: COUNTRY, label: Country, type: Char, core: Req}
+      - {name: DMDTC, label: Date/Time of Collection, type: Char, core: Perm}
+      - {name: DMDY, label: Study Day of Collection, type: Num, core: Perm}
+  AE:
+    label: Adverse Events
+    class: Events
+    structure: One record per adverse event per subject
+    keys: [STUDYID, USUBJID, AEDECOD, AESTDTC]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: AESEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: AESPID, label: Sponsor-Defined Identifier, type: Char, core: Perm}
+      - {name: AETERM, label: Reported Term for the Adverse Event, type: Char, core: Req}
+      - {name: AEMODIFY, label: Modified Reported Term, type: Char, core: Perm}
+      - {name: AEDECOD, label: Dictionary-Derived Term, type: Char, core: Req}
+      - {name: AEBODSYS, label: Body System or Organ Class, type: Char, core: Exp}
+      - {name: AECAT, label: Category for Adverse Event, type: Char, core: Perm}
+      - {name: AELOC, label: Location of Event, type: Char, core: Perm}
+      - {name: AESEV, label: Severity/Intensity, type: Char, core: Perm, codelist: C66769}
+      - {name: AESER, label: Serious Event, type: Char, core: Exp, codelist: C66742}
+      - {name: AEACN, label: Action Taken with Study Treatment, type: Char, core: Exp, codelist: C66767}
+      - {name: AEREL, label: Causality, type: Char, core: Exp}
+      - {name: AEOUT, label: Outcome of Adverse Event, type: Char, core: Exp, codelist: C66768}
+      - {name: AESCONG, label: Congenital Anomaly or Birth Defect, type: Char, core: Perm, codelist: C66742}
+      - {name: AESDISAB, label: Persist or Signif Disability/Incapacity, type: Char, core: Perm, codelist: C66742}
+      - {name: AESDTH, label: Results in Death, type: Char, core: Perm, codelist: C66742}
+      - {name: AESHOSP, label: Requires or Prolongs Hospitalization, type: Char, core: Perm, codelist: C66742}
+      - {name: AESLIFE, label: Is Life Threatening, type: Char, core: Perm, codelist: C66742}
+      - {name: AESMIE, label: Other Medically Important Serious Event, type: Char, core: Perm, codelist: C66742}
+      - {name: AECONTRT, label: Concomitant or Additional Trtmnt Given, type: Char, core: Perm, codelist: C66742}
+      - {name: AETOXGR, label: Standard Toxicity Grade, type: Char, core: Perm}
+      - {name: EPOCH, label: Epoch, type: Char, core: Perm, codelist: C99079}
+      - {name: AEDTC, label: Date/Time of Collection, type: Char, core: Perm}
+      - {name: AESTDTC, label: Start Date/Time of Adverse Event, type: Char, core: Exp}
+      - {name: AEENDTC, label: End Date/Time of Adverse Event, type: Char, core: Exp}
+      - {name: AESTDY, label: Study Day of Start of Adverse Event, type: Num, core: Perm}
+      - {name: AEENDY, label: Study Day of End of Adverse Event, type: Num, core: Perm}
+      - {name: AEENRF, label: End Relative to Reference Period, type: Char, core: Perm}
+  CM:
+    label: Concomitant/Prior Medications
+    class: Interventions
+    structure: One record per recorded intervention occurrence or constant-dosing interval per subject
+    keys: [STUDYID, USUBJID, CMTRT, CMSTDTC]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: CMSEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: CMSPID, label: Sponsor-Defined Identifier, type: Char, core: Perm}
+      - {name: CMTRT, label: Reported Name of Drug, Med, or Therapy, type: Char, core: Req}
+      - {name: CMMODIFY, label: Modified Reported Name, type: Char, core: Perm}
+      - {name: CMDECOD, label: Standardized Medication Name, type: Char, core: Perm}
+      - {name: CMCAT, label: Category for Medication, type: Char, core: Perm}
+      - {name: CMINDC, label: Indication, type: Char, core: Perm}
+      - {name: CMDOSE, label: Dose per Administration, type: Num, core: Perm}
+      - {name: CMDOSTXT, label: Dose Description, type: Char, core: Perm}
+      - {name: CMDOSU, label: Dose Units, type: Char, core: Perm, codelist: C71620}
+      - {name: CMDOSFRM, label: Dose Form, type: Char, core: Perm, codelist: C66726}
+      - {name: CMDOSFRQ, label: Dosing Frequency per Interval, type: Char, core: Perm}
+      - {name: CMROUTE, label: Route of Administration, type: Char, core: Perm, codelist: C66729}
+      - {name: EPOCH, label: Epoch, type: Char, core: Perm, codelist: C99079}
+      - {name: CMDTC, label: Date/Time of Collection, type: Char, core: Perm}
+      - {name: CMSTDTC, label: Start Date/Time of Medication, type: Char, core: Exp}
+      - {name: CMENDTC, label: End Date/Time of Medication, type: Char, core: Exp}
+      - {name: CMSTDY, label: Study Day of Start of Medication, type: Num, core: Perm}
+      - {name: CMENDY, label: Study Day of End of Medication, type: Num, core: Perm}
+      - {name: CMENRF, label: End Relative to Reference Period, type: Char, core: Perm}
+  VS:
+    label: Vital Signs
+    class: Findings
+    structure: One record per vital sign measurement per visit per subject
+    keys: [STUDYID, USUBJID, VSTESTCD, VISITNUM, VSDTC]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: VSSEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: VSTESTCD, label: Vital Signs Test Short Name, type: Char, core: Req, codelist: C66741}
+      - {name: VSTEST, label: Vital Signs Test Name, type: Char, core: Req, codelist: C67153}
+      - {name: VSCAT, label: Category for Vital Signs, type: Char, core: Perm}
+      - {name: VSPOS, label: Vital Signs Position of Subject, type: Char, core: Perm, codelist: C71148}
+      - {name: VSORRES, label: Result or Findings in Original Units, type: Char, core: Exp}
+      - {name: VSORRESU, label: Original Units, type: Char, core: Exp, codelist: C66770}
+      - {name: VSSTRESC, label: Character Result/Finding in Std Format, type: Char, core: Exp}
+      - {name: VSSTRESN, label: Numeric Result/Finding in Standard Units, type: Num, core: Exp}
+      - {name: VSSTRESU, label: Standard Units, type: Char, core: Exp, codelist: C66770}
+      - {name: VSSTAT, label: Completion Status, type: Char, core: Perm}
+      - {name: VSREASND, label: Reason Not Performed, type: Char, core: Perm}
+      - {name: VSLOBXFL, label: Last Observation Before Exposure Flag, type: Char, core: Exp, codelist: C66742}
+      - {name: VISITNUM, label: Visit Number, type: Num, core: Exp}
+      - {name: VISIT, label: Visit Name, type: Char, core: Perm}
+      - {name: EPOCH, label: Epoch, type: Char, core: Perm, codelist: C99079}
+      - {name: VSDTC, label: Date/Time of Measurements, type: Char, core: Exp}
+      - {name: VSDY, label: Study Day of Vital Signs Measurement, type: Num, core: Perm}
+  LB:
+    label: Laboratory Test Results
+    class: Findings
+    structure: One record per lab test per time point per visit per subject
+    keys: [STUDYID, USUBJID, LBTESTCD, VISITNUM, LBDTC]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: LBSEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: LBTESTCD, label: Lab Test or Examination Short Name, type: Char, core: Req, codelist: C65047}
+      - {name: LBTEST, label: Lab Test or Examination Name, type: Char, core: Req, codelist: C67154}
+      - {name: LBCAT, label: Category for Lab Test, type: Char, core: Exp}
+      - {name: LBORRES, label: Result or Finding in Original Units, type: Char, core: Exp}
+      - {name: LBORRESU, label: Original Units, type: Char, core: Exp, codelist: C71620}
+      - {name: LBORNRLO, label: Reference Range Lower Limit in Orig Unit, type: Char, core: Exp}
+      - {name: LBORNRHI, label: Reference Range Upper Limit in Orig Unit, type: Char, core: Exp}
+      - {name: LBSTRESC, label: Character Result/Finding in Std Format, type: Char, core: Exp}
+      - {name: LBSTRESN, label: Numeric Result/Finding in Standard Units, type: Num, core: Exp}
+      - {name: LBSTRESU, label: Standard Units, type: Char, core: Exp, codelist: C71620}
+      - {name: LBSTNRLO, label: Reference Range Lower Limit-Std Units, type: Num, core: Exp}
+      - {name: LBSTNRHI, label: Reference Range Upper Limit-Std Units, type: Num, core: Exp}
+      - {name: LBNRIND, label: Reference Range Indicator, type: Char, core: Exp}
+      - {name: LBSTAT, label: Completion Status, type: Char, core: Perm}
+      - {name: LBLOBXFL, label: Last Observation Before Exposure Flag, type: Char, core: Exp, codelist: C66742}
+      - {name: VISITNUM, label: Visit Number, type: Num, core: Exp}
+      - {name: VISIT, label: Visit Name, type: Char, core: Perm}
+      - {name: EPOCH, label: Epoch, type: Char, core: Perm, codelist: C99079}
+      - {name: LBDTC, label: Date/Time of Specimen Collection, type: Char, core: Exp}
+      - {name: LBDY, label: Study Day of Specimen Collection, type: Num, core: Perm}
+  EX:
+    label: Exposure
+    class: Interventions
+    structure: One record per constant dosing interval per subject
+    keys: [STUDYID, USUBJID, EXTRT, EXSTDTC]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: EXSEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: EXTRT, label: Name of Treatment, type: Char, core: Req}
+      - {name: EXCAT, label: Category of Treatment, type: Char, core: Perm}
+      - {name: EXDOSE, label: Dose, type: Num, core: Exp}
+      - {name: EXDOSTXT, label: Dose Description, type: Char, core: Perm}
+      - {name: EXDOSU, label: Dose Units, type: Char, core: Exp, codelist: C71620}
+      - {name: EXDOSFRM, label: Dose Form, type: Char, core: Exp, codelist: C66726}
+      - {name: EXDOSFRQ, label: Dosing Frequency per Interval, type: Char, core: Perm}
+      - {name: EXROUTE, label: Route of Administration, type: Char, core: Perm, codelist: C66729}
+      - {name: VISITNUM, label: Visit Number, type: Num, core: Perm}
+      - {name: VISIT, label: Visit Name, type: Char, core: Perm}
+      - {name: EPOCH, label: Epoch, type: Char, core: Perm, codelist: C99079}
+      - {name: EXSTDTC, label: Start Date/Time of Treatment, type: Char, core: Exp}
+      - {name: EXENDTC, label: End Date/Time of Treatment, type: Char, core: Exp}
+      - {name: EXSTDY, label: Study Day of Start of Treatment, type: Num, core: Perm}
+      - {name: EXENDY, label: Study Day of End of Treatment, type: Num, core: Perm}
+  TS:
+    label: Trial Summary
+    class: Trial Design
+    structure: One record per trial summary parameter value
+    keys: [STUDYID, TSPARMCD, TSSEQ]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: DOMAIN, label: Domain Abbreviation, type: Char, core: Req, codelist: C66734}
+      - {name: TSSEQ, label: Sequence Number, type: Num, core: Req}
+      - {name: TSGRPID, label: Group ID, type: Char, core: Perm}
+      - {name: TSPARMCD, label: Trial Summary Parameter Short Name, type: Char, core: Req, codelist: C66738}
+      - {name: TSPARM, label: Trial Summary Parameter, type: Char, core: Req, codelist: C67152}
+      - {name: TSVAL, label: Parameter Value, type: Char, core: Exp}
+      - {name: TSVALNF, label: Parameter Null Flavor, type: Char, core: Perm}
+      - {name: TSVALCD, label: Parameter Value Code, type: Char, core: Exp}
+      - {name: TSVCDREF, label: Name of the Reference Terminology, type: Char, core: Exp}
+      - {name: TSVCDVER, label: Version of the Reference Terminology, type: Char, core: Exp}
+  SUPPQUAL:
+    label: Supplemental Qualifiers
+    class: Relationship
+    structure: One record per IDVAR, IDVARVAL, and QNAM value per subject
+    keys: [STUDYID, RDOMAIN, USUBJID, IDVAR, IDVARVAL, QNAM]
+    variables:
+      - {name: STUDYID, label: Study Identifier, type: Char, core: Req}
+      - {name: RDOMAIN, label: Related Domain Abbreviation, type: Char, core: Req}
+      - {name: USUBJID, label: Unique Subject Identifier, type: Char, core: Req}
+      - {name: IDVAR, label: Identifying Variable, type: Char, core: Req}
+      - {name: IDVARVAL, label: Identifying Variable Value, type: Char, core: Req}
+      - {name: QNAM, label: Qualifier Variable Name, type: Char, core: Req}
+      - {name: QLABEL, label: Qualifier Variable Label, type: Char, core: Req}
+      - {name: QVAL, label: Data Value, type: Char, core: Req}
+      - {name: QORIG, label: Origin, type: Char, core: Req}
+      - {name: QEVAL, label: Evaluator, type: Char, core: Perm}

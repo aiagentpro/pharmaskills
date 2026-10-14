@@ -1,0 +1,160 @@
+SITE,SUBJ,CM_ID,MED_NAME,INDICATION,DOSE,DOSE_UNIT,ROUTE,START_DATE,END_DATE
+101,001,CM01,Atorvastatin,Prophylaxis,20,mg,Oral,21-FEB-2025,
+101,001,CM02,paracetamol,Type 2 diabetes,20,mg,Oral,01-APR-2024,
+101,003,CM01,Ibuprofen,Hyperlipidemia,10,mg,PO,31-JUL-2025,
+101,004,CM01,Brufen,Allergy,5,mg,PO,05-MAY-2025,
+101,005,CM01,Tylenol,Headache,500,mg,PO,01-MAR-2025,19-APR-2025
+101,007,CM01,Lisinopril,Reflux,20,mg,Oral,05-SEP-2024,10-OCT-2024
+101,008,CM01,Ibuprofen,Pain,500,mg,Oral,22-JUN-2024,
+101,008,CM02,METFORMIN,Headache,20,mg,PO,07-JUL-2024,07-OCT-2024
+101,008,CM03,Atorvastatin,Hypertension,5,mg,Oral,03-APR-2024,
+101,010,CM01,Amlodipine,Type 2 diabetes,20,mg,Oral,17-MAY-2025,20-JUN-2025
+101,010,CM02,Acetaminophen,Allergy,5,mg,Oral,04-DEC-2024,
+101,011,CM01,Acetaminophen,Hypertension,5,mg,PO,21-JUN-2024,
+101,011,CM02,Tylenol,Type 2 diabetes,20,mg,Oral,14-NOV-2024,08-FEB-2025
+101,011,CM03,METFORMIN,Reflux,500,mg,Oral,29-MAR-2024,01-JUN-2024
+101,012,CM01,Paracetamol,Hyperlipidemia,500,mg,PO,01-MAY-2025,
+101,012,CM02,Lipitor,Reflux,20,mg,Oral,01-MAY-2024,14-MAY-2024
+101,017,CM01,Aspirin,Allergy,10,mg,Oral,11-APR-2025,
+101,017,CM02,Brufen,Prophylaxis,10,mg,PO,08-APR-2025,
+101,019,CM01,herbal tea,Type 2 diabetes,5,mg,PO,17-APR-2025,10-MAY-2025
+101,019,CM02,Zestril,Hyperlipidemia,500,mg,Oral,25-APR-2025,
+101,019,CM03,Zestril,Type 2 diabetes,10,mg,Oral,17-APR-2025,17-JUL-2025
+101,024,CM01,Brufen,Allergy,10,mg,PO,25-MAR-2025,
+101,024,CM02,Norvasc,Type 2 diabetes,10,mg,Oral,22-SEP-2024,
+101,026,CM01,aspirin,Type 2 diabetes,20,mg,Oral,UN-APR-2025,23-JUN-2025
+101,026,CM02,Amlodipine,Prophylaxis,20,mg,Oral,27-JAN-2025,
+101,026,CM03,Ibuprofen,Pain,500,mg,Oral,06-APR-2025,
+101,027,CM01,Metformin,Prophylaxis,500,mg,PO,25-FEB-2025,
+101,027,CM02,Amlodipine,Reflux,10,mg,PO,13-FEB-2025,20-MAR-2025
+101,027,CM03,Glucophage,Prophylaxis,500,mg,Oral,22-NOV-2024,03-MAR-2025
+101,029,CM01,Glucophage,Pain,5,mg,Oral,24-DEC-2024,07-MAR-2025
+101,029,CM02,Metformin,Hyperlipidemia,5,mg,Oral,14-AUG-2024,
+101,031,CM01,atorvastatin,Hyperlipidemia,500,mg,PO,15-MAR-2025,
+101,033,CM01,Advil,Reflux,20,mg,PO,19-APR-2025,31-JUL-2025
+101,033,CM02,Tylenol,Prophylaxis,500,mg,PO,24-MAR-2025,30-APR-2025
+101,033,CM03,Ibuprofen,Prophylaxis,5,mg,Oral,12-MAY-2025,
+101,034,CM01,omeprazole,Prophylaxis,20,mg,PO,05-JUN-2025,
+101,034,CM02,Aspirin,Prophylaxis,5,mg,Oral,06-FEB-2025,
+101,034,CM03,Acetaminophen,Hypertension,500,mg,Oral,23-MAY-2024,
+101,037,CM01,Lisinopril,Reflux,10,mg,PO,24-MAY-2025,16-JUL-2025
+101,037,CM02,Glucophage,Pain,500,mg,PO,07-APR-2025,05-JUN-2025
+101,038,CM01,paracetamol,Headache,20,mg,PO,23-FEB-2025,07-JUN-2025
+101,038,CM02,herbal tea,Type 2 diabetes,20,mg,Oral,02-SEP-2024,16-SEP-2024
+101,039,CM01,Metformin,Hypertension,10,mg,Oral,27-MAY-2025,
+101,040,CM01,amlodipine,Type 2 diabetes,20,mg,Oral,29-APR-2025,
+101,041,CM01,Amlodipine,Allergy,5,mg,Oral,21-FEB-2024,23-MAY-2024
+101,041,CM02,Amlodipine,Reflux,10,mg,PO,01-AUG-2024,
+101,041,CM03,Advil,Prophylaxis,10,mg,PO,12-MAY-2024,30-JUN-2024
+101,044,CM01,Advil,Hyperlipidemia,20,mg,PO,20-MAR-2025,07-JUL-2025
+101,045,CM01,Omeprazole,Type 2 diabetes,20,mg,Oral,19-FEB-2025,09-MAY-2025
+101,046,CM01,Brufen,Reflux,500,mg,PO,22-MAR-2025,
+101,046,CM02,lisinopril,Headache,10,mg,PO,05-NOV-2024,09-DEC-2024
+101,046,CM03,herbal tea,Reflux,10,mg,Oral,UN-JAN-2025,
+101,047,CM01,ibuprofen,Prophylaxis,20,mg,PO,29-MAY-2025,
+101,048,CM01,homeopathic drops,Headache,10,mg,Oral,29-JUL-2024,08-AUG-2024
+101,048,CM02,Tylenol,Hypertension,10,mg,PO,12-JAN-2025,
+101,048,CM03,Advil,Hyperlipidemia,500,mg,PO,29-JUN-2024,05-OCT-2024
+101,049,CM01,Metformin,Pain,5,mg,PO,12-FEB-2024,25-MAR-2024
+101,049,CM02,ASA,Type 2 diabetes,500,mg,Oral,24-JUL-2024,14-AUG-2024
+101,049,CM03,Aspirin,Hyperlipidemia,20,mg,Oral,26-NOV-2024,
+101,052,CM01,ibuprofen,Hyperlipidemia,10,mg,Oral,19-MAY-2025,
+101,054,CM01,aspirin,Prophylaxis,500,mg,Oral,02-FEB-2025,
+101,054,CM02,amlodipine,Hyperlipidemia,500,mg,Oral,08-FEB-2025,05-JUN-2025
+101,054,CM03,METFORMIN,Hyperlipidemia,5,mg,Oral,UN-JUN-2025,
+101,055,CM01,Advil,Headache,20,mg,Oral,20-APR-2024,
+101,055,CM02,Atorvastatin,Reflux,500,mg,Oral,31-JUL-2024,03-SEP-2024
+102,001,CM01,Norvasc,Headache,10,mg,Oral,04-APR-2025,
+102,001,CM02,vitamin blend,Headache,500,mg,Oral,12-MAR-2025,08-MAY-2025
+102,002,CM01,Acetaminophen,Reflux,20,mg,Oral,29-JAN-2025,
+102,004,CM01,Metformin,Reflux,10,mg,Oral,20-JUN-2025,
+102,004,CM02,Zestril,Prophylaxis,20,mg,Oral,07-JUL-2025,10-AUG-2025
+102,006,CM01,omeprazole,Pain,5,mg,Oral,08-MAR-2024,
+102,008,CM01,herbal tea,Type 2 diabetes,20,mg,PO,04-SEP-2024,07-DEC-2024
+102,008,CM02,Omeprazole,Pain,10,mg,Oral,12-SEP-2024,
+102,009,CM01,paracetamol,Type 2 diabetes,10,mg,PO,UN-MAY-2024,24-MAY-2024
+102,009,CM02,Omeprazole,Headache,10,mg,Oral,19-SEP-2024,13-DEC-2024
+102,011,CM01,Prilosec,Allergy,10,mg,PO,UN-MAY-2025,12-JUN-2025
+102,011,CM02,Ibuprofen,Pain,5,mg,Oral,17-APR-2025,02-MAY-2025
+102,014,CM01,homeopathic drops,Reflux,20,mg,Oral,23-JUN-2025,
+102,015,CM01,lisinopril,Pain,5,mg,Oral,09-MAR-2025,
+102,015,CM02,lisinopril,Hypertension,500,mg,PO,10-FEB-2025,20-FEB-2025
+102,016,CM01,herbal tea,Reflux,10,mg,Oral,16-JUN-2025,23-AUG-2025
+102,016,CM02,Lisinopril,Hyperlipidemia,500,mg,Oral,06-FEB-2025,
+102,016,CM03,Prilosec,Allergy,5,mg,PO,14-MAY-2025,05-JUL-2025
+102,017,CM01,lisinopril,Hypertension,500,mg,Oral,09-JUN-2025,06-JUL-2025
+102,017,CM02,Glucophage,Type 2 diabetes,10,mg,Oral,26-JUL-2025,18-SEP-2025
+102,017,CM03,paracetamol,Headache,5,mg,Oral,31-MAR-2025,15-APR-2025
+102,019,CM01,Norvasc,Prophylaxis,5,mg,PO,03-JUN-2025,18-AUG-2025
+102,019,CM02,aspirin,Prophylaxis,500,mg,Oral,23-DEC-2024,17-JAN-2025
+102,020,CM01,ibuprofen,Type 2 diabetes,20,mg,PO,03-AUG-2025,
+102,020,CM02,Atorvastatin,Type 2 diabetes,10,mg,Oral,15-JUL-2024,31-OCT-2024
+102,020,CM03,Norvasc,Hyperlipidemia,20,mg,Oral,20-JUL-2024,
+102,024,CM01,ibuprofen,Allergy,500,mg,Oral,09-OCT-2024,22-NOV-2024
+102,025,CM01,paracetamol,Hyperlipidemia,500,mg,Oral,13-MAY-2025,18-AUG-2025
+102,025,CM02,Tylenol,Allergy,10,mg,PO,09-JUN-2025,
+102,025,CM03,amlodipine,Type 2 diabetes,500,mg,Oral,09-OCT-2024,18-NOV-2024
+102,028,CM01,amlodipine,Type 2 diabetes,500,mg,Oral,24-JUL-2024,
+102,028,CM02,METFORMIN,Hypertension,5,mg,Oral,11-MAR-2025,
+102,029,CM01,ibuprofen,Hyperlipidemia,5,mg,PO,15-MAY-2025,23-JUL-2025
+201,002,CM01,Advil,Type 2 diabetes,10,mg,Oral,15.03.2025,19.06.2025
+201,002,CM02,herbal tea,Headache,10,mg,PO,24.01.2024,15.05.2024
+201,002,CM03,Amlodipine,Hypertension,10,mg,Oral,01.07.2024,
+201,003,CM01,Paracetamol,Pain,500,mg,Oral,06.02.2025,25.03.2025
+201,003,CM02,Tylenol,Pain,500,mg,Oral,26.08.2024,32.01.2025
+201,004,CM01,aspirin,Allergy,5,mg,Oral,26.04.2025,
+201,004,CM02,omeprazole,Hyperlipidemia,5,mg,Oral,02.05.2024,
+201,008,CM01,homeopathic drops,Type 2 diabetes,5,mg,Oral,20.08.2024,14.09.2024
+201,010,CM01,Glucophage,Allergy,5,mg,Oral,27.04.2025,10.07.2025
+201,010,CM02,Advil,Prophylaxis,10,mg,Oral,02.06.2024,12.08.2024
+201,010,CM03,Acetaminophen,Reflux,20,mg,Oral,19.01.2024,
+201,013,CM01,Prilosec,Prophylaxis,5,mg,PO,09.02.2024,29.03.2024
+201,014,CM01,Acetaminophen,Prophylaxis,20,mg,Oral,12.02.2025,19.04.2025
+201,016,CM01,atorvastatin,Pain,500,mg,PO,07.04.2025,22.06.2025
+201,016,CM02,Amlodipine,Hypertension,5,mg,PO,28.07.2024,22.11.2024
+201,016,CM03,Omeprazole,Headache,5,mg,Oral,28.04.2024,19.06.2024
+201,018,CM01,Ibuprofen,Reflux,10,mg,Oral,18.06.2025,10.07.2025
+201,023,CM01,Lisinopril,Pain,5,mg,Oral,16.02.2025,
+201,023,CM02,Metformin,Type 2 diabetes,20,mg,Oral,16.09.2024,06.11.2024
+201,026,CM01,omeprazole,Type 2 diabetes,10,mg,Oral,21.05.2025,
+201,026,CM02,lisinopril,Hypertension,500,mg,PO,20.05.2025,
+201,026,CM03,Norvasc,Type 2 diabetes,500,mg,Oral,18.09.2024,07.10.2024
+301,001,CM01,Omeprazole,Hyperlipidemia,5,mg,PO,2025-01-27,2025-04-29
+301,001,CM02,aspirin,Type 2 diabetes,5,mg,Oral,2024-03-09,2025-13-45
+301,001,CM03,Norvasc,Pain,500,mg,Oral,2025-05-01,
+301,004,CM01,Ibuprofen,Hyperlipidemia,20,mg,Oral,2025-04-08,2025-05-20
+301,006,CM01,Prilosec,Prophylaxis,500,mg,Oral,2025-03-08,
+301,006,CM02,ASA,Reflux,500,mg,Oral,2025-03-24,2025-04-10
+301,007,CM01,aspirin,Reflux,10,mg,PO,2025-05-26,
+301,007,CM02,aspirin,Headache,5,mg,Oral,2025-07-14,
+301,007,CM03,herbal tea,Reflux,20,mg,Oral,2025-06-19,
+301,008,CM01,Lipitor,Pain,500,mg,PO,2024-08,
+301,009,CM01,Brufen,Allergy,5,mg,Oral,2025-04-21,
+301,010,CM01,atorvastatin,Reflux,500,mg,Oral,2024-11-23,
+301,011,CM01,Ibuprofen,Hyperlipidemia,10,mg,Oral,2024-06-21,
+301,011,CM02,paracetamol,Headache,5,mg,Oral,2025-05-10,
+301,012,CM01,omeprazole,Type 2 diabetes,10,mg,PO,2024-04-27,
+301,012,CM02,Prilosec,Headache,20,mg,PO,2025-05-06,2025-08-29
+301,013,CM01,Glucophage,Prophylaxis,500,mg,Oral,2024-05-30,2024-09-04
+301,014,CM01,herbal tea,Headache,20,mg,PO,2024-08-31,2024-10-07
+301,014,CM02,Ibuprofen,Reflux,5,mg,Oral,2025-05-02,
+301,014,CM03,Amlodipine,Pain,20,mg,Oral,2025-05-30,2025-08-18
+301,015,CM01,homeopathic drops,Reflux,5,mg,Oral,2024-12-06,2024-12-19
+301,015,CM02,aspirin,Pain,5,mg,Oral,2024-07-07,
+301,015,CM03,Omeprazole,Headache,5,mg,PO,2024-07-31,2024-09-05
+301,016,CM01,Lisinopril,Headache,20,mg,Oral,2024-08-28,2024-10-20
+301,017,CM01,lisinopril,Allergy,20,mg,Oral,2024-11-08,
+301,017,CM02,Glucophage,Headache,500,mg,Oral,2024-04-28,2024-06-08
+301,018,CM01,Atorvastatin,Headache,5,mg,PO,2024-01-24,2024-05-04
+301,019,CM01,Tylenol,Pain,5,mg,Oral,2025-06-03,2025-08-07
+301,019,CM02,Metformin,Hyperlipidemia,20,mg,Oral,2024-12-23,
+301,020,CM01,Metformin,Reflux,10,mg,Oral,2025-01-03,2025-03-08
+301,023,CM01,Norvasc,Pain,20,mg,Oral,2025-04-11,
+301,023,CM02,omeprazole,Allergy,500,mg,Oral,2025-04-22,2025-07-10
+301,024,CM01,Metformin,Hyperlipidemia,5,mg,Oral,2025-06-25,2025-07-18
+301,024,CM02,amlodipine,Prophylaxis,20,mg,Oral,2025-06-08,
+301,024,CM03,aspirin,Type 2 diabetes,5,mg,Oral,2025-07-10,
+301,025,CM01,Amlodipine,Allergy,500,mg,PO,2025-13-45,2025-05-20
+301,025,CM02,Norvasc,Hyperlipidemia,5,mg,PO,2025-04-16,
+301,027,CM01,aspirin,Hyperlipidemia,10,mg,Oral,2025-04-11,
+301,028,CM01,aspirin,Prophylaxis,5,mg,Oral,2025-03-02,2025-05-08

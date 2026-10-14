@@ -1,0 +1,139 @@
+SITE,SUBJ,COUNTRY,BRTH_DT,SEX,RACE,ETHNICITY
+101,001,USA,02-AUG-1957,F,Caucasian,Not Hispanic or Latino
+101,002,USA,28-JAN-1971,F,WHITE,Hispanic or Latino
+101,003,USA,02-OCT-1993,M,WHITE,Not Hispanic or Latino
+101,004,USA,28-AUG-1972,F,Black,Not Hispanic or Latino
+101,005,USA,22-MAR-1958,M,White,Not Hispanic or Latino
+101,006,USA,24-FEB-1996,F,White,Hispanic or Latino
+101,007,USA,24-SEP-1980,M,Caucasian,Non-Hispanic
+101,008,USA,27-SEP-1980,M,ASIAN,Non-Hispanic
+101,009,USA,18-OCT-1950,F,Caucasian,Not Hispanic or Latino
+101,010,USA,06-FEB-1970,M,BLACK OR AFRICAN AMERICAN,Hispanic or Latino
+101,011,USA,11-OCT-1974,F,WHITE,Hispanic or Latino
+101,012,USA,17-NOV-1955,F,WHITE,Non-Hispanic
+101,013,USA,04-SEP-1971,M,White,Non-Hispanic
+101,014,USA,22-MAY-1973,F,BLACK OR AFRICAN AMERICAN,Hispanic
+101,015,USA,12-DEC-1963,M,WHITE,Not Hispanic or Latino
+101,016,USA,11-OCT-1983,F,White,Non-Hispanic
+101,017,USA,18-DEC-1952,M,WHITE,Hispanic or Latino
+101,018,USA,01-OCT-1975,F,Asian,Not Hispanic or Latino
+101,019,USA,08-FEB-1988,M,WHITE,Not Hispanic or Latino
+101,020,USA,21-OCT-1956,F,WHITE,Non-Hispanic
+101,021,USA,15-SEP-1974,F,Other,Non-Hispanic
+101,022,USA,09-JAN-1956,M,ASIAN,Non-Hispanic
+101,023,USA,30-AUG-1956,F,WHITE,Hispanic or Latino
+101,024,USA,18-NOV-1975,M,Black,Non-Hispanic
+101,025,USA,27-APR-1957,F,BLACK OR AFRICAN AMERICAN,Hispanic or Latino
+101,026,USA,06-JUN-1957,M,,Non-Hispanic
+101,027,USA,21-APR-1971,F,Asian,Non-Hispanic
+101,028,USA,20-DEC-1974,M,OTHER,Hispanic
+101,029,USA,26-JUN-1984,M,OTHER,Not Hispanic or Latino
+101,030,USA,28-DEC-1981,F,WHITE,Not Hispanic or Latino
+101,031,USA,23-NOV-1979,M,WHITE,Non-Hispanic
+101,032,USA,01-FEB-2003,M,Caucasian,Not Hispanic or Latino
+101,033,USA,27-MAY-1981,F,Caucasian,Non-Hispanic
+101,034,USA,28-OCT-2002,M,Caucasian,Hispanic or Latino
+101,035,USA,08-MAY-1951,M,White,Non-Hispanic
+101,036,USA,21-MAR-1988,M,Asian,Not Hispanic or Latino
+101,037,USA,07-FEB-1960,M,African American,Non-Hispanic
+101,038,USA,22-OCT-1969,M,White,Not Hispanic or Latino
+101,039,USA,17-JAN-1988,F,Black,Not Hispanic or Latino
+101,040,USA,19-JAN-1993,M,WHITE,Not Hispanic or Latino
+101,041,USA,07-AUG-1953,F,Black,Not Hispanic or Latino
+101,042,USA,28-DEC-2003,F,Black,Not Hispanic or Latino
+101,043,USA,09-SEP-1975,F,White,Non-Hispanic
+101,044,USA,19-OCT-1971,F,Caucasian,Non-Hispanic
+101,045,USA,13-SEP-1999,M,White,Not Hispanic or Latino
+101,046,USA,18-JUN-1969,M,BLACK OR AFRICAN AMERICAN,Hispanic or Latino
+101,047,USA,07-NOV-2003,M,African American,Not Hispanic or Latino
+101,048,USA,11-OCT-1964,F,WHITE,Not Hispanic or Latino
+101,049,USA,04-OCT-1987,M,WHITE,Non-Hispanic
+101,050,USA,06-FEB-1993,M,White,Non-Hispanic
+101,051,USA,08-DEC-1957,F,White,Not Hispanic or Latino
+101,052,USA,04-JUN-1988,M,Caucasian,Hispanic or Latino
+101,053,USA,26-OCT-1993,M,WHITE,Hispanic
+101,054,USA,21-FEB-1986,F,ASIAN,Not Hispanic or Latino
+101,055,USA,08-JAN-2003,F,WHITE,Non-Hispanic
+102,001,USA,26-APR-1987,Female,Caucasian,Not Hispanic or Latino
+102,002,USA,01-MAY-1964,Male,Caucasian,Non-Hispanic
+102,003,USA,15-DEC-1997,Female,WHITE,Not Hispanic or Latino
+102,004,USA,29-DEC-1988,Female,African American,Not Hispanic or Latino
+102,005,USA,10-DEC-1956,Male,Caucasian,Hispanic or Latino
+102,006,USA,23-OCT-1982,Male,,Non-Hispanic
+102,007,USA,02-JUL-1973,Male,ASIAN,Hispanic or Latino
+102,008,USA,20-SEP-1961,Female,WHITE,Not Hispanic or Latino
+102,009,USA,14-OCT-1964,Male,Asian,Non-Hispanic
+102,010,USA,07-MAY-1968,Female,,Not Hispanic or Latino
+102,011,USA,10-NOV-1986,Male,African American,Hispanic or Latino
+102,012,USA,03-JUL-1994,Female,WHITE,Not Hispanic or Latino
+102,013,USA,10-APR-1996,Male,WHITE,Hispanic
+102,014,USA,21-FEB-1997,Female,Asian,Not Hispanic or Latino
+102,015,USA,22-JUL-1979,Female,Caucasian,Non-Hispanic
+102,016,USA,26-AUG-1999,Female,ASIAN,Non-Hispanic
+102,017,USA,24-SEP-1979,Male,Caucasian,Not Hispanic or Latino
+102,018,USA,28-AUG-1969,Female,Caucasian,Not Hispanic or Latino
+102,019,USA,05-JUL-1999,Female,Caucasian,Not Hispanic or Latino
+102,020,USA,19-SEP-1955,Female,,Not Hispanic or Latino
+102,021,USA,07-JUN-1974,Female,White,Hispanic or Latino
+102,022,USA,22-APR-1964,Female,Other,Hispanic or Latino
+102,023,USA,18-MAR-1951,Male,White,Hispanic or Latino
+102,024,USA,29-SEP-1975,Male,White,Non-Hispanic
+102,025,USA,02-AUG-2001,Male,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+102,026,USA,16-MAY-1979,Female,Other,Non-Hispanic
+102,027,USA,18-SEP-1997,Male,OTHER,Hispanic or Latino
+102,028,USA,15-MAY-1959,Female,OTHER,Not Hispanic or Latino
+102,029,USA,25-OCT-1989,Male,WHITE,Non-Hispanic
+201,001,DEU,04.03.1960,2,WHITE,Hispanic or Latino
+201,002,DEU,19.03.1983,1,Caucasian,Non-Hispanic
+201,003,DEU,10.07.1971,1,Asian,Hispanic or Latino
+201,004,DEU,21.07.1993,1,Asian,Hispanic
+201,005,DEU,08.05.1992,1,Other,Non-Hispanic
+201,006,DEU,04.01.1967,1,African American,Not Hispanic or Latino
+201,007,DEU,08.07.1977,1,Other,Not Hispanic or Latino
+201,008,DEU,02.11.1979,1,,Non-Hispanic
+201,009,DEU,22.07.1985,2,WHITE,Non-Hispanic
+201,010,DEU,05.10.1997,2,Caucasian,Non-Hispanic
+201,011,DEU,08.05.1956,1,OTHER,Non-Hispanic
+201,012,DEU,25.01.1963,2,White,Non-Hispanic
+201,013,DEU,14.07.1963,2,ASIAN,Not Hispanic or Latino
+201,014,DEU,22.12.1999,2,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+201,015,DEU,22.04.1983,2,WHITE,Not Hispanic or Latino
+201,016,DEU,13.10.1980,2,White,Non-Hispanic
+201,017,DEU,05.11.1954,2,White,Hispanic or Latino
+201,018,DEU,05.09.1990,2,WHITE,Not Hispanic or Latino
+201,019,DEU,17.09.1966,1,WHITE,Non-Hispanic
+201,020,DEU,28.01.1973,1,White,Not Hispanic or Latino
+201,021,DEU,11.08.1963,1,Caucasian,Not Hispanic or Latino
+201,022,DEU,21.09.1967,1,ASIAN,Not Hispanic or Latino
+201,023,DEU,15.10.1968,2,Caucasian,Hispanic or Latino
+201,024,DEU,25.08.1984,2,White,Non-Hispanic
+201,025,DEU,22.02.1998,1,Other,Not Hispanic or Latino
+201,026,DEU,11.07.1996,1,White,Not Hispanic or Latino
+301,001,GBR,2000-09-11,F,White,Not Hispanic or Latino
+301,002,GBR,1985-06-17,M,African American,Non-Hispanic
+301,003,GBR,1981-09-28,F,Asian,Not Hispanic or Latino
+301,004,GBR,1978-04-27,M,Caucasian,Not Hispanic or Latino
+301,005,GBR,1980-08-13,F,OTHER,Non-Hispanic
+301,006,GBR,1985-09-28,M,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+301,007,GBR,1959-10-04,M,Caucasian,Non-Hispanic
+301,008,GBR,1997-12-14,F,Asian,Non-Hispanic
+301,009,GBR,1987-07-15,M,WHITE,Non-Hispanic
+301,010,GBR,1997-12-03,F,Caucasian,Not Hispanic or Latino
+301,011,GBR,2003-03-09,F,Other,Hispanic or Latino
+301,012,GBR,1966-11-01,M,White,Non-Hispanic
+301,013,GBR,1961-02-09,M,White,Not Hispanic or Latino
+301,014,GBR,2001-10-25,F,Other,Non-Hispanic
+301,015,GBR,1962-03-09,F,ASIAN,Non-Hispanic
+301,016,GBR,1985-03-16,F,White,Hispanic or Latino
+301,017,GBR,1950-11-17,F,Caucasian,Non-Hispanic
+301,018,GBR,1979-12-17,F,WHITE,Not Hispanic or Latino
+301,019,GBR,1994-10-08,F,Caucasian,Hispanic or Latino
+301,020,GBR,1955-10-25,M,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+301,021,GBR,1981-03-19,M,Caucasian,Not Hispanic or Latino
+301,022,GBR,1976-05-30,M,Caucasian,Hispanic
+301,023,GBR,1968-06-07,F,Asian,Non-Hispanic
+301,024,GBR,2002-03-29,F,,Non-Hispanic
+301,025,GBR,1998-11-18,M,White,Not Hispanic or Latino
+301,026,GBR,1992-01-15,M,Caucasian,Non-Hispanic
+301,027,GBR,1979-06-27,F,OTHER,Not Hispanic or Latino
+301,028,GBR,1990-07-18,F,White,Non-Hispanic

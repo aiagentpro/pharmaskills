@@ -1,0 +1,371 @@
+SITE_NO,PATIENT,DOSE_FROM,DOSE_TO,AMT,AMT_UOM,TREATMENT
+11,0001,06/25/2025,07/08/2025,0,mg,Placebo tablet
+11,0001,07/09/2025,07/22/2025,0,mg,Placebo tablet
+11,0001,07/23/2025,08/19/2025,0,mg,Placebo tablet
+11,0001,08/20/2025,09/16/2025,0,mg,Placebo tablet
+11,0002,04/23/2025,05/06/2025,0,mg,Placebo tablet
+11,0002,05/07/2025,05/20/2025,0,mg,Placebo tablet
+11,0002,05/21/2025,06/17/2025,0,mg,Placebo tablet
+11,0002,06/18/2025,07/15/2025,0,mg,Placebo tablet
+11,0003,03/14/2025,03/27/2025,10,mg,Study Drug X tablet
+11,0003,03/28/2025,04/10/2025,10,mg,Study Drug X tablet
+11,0003,04/11/2025,05/08/2025,10,mg,Study Drug X tablet
+11,0003,05/09/2025,06/05/2025,10,mg,Study Drug X tablet
+11,0004,06/01/2025,06/14/2025,0,mg,Placebo tablet
+11,0004,06/15/2025,06/28/2025,0,mg,Placebo tablet
+11,0004,06/29/2025,07/26/2025,0,mg,Placebo tablet
+11,0004,07/27/2025,08/23/2025,0,mg,Placebo tablet
+11,0005,04/18/2025,05/01/2025,10,mg,Study Drug X tablet
+11,0005,05/02/2025,05/15/2025,10,mg,Study Drug X tablet
+11,0005,05/16/2025,06/12/2025,10,mg,Study Drug X tablet
+11,0005,06/13/2025,07/10/2025,10,mg,Study Drug X tablet
+11,0006,04/07/2025,04/20/2025,0,mg,Placebo tablet
+11,0006,04/21/2025,05/04/2025,0,mg,Placebo tablet
+11,0006,05/05/2025,06/01/2025,0,mg,Placebo tablet
+11,0006,06/02/2025,06/28/2025,0,mg,Placebo tablet
+11,0007,06/05/2025,06/18/2025,0,mg,Placebo tablet
+11,0007,06/19/2025,07/02/2025,0,mg,Placebo tablet
+11,0007,07/03/2025,07/30/2025,0,mg,Placebo tablet
+11,0007,07/31/2025,08/27/2025,0,mg,Placebo tablet
+11,0008,07/20/2025,08/02/2025,10,mg,Study Drug X tablet
+11,0008,08/03/2025,08/16/2025,10,mg,Study Drug X tablet
+11,0008,08/17/2025,09/13/2025,10,mg,Study Drug X tablet
+11,0008,09/14/2025,10/11/2025,10,mg,Study Drug X tablet
+11,0009,06/02/2025,06/15/2025,10,mg,Study Drug X tablet
+11,0009,06/16/2025,06/29/2025,10,mg,Study Drug X tablet
+11,0009,06/30/2025,07/27/2025,10,mg,Study Drug X tablet
+11,0009,07/28/2025,08/24/2025,10,mg,Study Drug X tablet
+11,0010,05/28/2025,06/10/2025,10,mg,Study Drug X tablet
+11,0010,06/11/2025,06/24/2025,10,mg,Study Drug X tablet
+11,0010,06/25/2025,07/22/2025,10,mg,Study Drug X tablet
+11,0010,07/23/2025,08/19/2025,10,mg,Study Drug X tablet
+11,0012,07/23/2025,08/05/2025,10,mg,Study Drug X tablet
+11,0012,08/06/2025,08/19/2025,10,mg,Study Drug X tablet
+11,0012,08/20/2025,09/16/2025,10,mg,Study Drug X tablet
+11,0012,09/17/2025,10/14/2025,10,mg,Study Drug X tablet
+11,0013,04/30/2025,05/13/2025,10,mg,Study Drug X tablet
+11,0013,05/14/2025,05/27/2025,10,mg,Study Drug X tablet
+11,0013,05/28/2025,06/24/2025,10,mg,Study Drug X tablet
+11,0013,06/25/2025,07/22/2025,10,mg,Study Drug X tablet
+11,0014,08/01/2025,08/14/2025,0,mg,Placebo tablet
+11,0014,08/15/2025,08/28/2025,0,mg,Placebo tablet
+11,0014,08/29/2025,09/25/2025,0,mg,Placebo tablet
+11,0014,09/26/2025,10/23/2025,0,mg,Placebo tablet
+11,0015,06/09/2025,06/22/2025,10,mg,Study Drug X tablet
+11,0015,06/23/2025,07/06/2025,10,mg,Study Drug X tablet
+11,0015,07/07/2025,08/03/2025,10,mg,Study Drug X tablet
+11,0015,08/04/2025,08/31/2025,10,mg,Study Drug X tablet
+11,0016,04/04/2025,04/17/2025,10,mg,Study Drug X tablet
+11,0016,04/18/2025,05/01/2025,10,mg,Study Drug X tablet
+11,0016,05/02/2025,05/29/2025,5,mg,Study Drug X tablet
+11,0016,05/30/2025,06/26/2025,5,mg,Study Drug X tablet
+11,0018,05/29/2025,06/11/2025,0,mg,Placebo tablet
+11,0018,06/12/2025,06/25/2025,0,mg,Placebo tablet
+11,0018,06/26/2025,07/23/2025,0,mg,Placebo tablet
+11,0018,07/24/2025,08/20/2025,0,mg,Placebo tablet
+11,0019,04/26/2025,05/09/2025,10,mg,Study Drug X tablet
+11,0019,05/10/2025,05/23/2025,10,mg,Study Drug X tablet
+11,0019,05/24/2025,06/20/2025,10,mg,Study Drug X tablet
+11,0019,06/21/2025,07/18/2025,10,mg,Study Drug X tablet
+11,0020,04/08/2025,04/21/2025,10,mg,Study Drug X tablet
+11,0020,04/22/2025,05/05/2025,10,mg,Study Drug X tablet
+11,0020,05/06/2025,06/02/2025,10,mg,Study Drug X tablet
+11,0020,06/03/2025,06/29/2025,10,mg,Study Drug X tablet
+11,0022,04/16/2025,04/29/2025,10,mg,Study Drug X tablet
+11,0022,04/30/2025,05/13/2025,10,mg,Study Drug X tablet
+11,0022,05/14/2025,06/10/2025,10,mg,Study Drug X tablet
+11,0022,06/11/2025,07/08/2025,10,mg,Study Drug X tablet
+11,0023,04/06/2025,04/19/2025,0,mg,Placebo tablet
+11,0023,04/20/2025,05/03/2025,0,mg,Placebo tablet
+11,0023,05/04/2025,05/31/2025,0,mg,Placebo tablet
+11,0023,06/01/2025,06/28/2025,0,mg,Placebo tablet
+11,0024,03/16/2025,03/29/2025,10,mg,Study Drug X tablet
+11,0024,03/30/2025,04/12/2025,10,mg,Study Drug X tablet
+11,0024,04/13/2025,05/10/2025,10,mg,Study Drug X tablet
+11,0024,05/11/2025,06/07/2025,10,mg,Study Drug X tablet
+11,0025,07/23/2025,08/05/2025,10,mg,Study Drug X tablet
+11,0025,08/06/2025,08/19/2025,10,mg,Study Drug X tablet
+11,0025,08/20/2025,09/16/2025,10,mg,Study Drug X tablet
+11,0025,09/17/2025,10/14/2025,10,mg,Study Drug X tablet
+11,0026,03/15/2025,03/28/2025,0,mg,Placebo tablet
+11,0026,03/29/2025,04/11/2025,0,mg,Placebo tablet
+11,0027,07/25/2025,08/07/2025,10,mg,Study Drug X tablet
+11,0027,08/08/2025,08/21/2025,10,mg,Study Drug X tablet
+11,0027,08/22/2025,09/18/2025,10,mg,Study Drug X tablet
+11,0027,09/19/2025,10/08/2025,10,mg,Study Drug X tablet
+11,0028,06/06/2025,06/19/2025,0,mg,Placebo tablet
+11,0028,06/20/2025,07/03/2025,0,mg,Placebo tablet
+11,0028,07/04/2025,07/31/2025,0,mg,Placebo tablet
+11,0028,08/01/2025,08/28/2025,0,mg,Placebo tablet
+11,0029,06/16/2025,06/29/2025,10,mg,Study Drug X tablet
+11,0029,06/30/2025,07/07/2025,10,mg,Study Drug X tablet
+11,0032,04/17/2025,04/30/2025,0,mg,Placebo tablet
+11,0032,05/01/2025,05/14/2025,0,mg,Placebo tablet
+11,0032,05/15/2025,06/11/2025,0,mg,Placebo tablet
+11,0032,06/12/2025,07/09/2025,0,mg,Placebo tablet
+11,0033,04/29/2025,05/12/2025,0,mg,Placebo tablet
+11,0033,05/13/2025,05/26/2025,0,mg,Placebo tablet
+11,0033,05/27/2025,06/23/2025,0,mg,Placebo tablet
+11,0033,06/24/2025,07/15/2025,0,mg,Placebo tablet
+11,0034,04/27/2025,05/10/2025,0,mg,Placebo tablet
+11,0034,05/11/2025,05/24/2025,0,mg,Placebo tablet
+11,0034,05/25/2025,06/21/2025,0,mg,Placebo tablet
+11,0034,06/22/2025,07/11/2025,0,mg,Placebo tablet
+11,0035,05/22/2025,06/04/2025,10,mg,Study Drug X tablet
+11,0035,06/05/2025,06/18/2025,10,mg,Study Drug X tablet
+11,0035,06/19/2025,07/16/2025,10,mg,Study Drug X tablet
+11,0035,07/17/2025,08/13/2025,10,mg,Study Drug X tablet
+11,0036,07/07/2025,07/20/2025,0,mg,Placebo tablet
+11,0036,07/21/2025,08/03/2025,0,mg,Placebo tablet
+11,0036,08/04/2025,08/31/2025,0,mg,Placebo tablet
+11,0036,09/01/2025,09/28/2025,0,mg,Placebo tablet
+11,0037,05/03/2025,05/16/2025,10,mg,Study Drug X tablet
+11,0037,05/17/2025,05/30/2025,10,mg,Study Drug X tablet
+11,0037,05/31/2025,06/27/2025,10,mg,Study Drug X tablet
+11,0037,06/28/2025,07/25/2025,10,mg,Study Drug X tablet
+11,0038,05/22/2025,06/04/2025,0,mg,Placebo tablet
+11,0038,06/05/2025,06/18/2025,0,mg,Placebo tablet
+11,0038,06/19/2025,07/16/2025,0,mg,Placebo tablet
+11,0038,07/17/2025,08/13/2025,0,mg,Placebo tablet
+11,0040,05/18/2025,05/31/2025,10,mg,Study Drug X tablet
+11,0040,06/01/2025,06/14/2025,10,mg,Study Drug X tablet
+11,0041,07/29/2025,08/11/2025,10,mg,Study Drug X tablet
+11,0041,08/12/2025,08/25/2025,10,mg,Study Drug X tablet
+11,0041,08/26/2025,09/22/2025,10,mg,Study Drug X tablet
+11,0041,09/23/2025,10/20/2025,10,mg,Study Drug X tablet
+11,0042,07/30/2025,08/12/2025,0,mg,Placebo tablet
+11,0042,08/13/2025,08/26/2025,0,mg,Placebo tablet
+11,0042,08/27/2025,09/23/2025,0,mg,Placebo tablet
+11,0042,09/24/2025,10/21/2025,0,mg,Placebo tablet
+12,0002,05/04/2025,05/17/2025,10,mg,Study Drug X tablet
+12,0002,05/18/2025,05/31/2025,10,mg,Study Drug X tablet
+12,0002,06/01/2025,06/28/2025,10,mg,Study Drug X tablet
+12,0002,06/29/2025,07/26/2025,10,mg,Study Drug X tablet
+12,0003,03/31/2025,04/13/2025,10,mg,Study Drug X tablet
+12,0003,04/14/2025,04/27/2025,10,mg,Study Drug X tablet
+12,0003,04/28/2025,05/25/2025,10,mg,Study Drug X tablet
+12,0003,05/26/2025,06/22/2025,10,mg,Study Drug X tablet
+12,0004,06/24/2025,07/07/2025,0,mg,Placebo tablet
+12,0004,07/08/2025,07/21/2025,0,mg,Placebo tablet
+12,0004,07/22/2025,08/18/2025,0,mg,Placebo tablet
+12,0004,08/19/2025,09/15/2025,0,mg,Placebo tablet
+12,0005,06/12/2025,06/25/2025,0,mg,Placebo tablet
+12,0005,06/26/2025,07/09/2025,0,mg,Placebo tablet
+12,0005,07/10/2025,08/06/2025,0,mg,Placebo tablet
+12,0005,08/07/2025,09/03/2025,0,mg,Placebo tablet
+12,0006,03/23/2025,04/05/2025,10,mg,Study Drug X tablet
+12,0006,04/06/2025,04/19/2025,10,mg,Study Drug X tablet
+12,0006,04/20/2025,05/17/2025,10,mg,Study Drug X tablet
+12,0006,05/18/2025,06/14/2025,10,mg,Study Drug X tablet
+12,0007,03/12/2025,03/25/2025,0,mg,Placebo tablet
+12,0007,03/26/2025,04/08/2025,0,mg,Placebo tablet
+12,0007,04/09/2025,05/05/2025,0,mg,Placebo tablet
+12,0008,05/24/2025,06/06/2025,10,mg,Study Drug X tablet
+12,0008,06/07/2025,06/20/2025,10,mg,Study Drug X tablet
+12,0008,06/21/2025,07/18/2025,10,mg,Study Drug X tablet
+12,0008,07/19/2025,08/15/2025,10,mg,Study Drug X tablet
+12,0009,07/08/2025,07/21/2025,10,mg,Study Drug X tablet
+12,0009,07/22/2025,08/04/2025,10,mg,Study Drug X tablet
+12,0009,08/05/2025,09/01/2025,10,mg,Study Drug X tablet
+12,0009,09/02/2025,09/29/2025,10,mg,Study Drug X tablet
+12,0010,06/09/2025,06/22/2025,10,mg,Study Drug X tablet
+12,0010,06/23/2025,07/06/2025,10,mg,Study Drug X tablet
+12,0010,07/07/2025,08/03/2025,10,mg,Study Drug X tablet
+12,0010,08/04/2025,08/31/2025,10,mg,Study Drug X tablet
+12,0011,03/26/2025,04/08/2025,0,mg,Placebo tablet
+12,0011,04/09/2025,04/22/2025,0,mg,Placebo tablet
+12,0011,04/23/2025,05/20/2025,0,mg,Placebo tablet
+12,0011,05/21/2025,06/17/2025,0,mg,Placebo tablet
+12,0012,06/21/2025,07/04/2025,10,mg,Study Drug X tablet
+12,0012,07/05/2025,07/18/2025,10,mg,Study Drug X tablet
+12,0012,07/19/2025,08/15/2025,10,mg,Study Drug X tablet
+12,0012,08/16/2025,09/12/2025,10,mg,Study Drug X tablet
+12,0013,05/16/2025,05/29/2025,0,mg,Placebo tablet
+12,0013,05/30/2025,06/12/2025,0,mg,Placebo tablet
+12,0013,06/13/2025,07/10/2025,0,mg,Placebo tablet
+12,0013,07/11/2025,08/07/2025,0,mg,Placebo tablet
+12,0014,06/16/2025,06/29/2025,0,mg,Placebo tablet
+12,0014,06/30/2025,07/13/2025,0,mg,Placebo tablet
+12,0014,07/14/2025,08/10/2025,0,mg,Placebo tablet
+12,0014,08/11/2025,09/06/2025,0,mg,Placebo tablet
+12,0015,07/20/2025,08/02/2025,10,mg,Study Drug X tablet
+12,0015,08/03/2025,08/16/2025,10,mg,Study Drug X tablet
+12,0015,08/17/2025,09/13/2025,10,mg,Study Drug X tablet
+12,0015,09/14/2025,10/10/2025,10,mg,Study Drug X tablet
+12,0016,05/01/2025,05/14/2025,0,mg,Placebo tablet
+12,0016,05/15/2025,05/28/2025,0,mg,Placebo tablet
+12,0016,05/29/2025,06/25/2025,0,mg,Placebo tablet
+12,0016,06/26/2025,07/23/2025,0,mg,Placebo tablet
+12,0017,05/17/2025,05/30/2025,0,mg,Placebo tablet
+12,0017,05/31/2025,06/13/2025,0,mg,Placebo tablet
+12,0017,06/14/2025,07/11/2025,0,mg,Placebo tablet
+12,0017,07/12/2025,08/07/2025,0,mg,Placebo tablet
+12,0018,07/11/2025,07/24/2025,0,mg,Placebo tablet
+12,0018,07/25/2025,08/07/2025,0,mg,Placebo tablet
+12,0018,08/08/2025,09/04/2025,0,mg,Placebo tablet
+12,0018,09/05/2025,10/02/2025,0,mg,Placebo tablet
+12,0019,06/01/2025,06/14/2025,0,mg,Placebo tablet
+12,0019,06/15/2025,06/28/2025,0,mg,Placebo tablet
+12,0019,06/29/2025,07/26/2025,0,mg,Placebo tablet
+12,0019,07/27/2025,08/23/2025,0,mg,Placebo tablet
+12,0020,07/05/2025,07/18/2025,10,mg,Study Drug X tablet
+12,0020,07/19/2025,08/01/2025,10,mg,Study Drug X tablet
+12,0020,08/02/2025,08/29/2025,10,mg,Study Drug X tablet
+12,0020,08/30/2025,09/26/2025,10,mg,Study Drug X tablet
+12,0021,05/24/2025,06/06/2025,0,mg,Placebo tablet
+12,0021,06/07/2025,06/20/2025,0,mg,Placebo tablet
+12,0021,06/21/2025,07/18/2025,0,mg,Placebo tablet
+12,0021,07/19/2025,08/15/2025,0,mg,Placebo tablet
+12,0022,05/04/2025,05/17/2025,10,mg,Study Drug X tablet
+12,0022,05/18/2025,05/31/2025,10,mg,Study Drug X tablet
+12,0022,06/01/2025,06/28/2025,10,mg,Study Drug X tablet
+12,0022,06/29/2025,07/26/2025,10,mg,Study Drug X tablet
+12,0023,03/14/2025,03/27/2025,0,mg,Placebo tablet
+12,0023,03/28/2025,04/10/2025,0,mg,Placebo tablet
+12,0023,04/11/2025,05/08/2025,0,mg,Placebo tablet
+12,0023,05/09/2025,06/05/2025,0,mg,Placebo tablet
+12,0024,04/12/2025,04/25/2025,0,mg,Placebo tablet
+12,0024,04/26/2025,05/09/2025,0,mg,Placebo tablet
+12,0024,05/10/2025,06/06/2025,0,mg,Placebo tablet
+12,0024,06/07/2025,07/04/2025,0,mg,Placebo tablet
+12,0025,07/19/2025,08/01/2025,0,mg,Placebo tablet
+12,0025,08/02/2025,08/15/2025,0,mg,Placebo tablet
+12,0025,08/16/2025,09/12/2025,0,mg,Placebo tablet
+12,0025,09/13/2025,10/10/2025,0,mg,Placebo tablet
+21,0001,15APR2025,28APR2025,0,mg,Placebo tablet
+21,0001,29APR2025,12MAY2025,0,mg,Placebo tablet
+21,0001,13MAY2025,09JUN2025,0,mg,Placebo tablet
+21,0001,10JUN2025,07JUL2025,0,mg,Placebo tablet
+21,0002,20JUN2025,03JUL2025,10,mg,Study Drug X tablet
+21,0002,04JUL2025,17JUL2025,10,mg,Study Drug X tablet
+21,0002,18JUL2025,14AUG2025,10,mg,Study Drug X tablet
+21,0002,15AUG2025,03SEP2025,10,mg,Study Drug X tablet
+21,0003,11JUN2025,24JUN2025,10,mg,Study Drug X tablet
+21,0003,25JUN2025,08JUL2025,10,mg,Study Drug X tablet
+21,0003,09JUL2025,05AUG2025,10,mg,Study Drug X tablet
+21,0003,06AUG2025,02SEP2025,10,mg,Study Drug X tablet
+21,0004,29MAY2025,11JUN2025,10,mg,Study Drug X tablet
+21,0004,12JUN2025,25JUN2025,10,mg,Study Drug X tablet
+21,0004,26JUN2025,23JUL2025,10,mg,Study Drug X tablet
+21,0004,24JUL2025,19AUG2025,10,mg,Study Drug X tablet
+21,0005,22JUL2025,04AUG2025,10,mg,Study Drug X tablet
+21,0005,05AUG2025,18AUG2025,10,mg,Study Drug X tablet
+21,0005,19AUG2025,15SEP2025,10,mg,Study Drug X tablet
+21,0005,16SEP2025,13OCT2025,10,mg,Study Drug X tablet
+21,0006,19MAY2025,01JUN2025,0,mg,Placebo tablet
+21,0006,02JUN2025,15JUN2025,0,mg,Placebo tablet
+21,0006,16JUN2025,13JUL2025,0,mg,Placebo tablet
+21,0006,14JUL2025,10AUG2025,0,mg,Placebo tablet
+21,0007,23MAR2025,05APR2025,0,mg,Placebo tablet
+21,0007,06APR2025,19APR2025,0,mg,Placebo tablet
+21,0007,20APR2025,17MAY2025,0,mg,Placebo tablet
+21,0007,18MAY2025,14JUN2025,0,mg,Placebo tablet
+21,0009,05JUN2025,18JUN2025,10,mg,Study Drug X tablet
+21,0009,19JUN2025,02JUL2025,10,mg,Study Drug X tablet
+21,0009,03JUL2025,30JUL2025,5,mg,Study Drug X tablet
+21,0009,31JUL2025,27AUG2025,5,mg,Study Drug X tablet
+21,0010,14JUL2025,27JUL2025,10,mg,Study Drug X tablet
+21,0011,27APR2025,10MAY2025,0,mg,Placebo tablet
+21,0011,11MAY2025,24MAY2025,0,mg,Placebo tablet
+21,0011,25MAY2025,21JUN2025,0,mg,Placebo tablet
+21,0011,22JUN2025,23JUN2025,0,mg,Placebo tablet
+21,0012,22MAR2025,04APR2025,10,mg,Study Drug X tablet
+21,0012,05APR2025,18APR2025,10,mg,Study Drug X tablet
+21,0012,19APR2025,16MAY2025,10,mg,Study Drug X tablet
+21,0012,17MAY2025,12JUN2025,10,mg,Study Drug X tablet
+21,0013,28JUN2025,11JUL2025,0,mg,Placebo tablet
+21,0013,12JUL2025,25JUL2025,0,mg,Placebo tablet
+21,0013,26JUL2025,22AUG2025,0,mg,Placebo tablet
+21,0013,23AUG2025,19SEP2025,0,mg,Placebo tablet
+21,0014,31JUL2025,13AUG2025,0,mg,Placebo tablet
+21,0014,14AUG2025,27AUG2025,0,mg,Placebo tablet
+21,0014,28AUG2025,24SEP2025,0,mg,Placebo tablet
+21,0014,25SEP2025,22OCT2025,0,mg,Placebo tablet
+21,0015,07AUG2025,20AUG2025,0,mg,Placebo tablet
+21,0015,21AUG2025,03SEP2025,0,mg,Placebo tablet
+21,0015,04SEP2025,01OCT2025,0,mg,Placebo tablet
+21,0015,02OCT2025,29OCT2025,0,mg,Placebo tablet
+21,0017,23JUL2025,05AUG2025,10,mg,Study Drug X tablet
+21,0017,06AUG2025,19AUG2025,10,mg,Study Drug X tablet
+21,0017,20AUG2025,20AUG2025,10,mg,Study Drug X tablet
+21,0018,07AUG2025,20AUG2025,10,mg,Study Drug X tablet
+21,0018,21AUG2025,03SEP2025,10,mg,Study Drug X tablet
+21,0018,04SEP2025,01OCT2025,10,mg,Study Drug X tablet
+21,0018,02OCT2025,29OCT2025,10,mg,Study Drug X tablet
+21,0019,12MAR2025,25MAR2025,0,mg,Placebo tablet
+21,0019,26MAR2025,08APR2025,0,mg,Placebo tablet
+21,0019,09APR2025,06MAY2025,0,mg,Placebo tablet
+21,0019,07MAY2025,02JUN2025,0,mg,Placebo tablet
+21,0020,23JUL2025,05AUG2025,10,mg,Study Drug X tablet
+21,0020,06AUG2025,19AUG2025,10,mg,Study Drug X tablet
+21,0020,20AUG2025,16SEP2025,10,mg,Study Drug X tablet
+21,0020,17SEP2025,14OCT2025,10,mg,Study Drug X tablet
+21,0021,01APR2025,14APR2025,0,mg,Placebo tablet
+21,0021,15APR2025,28APR2025,0,mg,Placebo tablet
+21,0021,29APR2025,26MAY2025,0,mg,Placebo tablet
+21,0021,27MAY2025,23JUN2025,0,mg,Placebo tablet
+21,0022,19MAY2025,01JUN2025,10,mg,Study Drug X tablet
+21,0022,02JUN2025,15JUN2025,10,mg,Study Drug X tablet
+21,0022,16JUN2025,13JUL2025,10,mg,Study Drug X tablet
+21,0022,14JUL2025,16JUL2025,10,mg,Study Drug X tablet
+21,0023,06AUG2025,19AUG2025,10,mg,Study Drug X tablet
+21,0023,20AUG2025,02SEP2025,10,mg,Study Drug X tablet
+21,0023,03SEP2025,30SEP2025,10,mg,Study Drug X tablet
+21,0023,01OCT2025,28OCT2025,10,mg,Study Drug X tablet
+21,0024,03JUL2025,16JUL2025,0,mg,Placebo tablet
+21,0024,17JUL2025,18JUL2025,0,mg,Placebo tablet
+21,0025,16JUL2025,29JUL2025,10,mg,Study Drug X tablet
+21,0025,30JUL2025,12AUG2025,10,mg,Study Drug X tablet
+21,0025,13AUG2025,09SEP2025,10,mg,Study Drug X tablet
+21,0025,10SEP2025,07OCT2025,10,mg,Study Drug X tablet
+31,0001,2025-05-31,2025-06-13,10,mg,Study Drug X tablet
+31,0001,2025-06-14,2025-06-27,10,mg,Study Drug X tablet
+31,0001,2025-06-28,2025-07-25,10,mg,Study Drug X tablet
+31,0001,2025-07-26,2025-08-14,10,mg,Study Drug X tablet
+31,0002,2025-05-19,2025-06-01,0,mg,Placebo tablet
+31,0002,2025-06-02,2025-06-15,0,mg,Placebo tablet
+31,0002,2025-06-16,2025-07-13,0,mg,Placebo tablet
+31,0002,2025-07-14,2025-08-10,0,mg,Placebo tablet
+31,0003,2025-07-28,2025-08-10,0,mg,Placebo tablet
+31,0003,2025-08-11,2025-08-24,0,mg,Placebo tablet
+31,0003,2025-08-25,2025-09-21,0,mg,Placebo tablet
+31,0003,2025-09-22,2025-10-19,0,mg,Placebo tablet
+31,0005,2025-06-08,2025-06-21,10,mg,Study Drug X tablet
+31,0005,2025-06-22,2025-07-05,10,mg,Study Drug X tablet
+31,0005,2025-07-06,2025-08-02,10,mg,Study Drug X tablet
+31,0005,2025-08-03,2025-08-30,10,mg,Study Drug X tablet
+31,0007,2025-07-22,2025-08-04,0,mg,Placebo tablet
+31,0007,2025-08-05,2025-08-18,0,mg,Placebo tablet
+31,0007,2025-08-19,2025-08-19,0,mg,Placebo tablet
+31,0008,2025-06-09,2025-06-22,10,mg,Study Drug X tablet
+31,0008,2025-06-23,2025-07-06,10,mg,Study Drug X tablet
+31,0008,2025-07-07,2025-08-03,5,mg,Study Drug X tablet
+31,0008,2025-08-04,2025-08-31,5,mg,Study Drug X tablet
+31,0009,2025-07-21,2025-08-03,0,mg,Placebo tablet
+31,0009,2025-08-04,2025-08-17,0,mg,Placebo tablet
+31,0009,2025-08-18,2025-09-14,0,mg,Placebo tablet
+31,0009,2025-09-15,2025-10-04,0,mg,Placebo tablet
+31,0011,2025-03-24,2025-04-06,0,mg,Placebo tablet
+31,0011,2025-04-07,2025-04-20,0,mg,Placebo tablet
+31,0011,2025-04-21,2025-05-18,0,mg,Placebo tablet
+31,0011,2025-05-19,2025-06-15,0,mg,Placebo tablet
+31,0012,2025-05-10,2025-05-23,10,mg,Study Drug X tablet
+31,0012,2025-05-24,2025-06-06,10,mg,Study Drug X tablet
+31,0012,2025-06-07,2025-07-04,10,mg,Study Drug X tablet
+31,0012,2025-07-05,2025-08-01,10,mg,Study Drug X tablet
+31,0013,2025-05-13,2025-05-26,0,mg,Placebo tablet
+31,0013,2025-05-27,2025-06-09,0,mg,Placebo tablet
+31,0013,2025-06-10,2025-07-07,0,mg,Placebo tablet
+31,0013,2025-07-08,2025-07-09,0,mg,Placebo tablet
+31,0014,2025-06-04,2025-06-17,0,mg,Placebo tablet
+31,0014,2025-06-18,2025-07-01,0,mg,Placebo tablet
+31,0014,2025-07-02,2025-07-29,0,mg,Placebo tablet
+31,0014,2025-07-30,2025-08-26,0,mg,Placebo tablet
+31,0015,2025-04-22,2025-05-05,10,mg,Study Drug X tablet
+31,0015,2025-05-06,2025-05-19,10,mg,Study Drug X tablet
+31,0015,2025-05-20,2025-06-16,5,mg,Study Drug X tablet
+31,0015,2025-06-17,2025-07-14,5,mg,Study Drug X tablet
+31,0016,2025-06-12,2025-06-25,0,mg,Placebo tablet
+31,0016,2025-06-26,2025-07-09,0,mg,Placebo tablet
+31,0016,2025-07-10,2025-08-06,0,mg,Placebo tablet
+31,0016,2025-08-07,2025-09-03,0,mg,Placebo tablet
