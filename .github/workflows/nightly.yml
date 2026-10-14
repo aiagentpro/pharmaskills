@@ -18,3 +18,11 @@ jobs:
         with:
           name: bench-results
           path: bench/results/
+      - name: Benchmarks and regression guard against the committed baseline
+        run: |
+          uv run pharmaskills bench sdtm --ct-file tests/fixtures/ct/sdtm_terminology_subset.txt --out /tmp/sdtm.json
+          uv run pharmaskills bench tools --out /tmp/tools.json
+          uv run pharmaskills bench evals --out /tmp/evals.json
+          uv run pharmaskills bench compare bench/baseline/sdtm.json /tmp/sdtm.json
+          uv run pharmaskills bench compare bench/baseline/tools.json /tmp/tools.json
+          uv run pharmaskills bench compare bench/baseline/evals.json /tmp/evals.json

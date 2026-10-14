@@ -1,0 +1,24 @@
+{
+  "command": "pharmaskills bench tools",
+  "inputs": [],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "bench/baseline/tools.json",
+      "sha256": "cd092ce83ad1ba8720fe13c487e7066a044902edca8d34f421e7dbe1b5ad14b6"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T16:16:38+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.5.0",
+  "verification": [
+    {
+      "check": "exit_code_ok",
+      "detail": "exit 0",
+      "passed": true
+    }
+  ],
+  "versions": {}
+}

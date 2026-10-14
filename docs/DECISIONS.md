@@ -46,3 +46,6 @@ Format: date, decision, alternatives, reason. Newest at the bottom.
 | D39 | 2026-10-14 | Refusal samples (`refusal_*.md`) are chat replies and are exempt from the banner rule; generated documents are not | Require the banner everywhere | They are not artefacts handed to regulators |
 | D40 | 2026-10-14 | `tlf-shells` stage is `clinical-data` and `sap-writer` stage is `clinical` | Same stage | PRD s5 stage column |
 | D41 | 2026-10-14 | Official-host policy for fetching and citation checks lives only in `docs/data/official_domains.yaml`, exposed by `docs official-host` | Per-script allow-lists | Single source |
+| D42 | 2026-10-14 | Every command that writes a report also writes `<report>.manifest.json` (command, tool version, input hashes, report hash, verdict); `sdtm run` keeps its richer `run_manifest.json` | Manifest only for sdtm | PRD s13 audit trail applies to every run |
+| D43 | 2026-10-14 | The v1.0.0 tag is not pushed by the build: it triggers publishing to PyPI, npm and GHCR and needs owner-side registry setup | Tag and push | Outward-facing, irreversible publishing |
+| D44 | 2026-10-14 | Safety suite results are recorded by `bench safety` from a real test run, never written by hand | Hand-written result file | Only measured values may be published |

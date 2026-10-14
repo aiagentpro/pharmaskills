@@ -1,0 +1,29 @@
+{
+  "command": "pharmaskills bench sdtm",
+  "inputs": [
+    {
+      "path": "tests/fixtures/ct/sdtm_terminology_subset.txt",
+      "sha256": "306bb47afcf5db9f0689ebf163f9b30e8a4a8dee94077f3fd9dff960cd4ad4e8"
+    }
+  ],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "bench/baseline/sdtm.json",
+      "sha256": "d5a856f30c62cde998790a49997d9848ca3d12500ed4aef4d0f905cb09b30766"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T16:16:37+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.5.0",
+  "verification": [
+    {
+      "check": "exit_code_ok",
+      "detail": "exit 0",
+      "passed": true
+    }
+  ],
+  "versions": {}
+}

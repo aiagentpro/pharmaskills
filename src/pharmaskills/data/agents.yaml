@@ -1,0 +1,26 @@
+# Skill destinations per agent. Paths are relative to the project root (scope project)
+# or start with ~ (scope user). The npm launcher embeds this table at build time
+# (scripts/build_npm_package.py), so edit it here only.
+#
+# Confidence:
+#   claude-code  confident (documented: .claude/skills and ~/.claude/skills)
+#   codex        confident for .agents/skills (repo) and ~/.agents/skills (user)
+#   cursor       UNCERTAIN: Cursor skill folder support is recent; verify against its docs
+#   gemini-cli   UNCERTAIN: .gemini/skills is the best known location; verify
+#   opencode     UNCERTAIN: .opencode/skills and ~/.config/opencode/skills; verify
+agents:
+  claude-code:
+    project: .claude/skills
+    user: ~/.claude/skills
+  codex:
+    project: .agents/skills
+    user: ~/.agents/skills
+  cursor:
+    project: .cursor/skills
+    user: ~/.cursor/skills
+  gemini-cli:
+    project: .gemini/skills
+    user: ~/.gemini/skills
+  opencode:
+    project: .opencode/skills
+    user: ~/.config/opencode/skills

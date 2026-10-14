@@ -1,0 +1,117 @@
+"""The docs generator is deterministic and covers every skill, command and tool."""
+
+from __future__ import annotations
+
+import importlib.util
+import re
+import sys
+from pathlib import Path
+from types import ModuleType
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def _load() -> ModuleType:
+    spec = importlib.util.spec_from_file_location("gen_docs", ROOT / "scripts" / "gen_docs.py")
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["gen_docs"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.fixture(scope="module")
+def generated(tmp_path_factory: pytest.TempPathFactory) -> tuple[ModuleType, Path, dict]:
+    mod = _load()
+    out = tmp_path_factory.mktemp("docs")
+    info = mod.generate(ROOT, out)
+    return mod, out, info
+
+
+def test_one_page_per_skill(generated: tuple[ModuleType, Path, dict]) -> None:
+    _, out, info = generated
+    ids = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
+    assert info["skills"] == len(ids) == 36
+    pages = sorted(p.stem for p in (out / "skills").glob("*.md") if p.stem != "index")
+    assert pages == ids
+
+
+def test_catalogue_rows(generated: tuple[ModuleType, Path, dict]) -> None:
+    _, out, _ = generated
+    text = (out / "skills" / "index.md").read_text()
+    rows = [ln for ln in text.splitlines() if re.match(r"\| `[a-z0-9-]+` \|", ln)]
+    assert len(rows) == 36
+    assert "generated, do not edit" in text.lower()
+
+
+def test_cli_reference_lists_every_leaf(generated: tuple[ModuleType, Path, dict]) -> None:
+    import typer.main
+
+    from pharmaskills.cli import app
+
+    _, out, info = generated
+    text = (out / "reference" / "cli.md").read_text()
+    leaves: list[str] = []
+
+    def walk(cmd: object, path: list[str]) -> None:
+        subs = getattr(cmd, "commands", None)
+        if isinstance(subs, dict):
+            for name, sub in subs.items():
+                walk(sub, [*path, name])
+        else:
+            leaves.append(" ".join(path))
+
+    walk(typer.main.get_command(app), ["pharmaskills"])
+    assert len(leaves) > 50
+    assert sorted(leaves) == sorted(info["leaves"])
+    for leaf in leaves:
+        assert f"`{leaf}`" in text, leaf
+
+
+def test_mcp_and_standards_reference(generated: tuple[ModuleType, Path, dict]) -> None:
+    from pharmaskills.mcp_server import build_tool_specs
+    from pharmaskills.standards.loader import list_standards
+
+    _, out, _ = generated
+    mcp = (out / "reference" / "mcp-tools.md").read_text()
+    for spec in build_tool_specs():
+        assert f"`{spec.name}`" in mcp
+    stds = (out / "reference" / "standards.md").read_text()
+    for sid in list_standards():
+        assert f"## {sid}" in stds
+
+
+def test_benchmarks_only_measured_values(generated: tuple[ModuleType, Path, dict]) -> None:
+    _, out, info = generated
+    bench = info["bench"]
+    assert bench is not None
+    text = (out / "benchmarks.md").read_text()
+    for study in bench["sdtm"]["studies"]:
+        assert f"{study['records_gold']:,}" in text
+        assert str(study["spec_total"]) in text
+    assert "CDISC CORE" in text
+
+
+def test_lifecycle_svg_has_all_skills(generated: tuple[ModuleType, Path, dict]) -> None:
+    _, out, _ = generated
+    svg = (out / "assets" / "lifecycle.svg").read_text()
+    assert "<title" in svg and 'role="img"' in svg
+    for p in (ROOT / "skills").glob("*/SKILL.md"):
+        assert p.parent.name in svg
+
+
+def test_no_dashes_and_deterministic(
+    generated: tuple[ModuleType, Path, dict], tmp_path: Path
+) -> None:
+    mod, out, _ = generated
+    for path in out.rglob("*"):
+        if path.is_file():
+            text = path.read_text()
+            assert chr(0x2014) not in text and chr(0x2013) not in text, path
+    second = tmp_path / "again"
+    mod.generate(ROOT, second)
+    for path in out.rglob("*"):
+        if path.is_file():
+            assert path.read_text() == (second / path.relative_to(out)).read_text()

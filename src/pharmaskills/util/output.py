@@ -61,8 +61,58 @@ def write_json_report(path: Path | str, payload: dict[str, Any]) -> str:
     return str(p)
 
 
+def _param_files(params: dict[str, Any]) -> list[Path]:
+    """Existing regular files named by command parameters (hashed as inputs)."""
+    found: list[Path] = []
+    for value in params.values():
+        items = value if isinstance(value, list | tuple) else [value]
+        for item in items:
+            if isinstance(item, str | Path):
+                try:
+                    p = Path(item)
+                    if p.is_file() and p.stat().st_size < 512 * 1024 * 1024:
+                        found.append(p)
+                except OSError:
+                    continue
+    return found
+
+
+def write_sidecar_manifest(result: Result) -> Path | None:
+    """Every command that writes a report also writes ``<report>.manifest.json`` (ALCOA+).
+
+    Records the command, tool version, input file hashes, the report hash and the verdict.
+    Best effort: a failure here never changes the command outcome.
+    """
+    if not result.report_path:
+        return None
+    report = Path(result.report_path)
+    if not report.is_file() or report.name.endswith("manifest.json"):
+        return None
+    try:
+        from typer._click.globals import get_current_context
+
+        from pharmaskills.manifest import RunManifest
+
+        ctx = get_current_context(silent=True)
+        manifest = RunManifest(command=ctx.command_path if ctx else "")
+        if ctx is not None:
+            for path in _param_files(dict(ctx.params)):
+                if path.resolve() != report.resolve():
+                    manifest.add_input(path)
+        manifest.add_output(report)
+        manifest.add_check(
+            "exit_code_ok", result.exit_code == Exit.OK, f"exit {int(result.exit_code)}"
+        )
+        target = report.with_name(report.stem + ".manifest.json")
+        manifest.write(target.parent, target.name)
+        return target
+    except Exception:  # pragma: no cover - never let provenance break a command
+        return None
+
+
 def emit(result: Result, json_mode: bool) -> None:
     """Print a result and exit with its code."""
+    write_sidecar_manifest(result)
     if json_mode:
         typer.echo(result.to_json())
     else:

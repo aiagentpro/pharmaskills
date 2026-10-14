@@ -1,0 +1,24 @@
+{
+  "command": "pharmaskills eval run",
+  "inputs": [],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "bench/results/2026-10-14/deterministic.json",
+      "sha256": "aeb444f980346292b5eba2f439e4b16e38bf880c9eb3404769636a83ffdcfb42"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T16:16:06+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.5.0",
+  "verification": [
+    {
+      "check": "exit_code_ok",
+      "detail": "exit 0",
+      "passed": true
+    }
+  ],
+  "versions": {}
+}

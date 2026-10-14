@@ -49,6 +49,11 @@ dev = [
   "lxml-stubs",
 ]
 
+docs = [
+  "mkdocs>=1.6",
+  "mkdocs-material>=9.5",
+]
+
 [project.scripts]
 pharmaskills = "pharmaskills.cli:main"
 
@@ -63,7 +68,18 @@ pattern = 'VERSION = "(?P<version>[^"]+)"'
 packages = ["src/pharmaskills"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "skills", "README.md", "LICENSE", "NOTICE", "DISCLAIMER.md"]
+include = [
+  "src",
+  "skills",
+  "scripts/hatch_build.py",
+  "README.md",
+  "LICENSE",
+  "NOTICE",
+  "DISCLAIMER.md",
+]
+
+[tool.hatch.build.hooks.custom]
+path = "scripts/hatch_build.py"
 
 [tool.ruff]
 line-length = 100
