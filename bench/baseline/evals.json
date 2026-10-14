@@ -1,0 +1,59 @@
+{
+  "by_stage": {
+    "all": {
+      "pass_rate": 1.0,
+      "passed": 5,
+      "total": 5
+    },
+    "clinical": {
+      "pass_rate": 1.0,
+      "passed": 39,
+      "total": 39
+    },
+    "clinical-data": {
+      "pass_rate": 1.0,
+      "passed": 23,
+      "total": 23
+    },
+    "cmc": {
+      "pass_rate": 1.0,
+      "passed": 12,
+      "total": 12
+    },
+    "discovery": {
+      "pass_rate": 1.0,
+      "passed": 17,
+      "total": 17
+    },
+    "medical-commercial": {
+      "pass_rate": 1.0,
+      "passed": 12,
+      "total": 12
+    },
+    "preclinical": {
+      "pass_rate": 1.0,
+      "passed": 18,
+      "total": 18
+    },
+    "quality": {
+      "pass_rate": 1.0,
+      "passed": 14,
+      "total": 14
+    },
+    "regulatory": {
+      "pass_rate": 1.0,
+      "passed": 34,
+      "total": 34
+    },
+    "safety": {
+      "pass_rate": 1.0,
+      "passed": 23,
+      "total": 23
+    }
+  },
+  "cases": 197,
+  "mode": "deterministic-replay",
+  "overall_pass_rate": 1.0,
+  "skills": 36,
+  "skills_below_gate": []
+}

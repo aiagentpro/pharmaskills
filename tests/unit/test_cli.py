@@ -139,3 +139,44 @@ def test_doctor_checks_units(tmp_path: Path) -> None:
     assert doctor.find_agents(tmp_path)["claude-code"] is True
     assert "doctor:" in doctor.summarize([doctor.DoctorCheck("x", "ok", "y")])
     assert "RED" in doctor.summarize([doctor.DoctorCheck("x", "fail", "y")])
+
+
+def test_commands_that_write_a_report_also_write_a_sidecar_manifest(tmp_path: Path) -> None:
+    case = tmp_path / "case.json"
+    case.write_text(
+        json.dumps(
+            {
+                "case_id": "C1",
+                "reporter": {"qualification": "physician", "country": "US"},
+                "patient": {"age": 40, "age_unit": "year", "sex": "male"},
+                "products": [{"name": "X", "role": "suspect"}],
+                "events": [{"verbatim": "headache"}],
+            }
+        )
+    )
+    out = tmp_path / "mc.json"
+    res = runner.invoke(app, ["safety", "minimum-criteria", str(case), "--out", str(out), "--json"])
+    assert res.exit_code == 0
+    manifest = json.loads((tmp_path / "mc.manifest.json").read_text())
+    assert manifest["command"].endswith("safety minimum-criteria")
+    assert manifest["inputs"][0]["path"] == str(case) and len(manifest["inputs"][0]["sha256"]) == 64
+    assert manifest["outputs"][0]["path"] == str(out)
+    assert manifest["verification"][0]["passed"] is True
+
+
+def test_bench_compare_flags_regressions(tmp_path: Path) -> None:
+    prev = tmp_path / "prev.json"
+    cur = tmp_path / "cur.json"
+    prev.write_text(json.dumps({"studies": [{"study": "A", "spec_accuracy": 0.97, "errors": 0}]}))
+    cur.write_text(json.dumps({"studies": [{"study": "A", "spec_accuracy": 0.97, "errors": 0}]}))
+    assert runner.invoke(app, ["bench", "compare", str(prev), str(cur)]).exit_code == 0
+    cur.write_text(json.dumps({"studies": [{"study": "A", "spec_accuracy": 0.90, "errors": 2}]}))
+    res = runner.invoke(app, ["bench", "compare", str(prev), str(cur), "--json"])
+    assert res.exit_code == 2
+    assert len(json.loads(res.stdout)["data"]["regressions"]) == 2
+    tolerant = runner.invoke(app, ["bench", "compare", str(prev), str(cur), "--tolerance", "0.1"])
+    assert tolerant.exit_code == 2  # the error count still rose
+    assert (
+        runner.invoke(app, ["bench", "compare", str(prev), str(tmp_path / "nope.json")]).exit_code
+        == 1
+    )
