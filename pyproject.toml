@@ -49,6 +49,11 @@ dev = [
   "lxml-stubs",
 ]
 
+docs = [
+  "mkdocs>=1.6",
+  "mkdocs-material>=9.5",
+]
+
 [project.scripts]
 pharmaskills = "pharmaskills.cli:main"
 
