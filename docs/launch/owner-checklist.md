@@ -51,3 +51,16 @@ done and verified.
 
 - [ ] Posts use only measured numbers from the committed result files.
 - [ ] No post claims CDISC CORE conformance, validation or regulatory acceptance.
+
+## Publishing with the guarded script
+
+```bash
+uv run python scripts/publish.py check --full      # read-only: build, clean install, npm pack, registries
+uv run python scripts/publish.py testpypi --yes    # optional rehearsal (needs TEST_PYPI_API_TOKEN)
+uv run python scripts/publish.py pypi --yes        # irreversible; PyPI first
+uv run python scripts/publish.py npm --yes         # refuses unless the same version is on PyPI
+```
+
+Tokens are read from the environment or the git-ignored `.env`, passed to subprocesses only, and
+never printed. After the first upload add a PyPI trusted publisher and delete the account-wide
+token; provenance attestations come from the CI release workflow, not from this script.

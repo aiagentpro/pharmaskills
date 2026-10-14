@@ -52,6 +52,10 @@ jobs:
           /tmp/clean/bin/pharmaskills --version
           /tmp/clean/bin/pharmaskills skills list --json | grep -c '"id"'
       - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          # empty means trusted publishing (OIDC); set the PYPI_API_TOKEN secret only to bootstrap
+          # the very first upload, then add the trusted publisher and delete the secret
+          password: ${{ secrets.PYPI_API_TOKEN }}
 
   npm:
     needs: [verify]
