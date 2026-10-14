@@ -35,6 +35,7 @@ bench:
 	$(UV) run pharmaskills bench run
 
 docs:
+	$(UV) run python scripts/gen_docs.py
 	$(UV) run mkdocs build --strict
 
 package:

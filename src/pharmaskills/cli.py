@@ -233,6 +233,110 @@ def skills_route(
     )
 
 
+AgentOpt = Annotated[
+    str,
+    typer.Option(
+        "--agent", help="claude-code, codex, cursor, gemini-cli or opencode.", show_default=False
+    ),
+]
+SkillOpt = Annotated[
+    list[str] | None, typer.Option("--skill", help="Skill id (repeatable); default all.")
+]
+DestOpt = Annotated[
+    Path | None, typer.Option("--dest", help="Skills folder; overrides the agent table.")
+]
+ScopeOpt = Annotated[str, typer.Option("--scope", help="project or user.")]
+DryOpt = Annotated[bool, typer.Option("--dry-run", help="Show what would change.")]
+
+
+def _skills_change(
+    verb: str,
+    agent: str,
+    skill: list[str] | None,
+    dest: Path | None,
+    scope: str,
+    dry_run: bool,
+    json_out: bool,
+) -> None:
+    from pharmaskills.skilltools import installer
+
+    try:
+        target = installer.resolve_dest(agent, scope, dest)
+        if verb == "install":
+            report = installer.install_skills(agent, target, skill, dry_run)
+        else:
+            report = installer.uninstall_skills(agent, target, skill, dry_run)
+    except installer.InstallError as exc:
+        emit(Result(ok=False, summary=str(exc), exit_code=Exit.VALIDATION), json_out)
+        return
+    prefix = "would " if dry_run else ""
+    lines = [f"  {prefix}{a.status:10s} {a.skill}" for a in report.actions]
+    head = f"skills {verb} for {agent} into {report.dest}"
+    emit(
+        Result(
+            ok=True,
+            summary=head + "\n" + "\n".join(lines),
+            data=report.as_dict(),
+        ),
+        json_out,
+    )
+
+
+@skills_app.command("install")
+def skills_install(
+    agent: AgentOpt,
+    skill: SkillOpt = None,
+    dest: DestOpt = None,
+    scope: ScopeOpt = "project",
+    dry_run: DryOpt = False,
+    json_out: JsonOpt = False,
+) -> None:
+    """Copy skills (no evals) into an agent's skills folder. Idempotent."""
+    _skills_change("install", agent, skill, dest, scope, dry_run, json_out)
+
+
+@skills_app.command("uninstall")
+def skills_uninstall(
+    agent: AgentOpt,
+    skill: SkillOpt = None,
+    dest: DestOpt = None,
+    scope: ScopeOpt = "project",
+    dry_run: DryOpt = False,
+    json_out: JsonOpt = False,
+) -> None:
+    """Remove installed skills (those named, or all recorded in the install marker)."""
+    _skills_change("uninstall", agent, skill, dest, scope, dry_run, json_out)
+
+
+@skills_app.command("check-version")
+def skills_check_version(
+    skill_id: Annotated[str, typer.Argument(help="Skill id.")], json_out: JsonOpt = False
+) -> None:
+    """Compare a skill's min_pharmaskills with the installed version (exit 2 when too old)."""
+    from pharmaskills.skilltools import installer
+
+    try:
+        ok, required, installed = installer.check_skill_version(skill_id)
+    except installer.InstallError as exc:
+        emit(Result(ok=False, summary=str(exc), exit_code=Exit.ERROR), json_out)
+        return
+    summary = (
+        f"{skill_id}: ok (requires >= {required or 'any'}, installed {installed})"
+        if ok
+        else f"{skill_id}: needs pharmaskills >= {required}, installed {installed}; "
+        f"upgrade with `uv tool upgrade {_meta.NAME}`"
+    )
+    emit(
+        Result(
+            ok=ok,
+            summary=summary,
+            data={"skill": skill_id, "required": required, "installed": installed},
+            exit_code=Exit.OK if ok else Exit.VALIDATION,
+        ),
+        json_out,
+    )
+
+
 # ---------------------------------------------------------------- qa
 
 qa_app = typer.Typer(help="Repository quality guards.", no_args_is_help=True)

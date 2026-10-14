@@ -203,3 +203,71 @@ def bench_compare(
         ),
         json_out,
     )
+
+
+@app.command("safety")
+def bench_safety(
+    out: Annotated[Path | None, typer.Option("--out")] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Run the adversarial safety and honesty suite and record the measured result."""
+    import subprocess
+    import sys
+    import tempfile
+    import xml.etree.ElementTree as ET  # noqa: S405 - parsing our own junit output
+
+    root = find_repo_root()
+    suite = root / "tests" / "unit" / "test_safety_suite.py"
+    if not suite.is_file():
+        emit(
+            Result(
+                ok=False,
+                summary="safety suite not found (source checkout only)",
+                exit_code=Exit.ERROR,
+            ),
+            json_out,
+        )
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        junit = Path(tmp) / "junit.xml"
+        subprocess.run(  # noqa: S603
+            [sys.executable, "-m", "pytest", str(suite), "-q", f"--junitxml={junit}"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        tree = ET.parse(junit)  # noqa: S314
+    suite_el = tree.getroot().find("testsuite")
+    attrs = suite_el.attrib if suite_el is not None else {}
+    total = int(attrs.get("tests", 0))
+    failed = int(attrs.get("failures", 0)) + int(attrs.get("errors", 0))
+    skipped = int(attrs.get("skipped", 0))
+    cases = [
+        tc.attrib["name"]
+        for tc in tree.getroot().iter("testcase")
+        if tc.find("failure") is not None or tc.find("error") is not None
+    ]
+    payload = {
+        "tests": total,
+        "passed": total - failed - skipped,
+        "failed": failed,
+        "skipped": skipped,
+        "failing": cases,
+        "pass_rate": round((total - failed - skipped) / total, 4) if total else 0.0,
+        "source": "pytest tests/unit/test_safety_suite.py",
+    }
+    path = out or root / "bench" / "results" / date.today().isoformat() / "safety.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    ok = failed == 0 and total > 0
+    emit(
+        Result(
+            ok=ok,
+            summary=f"safety suite: {payload['passed']}/{total} passed",
+            data=payload,
+            report_path=str(path),
+            exit_code=Exit.OK if ok else Exit.VALIDATION,
+        ),
+        json_out,
+    )

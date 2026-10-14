@@ -98,6 +98,26 @@ def check_agents(home: Path | None = None) -> DoctorCheck:
     )
 
 
+def check_skill_folders(cwd: Path | None = None, home: Path | None = None) -> DoctorCheck:
+    """Report installed skills folders per agent (project and user scope)."""
+    from pharmaskills.skilltools.installer import installed_summary, load_agents, resolve_dest
+
+    found: list[str] = []
+    for agent in load_agents():
+        for scope in ("project", "user"):
+            dest = resolve_dest(agent, scope, cwd=cwd, home=home)
+            info = installed_summary(dest)
+            if info:
+                found.append(f"{agent}[{scope}] {dest} ({info[0]} skills, v{info[1]})")
+    if found:
+        return DoctorCheck("skills-installed", "ok", "; ".join(found))
+    return DoctorCheck(
+        "skills-installed",
+        "warn",
+        f"no installed skills folder found; run `{NAME} skills install --agent <name>`",
+    )
+
+
 def run_doctor(settings: Settings | None = None, network: bool = True) -> list[DoctorCheck]:
     cfg = settings or load_settings()
     checks = [
@@ -111,6 +131,7 @@ def run_doctor(settings: Settings | None = None, network: bool = True) -> list[D
     else:
         checks.append(DoctorCheck("network", "warn", "skipped (--no-network)"))
     checks.append(check_agents())
+    checks.append(check_skill_folders())
     return checks
 
 

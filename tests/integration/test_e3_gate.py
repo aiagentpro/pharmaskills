@@ -125,10 +125,11 @@ def test_mcp_exposes_every_json_command_with_schemas() -> None:
     assert len(names) >= 60
 
 
-def test_tool_accuracy_suite_is_100_percent() -> None:
-    code, payload = call("bench", "tools", "--out", str(ROOT / "bench" / "results" / "_tools.json"))
-    (ROOT / "bench" / "results" / "_tools.json").unlink(missing_ok=True)
+def test_tool_accuracy_suite_is_100_percent(tmp_path: Path) -> None:
+    out = tmp_path / "tools.json"
+    code, payload = call("bench", "tools", "--out", str(out))
     assert code == 0 and payload["data"]["accuracy_pct"] == 100.0
+    assert (tmp_path / "tools.manifest.json").is_file()
 
 
 # ---------------------------------------------------------------- reference values

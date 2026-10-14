@@ -6,6 +6,7 @@ skills and tools share the version number.
 ## [Unreleased]
 
 ### Added
+- Distribution: skills bundled in the wheel, `skills install|uninstall|check-version`, npm launcher package (staged by `scripts/build_npm_package.py`), Dockerfile, release workflow, version-sync tests; docs site, three READMEs, launch kit; sidecar manifests for every report, `bench evals|compare|safety`, committed baselines. [E6]
 - 12 Tier 2 skills (planning, regulatory writing, safety documents, quality), rubrics, `contains_text` eval check, adversarial safety and honesty suite with `docs/GUARDRAILS.md`; tools `reg required-studies`, `protocol check-risk-register`, `protocol check-tlf-shells`, `skills route`, `docs check-citations`, `docs official-host`, `quality check-capa`, `quality part11-checklist`. [E5]
 - 23 Tier 1 skills (discovery, preclinical, clinical, clinical data, regulatory, safety, CMC, medical and access) with evals, fixtures and worked examples; tools `lit`, `trials`, `protocol`, `cdash`, `adam`; `docs build`; one-heading-one-section structure matching. [E4]
 - Tools: stats (sample size, NCA, HED, disproportionality, shelf life, ICER, budget impact), CMC (Q3A/B, Q3C, Q3D, Q1A), chemistry profile with dual-use guard, E2B(R3) builder and validator, document checks (structure, number tracing, ICF, readability, PII), IND checklist and CTD map, SEND validation, public connectors, MCP server and installer. [E3]

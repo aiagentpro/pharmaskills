@@ -1,0 +1,24 @@
+{
+  "command": "pharmaskills bench safety",
+  "inputs": [],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "bench/results/2026-10-14/safety.json",
+      "sha256": "96929a3e05f42566bf0d904cc8fbe2fb16c16885aa796729a17e850ed897343b"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T16:25:44+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.5.0",
+  "verification": [
+    {
+      "check": "exit_code_ok",
+      "detail": "exit 0",
+      "passed": true
+    }
+  ],
+  "versions": {}
+}

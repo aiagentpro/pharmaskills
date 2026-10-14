@@ -1,0 +1,103 @@
+site_name: PharmaSkills
+site_description: Pharma skills for AI agents. Drug development lifecycle skills, deterministic tools and an MCP server.
+site_url: https://aiagentpro.github.io/pharmaskills/
+repo_url: https://github.com/aiagentpro/pharmaskills
+repo_name: aiagentpro/pharmaskills
+edit_uri: ""
+strict: true
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+validation:
+  omitted_files: info
+  absolute_links: warn
+  unrecognized_links: warn
+nav:
+  - Home: index.md
+  - Getting started:
+      - Quickstart: quickstart.md
+      - Install: install.md
+      - Lifecycle map: lifecycle.md
+      - Examples gallery: examples-gallery.md
+  - Guides:
+      - SDTM mapper guide: sdtm-mapper-guide.md
+      - Guardrails and validation: guardrails-validation.md
+      - FAQ: faq.md
+  - Skills:
+      - Catalogue: skills/index.md
+      - adam-spec: skills/adam-spec.md
+      - aggregate-report: skills/aggregate-report.md
+      - competitive-landscape: skills/competitive-landscape.md
+      - compound-profiler: skills/compound-profiler.md
+      - crf-cdash: skills/crf-cdash.md
+      - csr-e3: skills/csr-e3.md
+      - csv-gamp5: skills/csv-gamp5.md
+      - ctd-module2: skills/ctd-module2.md
+      - define-xml: skills/define-xml.md
+      - deviation-capa: skills/deviation-capa.md
+      - fih-dose: skills/fih-dose.md
+      - ha-query-response: skills/ha-query-response.md
+      - heor-model: skills/heor-model.md
+      - ib-writer: skills/ib-writer.md
+      - icf-writer: skills/icf-writer.md
+      - icsr-e2b: skills/icsr-e2b.md
+      - ind-assembler: skills/ind-assembler.md
+      - label-writer: skills/label-writer.md
+      - lifecycle-navigator: skills/lifecycle-navigator.md
+      - literature-review: skills/literature-review.md
+      - literature-surveillance: skills/literature-surveillance.md
+      - nonclinical-study-plan: skills/nonclinical-study-plan.md
+      - pk-nca: skills/pk-nca.md
+      - protocol-m11: skills/protocol-m11.md
+      - rbqm-plan: skills/rbqm-plan.md
+      - regulatory-intelligence: skills/regulatory-intelligence.md
+      - sample-size: skills/sample-size.md
+      - sap-writer: skills/sap-writer.md
+      - sdtm-mapper: skills/sdtm-mapper.md
+      - send-checker: skills/send-checker.md
+      - signal-detection: skills/signal-detection.md
+      - specification-builder: skills/specification-builder.md
+      - stability-protocol: skills/stability-protocol.md
+      - target-dossier: skills/target-dossier.md
+      - tlf-shells: skills/tlf-shells.md
+      - trial-feasibility: skills/trial-feasibility.md
+  - Reference:
+      - CLI: reference/cli.md
+      - MCP tools: reference/mcp-tools.md
+      - Standards structures: reference/standards.md
+      - Benchmarks: benchmarks.md
+  - Project:
+      - Extension points: EXTENSION_POINTS.md
+      - Guardrail enforcement map: GUARDRAILS.md
+      - Progress: PROGRESS.md
+      - Decisions: DECISIONS.md
+      - Owner actions: OWNER_ACTIONS.md
+      - Launch kit:
+          - X and LinkedIn posts: launch/x-linkedin-posts.md
+          - Show HN: launch/show-hn.md
+          - Community posts: launch/community-posts.md
+          - Release notes v1.0.0: launch/release-notes-v1.0.0.md
+          - Weekly cadence: launch/weekly-cadence.md
+          - Owner checklist: launch/owner-checklist.md

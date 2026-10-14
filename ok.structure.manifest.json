@@ -1,0 +1,29 @@
+{
+  "command": "root check-structure",
+  "inputs": [
+    {
+      "path": "/private/var/folders/0q/kng_kp7n437frgr6ntxbjpn00000gn/T/pytest-of-vks/pytest-182/test_cli_check_structure0/ok.md",
+      "sha256": "3c412c78ac76f85d8eef31083c57ecf4999bdabf7cc761f557b4a4ab5be3c34a"
+    }
+  ],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "/Users/vks/code/oss/pharmaskills/ok.structure.json",
+      "sha256": "494d676b1c2633c992f7e9841825670b9b02bcb1faa16d55af9e9be3aac47fb6"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T16:41:57+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.6.0",
+  "verification": [
+    {
+      "check": "exit_code_ok",
+      "detail": "exit 0",
+      "passed": true
+    }
+  ],
+  "versions": {}
+}

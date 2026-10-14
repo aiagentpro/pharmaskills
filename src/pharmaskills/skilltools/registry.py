@@ -44,8 +44,16 @@ def find_repo_root(start: Path | None = None) -> Path:
     return here
 
 
+def packaged_skills_dir() -> Path:
+    """Skills shipped inside the wheel (``pharmaskills/_skills``)."""
+    return Path(__file__).resolve().parents[1] / "_skills"
+
+
 def skills_dir(root: Path | None = None) -> Path:
-    return (root or find_repo_root()) / "skills"
+    base = (root or find_repo_root()) / "skills"
+    if root is None and not base.is_dir() and packaged_skills_dir().is_dir():
+        return packaged_skills_dir()
+    return base
 
 
 def list_skill_dirs(root: Path | None = None) -> list[Path]:
