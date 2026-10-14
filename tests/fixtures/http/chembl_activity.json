@@ -1,0 +1,33 @@
+{
+ "activities": [
+  {
+   "activity_id": 42173,
+   "assay_chembl_id": "CHEMBL702885",
+   "document_chembl_id": "CHEMBL1134302",
+   "molecule_chembl_id": "CHEMBL25",
+   "standard_relation": "=",
+   "standard_type": "Log K'",
+   "standard_units": null,
+   "standard_value": "1.39",
+   "target_chembl_id": "CHEMBL3253"
+  },
+  {
+   "activity_id": 81965,
+   "assay_chembl_id": "CHEMBL771355",
+   "document_chembl_id": "CHEMBL1121620",
+   "molecule_chembl_id": "CHEMBL25",
+   "standard_relation": "=",
+   "standard_type": "Activity",
+   "standard_units": "%",
+   "standard_value": "100.0",
+   "target_chembl_id": "CHEMBL376"
+  }
+ ],
+ "page_meta": {
+  "limit": 2,
+  "next": "/chembl/api/data/activity.json?limit=2&offset=2&molecule_chembl_id=CHEMBL25",
+  "offset": 0,
+  "previous": null,
+  "total_count": 4087
+ }
+}

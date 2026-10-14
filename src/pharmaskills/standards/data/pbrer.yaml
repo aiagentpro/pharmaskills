@@ -1,0 +1,50 @@
+# Section structure of the Periodic Benefit-Risk Evaluation Report, written for this project from
+# the public table of contents of ICH E2C(R2). No guideline text is reproduced.
+# UNSURE: the wording of a few subsection titles under sections 6, 7 and 16 to 18; numbering
+# follows the guideline as recalled and should be verified against the published PDF.
+id: pbrer
+title: ICH E2C(R2) Periodic Benefit-Risk Evaluation Report
+version: "E2C(R2) Step 4"
+citation_prefix: ICH E2C(R2)
+source_url: https://database.ich.org/sites/default/files/E2C_R2_Guideline.pdf
+sections:
+  - {id: "1", title: "Introduction"}
+  - {id: "2", title: "Worldwide marketing authorisation status"}
+  - {id: "3", title: "Actions taken in the reporting interval for safety reasons"}
+  - {id: "4", title: "Changes to reference safety information"}
+  - {id: "5", title: "Estimated exposure and use patterns"}
+  - {id: "5.1", title: "Cumulative subject exposure in clinical trials", parent: "5"}
+  - {id: "5.2", title: "Cumulative and interval patient exposure from marketing experience", parent: "5"}
+  - {id: "6", title: "Data in summary tabulations"}
+  - {id: "6.1", title: "Reference information", parent: "6"}
+  - {id: "6.2", title: "Cumulative summary tabulations of serious adverse events from clinical trials", parent: "6"}
+  - {id: "6.3", title: "Cumulative and interval summary tabulations from post-marketing data sources", parent: "6"}
+  - {id: "7", title: "Summaries of significant findings from clinical trials during the reporting interval"}
+  - {id: "7.1", title: "Completed clinical trials", parent: "7"}
+  - {id: "7.2", title: "Ongoing clinical trials", parent: "7"}
+  - {id: "7.3", title: "Long-term follow-up", parent: "7", required: false}
+  - {id: "7.4", title: "Other therapeutic use of medicinal product", parent: "7", required: false}
+  - {id: "7.5", title: "New safety data related to fixed combination therapies", parent: "7", required: false}
+  - {id: "8", title: "Findings from non-interventional studies"}
+  - {id: "9", title: "Information from other clinical trials and sources"}
+  - {id: "10", title: "Non-clinical data"}
+  - {id: "11", title: "Literature"}
+  - {id: "12", title: "Other periodic reports"}
+  - {id: "13", title: "Lack of efficacy in controlled clinical trials"}
+  - {id: "14", title: "Late-breaking information"}
+  - {id: "15", title: "Overview of signals: new, ongoing or closed"}
+  - {id: "16", title: "Signal and risk evaluation"}
+  - {id: "16.1", title: "Summary of safety concerns", parent: "16"}
+  - {id: "16.2", title: "Signal evaluation", parent: "16"}
+  - {id: "16.3", title: "Evaluation of risks and new information", parent: "16"}
+  - {id: "16.4", title: "Characterisation of risks", parent: "16"}
+  - {id: "16.5", title: "Effectiveness of risk minimisation", parent: "16"}
+  - {id: "17", title: "Benefit evaluation"}
+  - {id: "17.1", title: "Important baseline efficacy and effectiveness information", parent: "17"}
+  - {id: "17.2", title: "Newly identified information on efficacy and effectiveness", parent: "17"}
+  - {id: "17.3", title: "Characterisation of benefits", parent: "17"}
+  - {id: "18", title: "Integrated benefit-risk analysis for authorised indications"}
+  - {id: "18.1", title: "Benefit-risk context", parent: "18"}
+  - {id: "18.2", title: "Benefit-risk analysis evaluation", parent: "18"}
+  - {id: "19", title: "Conclusions and actions"}
+  - {id: "20", title: "Appendices to the PBRER"}

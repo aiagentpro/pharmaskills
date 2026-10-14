@@ -1,0 +1,33 @@
+{
+ "data": {
+  "meta": {
+   "apiVersion": {
+    "x": "26",
+    "y": "9",
+    "z": "0"
+   },
+   "dataVersion": {
+    "iteration": null,
+    "month": "09",
+    "year": "26"
+   }
+  },
+  "search": {
+   "hits": [
+    {
+     "description": "epidermal growth factor receptor",
+     "entity": "target",
+     "id": "ENSG00000146648",
+     "name": "EGFR"
+    },
+    {
+     "description": "EGFR antisense RNA 1",
+     "entity": "target",
+     "id": "ENSG00000224057",
+     "name": "EGFR-AS1"
+    }
+   ],
+   "total": 13
+  }
+ }
+}

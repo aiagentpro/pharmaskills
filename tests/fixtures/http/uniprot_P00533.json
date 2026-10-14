@@ -1,0 +1,94 @@
+{
+ "comments": [
+  {
+   "commentType": "FUNCTION",
+   "texts": [
+    {
+     "value": "Receptor tyrosine kinase binding ligands of the EGF family and activating several signaling cascades to convert extracellular cues into appropriate cellular responses (PubMed:10805725, PubMed:12297050, PubMed:12620237, PubMed:12873986, PubMed:15374980, PubMed:15590694, PubMed:17115032, PubMed:195604"
+    }
+   ]
+  }
+ ],
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "genes": [
+  {
+   "geneName": {
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000303",
+      "id": "32926474",
+      "source": "PubMed"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "id": "HGNC:3236",
+      "source": "HGNC"
+     }
+    ],
+    "value": "EGFR"
+   },
+   "synonyms": [
+    {
+     "value": "ERBB"
+    },
+    {
+     "value": "ERBB1"
+    },
+    {
+     "value": "HER1"
+    }
+   ]
+  }
+ ],
+ "organism": {
+  "commonName": "Human",
+  "scientificName": "Homo sapiens",
+  "taxonId": 9606
+ },
+ "primaryAccession": "P00533",
+ "proteinDescription": {
+  "alternativeNames": [
+   {
+    "fullName": {
+     "value": "Proto-oncogene c-ErbB-1"
+    }
+   },
+   {
+    "fullName": {
+     "value": "Receptor tyrosine-protein kinase erbB-1"
+    }
+   }
+  ],
+  "flag": "Precursor",
+  "recommendedName": {
+   "ecNumbers": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000269",
+       "id": "32926474",
+       "source": "PubMed"
+      }
+     ],
+     "value": "2.7.10.1"
+    }
+   ],
+   "fullName": {
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000305"
+     }
+    ],
+    "value": "Epidermal growth factor receptor"
+   }
+  }
+ },
+ "sequence": {
+  "crc64": "D8A2A50B4EFB6ED2",
+  "length": 1210,
+  "md5": "99D03B567DBCDD7FB0DD21FB40D5D283",
+  "molWeight": 134277,
+  "value": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+ },
+ "uniProtkbId": "EGFR_HUMAN"
+}

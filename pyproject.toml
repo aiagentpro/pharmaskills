@@ -29,9 +29,10 @@ dependencies = [
   "openpyxl>=3.1",
   "lxml>=5.0",
   "httpx>=0.27",
-  "mcp>=1.0",
+  "mcp>=2.0",
   "jsonschema>=4.20",
   "rdkit>=2024.3",
+  "scipy>=1.11",
   # CORE currently supports Python 3.12 only; elsewhere the native engine and an external
   # CORE executable (config) are used. See docs/DECISIONS.md D12.
   "cdisc-rules-engine>=0.11; python_version == '3.12'",
@@ -52,7 +53,7 @@ dev = [
 pharmaskills = "pharmaskills.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/<org>/pharmaskills"
+Homepage = "https://github.com/aiagentpro/pharmaskills"
 
 [tool.hatch.version]
 path = "src/pharmaskills/_meta.py"
@@ -86,7 +87,7 @@ files = ["src/pharmaskills"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["pyreadstat.*", "cdisc_rules_engine.*", "docx.*", "rdkit.*", "openpyxl.*", "mcp.*"]
+module = ["pyreadstat.*", "cdisc_rules_engine.*", "docx.*", "rdkit.*", "openpyxl.*", "mcp.*", "scipy.*"]
 ignore_missing_imports = true
 follow_imports = "skip"
 

@@ -1,0 +1,63 @@
+{
+ "data": {
+  "meta": {
+   "apiVersion": {
+    "x": "26",
+    "y": "9",
+    "z": "0"
+   },
+   "dataVersion": {
+    "iteration": null,
+    "month": "09",
+    "year": "26"
+   }
+  },
+  "target": {
+   "approvedName": "epidermal growth factor receptor",
+   "approvedSymbol": "EGFR",
+   "id": "ENSG00000146648",
+   "tractability": [
+    {
+     "label": "Approved Drug",
+     "modality": "SM",
+     "value": true
+    },
+    {
+     "label": "Advanced Clinical",
+     "modality": "SM",
+     "value": false
+    },
+    {
+     "label": "Phase 1 Clinical",
+     "modality": "SM",
+     "value": false
+    },
+    {
+     "label": "Structure with Ligand",
+     "modality": "SM",
+     "value": true
+    },
+    {
+     "label": "High-Quality Ligand",
+     "modality": "SM",
+     "value": true
+    },
+    {
+     "label": "High-Quality Pocket",
+     "modality": "SM",
+     "value": true
+    },
+    {
+     "label": "Med-Quality Pocket",
+     "modality": "SM",
+     "value": false
+    },
+    {
+     "label": "Druggable Family",
+     "modality": "SM",
+     "value": true
+    }
+   ]
+  }
+ }
+}

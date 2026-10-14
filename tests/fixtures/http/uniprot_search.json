@@ -1,0 +1,204 @@
+{
+ "results": [
+  {
+   "comments": [
+    {
+     "commentType": "FUNCTION",
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000250"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "id": "21516106",
+         "source": "PubMed"
+        }
+       ],
+       "value": "Upon binding to its ligands, transduces the signal through the ras-raf-MAPK pathway and is involved in a myriad of developmental decisions (By similarity). Involved in the determination of adult size, ovary development, and development timing, especially during queen determination of honeybee larvae. May have an important role in the prolongation of longevity in queens"
+      }
+     ]
+    },
+    {
+     "commentType": "CATALYTIC ACTIVITY",
+     "reaction": {
+      "ecNumber": "2.7.10.1",
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000255",
+        "id": "PRU10028",
+        "source": "PROSITE-ProRule"
+       }
+      ],
+      "name": "L-tyrosyl-[protein] + ATP = O-phospho-L-tyrosyl-[protein] + ADP + H(+)",
+      "reactionCrossReferences": [
+       {
+        "database": "Rhea",
+        "id": "RHEA:10596"
+       },
+       {
+        "database": "Rhea",
+        "id": "RHEA-COMP:10136"
+       },
+       {
+        "database": "Rhea",
+        "id": "RHEA-COMP:20101"
+       },
+       {
+        "database": "ChEBI",
+        "id": "CHEBI:15378"
+       },
+       {
+        "database": "ChEBI",
+        "id": "CHEBI:30616"
+       },
+       {
+        "database": "ChEBI",
+        "id": "CHEBI:46858"
+       },
+       {
+        "database": "ChEBI",
+        "id": "CHEBI:61978"
+       },
+       {
+        "database": "ChEBI",
+        "id": "CHEBI:456216"
+       }
+      ]
+     }
+    },
+    {
+     "commentType": "ACTIVITY REGULATION",
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000269",
+         "id": "21516106",
+         "source": "PubMed"
+        }
+       ],
+       "value": "Activated by MRJP1 during queen determination of honeybee larvae"
+      }
+     ]
+    },
+    {
+     "commentType": "SUBCELLULAR LOCATION",
+     "subcellularLocations": [
+      {
+       "location": {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000250"
+         }
+        ],
+        "id": "SL-0162",
+        "value": "Membrane"
+       },
+       "topology": {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000250"
+         }
+        ],
+        "id": "SL-9905",
+        "value": "Single-pass type I membrane protein"
+       }
+      }
+     ]
+    },
+    {
+     "commentType": "DISRUPTION PHENOTYPE",
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000269",
+         "id": "21516106",
+         "source": "PubMed"
+        }
+       ],
+       "value": "Reduced adult size and ovary size, and prolonged developmental time"
+      }
+     ]
+    },
+    {
+     "commentType": "SIMILARITY",
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000255",
+         "id": "PRU00159",
+         "source": "PROSITE-ProRule"
+        }
+       ],
+       "value": "Belongs to the protein kinase superfamily. Tyr protein kinase family. EGF receptor subfamily"
+      }
+     ]
+    }
+   ],
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "genes": [
+    {
+     "geneName": {
+      "value": "Egfr"
+     }
+    }
+   ],
+   "organism": {
+    "commonName": "Honeybee",
+    "lineage": [
+     "Eukaryota",
+     "Metazoa",
+     "Ecdysozoa",
+     "Arthropoda",
+     "Altocrustacea",
+     "Allotriocarida",
+     "Hexapoda",
+     "Insecta",
+     "Pterygota",
+     "Neoptera",
+     "Eumetabola",
+     "Endopterygota",
+     "Hymenoptera",
+     "Apocrita",
+     "Aculeata",
+     "Apoidea",
+     "Anthophila",
+     "Apidae",
+     "Apis"
+    ],
+    "scientificName": "Apis mellifera",
+    "taxonId": 7460
+   },
+   "primaryAccession": "P0CY46",
+   "proteinDescription": {
+    "recommendedName": {
+     "ecNumbers": [
+      {
+       "value": "2.7.10.1"
+      }
+     ],
+     "fullName": {
+      "value": "Epidermal growth factor receptor"
+     },
+     "shortNames": [
+      {
+       "value": "Egfr"
+      }
+     ]
+    }
+   },
+   "sequence": {
+    "crc64": "94912A425125E43C",
+    "length": 1292,
+    "md5": "CED79761FF43096F23B929DB54CACAEA",
+    "molWeight": 144362,
+    "value": "MYNNYNLCHIRTINWEEIITGPSAMYSYVYNFTSPERACTPCDKSCEQGCWGEGPENCQKYSKTNCSPQCWQGRCFGPNPRECCHLFCAGGCTGPKQSDCIACKNFFDDGVCTQECPPMQKYNPTTYSWEPNPDGKYAYGATCVRRCPEHLLKDNGACVRSCPPKKKALNGECVPCDGPCPKTCKGVEKVHSGNIDSFKDCTIIEGSITILDQSFQGFQHVYRNFSFGKRYEKMHPDKLEVFSTLKEITGFLNIQGDHKDFKNLSYFRNLEVIGGRTLTEYFASLYVVKTSLVSFGLSSLKKIYSGSIAILENKNLCYAQSINWTRIKKSSEHESLLSNNRNESECIKDGLVCDEQCSDEGCWGPGPAQCLSCKNFILGNDCLQDCTAPGIYQADEKTCKVCHEECDGSCIGPNTDHCKKCKHARDGPFCVPECPASKYNDNGVCKSCHGNCVGGCEGPENNIGPNGCHSCDKAILNDHVPEGCLQKKESCPDGYYYEWVSPLEQGPLKPLASKAVCRKCHSRCKKCTGYGFHEHVCQECTKYKRGEQCEDECPADYFADANKLCIPCFSECRGCFGPGPNQCYKCRNYKIYIDEDTDGNTTSFNCTETCTPEYPHKIFNPDSEPYCSLETAGLIENELQPAILAGVAVFALAFLVVAAIIMYFWRVRAKAKENTVKMTMALTGLDDNEPLRPTGVKPNLAKLRIIKEEEMRKGGILGYGAFGNVYKGVWVPEGENVKIPVAIKVLHDGTGANTSKEFLDEAYIMASVEHPNLLQLLAVCMTSQMMLVTQLMPLGCLLDFVRRFKDKIGSKALLNWCTQIARGMAYLEERRLVHRDLAARNVLVQTPNCVKITDFGLAKLLDINEEQYKAAGGKMPIKWLALECIQHRVFTHKSDVWAFGVTIWEVLTYGGRPYENVPARNVPELLEKGERLPQPAICTIDVYMIMIKCWMLDAESRPSFKELAEDFAKMSRDPGRYLAIKGDKYMRLPSYTLQDEKEMIRNLASAMDGPEALVDADEYLQPKSRAPIPPGLSASSTSGSPPNTPVKPCWPNGKPLAADSPTPQNQQNWDRELLRYGANHRNGNVSSHEPGNSAQHGHYTPPNGHCGHVVGSDSTASRYCSDPLKMIDVRDCDVTDDCFDGEVNSAHQQAQVGNLKLDLPLDEDDYLMPSPQLPTNTTQYMDLIGDSKPTEMEPKRVNNGYRKYPEFLTIQGKTSLDNPEYIMSQDEGPLTPQTIGIPTPDLEKVLTNGTFGSQVRQRSSEEESDHEYYNDFDRLERELQPLKPLRKNETTV"
+   },
+   "uniProtkbId": "EGFR_APIME"
+  }
+ ]
+}

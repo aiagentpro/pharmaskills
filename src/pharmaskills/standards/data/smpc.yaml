@@ -1,0 +1,40 @@
+# Section structure of the EU Summary of Product Characteristics, written for this project from
+# the public headings of the European Commission SmPC guideline (Notice to Applicants, Volume 2C)
+# and the EMA QRD template. No guideline text is reproduced.
+# UNSURE: exact subsection wording in the current QRD template version; verify before use.
+id: smpc
+title: EU Summary of Product Characteristics
+version: "SmPC guideline sections 1 to 12"
+citation_prefix: EU SmPC guideline
+source_url: https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-2_en
+sections:
+  - {id: "1", title: "Name of the medicinal product"}
+  - {id: "2", title: "Qualitative and quantitative composition"}
+  - {id: "3", title: "Pharmaceutical form"}
+  - {id: "4", title: "Clinical particulars"}
+  - {id: "4.1", title: "Therapeutic indications", parent: "4"}
+  - {id: "4.2", title: "Posology and method of administration", parent: "4"}
+  - {id: "4.3", title: "Contraindications", parent: "4"}
+  - {id: "4.4", title: "Special warnings and precautions for use", parent: "4"}
+  - {id: "4.5", title: "Interaction with other medicinal products and other forms of interaction", parent: "4"}
+  - {id: "4.6", title: "Fertility, pregnancy and lactation", parent: "4"}
+  - {id: "4.7", title: "Effects on ability to drive and use machines", parent: "4"}
+  - {id: "4.8", title: "Undesirable effects", parent: "4"}
+  - {id: "4.9", title: "Overdose", parent: "4"}
+  - {id: "5", title: "Pharmacological properties"}
+  - {id: "5.1", title: "Pharmacodynamic properties", parent: "5"}
+  - {id: "5.2", title: "Pharmacokinetic properties", parent: "5"}
+  - {id: "5.3", title: "Preclinical safety data", parent: "5"}
+  - {id: "6", title: "Pharmaceutical particulars"}
+  - {id: "6.1", title: "List of excipients", parent: "6"}
+  - {id: "6.2", title: "Incompatibilities", parent: "6"}
+  - {id: "6.3", title: "Shelf life", parent: "6"}
+  - {id: "6.4", title: "Special precautions for storage", parent: "6"}
+  - {id: "6.5", title: "Nature and contents of container", parent: "6"}
+  - {id: "6.6", title: "Special precautions for disposal and other handling", parent: "6"}
+  - {id: "7", title: "Marketing authorisation holder"}
+  - {id: "8", title: "Marketing authorisation number(s)"}
+  - {id: "9", title: "Date of first authorisation or renewal of the authorisation"}
+  - {id: "10", title: "Date of revision of the text"}
+  - {id: "11", title: "Dosimetry", required: false}
+  - {id: "12", title: "Instructions for preparation of radiopharmaceuticals", required: false}

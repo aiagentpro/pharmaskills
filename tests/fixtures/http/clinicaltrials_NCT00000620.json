@@ -1,0 +1,317 @@
+{
+ "hasResults": true,
+ "protocolSection": {
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "description": "Open label administration of oral anti-hyperglycemic agents and/or insulin in combination with dietary/lifestyle advice as needed to achieve glycated hemoglobin (HbA1c) levels \\<6.0%.",
+     "interventionNames": [
+      "Drug: Anti-hyperglycemic Agents"
+     ],
+     "label": "Glycemia Trial: intensive control",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "description": "Open label administration of oral anti-hyperglycemic agents and/or insulin in combination with dietary/lifestyle advice as needed to achieve glycated hemoglobin (HbA1c) levels of 7.0 - 7.9%.",
+     "interventionNames": [
+      "Drug: Anti-hyperglycemic Agents"
+     ],
+     "label": "Glycemia Trial: standard control",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "description": "Open label administration of anti-hypertensive agents to reduce and maintain systolic blood pressure (SBP) level to \\<120 mmHg.",
+     "interventionNames": [
+      "Drug: Anti-hypertensive Agents"
+     ],
+     "label": "BP Trial: intensive control",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "description": "Open label administration of multiple anti-hypertensive agents to maintain SBP level \\<140 mm Hg.",
+     "interventionNames": [
+      "Drug: Anti-hypertensive Agents"
+     ],
+     "label": "BP Trial: standard control",
+     "type": "ACTIVE_COMPARATOR"
+    },
+    {
+     "description": "Double blind administration of 160 mg/day of fenofibrate in participants with estimated glomerular filtration rate (eGFR) \u226550 mL/min/1.73m2 or 54 mg/day in patients with eGFR \\<50 mL/min/1.73m2 in combination with open label simvastatin.",
+     "interventionNames": [
+      "Drug: Blinded fenofibrate or placebo plus simvastatin"
+     ],
+     "label": "Lipid Trial: fenofibrate",
+     "type": "EXPERIMENTAL"
+    },
+    {
+     "description": "Double blind administration of placebo matching either 160 mg/day in participants with eGFR \u226550 mL/min/1.73m2 or 54 mg/day in participants with eGFR \\<50 mL/min/1.73m2 in combination with open label simvastatin.",
+     "interventionNames": [
+      "Drug: Blinded fenofibrate or placebo plus simvastatin"
+     ],
+     "label": "Lipid Trial: placebo",
+     "type": "PLACEBO_COMPARATOR"
+    }
+   ],
+   "interventions": [
+    {
+     "armGroupLabels": [
+      "Glycemia Trial: intensive control",
+      "Glycemia Trial: standard control"
+     ],
+     "description": "Multiple drugs including insulins and oral anti-hyperglycemic agents as needed to reach Glycemia Trial arm-specific goals (intensive control \\<6%; standard control 7.0-7.9%).",
+     "name": "Anti-hyperglycemic Agents",
+     "otherNames": [
+      "glimepiride (Amaryl)",
+      "metformin (Glucophage)",
+      "repaglinide (Gluconorm, Prandin)",
+      "rosiglitazone (Avandia)",
+      "pioglitazone (Actos)",
+      "human regular insulin (Novolin ge Toronto)",
+      "human NPH (Novolin N)",
+      "human mixed (Novolin 70/30)",
+      "human isophane (Novolin ge NPH)",
+      "human 30/70 (Novolin ge 30/70)",
+      "insulin aspart (NovoRapid, NovoLog)",
+      "insulin detemir (Levemir)",
+      "human regular insulin (Novolin R)",
+      "insulin glargine (Lantus)",
+      "Acarbose"
+     ],
+     "type": "DRUG"
+    },
+    {
+     "armGroupLabels": [
+      "BP Trial: intensive control",
+      "BP Trial: standard control"
+     ],
+     "description": "Multiple anti-hypertensive agents as needed to reach Blood Pressure Trial arm-specific goals (intensive control \\<120 mm Hg; standard control \\<140 mm Hg).",
+     "name": "Anti-hypertensive Agents",
+     "otherNames": [
+      "benazepril (Lotensin, Zestril, Altace)",
+      "chlorthalidone (Thalitone)",
+      "metoprolol (Toprol XL)",
+      "diltiazem (Tiazac)",
+      "plendil (Felodipine)",
+      "terazosin (Hytrin)",
+      "candesartan (Atacand)",
+      "valsartan (Diovan)",
+      "furosemide",
+      "reserpine",
+      "hydralazine",
+      "carvedilol (Coreg)",
+      "triamterene / hydrochlorothiazide (Dyazide)",
+      "metoprolol / hydrochlorothiazide(Lopressor HCT)",
+      "benazepril / hydrochlorothiazide (Lotensin HCT)",
+      "lisinopril / hydrochlorothiazide (Zestoretic)",
+      "candesartan / hydrochlorothiazide (Atacand HCT)",
+      "valsartan / hydrochlorothiazide (Diovan HCT)",
+      "amlodipine / benazepril (Lotrel)"
+     ],
+     "type": "DRUG"
+    },
+    {
+     "armGroupLabels": [
+      "Lipid Trial: fenofibrate",
+      "Lipid Trial: placebo"
+     ],
+     "description": "Double blind administration of 160 mg/day of fenofibrate in participants with estimated glomerular filtration rate (eGFR) \u226550 mL/min/1.73m2 or 54 mg/day in patients with eGFR \\<50 mL/min/1.73m2 or matching placebo in combination with open label simvastatin 20 - 40 mg/day.",
+     "name": "Blinded fenofibrate or placebo plus simvastatin",
+     "otherNames": [
+      "fenofibrate (Tricor)"
+     ],
+     "type": "DRUG"
+    }
+   ]
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Atherosclerosis",
+    "Cardiovascular Diseases",
+    "Hypercholesterolemia",
+    "Hypertension",
+    "Diabetes Mellitus, Type 2",
+    "Diabetes Mellitus",
+    "Coronary Disease"
+   ],
+   "keywords": [
+    "Diabetes Mellitus, Non-Insulin-Dependent"
+   ]
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study is to prevent major cardiovascular events (heart attack, stroke, or cardiovascular death) in adults with type 2 diabetes mellitus using intensive glycemic control, intensive blood pressure control, and multiple lipid management.",
+   "detailedDescription": "BACKGROUND:\n\nCurrently, about 17 million Americans have been diagnosed with diabetes and more than 90 percent of them have type 2 diabetes. The number of people with this form of diabetes, formerly known as adult onset or non-insulin dependent diabetes, is growing rapidly. By 2050, the number of Ame"
+  },
+  "designModule": {
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "FACTORIAL",
+    "maskingInfo": {
+     "masking": "NONE"
+    },
+    "primaryPurpose": "PREVENTION"
+   },
+   "enrollmentInfo": {
+    "count": 10251,
+    "type": "ACTUAL"
+   },
+   "phases": [
+    "PHASE3"
+   ],
+   "studyType": "INTERVENTIONAL"
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with type 2 diabetes mellitus, as determined by the new American Diabetes Association guidelines, which include a fasting plasma glucose level greater than 126 mg/dl (7.0 mmol/l), or a 2-hour postload value in the oral glucose tolerance test of greater than 200 mg/dl",
+   "healthyVolunteers": false,
+   "maximumAge": "79 Years",
+   "minimumAge": "40 Years",
+   "sex": "ALL",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "identificationModule": {
+   "acronym": "ACCORD",
+   "briefTitle": "Action to Control Cardiovascular Risk in Diabetes (ACCORD)",
+   "nctId": "NCT00000620",
+   "nctIdAliases": [
+    "NCT00182910"
+   ],
+   "officialTitle": "Action to Control Cardiovascular Risk in Diabetes (ACCORD)",
+   "orgStudyIdInfo": {
+    "id": "123"
+   },
+   "organization": {
+    "class": "NIH",
+    "fullName": "National Heart, Lung, and Blood Institute (NHLBI)"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "N01HC95178",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95178",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95179",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95179",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95180",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95180",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95181",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95181",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95182",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95182",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95183",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95183",
+     "type": "NIH"
+    },
+    {
+     "id": "N01HC95184",
+     "link": "https://reporter.nih.gov/quickSearch/N01HC95184",
+     "type": "NIH"
+    },
+    {
+     "domain": "U.S. Centers for Disease Control",
+     "id": "IAA#Y1HC9035",
+     "type": "OTHER_GRANT"
+    },
+    {
+     "domain": "U.S. Centers for Disease Control",
+     "id": "IAA#Y1HC1010",
+     "type": "OTHER_GRANT"
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "First Occurrence of a Major Cardiovascular Event (MCE); Specifically Nonfatal Heart Attack, Nonfatal"
+    },
+    {
+     "measure": "First Occurrence of Major Cardiovascular Event (MCE) in the Blood Pressure Trial."
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Death From Any Cause in the Glycemia Trial."
+    },
+    {
+     "measure": "Stroke in the Blood Pressure Trial."
+    }
+   ]
+  },
+  "sponsorCollaboratorsModule": {
+   "collaborators": [
+    {
+     "class": "NIH",
+     "name": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+    },
+    {
+     "class": "NIH",
+     "name": "National Institute on Aging (NIA)"
+    },
+    {
+     "class": "NIH",
+     "name": "National Eye Institute (NEI)"
+    },
+    {
+     "class": "FED",
+     "name": "Centers for Disease Control and Prevention"
+    }
+   ],
+   "leadSponsor": {
+    "class": "NIH",
+    "name": "National Heart, Lung, and Blood Institute (NHLBI)"
+   },
+   "responsibleParty": {
+    "type": "SPONSOR"
+   }
+  },
+  "statusModule": {
+   "completionDateStruct": {
+    "date": "2012-12",
+    "type": "ACTUAL"
+   },
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "lastUpdatePostDateStruct": {
+    "date": "2016-11-22",
+    "type": "ESTIMATED"
+   },
+   "lastUpdateSubmitDate": "2016-11-21",
+   "overallStatus": "COMPLETED",
+   "primaryCompletionDateStruct": {
+    "date": "2009-06",
+    "type": "ACTUAL"
+   },
+   "resultsFirstPostDateStruct": {
+    "date": "2014-09-15",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2014-09-05",
+   "resultsFirstSubmitQcDate": "2014-09-05",
+   "startDateStruct": {
+    "date": "1999-09"
+   },
+   "statusVerifiedDate": "2014-11",
+   "studyFirstPostDateStruct": {
+    "date": "1999-10-28",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "1999-10-27",
+   "studyFirstSubmitQcDate": "1999-10-27"
+  }
+ }
+}

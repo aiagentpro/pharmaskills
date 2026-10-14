@@ -72,4 +72,4 @@ def test_gate_built_wheel_installs_and_runs(tmp_path: Path) -> None:
     ver = subprocess.run(
         [str(py), "-m", "pharmaskills", "--version"], capture_output=True, text=True
     )
-    assert ver.stdout.strip() == "pharmaskills 0.2.0"
+    assert ver.stdout.strip() == "pharmaskills 0.3.0"

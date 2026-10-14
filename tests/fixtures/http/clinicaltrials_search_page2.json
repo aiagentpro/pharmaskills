@@ -1,0 +1,152 @@
+{
+ "nextPageToken": "ZVNj7o2Elu8o3lpzC8-7qrbumpOQJJxpZfmi3Pg",
+ "studies": [
+  {
+   "hasResults": false,
+   "protocolSection": {
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "description": "no intervention to be administered. Participants will be asked to participate in 1-1 interviews and or focus group interviews",
+       "interventionNames": [
+        "Other: one to one interviews and or focus groups"
+       ],
+       "label": "young adults with severe and or uncontrolled asthma"
+      }
+     ],
+     "interventions": [
+      {
+       "armGroupLabels": [
+        "young adults with severe and or uncontrolled asthma"
+       ],
+       "description": "one to one interviews and or focus groups",
+       "name": "one to one interviews and or focus groups",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Asthma",
+      "Severe Asthma",
+      "Uncontrolled Asthma"
+     ],
+     "keywords": [
+      "young people",
+      "young adults",
+      "young person"
+     ]
+    },
+    "descriptionModule": {
+     "briefSummary": "Asthma is a serious long-term lung condition caused by swollen airways that narrow. This causes wheezing, chest tightness, and breathlessness. Most asthma is well-controlled with medication.\n\nHowever, 5-10% of asthmatics have severe asthma where treatment does not control symptoms and up to 67% of a",
+     "detailedDescription": "Research question \"What are the experiences, and support needs of young adults living with severe and uncontrolled asthma?\"\n\nAim To develop a rich in-depth understanding of the lived experiences, challenges, and perceived support needs of being a young adult with severe and or uncontrolled asthma.\n\n"
+    },
+    "designModule": {
+     "designInfo": {
+      "observationalModel": "OTHER",
+      "timePerspective": "PROSPECTIVE"
+     },
+     "enrollmentInfo": {
+      "count": 46,
+      "type": "ESTIMATED"
+     },
+     "patientRegistry": false,
+     "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* A confirmed diagnosis of severe or uncontrolled asthma under the care of the Manchester or Liverpool severe asthma services\n* Participants aged 16-25 years.\n* Informed consent provided.\n\nExclusion Criteria:\n\n* Inability to provide informed consent.\n* Participants with addition",
+     "healthyVolunteers": false,
+     "maximumAge": "25 Years",
+     "minimumAge": "16 Years",
+     "samplingMethod": "NON_PROBABILITY_SAMPLE",
+     "sex": "ALL",
+     "stdAges": [
+      "CHILD",
+      "ADULT"
+     ],
+     "studyPopulation": "young adults age 16-25 with severe or uncontrolled asthma"
+    },
+    "identificationModule": {
+     "acronym": "EaSY",
+     "briefTitle": "Exploring the Lived Experience of Young Adults With Severe Asthma",
+     "nctId": "NCT06681545",
+     "officialTitle": "An Exploration of the Experiences and Support Needs of Young Adults With Severe and Uncontrolled Asthma",
+     "orgStudyIdInfo": {
+      "id": "B02178"
+     },
+     "organization": {
+      "class": "OTHER_GOV",
+      "fullName": "Manchester University NHS Foundation Trust"
+     }
+    },
+    "outcomesModule": {
+     "otherOutcomes": [
+      {
+       "description": "The investigators will not be using scales or tools to measure outcomes, but will be using the in-depth interviews and focus groups to understand participants subjective perceived support needs, in seeking to understand this, the investigators will meet the intended outcomes of the study.",
+       "measure": "patient perceived support needs",
+       "timeFrame": "12 months"
+      }
+     ],
+     "primaryOutcomes": [
+      {
+       "measure": "Patient perceived experiences and challenges of living with severe and or uncontrolled asthma"
+      }
+     ]
+    },
+    "sponsorCollaboratorsModule": {
+     "collaborators": [
+      {
+       "class": "OTHER",
+       "name": "Burdett Trust for Nursing"
+      },
+      {
+       "class": "OTHER_GOV",
+       "name": "Liverpool University Hospitals NHS Foundation Trust"
+      },
+      {
+       "class": "OTHER",
+       "name": "University of Manchester"
+      }
+     ],
+     "leadSponsor": {
+      "class": "OTHER_GOV",
+      "name": "Manchester University NHS Foundation Trust"
+     },
+     "responsibleParty": {
+      "type": "SPONSOR"
+     }
+    },
+    "statusModule": {
+     "completionDateStruct": {
+      "date": "2025-10-31",
+      "type": "ESTIMATED"
+     },
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-02-05",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2025-02-03",
+     "overallStatus": "RECRUITING",
+     "primaryCompletionDateStruct": {
+      "date": "2025-10-31",
+      "type": "ESTIMATED"
+     },
+     "startDateStruct": {
+      "date": "2024-11-25",
+      "type": "ACTUAL"
+     },
+     "statusVerifiedDate": "2025-02",
+     "studyFirstPostDateStruct": {
+      "date": "2024-11-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2024-10-22",
+     "studyFirstSubmitQcDate": "2024-11-07"
+    }
+   }
+  }
+ ]
+}

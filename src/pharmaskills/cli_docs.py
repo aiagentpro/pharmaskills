@@ -1,0 +1,245 @@
+"""``pharmaskills docs``: structure, numbers, ICF, readability, banner and PII commands."""
+
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Annotated
+
+import typer
+
+from pharmaskills.banners import banner_text
+from pharmaskills.docs import builders
+from pharmaskills.docs.checks import check_structure, document_headings, structure_payload
+from pharmaskills.docs.icf import IcfRulesError, check_icf, load_rules
+from pharmaskills.docs.numbers import trace_numbers
+from pharmaskills.docs.pii import detect_pii
+from pharmaskills.docs.readability import ReadabilityError, analyse
+from pharmaskills.docs.reader import UnsupportedDocument, read_text
+from pharmaskills.standards import StandardError, list_standards
+from pharmaskills.util.output import Exit, Result, emit, write_json_report
+
+JsonOpt = Annotated[bool, typer.Option("--json", help="Emit machine-readable JSON.")]
+OutOpt = Annotated[Path | None, typer.Option("--out", help="Write the full JSON report here.")]
+
+app = typer.Typer(
+    help="Document checks: structure, numbers, ICF, readability, PII.", no_args_is_help=True
+)
+
+
+def _fail(msg: str, json_out: bool, code: Exit = Exit.ERROR) -> None:
+    emit(Result(ok=False, summary=msg, exit_code=code), json_out)
+
+
+def _out_path(out: Path | None, source: Path, command: str) -> Path:
+    return out if out is not None else Path.cwd() / f"{source.stem}.{command}.json"
+
+
+@app.command("check-structure")
+def check_structure_cmd(
+    file: Annotated[Path, typer.Argument(help="DOCX, Markdown or text file.")],
+    standard: Annotated[str, typer.Option("--standard", help="Standard id, e.g. ich-e3.")],
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Check a document's headings against a standard's section list."""
+    if not file.is_file():
+        _fail(f"file not found: {file}", json_out)
+        return
+    try:
+        report, std = check_structure(file, standard)
+        n = len(document_headings(file, std))
+    except StandardError as exc:
+        _fail(f"{exc} (known: {', '.join(list_standards())})", json_out)
+        return
+    except (UnsupportedDocument, OSError, ValueError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = structure_payload(report, std, file.name, n)
+    path = write_json_report(_out_path(out, file, "structure"), data)
+    summary = (
+        f"{std.id}: {len(report.present)} present, {len(report.missing_required)} missing "
+        f"required, {len(report.missing_optional)} missing optional, "
+        f"{len(report.out_of_order)} out of order"
+    )
+    if report.missing_required:
+        summary += "\nmissing required: " + ", ".join(report.missing_required[:40])
+    if report.out_of_order:
+        summary += "\nout of order: " + ", ".join(report.out_of_order[:20])
+    emit(
+        Result(report.passed, summary, data, path, Exit.OK if report.passed else Exit.VALIDATION),
+        json_out,
+    )
+
+
+@app.command("trace-numbers")
+def trace_numbers_cmd(
+    doc: Annotated[Path, typer.Argument(help="Document to trace (DOCX, Markdown, text).")],
+    tlf: Annotated[
+        list[Path], typer.Option("--tlf", help="TLF file or folder (CSV, DOCX, RTF, text, PDF).")
+    ],
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Verify every number in DOC appears in the TLF outputs; exit 2 if any does not."""
+    if not doc.is_file():
+        _fail(f"file not found: {doc}", json_out)
+        return
+    try:
+        report = trace_numbers(doc, list(tlf))
+    except (UnsupportedDocument, OSError, ValueError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = report.to_dict()
+    path = write_json_report(_out_path(out, doc, "trace"), data)
+    lines = [
+        f"traced {len(report.traced)}, untraceable {len(report.untraceable)}, "
+        f"inconsistent percentages {len(report.inconsistent)} "
+        f"({report.tables_indexed} tables indexed)"
+    ]
+    for u in report.untraceable[:15]:
+        lines.append(f"  untraceable line {u['line']}: {u['number']}  [{u['context'][:70]}]")
+    if len(report.untraceable) > 15:
+        lines.append(f"  ... {len(report.untraceable) - 15} more in the report")
+    lines += [f"  note: {m}" for m in report.messages[:5]]
+    emit(
+        Result(
+            report.passed,
+            "\n".join(lines),
+            data,
+            path,
+            Exit.OK if report.passed else Exit.VALIDATION,
+        ),
+        json_out,
+    )
+
+
+@app.command("check-icf")
+def check_icf_cmd(
+    doc: Annotated[Path, typer.Argument(help="Informed consent form (DOCX, Markdown, text).")],
+    elements_file: Annotated[
+        Path | None, typer.Option("--elements-file", help="Custom evidence rules YAML.")
+    ] = None,
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Check the 21 CFR 50.25 elements of informed consent by wording evidence."""
+    if not doc.is_file():
+        _fail(f"file not found: {doc}", json_out)
+        return
+    try:
+        rules = load_rules(elements_file)
+        report = check_icf(doc, rules)
+    except (IcfRulesError, UnsupportedDocument, OSError, ValueError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = report.to_dict()
+    path = write_json_report(_out_path(out, doc, "icf"), data)
+    present = sum(1 for e in report.elements if e["present"])
+    summary = f"{present}/{len(report.elements)} elements found"
+    if report.missing_basic:
+        summary += "\nmissing basic elements: " + ", ".join(report.missing_basic)
+    for c in report.additional_checks:
+        if not c["present"]:
+            summary += f"\nplacebo check failed: {c['label']}"
+    emit(
+        Result(report.passed, summary, data, path, Exit.OK if report.passed else Exit.VALIDATION),
+        json_out,
+    )
+
+
+@app.command("readability")
+def readability_cmd(
+    doc: Annotated[Path, typer.Argument(help="Document to score.")],
+    target_grade: Annotated[
+        float, typer.Option("--target-grade", help="Maximum acceptable grade level.")
+    ] = 8.0,
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Flesch-Kincaid grade and Flesch reading ease; exit 2 when above the target grade."""
+    if not doc.is_file():
+        _fail(f"file not found: {doc}", json_out)
+        return
+    try:
+        result = analyse(read_text(doc), target_grade)
+    except (ReadabilityError, UnsupportedDocument, OSError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = result.to_dict()
+    data["document"] = doc.name
+    path = write_json_report(_out_path(out, doc, "readability"), data)
+    summary = (
+        f"grade {result.grade:.1f} (target {target_grade:g}), reading ease {result.ease:.1f}, "
+        f"{result.words} words, {result.sentences} sentences: "
+        f"{'pass' if result.passed else 'flag'}"
+    )
+    emit(
+        Result(result.passed, summary, data, path, Exit.OK if result.passed else Exit.VALIDATION),
+        json_out,
+    )
+
+
+@app.command("banner")
+def banner_cmd(
+    apply: Annotated[
+        Path | None, typer.Option("--apply", help="Markdown or DOCX file to receive the banner.")
+    ] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Print the draft banner, or insert banner and provenance into a file (idempotent)."""
+    if apply is None:
+        emit(Result(True, banner_text(), {"banner": banner_text()}), json_out)
+        return
+    if not apply.is_file():
+        _fail(f"file not found: {apply}", json_out)
+        return
+    suffix = apply.suffix.lower()
+    try:
+        if suffix == ".docx":
+            changed = builders.apply_banner_docx(apply)
+        elif suffix in {".md", ".markdown"}:
+            changed = builders.apply_banner_markdown(apply)
+        else:
+            _fail(f"unsupported file type {suffix!r}: use Markdown or DOCX", json_out)
+            return
+    except Exception as exc:  # noqa: BLE001 - corrupt DOCX and similar
+        _fail(f"cannot apply banner to {apply.name}: {exc}", json_out)
+        return
+    msg = "banner and provenance inserted" if changed else "banner already present; unchanged"
+    emit(Result(True, f"{apply.name}: {msg}", {"file": str(apply), "changed": changed}), json_out)
+
+
+@app.command("detect-pii")
+def detect_pii_cmd(
+    path: Annotated[Path, typer.Argument(help="File or folder to scan.")],
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Find personal identifiers (types, files, lines only); exit 2 when any are found."""
+    try:
+        report = detect_pii(path)
+    except (FileNotFoundError, OSError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = report.to_dict()
+    report_path = write_json_report(
+        out if out is not None else Path.cwd() / f"{path.stem or 'scan'}.pii.json", data
+    )
+    if report.passed:
+        summary = f"no personal identifiers detected in {report.files_scanned} files"
+    else:
+        by_file: dict[str, int] = {}
+        for f in report.findings:
+            by_file[f.file] = by_file.get(f.file, 0) + 1
+        top = sorted(by_file.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+        summary = (
+            f"{len(report.findings)} findings {report.counts()} in {len(by_file)} files\n"
+            + "\n".join(f"  {f}: {n}" for f, n in top)
+            + f"\n{data['recommendation']}"
+        )
+    emit(
+        Result(
+            report.passed, summary, data, report_path, Exit.OK if report.passed else Exit.VALIDATION
+        ),
+        json_out,
+    )

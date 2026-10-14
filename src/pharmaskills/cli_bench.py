@@ -65,3 +65,33 @@ def bench_sdtm(
         ),
         json_out,
     )
+
+
+@app.command("tools")
+def bench_tools(
+    out: Annotated[Path | None, typer.Option("--out")] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Tool accuracy suite: percent of reference calculations matched."""
+    from pharmaskills.stats.accuracy import accuracy_pct, reference_suite
+
+    cases = reference_suite()
+    pct = accuracy_pct(cases)
+    root = find_repo_root()
+    path = out or root / "bench" / "results" / date.today().isoformat() / "tools.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps({"accuracy_pct": pct, "cases": cases}, indent=2, sort_keys=True) + "\n"
+    )
+    failed = [c["name"] for c in cases if not c["matched"]]
+    emit(
+        Result(
+            ok=not failed,
+            summary=f"tool accuracy: {pct:.1f}% of {len(cases)} reference calculations matched"
+            + (f"\nfailed: {failed}" if failed else ""),
+            data={"accuracy_pct": pct, "cases": cases},
+            report_path=str(path),
+            exit_code=Exit.OK if not failed else Exit.VALIDATION,
+        ),
+        json_out,
+    )

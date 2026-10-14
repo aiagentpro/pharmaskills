@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "published_date": "Oct 12, 2026",
+   "setid": "03774690-662b-1c30-e063-6294a90a3488",
+   "spl_version": 5,
+   "title": "CARDIASPIRIN PROTECT (ASPIRIN) TABLET, COATED [OPMX LLC]"
+  },
+  {
+   "published_date": "Oct 12, 2026",
+   "setid": "1d6552e8-4f89-411f-a352-8f7835851fc0",
+   "spl_version": 2,
+   "title": "ASPIRIN 81MG (ASPIRIN) TABLET, CHEWABLE [GENDOSE PHARMACEUTICALS, LLC]"
+  }
+ ],
+ "metadata": {
+  "current_page": 1,
+  "current_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=aspirin&pagesize=2",
+  "db_published_date": "Oct 13, 2026 07:10:50PM EST",
+  "elements_per_page": 2,
+  "next_page": 2,
+  "next_page_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=aspirin&pagesize=2&page=2",
+  "previous_page": "null",
+  "previous_page_url": "null",
+  "total_elements": 1064,
+  "total_pages": 532
+ }
+}

@@ -1,0 +1,41 @@
+# Section structure of the Development Safety Update Report, written for this project from the
+# public table of contents of ICH E2F. No guideline text is reproduced.
+# UNSURE: subsection numbering below sections 6, 7, 8 and 18; verify against the published PDF.
+id: dsur
+title: ICH E2F Development Safety Update Report
+version: "E2F Step 4"
+citation_prefix: ICH E2F
+source_url: https://database.ich.org/sites/default/files/E2F_Guideline.pdf
+sections:
+  - {id: "1", title: "Introduction"}
+  - {id: "2", title: "Worldwide marketing approval status"}
+  - {id: "3", title: "Actions taken in the reporting period for safety reasons"}
+  - {id: "4", title: "Changes to reference safety information"}
+  - {id: "5", title: "Inventory of clinical trials ongoing and completed during the reporting period"}
+  - {id: "6", title: "Estimated cumulative exposure"}
+  - {id: "6.1", title: "Cumulative subject exposure in the development programme", parent: "6"}
+  - {id: "6.2", title: "Patient exposure from marketing experience", parent: "6", required: false}
+  - {id: "7", title: "Data in line listings and summary tabulations"}
+  - {id: "7.1", title: "Reference information", parent: "7"}
+  - {id: "7.2", title: "Line listings of serious adverse reactions during the reporting period", parent: "7"}
+  - {id: "7.3", title: "Cumulative summary tabulations of serious adverse events", parent: "7"}
+  - {id: "8", title: "Significant findings from clinical trials during the reporting period"}
+  - {id: "8.1", title: "Completed clinical trials", parent: "8"}
+  - {id: "8.2", title: "Ongoing clinical trials", parent: "8"}
+  - {id: "8.3", title: "Long-term follow-up", parent: "8", required: false}
+  - {id: "8.4", title: "Other therapeutic use of investigational drug", parent: "8", required: false}
+  - {id: "8.5", title: "New safety data related to combination therapies", parent: "8", required: false}
+  - {id: "9", title: "Safety findings from non-interventional studies"}
+  - {id: "10", title: "Other clinical trial or study safety information"}
+  - {id: "11", title: "Safety findings from marketing experience"}
+  - {id: "12", title: "Non-clinical data"}
+  - {id: "13", title: "Literature"}
+  - {id: "14", title: "Other DSURs"}
+  - {id: "15", title: "Lack of efficacy"}
+  - {id: "16", title: "Region-specific information"}
+  - {id: "17", title: "Late-breaking information"}
+  - {id: "18", title: "Overall safety assessment"}
+  - {id: "18.1", title: "Evaluation of risks", parent: "18"}
+  - {id: "18.2", title: "Benefit-risk considerations", parent: "18"}
+  - {id: "19", title: "Summary of important risks"}
+  - {id: "20", title: "Conclusions"}

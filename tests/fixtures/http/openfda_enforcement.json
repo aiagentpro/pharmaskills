@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-10-07",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 2,
+   "skip": 0,
+   "total": 59
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "center_classification_date": "20130806",
+   "classification": "Class II",
+   "country": "United States",
+   "event_id": "65422",
+   "initial_firm_notification": "Letter",
+   "product_description": "Excedrin Migraine (Acetaminophen 250 mg, Aspirin (NSAID) 250 mg and Caffeine 65 mg), a) 2-count tablets packaged in pouches, Distributed by Novartis Consumer Health, Inc., Parsippany, NJ, NDC 0067 203",
+   "product_quantity": "10,624,000 pouches",
+   "product_type": "Drugs",
+   "reason_for_recall": "Defective container: products are packaged in pouches which may not have been fully sealed",
+   "recall_initiation_date": "20130606",
+   "recall_number": "D-844-2013",
+   "recalling_firm": "Novartis Consumer Health",
+   "report_date": "20130814",
+   "state": "NE",
+   "status": "Terminated",
+   "termination_date": "20141104",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  },
+  {
+   "center_classification_date": "20140120",
+   "classification": "Class II",
+   "country": "United States",
+   "event_id": "65690",
+   "initial_firm_notification": "Telephone",
+   "more_code_info": "",
+   "product_description": "TRI-BUFFERED ASPIRIN, Tablet, 325 mg, Over The Counter, Distributed by: AidaPak Service, LLC, NDC 00904201559.",
+   "product_quantity": "100 Tablets",
+   "product_type": "Drugs",
+   "reason_for_recall": "Labeling: Label Mixup: TRI-BUFFERED ASPIRIN, Tablet, 325 mg may have potentially been mislabeled as the following drug:  ISOMETHEPTENE MUCATE/ DICHLORALPHENAZONE/APAP, Capsule, 65 mg/100 mg/325 mg, ND",
+   "recall_initiation_date": "20130702",
+   "recall_number": "D-1026-2014",
+   "recalling_firm": "Aidapak Services, LLC",
+   "report_date": "20140129",
+   "state": "WA",
+   "status": "Terminated",
+   "termination_date": "20140207",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

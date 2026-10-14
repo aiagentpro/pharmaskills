@@ -1,0 +1,406 @@
+{
+ "nextPageToken": "ZVNj7o2Elu8o3lpzC8-7qrbumpOQJJxtYvCn2_g",
+ "studies": [
+  {
+   "hasResults": false,
+   "protocolSection": {
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "description": "Asthma patients with different severities followed for 5 years. Real-life, antiasthmatic drugs selected by investigators. Clinical, analytical, biomarkers, image techniques",
+       "interventionNames": [
+        "Drug: Antiasthmatic"
+       ],
+       "label": "Asthma patients with different severities"
+      },
+      {
+       "description": "In follow-up for 3 years and new patients. Real-life, antiasthmatic drugs selected by investigators. Clinical, analytical, biomarkers, image techniques",
+       "interventionNames": [
+        "Drug: Antiasthmatic"
+       ],
+       "label": "Severe asthma patients treated with biologics"
+      }
+     ],
+     "interventions": [
+      {
+       "armGroupLabels": [
+        "Asthma patients with different severities",
+        "Severe asthma patients treated with biologics"
+       ],
+       "description": "real-life",
+       "name": "Antiasthmatic",
+       "otherNames": [
+        "biologics"
+       ],
+       "type": "DRUG"
+      }
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Chronic Asthma"
+     ],
+     "keywords": [
+      "asthma",
+      "biologics",
+      "biomarkers",
+      "nasal polyposis",
+      "eosinophils"
+     ]
+    },
+    "descriptionModule": {
+     "briefSummary": "Primary objective\n\n\\- To study the stability of different phenotypes and endotypes of asthma at 3, 5, and 7 years of follow-up and - in MEGA COHORT and in patients on biologic treatment\n\nSecondary objective(s)\n\n* To study biomarkers variation post-treatment in patients with and without Nasal Polypos",
+     "detailedDescription": "Open-labeled National, Multicenter Non-interventional on the therapeutic strategy, Prospective (longitudinal) Disease registry, 3 years of follow-up\n\n1. Correlation between non-invasive T2 markers (FeNO, blood eosinophils) versus inflammatory markers in sputum (eosinophils, periostin, NO, etc.)\n2. C"
+    },
+    "designModule": {
+     "bioSpec": {
+      "description": "Blood cells, sputum cells",
+      "retention": "SAMPLES_WITH_DNA"
+     },
+     "designInfo": {
+      "observationalModel": "COHORT",
+      "timePerspective": "PROSPECTIVE"
+     },
+     "enrollmentInfo": {
+      "count": 1200,
+      "type": "ESTIMATED"
+     },
+     "patientRegistry": true,
+     "studyType": "OBSERVATIONAL",
+     "targetDuration": "3 Years"
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\nFor the general asthma cohort (MEGA):\n\n* Age from 18 to 80 y.o. with asthma with and without nasal polyposis based on GINA guidelines (compatible clinical symptoms+reversibility of at least 12% and 200 mL in FEV1 after the administration of 200-400 \u03bcg albuterol/salbutamol or pos",
+     "healthyVolunteers": true,
+     "maximumAge": "80 Years",
+     "minimumAge": "18 Years",
+     "samplingMethod": "NON_PROBABILITY_SAMPLE",
+     "sex": "ALL",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ],
+     "studyPopulation": "Patients with asthma (intermittent, mild, moderate or severe asthma according to the GINA classification), with or without nasal polyposis attended third-level hospitals of the Spanish National Health System."
+    },
+    "identificationModule": {
+     "acronym": "MEGA",
+     "briefTitle": "Follow-up of Spanish Prospective Asthma and Nasal Polyposis Registry",
+     "nctId": "NCT06163807",
+     "officialTitle": "Follow-up of Spanish Prospective Asthma and Nasal Polyposis Registry",
+     "orgStudyIdInfo": {
+      "id": "SGZ-2022-13739"
+     },
+     "organization": {
+      "class": "OTHER",
+      "fullName": "Instituto de Investigaci\u00f3n Sanitaria de la Fundaci\u00f3n Jim\u00e9nez D\u00edaz"
+     }
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Correlation between non-invasive T2 biomarkers versus biomarkers in sputum"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Analysis of treatable traits on asthma control by ACT questionnaire"
+      },
+      {
+       "measure": "To characterize asthma exacerbations."
+      }
+     ]
+    },
+    "sponsorCollaboratorsModule": {
+     "collaborators": [
+      {
+       "class": "INDUSTRY",
+       "name": "Sanofi"
+      }
+     ],
+     "leadSponsor": {
+      "class": "OTHER",
+      "name": "Instituto de Investigaci\u00f3n Sanitaria de la Fundaci\u00f3n Jim\u00e9nez D\u00edaz"
+     },
+     "responsibleParty": {
+      "type": "SPONSOR"
+     }
+    },
+    "statusModule": {
+     "completionDateStruct": {
+      "date": "2026-06-02",
+      "type": "ESTIMATED"
+     },
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-03-30",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-03-25",
+     "overallStatus": "RECRUITING",
+     "primaryCompletionDateStruct": {
+      "date": "2026-06-02",
+      "type": "ESTIMATED"
+     },
+     "startDateStruct": {
+      "date": "2025-02-01",
+      "type": "ACTUAL"
+     },
+     "statusVerifiedDate": "2025-04",
+     "studyFirstPostDateStruct": {
+      "date": "2023-12-11",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2023-11-02",
+     "studyFirstSubmitQcDate": "2023-12-01"
+    }
+   }
+  },
+  {
+   "hasResults": false,
+   "protocolSection": {
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "description": "These patients will first undergo the systematic assessment (=EXACT@home) of +/- 6 weeks including a systematic anamnesis, questionnaires and home monitoring with multiple digital devices (digital inhaler, activity tracker, hand-held spirometer and FeNO measuring device) and a Personal Digital Health Environment (PDHE). Based on this evaluation and the degree of asthma control a treatment will be chosen: optimization of treatable traits if present and/or biologics.\n\nThe personal digital healthcare environment and digital inhaler will be used for 12 months and the activity tracker, hand-held spirometer and FeNO measuring device will be used for 12 weeks.",
+       "interventionNames": [
+        "Drug: Budesonide/Formoterol fumarate dihydrate"
+       ],
+       "label": "Intervention arm (EXACT@home)",
+       "type": "EXPERIMENTAL"
+      },
+      {
+       "description": "These patients will immediately receive a biologic after the indication is determined at the regional asthma Multi-Disciplinary Team Meeting (MDTM). These patients also have access to the Personal Digital Health Environment (PDHE) and they will also use the digital inhaler but without being able to see their own results or receiving feedback/reminders (silent).\n\nThe personal digital healthcare environment and digital inhaler will be used for 12 months.",
+       "interventionNames": [
+        "Drug: Budesonide/Formoterol fumarate dihydrate"
+       ],
+       "label": "Control arm (biologics)",
+       "type": "ACTIVE_COMPARATOR"
+      }
+     ],
+     "interventions": [
+      {
+       "armGroupLabels": [
+        "Control arm (biologics)",
+        "Intervention arm (EXACT@home)"
+       ],
+       "description": "The Digihaler will measure use of inhalation medication and inhaler technique and will give feedback and reminders. The aim is to improve adherence en inhaler technique. The device/medicinal product will be used for 12 months.\n\nIt will be used in both groups, but patients in the intervention group are not able to see their own results and will not receive feedback/reminders.",
+       "name": "Budesonide/Formoterol fumarate dihydrate",
+       "otherNames": [
+        "Budesonide Formoterol (BF) Digihaler Digital System (DS)"
+       ],
+       "type": "DRUG"
+      }
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Asthma"
+     ],
+     "keywords": [
+      "severe asthma",
+      "ehealth",
+      "digital home monitoring",
+      "difficult to treat asthma",
+      "treatable traits",
+      "assessment",
+      "biologics"
+     ]
+    },
+    "descriptionModule": {
+     "briefSummary": "The aim EXACT@Home is to create an evidence-based health program using e.g. questionnaires, a digital health platform and multiple digital devices to further improve the assessment of patients diagnosed with severe asthma. By better charting treatable traits (e.g. poor adherence, physical inactivity",
+     "detailedDescription": "Rationale:\n\nAsthma is a common multifactorial disease with chronic inflammation of the lower airways, which is in most cases adequately treated by inhalation medication. 17% of asthma patients have difficult-to-treat asthma, which is uncontrolled despite of an optimal treatment with medication due t"
+    },
+    "designModule": {
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "interventionModelDescription": "Open-label, randomized controlled trial with a superiority design. Patients will be randomly assigned to one of two groups in parallel for the duration of the study. They will either recieve biologics directly or they will undergo an in-dept assessment to map the asthma diagnosis in more detail.",
+      "maskingInfo": {
+       "masking": "NONE"
+      },
+      "primaryPurpose": "TREATMENT"
+     },
+     "enrollmentInfo": {
+      "count": 138,
+      "type": "ESTIMATED"
+     },
+     "phases": [
+      "PHASE3"
+     ],
+     "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion criteria:\n\n* Confirmed asthma diagnoses (\u226512% and \\>200 ml reversibility in FEV1 or positive histamine/methacholine provocation test or FeNO \u226550) according to the asthma guidelines\n* Diagnosed with severe, refractory asthma with eligibility for treatment with specific asthma biologics (oma",
+     "healthyVolunteers": false,
+     "minimumAge": "18 Years",
+     "sex": "ALL",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "identificationModule": {
+     "acronym": "EXACT@home",
+     "briefTitle": "Expertise Asthma COPD Program with Digital Support",
+     "nctId": "NCT05831566",
+     "officialTitle": "Expertise Asthma COPD Program with Digital Support",
+     "orgStudyIdInfo": {
+      "id": "NL79996.100.22"
+     },
+     "organization": {
+      "class": "OTHER",
+      "fullName": "Franciscus Gasthuis"
+     }
+    },
+    "outcomesModule": {
+     "otherOutcomes": [
+      {
+       "description": "Spirometry (e.g. FEV1, FVC) and FeNO measurements",
+       "measure": "Difference in change in spirometry and FeNO over time between the intervention - and control group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "A Health Care Resource Utilization analysis will be performed by measuring the number of hospitalizations, the duration of hospitalization, the number of unscheduled visits to a health care provider (such as visits to the emergency department, general practitioner and outpatient clinic) all related to asthma and asthma exacerbations for which prednisolone with or without antibiotics was needed. This together with the cost of asthma biologics and equipment, staff and logistics for implementation and evaluation of EXACT@home.",
+       "measure": "Difference in direct healthcare consumption between the intervention- and control group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Number of prednisolon courses",
+       "measure": "Difference in prednisolone courses between the intervention- and control group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Reduction in prednisolon maintenace therapy between the intervention- and control group. Reduction is defined as a decrease in prednisolon maintance therapy of \u2265 5 mg.",
+       "measure": "Difference in reduction in prednisolone maintenance therapy (if applicable) between the intervention and control group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Cumulative prednisolon dosage. The cumulative prednisolon dosage is the total amount of prednisolon a patient recieved during the year the patient participated in the study. The is calculated with prednisolone maintance therapy and prednisolone courses.",
+       "measure": "Difference in cumulative prednisolon dosage between the intervention- and control group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Knowledge, skills and confidence in being able to manage one's own health or illness: Patient Activation Measure (PAM). PAM is a questionnaire that measures knowledge, skills and trust in the ability to manage health or disease. The aim of PAM is to gain insight in the ability of the patient to improve their health status. It contains 13 questions that are rated on a 5-point scale. Based on the total score patients are scored along 4 levels: from very passive, not able to take control of their disease (PAM 1) towards active patients that feel completely in control of their disease (PAM 4).",
+       "measure": "Difference in self-management between the intervention- and control group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Dyspnea perception is measured with the modified Medical Research Council (mMRC) dyspnea questionnaire. The MCR is a dyspnea scale, as a measure of disability in patients with respiratory disabilities. It consists of one question about shortness of breath and six possible answers. The score range 0 to 4 (0 = no shortness of breath at all and 4 = too breathless to leave the house or breathless with dressing/undressing). A higher score is therefore associated with a high burden of disease.",
+       "measure": "Difference in dyspnea perception between the intervention- and control group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Wellbeing is measured with the Wellbeing Of Older People (WOOP) questionnaire. The WOOP is a questionnaire which captures aspects relevant to the well-being of people. It consists of 9 questions. The scoring range for each question is from 1 to 5 (1 = no problems - 5 = very serious problems). The item scores will be summed to calculated the total score, which can range from 9 to 45, with higher scores indicating higher well-being.",
+       "measure": "Difference in wellbeing between the intervention- and control group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Patient satisfaction is measured with the Patients Assessment Chronic Illness Care (PACIC) questionnaire. The PACIC questionnaire measures specific actions or qualities of care, that patients report they have experienced in the delivery system. The survey includes 20 items, each with a score from 1 to 5 (1 = none of the time - 5 = always). The overall score is the mean of all 20 scores. The 20 items can also be divided into 5 subscales of which the mean can be calculated per subscale.",
+       "measure": "Difference in patient satisfaction between the intervention- and control group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Physical activity (e.g. steps, percentage activity type) is measured with two activity trackers: the DynaPort Movemonitor from McRoberts and the Cardiowatch from Corsano.",
+       "measure": "Measuring the change over time in physical activity in the intervention group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Adherence and inhaler technique are measured with the BF-Digihaler-DS, a digital inhaler which measures the moment of inhalation and inspiratory flow. Adherence is also measured with the Test of Adherence to Inhalers (TAI) questionnaire. TAI is a questionnaire which identifies patients with low adherence, determines the degree of adherence and gives an idea of the type or pattern of non-compliance. The TAI-10 consists of 10 questions and identifies patients with poor adherence and their degree of adherence. The scoring for each question ranges from 1 to 5 (1 = worst compliance - 5 = best compliance). All items provide a total score of between 10 (minimum) and 50 (maximum). A higher score is related to better adherence.",
+       "measure": "Measuring the change over time in adherence and inhaler technique in the intervention group and the control group seperately",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Sleep is measured with the Cardiowatch from Corsano.",
+       "measure": "Observing sleeping patterns in the intervention group",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Vital parameters consists of the heart rate, respiratory rate, temperature. These are measured with the Cardiowatch from Corsano.",
+       "measure": "Observing vital parameters in the intervention group.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "VOCs in exhaled breath are measured with the Electronic Nose (eNose) from Breathomics",
+       "measure": "Measuring the differences in VOCs in exhaled breath measured with the eNose between baseline and follow-up in the intervention and in the control group separately.",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "Safety is measured by reporting adverse (device) events.",
+       "measure": "Monitoring of safety of the Digital inhaler (BF-Digihaler-DS from Teva) and eNose (Spironose from Breathomix).",
+       "timeFrame": "6-12 months"
+      },
+      {
+       "description": "The course of the treatment is documented for each patient.",
+       "measure": "Monitoring and recording the course of treatment of each patient including the explanation behind changes in treatment (e.g. stopping treatment with biologicals).",
+       "timeFrame": "6-12 months"
+      }
+     ],
+     "primaryOutcomes": [
+      {
+       "measure": "Difference in percentage of patients treated with biologicals after 6 months of follow up"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Difference in percentage of patients treated with biologicals after 12 months of follow up"
+      },
+      {
+       "measure": "Difference in change in asthma control over time between the intervention- and control group"
+      }
+     ]
+    },
+    "sponsorCollaboratorsModule": {
+     "collaborators": [
+      {
+       "class": "INDUSTRY",
+       "name": "Teva Pharmaceuticals USA"
+      }
+     ],
+     "leadSponsor": {
+      "class": "OTHER",
+      "name": "Franciscus Gasthuis"
+     },
+     "responsibleParty": {
+      "investigatorAffiliation": "Franciscus Gasthuis",
+      "investigatorFullName": "Hans in 't Veen",
+      "investigatorTitle": "Principal investigator",
+      "type": "PRINCIPAL_INVESTIGATOR"
+     }
+    },
+    "statusModule": {
+     "completionDateStruct": {
+      "date": "2026-04-30",
+      "type": "ESTIMATED"
+     },
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-03-25",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2025-03-21",
+     "overallStatus": "RECRUITING",
+     "primaryCompletionDateStruct": {
+      "date": "2025-04-30",
+      "type": "ESTIMATED"
+     },
+     "startDateStruct": {
+      "date": "2023-01-31",
+      "type": "ACTUAL"
+     },
+     "statusVerifiedDate": "2025-03",
+     "studyFirstPostDateStruct": {
+      "date": "2023-04-26",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2022-12-20",
+     "studyFirstSubmitQcDate": "2023-04-14"
+    }
+   }
+  }
+ ],
+ "totalCount": 374
+}
