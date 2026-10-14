@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import csv
 import shutil
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -29,6 +29,15 @@ from psk_generator.core import (
 )
 
 GOLD_BANNER_DATE = date(2025, 10, 1)
+FIXED_TIME = datetime(2025, 10, 1, 0, 0, 0)
+
+
+def _fix_props(doc: Any) -> None:
+    """Fixed document properties so regenerated DOCX files are byte-identical."""
+    cp = doc.core_properties
+    cp.created = cp.modified = cp.last_printed = FIXED_TIME
+    cp.author = cp.last_modified_by = "PharmaSkills synthetic generator"
+    cp.revision = 1
 
 
 def _frame(rows: list[dict[str, Any]], domain: str) -> pl.DataFrame:
@@ -142,6 +151,7 @@ def _protocol(study: Study, out: Path) -> None:
     for t in specs.trial_summary(p):
         r = ts.add_row().cells
         r[0].text, r[1].text, r[2].text = t["tsparmcd"], t["tsparm"], t["tsval"]
+    _fix_props(doc)
     doc.save(str(out / "protocol.docx"))
 
 
@@ -166,6 +176,7 @@ def _sap(study: Study, out: Path) -> None:
     ]:
         doc.add_heading(h, level=1)
         doc.add_paragraph(body)
+    _fix_props(doc)
     doc.save(str(out / "sap.docx"))
 
 
