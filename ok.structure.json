@@ -1,0 +1,30 @@
+{
+  "document": "ok.md",
+  "headings_found": 14,
+  "missing_optional": [],
+  "missing_optional_detail": [],
+  "missing_required": [],
+  "missing_required_detail": [],
+  "out_of_order": [],
+  "out_of_order_detail": [],
+  "passed": true,
+  "present": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+  ],
+  "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50/subpart-B/section-50.25",
+  "standard": "icf",
+  "standard_title": "Informed consent form elements (21 CFR 50.25)"
+}

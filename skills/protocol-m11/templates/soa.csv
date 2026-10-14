@@ -1,0 +1,6 @@
+item,SCR,BL,W4,EOT
+visit_name,Screening,Baseline,Week 4,End of treatment
+nominal_day,-28,1,29,85
+window,-28 to -1 d,n/a,+/-3 d,+/-3 d
+Informed consent,X,,,
+Vital signs,X,X,X,X

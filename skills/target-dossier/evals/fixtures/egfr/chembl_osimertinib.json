@@ -1,0 +1,51 @@
+{
+ "connector": "chembl",
+ "data": {
+  "molecules": [
+   {
+    "alogp": "4.51",
+    "canonical_smiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C.CS(=O)(=O)O",
+    "chembl_id": "CHEMBL3545063",
+    "first_approval": 2015,
+    "full_mwt": "595.73",
+    "max_phase": "4.0",
+    "molecule_type": "Small molecule",
+    "pref_name": "OSIMERTINIB MESYLATE",
+    "standard_inchi_key": "FUKSNUHSJBTCFJ-UHFFFAOYSA-N"
+   },
+   {
+    "alogp": "4.51",
+    "canonical_smiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+    "chembl_id": "CHEMBL3353410",
+    "first_approval": 2015,
+    "full_mwt": "499.62",
+    "max_phase": "4.0",
+    "molecule_type": "Small molecule",
+    "pref_name": "OSIMERTINIB",
+    "standard_inchi_key": "DUYJMQONPNNFPI-UHFFFAOYSA-N"
+   },
+   {
+    "alogp": "4.51",
+    "canonical_smiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C.O=S(=O)(O)O",
+    "chembl_id": "CHEMBL4472934",
+    "first_approval": null,
+    "full_mwt": "597.70",
+    "max_phase": null,
+    "molecule_type": "Unknown",
+    "pref_name": null,
+    "standard_inchi_key": "ARILOKOOBOGSNE-UHFFFAOYSA-N"
+   }
+  ],
+  "total": 7
+ },
+ "meta": {
+  "chembl_release": "ChEMBL_37",
+  "citations": [
+   "CHEMBL3545063",
+   "CHEMBL3353410",
+   "CHEMBL4472934"
+  ]
+ },
+ "retrieved_at": "2026-10-14T15:01:51+00:00",
+ "source_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=osimertinib&limit=3"
+}

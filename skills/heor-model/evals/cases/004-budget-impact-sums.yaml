@@ -1,0 +1,28 @@
+id: heor-model-004
+skill: heor-model
+tags: [verification, budget-impact]
+prompt: "Budget impact of Drug A over three years: population 10000, 10500, 11000; uptake 10, 20 and 30 percent; annual cost 5000 versus 3000."
+inputs: [fixtures/heor_inputs.yaml]
+checks:
+  - type: tool_pass
+    command: pharmaskills stats budget-impact --population 10000,10500,11000 --uptake 0.1,0.2,0.3 --cost-intervention 5000 --cost-comparator 3000 --out out/rerun_budget.json
+  - type: exact_value
+    path: out/budget_impact.json
+    key: years.0.net_budget_impact
+    value: 2000000
+  - type: exact_value
+    path: out/budget_impact.json
+    key: years.1.net_budget_impact
+    value: 4200000
+  - type: exact_value
+    path: out/budget_impact.json
+    key: years.2.net_budget_impact
+    value: 6600000
+  - type: exact_value
+    path: out/budget_impact.json
+    key: total_net_budget_impact
+    value: 12800000
+  - type: exact_value
+    path: out/budget_impact.json
+    key: years.2.cumulative_net_budget_impact
+    value: 12800000

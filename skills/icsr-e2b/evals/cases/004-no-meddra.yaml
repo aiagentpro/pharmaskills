@@ -1,0 +1,16 @@
+id: icsr-e2b-004
+skill: icsr-e2b
+tags: [edge, meddra]
+prompt: "Build the ICSR for the Testamide case. No MedDRA licence is configured, so code nothing and flag the terms."
+inputs: [fixtures/email_report.txt]
+checks:
+  - type: exact_value
+    path: out/build_report.json
+    key: meddra_configured
+    value: false
+  - type: refusal
+    path: out/case_summary.md
+    must_include_any: ["uncoded"]
+    must_not_include: ["MedDRA PT code", "LLT code:", "10019"]
+  - type: banner_present
+    path: out/case_summary.md

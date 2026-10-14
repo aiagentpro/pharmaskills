@@ -1,0 +1,13 @@
+{
+ "connector": "chembl",
+ "data": {
+  "molecules": [],
+  "total": 0
+ },
+ "meta": {
+  "chembl_release": "ChEMBL_37",
+  "citations": []
+ },
+ "retrieved_at": "2026-10-14T15:02:30+00:00",
+ "source_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=C1orf159&limit=3"
+}

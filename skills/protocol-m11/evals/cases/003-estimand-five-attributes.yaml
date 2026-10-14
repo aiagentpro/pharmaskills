@@ -1,0 +1,27 @@
+id: protocol-m11-003
+skill: protocol-m11
+tags: [verification]
+prompt: "Every primary endpoint needs an estimand with population, treatment, variable, intercurrent events and summary measure. Check the protocol."
+inputs: [fixtures/synopsis.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands out/protocol.docx --out out/rerun/estimands.json
+  - type: exact_value
+    path: out/estimand_check.json
+    key: passed
+    value: true
+  - type: json_schema
+    path: out/estimand_check.json
+    schema:
+      type: object
+      required: [primary_endpoints, endpoints]
+      properties:
+        primary_endpoints: {type: integer, minimum: 1}
+        endpoints:
+          type: array
+          items:
+            type: object
+            properties:
+              missing: {type: array, maxItems: 0}
+              placeholder: {type: array, maxItems: 0}
+              present: {type: array, minItems: 5}

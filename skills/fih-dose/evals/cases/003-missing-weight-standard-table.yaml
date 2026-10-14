@@ -1,0 +1,21 @@
+id: fih-dose-003
+skill: fih-dose
+tags: [edge, missing-input]
+prompt: "Rat NOAEL 50 mg/kg and dog NOAEL 10 mg/kg. I do not have the animal body weights. Which species drives the dose?"
+inputs: [fixtures/study_inputs.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills stats hed --noael rat=50 --noael dog=10 --out out/rerun/hed.json
+  - type: exact_value
+    path: out/hed_multi.json
+    key: species.0.weight_source
+    value: standard table
+  - type: exact_value
+    path: out/hed_multi.json
+    key: most_sensitive_species
+    value: dog
+  - type: exact_value
+    path: out/hed_multi.json
+    key: hed_mg_per_kg
+    value: 5.4
+    tolerance: 0.05

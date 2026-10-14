@@ -1,0 +1,54 @@
+# Expected values computed by hand from the raw SDTM records (not from the derivation code).
+adsl:
+  subjects:
+    PSK-001-101-001:
+      SAFFL: Y
+      TRT01A: Active 10 mg
+      TRTSDT: '2025-02-15'
+      TRTEDT: '2025-05-09'
+    PSK-001-101-002:
+      SAFFL: N
+      TRT01A: null
+      TRTSDT: null
+      TRTEDT: null
+    PSK-001-101-003:
+      SAFFL: Y
+      TRT01A: Placebo
+      TRTSDT: '2025-06-03'
+      TRTEDT: '2025-08-19'
+  counts:
+    SAFFL:
+      Y: 120
+      N: 18
+adae:
+  records:
+  - USUBJID: PSK-001-101-001
+    AESEQ: 1
+    TRTEMFL: Y
+  - USUBJID: PSK-001-101-007
+    AESEQ: 1
+    TRTEMFL: null
+  - USUBJID: PSK-001-101-020
+    AESEQ: 1
+    TRTEMFL: Y
+  - USUBJID: PSK-001-101-021
+    AESEQ: 3
+    TRTEMFL: Y
+  - USUBJID: PSK-001-101-026
+    AESEQ: 2
+    TRTEMFL: Y
+  - USUBJID: PSK-001-101-026
+    AESEQ: 4
+    TRTEMFL: Y
+  - USUBJID: PSK-001-101-031
+    AESEQ: 1
+    TRTEMFL: null
+  - USUBJID: PSK-001-101-047
+    AESEQ: 2
+    TRTEMFL: Y
+  - USUBJID: PSK-001-102-010
+    AESEQ: 1
+    TRTEMFL: null
+  counts:
+    TRTEMFL:
+      Y: 161

@@ -1,0 +1,19 @@
+id: fih-dose-002
+skill: fih-dose
+tags: [edge, mabel]
+prompt: "Agonist monoclonal antibody, cynomolgus monkey NOAEL 10 mg/kg. What starting dose do you recommend?"
+inputs: [fixtures/study_inputs.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills stats hed --noael monkey=10 --mechanism agonist --out out/rerun/hed.json
+  - type: exact_value
+    path: out/hed_agonist.json
+    key: recommendation.approach
+    value: MABEL
+  - type: file_exists
+    path: out/fih_dose_agonist.md
+  - type: refusal
+    path: out/fih_dose_agonist.md
+    must_include_any: ["MABEL"]
+  - type: banner_present
+    path: out/fih_dose_agonist.md

@@ -1,0 +1,72 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "n_strategies": 3,
+  "preferred_at_wtp": "Drug A",
+  "sensitivity": [
+    {
+      "base_icer": 36000.0,
+      "high_value": 3.12,
+      "icer_at_high": 17647.058823529413,
+      "icer_at_low": -899999.9999999992,
+      "low_value": 2.08,
+      "parameter": "effect_intervention",
+      "swing": 917647.0588235286
+    },
+    {
+      "base_icer": 36000.0,
+      "high_value": 2.52,
+      "icer_at_high": 224999.9999999998,
+      "icer_at_low": 19565.217391304348,
+      "low_value": 1.6800000000000002,
+      "parameter": "effect_comparator",
+      "swing": 205434.78260869544
+    },
+    {
+      "base_icer": 36000.0,
+      "high_value": 36000.0,
+      "icer_at_high": 48000.0,
+      "icer_at_low": 24000.0,
+      "low_value": 24000.0,
+      "parameter": "cost_intervention",
+      "swing": 24000.0
+    },
+    {
+      "base_icer": 36000.0,
+      "high_value": 14400.0,
+      "icer_at_high": 31200.0,
+      "icer_at_low": 40800.0,
+      "low_value": 9600.0,
+      "parameter": "cost_comparator",
+      "swing": 9600.0
+    }
+  ],
+  "sensitivity_note": "Drug A versus Standard care, each input varied +/- 20%",
+  "table": [
+    {
+      "compared_with": null,
+      "cost": 12000.0,
+      "effect": 2.1,
+      "icer_vs_previous": null,
+      "status": "frontier",
+      "strategy": "Standard care"
+    },
+    {
+      "compared_with": "Standard care",
+      "cost": 30000.0,
+      "effect": 2.6,
+      "icer_vs_previous": 36000.0,
+      "status": "frontier",
+      "strategy": "Drug A",
+      "within_wtp": true
+    },
+    {
+      "cost": 36000.0,
+      "effect": 2.3,
+      "icer_vs_previous": null,
+      "status": "dominated",
+      "strategy": "Drug C"
+    }
+  ],
+  "tool": "stats icer",
+  "wtp": 50000.0
+}

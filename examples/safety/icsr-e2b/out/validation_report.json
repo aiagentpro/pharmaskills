@@ -1,0 +1,28 @@
+{
+  "engine": "pharmaskills-e2b-structural",
+  "engine_version": "0.3.0",
+  "errors": 0,
+  "issues": [
+    {
+      "count": 1,
+      "domain": "",
+      "message": "structural validation ran",
+      "rule": "E2B-RAN-STRUCT",
+      "severity": "info",
+      "variable": ""
+    },
+    {
+      "count": 1,
+      "domain": "",
+      "message": "XSD validation skipped: no xsd_path supplied; official ICH schema is not bundled",
+      "rule": "E2B-SKIP-XSD",
+      "severity": "info",
+      "variable": ""
+    }
+  ],
+  "notes": [],
+  "passed": true,
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "target": "icsr.xml",
+  "warnings": 0
+}

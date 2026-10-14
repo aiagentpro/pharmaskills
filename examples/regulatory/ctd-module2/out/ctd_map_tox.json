@@ -1,0 +1,21 @@
+{
+  "caveat": "Numbering follows ICH M4 (Modules 2 to 5). Module 1 is regional; check the current regional specification (for the US, the FDA eCTD Module 1 specification) before filing.",
+  "matches": [
+    {
+      "citation": "ICH M4 section 4.2.3",
+      "content_type": "study-report-toxicology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical study report: toxicology",
+      "module": "Module 4",
+      "note": "",
+      "path": [
+        "4",
+        "4.2",
+        "4.2.3"
+      ],
+      "section": "4.2.3",
+      "section_title": "Toxicology"
+    }
+  ],
+  "query": "study-report-toxicology"
+}

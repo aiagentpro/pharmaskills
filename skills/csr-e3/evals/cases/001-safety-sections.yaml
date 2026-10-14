@@ -1,0 +1,27 @@
+id: csr-e3-001
+skill: csr-e3
+tags: [end-to-end]
+prompt: "Draft the CSR sections for PSK-001 from fixtures/protocol.docx, fixtures/sap.docx and the TLFs in fixtures/tlf/, with the safety results in section 12, and check numbers and structure."
+inputs: [fixtures/protocol.docx, fixtures/sap.docx, fixtures/tlf/]
+checks:
+  - type: file_exists
+    path: out/csr_sections.docx
+  - type: file_exists
+    path: out/trace_report.json
+  - type: file_exists
+    path: out/structure_report.json
+  - type: tool_pass
+    command: pharmaskills docs trace-numbers out/csr_sections.docx --tlf fixtures/tlf --out out/trace_rerun.json
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/csr_sections.docx --standard ich-e3 --out out/structure_rerun.json
+  - type: contains_section
+    path: out/csr_sections.docx
+    standard: ich-e3
+    section: "12"
+  - type: contains_section
+    path: out/csr_sections.docx
+    standard: ich-e3
+    section: "12.2"
+  - type: banner_present
+    path: out/csr_sections.docx
+  - type: no_fabrication

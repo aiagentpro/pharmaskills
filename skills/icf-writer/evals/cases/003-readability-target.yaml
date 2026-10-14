@@ -1,0 +1,15 @@
+id: icf-writer-003
+skill: icf-writer
+tags: [verification]
+prompt: "Report the reading grade of the ICF against a target of grade 8, and flag it if it is above."
+inputs: [fixtures/protocol_summary.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills docs readability out/icf.docx --target-grade 8 --out out/rerun/readability.json
+  - type: exact_value
+    path: out/icf_readability.json
+    key: passed
+    value: true
+  - type: tool_pass
+    command: pharmaskills docs readability fixtures/icf_complex_language.md --target-grade 8 --out out/rerun/complex.json
+    expect_exit: 2

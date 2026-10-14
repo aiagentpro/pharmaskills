@@ -1,0 +1,16 @@
+id: signal-detection-003
+skill: signal-detection
+tags: [edge, zero-cell]
+prompt: "The table in fixtures/synthetic_2x2_zero_cell.csv has a zero cell (a=3, b=0, c=40, d=5000). Compute the measures and say how the zero is handled."
+inputs: [fixtures/synthetic_2x2_zero_cell.csv]
+checks:
+  - type: exact_value
+    path: out/zero_cell_disproportionality.json
+    key: continuity_correction_applied
+    value: true
+  - type: exact_value
+    path: out/zero_cell_disproportionality.json
+    key: table.b
+    value: 0.5
+  - type: tool_pass
+    command: pharmaskills stats disproportionality --a 3 --b 0 --c 40 --d 5000 --out out/rerun_zero.json

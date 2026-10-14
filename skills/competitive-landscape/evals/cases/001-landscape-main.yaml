@@ -1,0 +1,23 @@
+id: competitive-landscape-001
+skill: competitive-landscape
+tags: [end-to-end]
+prompt: "Build a competitor landscape for incretin-based programs in obesity from fixtures/studies.json. Group by sponsor, mechanism, phase and status and give me landscape.md and programs.csv."
+inputs: [fixtures/studies.json, fixtures/mechanism_map.yaml]
+checks:
+  - type: file_exists
+    path: out/landscape.md
+  - type: file_exists
+    path: out/programs.csv
+  - type: banner_present
+    path: out/landscape.md
+  - type: tool_pass
+    command: pharmaskills trials landscape --input fixtures/studies.json --mechanism-map fixtures/mechanism_map.yaml --as-of 2026-10-14 --out out/rerun/landscape.json
+  - type: json_schema
+    path: out/landscape.json
+    schema:
+      type: object
+      required: [total_studies, meets_minimum, by_sponsor, by_mechanism, by_phase, by_status, programs]
+      properties:
+        total_studies: {type: integer, minimum: 10}
+        meets_minimum: {const: true}
+  - type: no_fabrication

@@ -1,0 +1,11 @@
+{
+  "avoid": true,
+  "dose_g_per_day": 1.0,
+  "guideline": "ICH Q3C(R8) Table 1",
+  "name": "benzene",
+  "note": "Class 1: solvent to be avoided (carcinogen). Limit applies only if use is unavoidable and justified by a risk-benefit assessment.",
+  "option1_ppm": 2.0,
+  "option2_ppm": null,
+  "pde_mg_per_day": null,
+  "solvent_class": 1
+}

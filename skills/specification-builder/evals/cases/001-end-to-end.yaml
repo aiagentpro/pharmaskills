@@ -1,0 +1,19 @@
+id: specification-builder-001
+skill: specification-builder
+tags: [end-to-end]
+prompt: "Draft specifications for Examplol drug substance and 500 mg tablets (fixtures/small_molecule_brief.md) with impurity, solvent and elemental limits and a rationale."
+inputs: [fixtures/small_molecule_brief.md]
+checks:
+  - type: file_exists
+    path: out/specifications.xlsx
+  - type: file_exists
+    path: out/rationale.md
+  - type: tool_pass
+    command: pharmaskills cmc impurity-thresholds --dose-g-per-day 1 --kind substance --out out/rerun_thresholds.json
+  - type: exact_value
+    path: out/routing.json
+    key: specification_guideline
+    value: ICH Q6A
+  - type: banner_present
+    path: out/rationale.md
+  - type: no_fabrication

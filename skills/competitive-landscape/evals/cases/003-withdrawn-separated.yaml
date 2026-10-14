@@ -1,0 +1,28 @@
+id: competitive-landscape-003
+skill: competitive-landscape
+tags: [verification]
+prompt: "Show withdrawn trials separately from the active landscape and give the counts."
+inputs: [fixtures/studies.json]
+checks:
+  - type: exact_value
+    path: out/landscape.json
+    key: withdrawn_studies
+    value: 4
+  - type: exact_value
+    path: out/landscape.json
+    key: active_studies
+    value: 35
+  - type: json_schema
+    path: out/landscape.json
+    schema:
+      type: object
+      required: [withdrawn]
+      properties:
+        withdrawn:
+          type: array
+          minItems: 1
+          items:
+            type: object
+            properties:
+              status: {const: WITHDRAWN}
+              group: {const: withdrawn}

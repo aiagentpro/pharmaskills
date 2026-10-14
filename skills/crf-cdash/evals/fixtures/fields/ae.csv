@@ -1,0 +1,10 @@
+label,values
+Adverse event term,
+Start date,
+End date,
+Ongoing,Y;N
+Severity,MILD;MODERATE;SEVERE
+Serious,Y;N
+Relationship to study drug,
+Action taken with study drug,DOSE NOT CHANGED;DRUG INTERRUPTED;DRUG WITHDRAWN
+Outcome,RECOVERED/RESOLVED;RECOVERING/RESOLVING;NOT RECOVERED/NOT RESOLVED;FATAL;UNKNOWN

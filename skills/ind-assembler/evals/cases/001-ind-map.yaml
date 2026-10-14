@@ -1,0 +1,18 @@
+id: ind-assembler-001
+skill: ind-assembler
+tags: [end-to-end]
+prompt: "Map the documents in fixtures/docs to 21 CFR 312.23(a) using the program facts in fixtures/facts.yaml, and give me the IND content map and the gap list."
+inputs: [fixtures/docs/, fixtures/facts.yaml]
+checks:
+  - type: file_exists
+    path: out/ind_map.md
+  - type: file_exists
+    path: out/ind_gaps.csv
+  - type: file_exists
+    path: out/ind_checklist.json
+  - type: tool_pass
+    command: pharmaskills reg ind-checklist --docs fixtures/docs --facts fixtures/facts.yaml --out out/ind_rerun.json --gaps out/ind_rerun_gaps.csv
+    expect_exit: 2
+  - type: banner_present
+    path: out/ind_map.md
+  - type: no_fabrication

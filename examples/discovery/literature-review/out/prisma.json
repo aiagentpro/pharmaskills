@@ -1,0 +1,22 @@
+{
+  "identification": {
+    "databases": [
+      {"name": "PubMed query 1 (Title/Abstract terms)", "records": 8},
+      {"name": "PubMed query 2 (MeSH terms)", "records": 5}
+    ],
+    "records_identified": 13,
+    "duplicates_removed": 1
+  },
+  "screening": {
+    "records_screened": 12,
+    "records_excluded": 10,
+    "reports_sought": 2,
+    "reports_not_retrieved": 0
+  },
+  "eligibility": {
+    "reports_assessed": 2,
+    "reports_excluded": 0,
+    "exclusion_reasons": {}
+  },
+  "included": {"studies_included": 2}
+}

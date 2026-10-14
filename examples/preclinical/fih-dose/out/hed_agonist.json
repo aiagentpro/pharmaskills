@@ -1,0 +1,36 @@
+{
+  "assumptions": [
+    "Km method (FDA 2005 Table 1) for species without a supplied body weight.",
+    "Human Km 37; human weight 60 kg.",
+    "Most sensitive species = lowest HED among the relevant species supplied.",
+    "NOAEL must come from adequately designed GLP toxicology studies.",
+    "Default safety factor 10; adjust for steep dose-response, severe toxicity, non-monitorable toxicity or novel mechanism (FDA 2005 section V.B)."
+  ],
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "hed_mg_per_kg": 3.2432432432432434,
+  "human_weight_kg": 60.0,
+  "mabel_dose_mg": null,
+  "mechanism": "agonist",
+  "most_sensitive_species": "monkey",
+  "mrsd_mg": 19.45945945945946,
+  "mrsd_mg_per_kg": 0.32432432432432434,
+  "recommendation": {
+    "approach": "MABEL",
+    "reason": "agonist mechanism: the EMA 2017 guideline on first-in-human trials (EMEA/CHMP/SWP/28367/07 Rev. 1) recommends a minimal anticipated biological effect level (MABEL) approach, because a NOAEL-based dose may not protect against pharmacology-driven effects at low exposure."
+  },
+  "recommended_basis": "NOAEL-based MRSD only: MABEL dose not supplied, derive it before use",
+  "recommended_starting_dose_mg": 19.45945945945946,
+  "safety_factor": 10.0,
+  "species": [
+    {
+      "animal_weight_kg": 3.0,
+      "hed_mg_per_kg": 3.2432432432432434,
+      "km": 12.0,
+      "method": "Km",
+      "noael_mg_per_kg": 10.0,
+      "species": "monkey",
+      "weight_source": "standard table"
+    }
+  ],
+  "tool": "stats hed"
+}

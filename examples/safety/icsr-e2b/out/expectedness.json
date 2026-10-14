@@ -1,0 +1,18 @@
+{
+  "events": [
+    {
+      "evidence": "no matching term in supplied label",
+      "index": 0,
+      "status": "not_listed"
+    },
+    {
+      "evidence": "exact normalised match with label term 'nausea'",
+      "index": 1,
+      "status": "listed"
+    }
+  ],
+  "label_supplied": true,
+  "listed_reaction_count": 5,
+  "note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case."
+}

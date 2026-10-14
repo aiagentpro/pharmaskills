@@ -1,0 +1,2 @@
+subject,route,dose,cmax,tmax,tlast,clast,auclast,aucinf,auc_extrap_pct,lambda_z,t_half,lambda_z_n_points,lambda_z_r2_adj,lambda_z_times,cl_label,cl,vz_label,vz,flags
+1,oral,320.0,10.5,1.12,24.37,3.28,147.23474853700378,214.92363157522956,31.494388282068783,0.048456996965774914,14.304377571096984,3,0.9999994593499586,9.05 12.12 24.37,CL/F,1.4889009535835553,Vz/F,30.72623247031101,AUC extrapolated more than 20 percent: AUCinf unreliable

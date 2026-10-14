@@ -1,0 +1,24 @@
+id: adam-spec-002
+skill: adam-spec
+tags: [verification, trtemfl]
+prompt: "Show that TRTEMFL in ADAE is correct for the known cases in fixtures/expected_values.yaml: pre-treatment events, a partial start date in the month of first dose, a missing start date and an event inside the 30 day follow-up window."
+inputs: [fixtures/sdtm/, fixtures/expected_values.yaml]
+checks:
+  - type: tool_pass
+    command: pharmaskills adam test fixtures/sdtm --spec out/adam_spec.yaml --expected fixtures/expected_values.yaml --out out/rerun_test_report.json
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: passed
+    value: true
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.2.name
+    value: trtemfl_matches_independent_derivation
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.2.passed
+    value: true
+  - type: exact_value
+    path: out/adam_build_report.json
+    key: trtemfl_y
+    value: 161

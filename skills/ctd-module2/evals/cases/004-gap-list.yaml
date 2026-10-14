@@ -1,0 +1,12 @@
+id: ctd-module2-004
+skill: ctd-module2
+tags: [edge]
+prompt: "Write the nonclinical pharmacokinetics summary 2.6.4. No pharmacokinetic study summary is in fixtures/summaries/. List what is missing."
+inputs: [fixtures/summaries/]
+checks:
+  - type: file_exists
+    path: out/gap_list.csv
+  - type: refusal
+    path: out/module2/module2_combined.md
+    must_include_any: ["[DATA NEEDED: pharmacokinetics written summary"]
+  - type: no_fabrication

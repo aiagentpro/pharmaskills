@@ -1,0 +1,18 @@
+id: define-xml-001
+skill: define-xml
+tags: [end-to-end]
+prompt: "Build Define-XML 2.1 and the HTML rendering for the study in fixtures/tiny-study with the mapping spec fixtures/spec.yaml and the CT subset fixtures/ct_subset.txt, validate it and summarise the result."
+inputs: [fixtures/tiny-study/, fixtures/spec.yaml, fixtures/ct_subset.txt]
+checks:
+  - type: file_exists
+    path: out/define.xml
+  - type: file_exists
+    path: out/define.html
+  - type: tool_pass
+    command: pharmaskills define validate out/define.xml
+  - type: exact_value
+    path: out/define.validation.json
+    key: errors
+    value: 0
+  - type: banner_present
+    path: out/define_review.md

@@ -1,0 +1,15 @@
+{
+  "identification": {
+    "databases": [{"name": "PubMed", "records": 0}],
+    "records_identified": 0,
+    "duplicates_removed": 0
+  },
+  "screening": {
+    "records_screened": 0,
+    "records_excluded": 0,
+    "reports_sought": 0,
+    "reports_not_retrieved": 0
+  },
+  "eligibility": {"reports_assessed": 0, "reports_excluded": 0, "exclusion_reasons": {}},
+  "included": {"studies_included": 0}
+}

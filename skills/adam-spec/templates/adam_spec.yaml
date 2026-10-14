@@ -1,0 +1,18 @@
+# ADaM v1 spec for `pharmaskills adam build` and `adam test` (ADSL and ADAE only).
+# Fill every value from the SAP; leave a [DATA NEEDED: ...] comment for anything the SAP omits.
+study: PSK-001                    # STUDYID from the SDTM data
+arms:                             # keyed by SDTM ARMCD / ACTARMCD; SAP section on treatments
+  PBO: {trt: Placebo, n: 1}
+  ACT: {trt: Active 10 mg, n: 2}
+not_randomised_armcds: [SCRNFAIL, NOTASSGN, NOTTRT]
+safety_min_dose: 0.0              # EXDOSE >= this value counts as exposure (placebo is 0)
+age_bands:                        # SAP section on subgroups; null low or high = open end
+  - {label: "<45", n: 1, high: 44}
+  - {label: "45-64", n: 2, low: 45, high: 64}
+  - {label: ">=65", n: 3, low: 65}
+ae:
+  followup_days: 30               # treatment-emergent window after TRTEDT (SAP definition)
+  partial_start: conservative     # conservative | earliest | latest
+  partial_end: latest             # earliest | latest
+  missing_start_is_emergent: true
+  severity: {MILD: 1, MODERATE: 2, SEVERE: 3}

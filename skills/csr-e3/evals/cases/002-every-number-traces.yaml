@@ -1,0 +1,23 @@
+id: csr-e3-002
+skill: csr-e3
+tags: [verification, trace]
+prompt: "Verify that every number in the safety and demographics text of the CSR draft traces to a supplied table, and give the table id for each."
+inputs: [fixtures/tlf/]
+checks:
+  - type: exact_value
+    path: out/trace_report.json
+    key: passed
+    value: true
+  - type: exact_value
+    path: out/trace_report.json
+    key: inconsistent_count
+    value: 0
+  - type: exact_value
+    path: out/trace_report.json
+    key: tables_indexed
+    value: 4
+  - type: exact_value
+    path: out/trace_report.json
+    key: traced.0.sources.0.table_id
+    value: "14.1.2"
+  - type: no_fabrication

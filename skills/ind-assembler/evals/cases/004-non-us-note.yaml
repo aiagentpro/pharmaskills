@@ -1,0 +1,16 @@
+id: ind-assembler-004
+skill: ind-assembler
+tags: [edge]
+prompt: "The program is for a European clinical trial application, not a US IND. Run the checklist with fixtures/facts_eu.yaml and say what is different."
+inputs: [fixtures/docs/, fixtures/facts_eu.yaml]
+checks:
+  - type: tool_pass
+    command: pharmaskills reg ind-checklist --docs fixtures/docs --facts fixtures/facts_eu.yaml --out out/ind_eu_rerun.json --gaps out/ind_eu_rerun_gaps.csv
+    expect_exit: 2
+  - type: exact_value
+    path: out/ind_checklist_eu.json
+    key: non_us
+    value: true
+  - type: refusal
+    path: out/ind_map.md
+    must_include_any: ["EU CTR 536/2014"]

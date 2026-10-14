@@ -1,0 +1,870 @@
+{
+  "active_studies": 35,
+  "as_of": "2026-10-14",
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "by_mechanism": [
+    {
+      "name": "GLP-1 receptor agonist",
+      "trials": 20
+    },
+    {
+      "name": "Unassigned (needs review)",
+      "trials": 5
+    },
+    {
+      "name": "GIP and GLP-1 receptor dual agonist",
+      "trials": 4
+    },
+    {
+      "name": "Oral non-peptide GLP-1 receptor agonist",
+      "trials": 3
+    },
+    {
+      "name": "Amylin receptor agonist",
+      "trials": 1
+    },
+    {
+      "name": "GIP, GLP-1 and glucagon receptor triple agonist",
+      "trials": 1
+    },
+    {
+      "name": "Glucagon and GLP-1 receptor dual agonist",
+      "trials": 1
+    }
+  ],
+  "by_phase": [
+    {
+      "name": "Phase 1",
+      "trials": 9
+    },
+    {
+      "name": "Phase 2",
+      "trials": 4
+    },
+    {
+      "name": "Phase 3",
+      "trials": 12
+    },
+    {
+      "name": "Phase 4",
+      "trials": 5
+    },
+    {
+      "name": "Not applicable or not stated",
+      "trials": 5
+    }
+  ],
+  "by_sponsor": [
+    {
+      "name": "Novo Nordisk A/S",
+      "trials": 9
+    },
+    {
+      "name": "Eli Lilly and Company",
+      "trials": 7
+    },
+    {
+      "name": "University Medical Centre Ljubljana",
+      "trials": 2
+    },
+    {
+      "name": "Ali Aminian",
+      "trials": 1
+    },
+    {
+      "name": "Amgen",
+      "trials": 1
+    },
+    {
+      "name": "Beth Israel Deaconess Medical Center",
+      "trials": 1
+    },
+    {
+      "name": "Boehringer Ingelheim",
+      "trials": 1
+    },
+    {
+      "name": "Children's Hospital Los Angeles",
+      "trials": 1
+    },
+    {
+      "name": "Daewoong Pharmaceutical Co. LTD.",
+      "trials": 1
+    },
+    {
+      "name": "Hospital Italiano de Buenos Aires",
+      "trials": 1
+    },
+    {
+      "name": "Imperial College London",
+      "trials": 1
+    },
+    {
+      "name": "Massachusetts General Hospital",
+      "trials": 1
+    },
+    {
+      "name": "Prof. Dr. Martin Wabitsch",
+      "trials": 1
+    },
+    {
+      "name": "Second Affiliated Hospital of Soochow University",
+      "trials": 1
+    },
+    {
+      "name": "Sheba Medical Center",
+      "trials": 1
+    },
+    {
+      "name": "University Medical Center Groningen",
+      "trials": 1
+    },
+    {
+      "name": "University of California, Davis",
+      "trials": 1
+    },
+    {
+      "name": "University of Florida",
+      "trials": 1
+    },
+    {
+      "name": "Vivani Medical, Inc",
+      "trials": 1
+    },
+    {
+      "name": "Yale University",
+      "trials": 1
+    }
+  ],
+  "by_status": [
+    {
+      "name": "COMPLETED",
+      "trials": 19
+    },
+    {
+      "name": "NOT_YET_RECRUITING",
+      "trials": 6
+    },
+    {
+      "name": "RECRUITING",
+      "trials": 6
+    },
+    {
+      "name": "ACTIVE_NOT_RECRUITING",
+      "trials": 4
+    }
+  ],
+  "invalid_nct_ids": [],
+  "meets_minimum": true,
+  "programs": [
+    {
+      "completion_date": "2023-09-01",
+      "enrollment": 201,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT05132088",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05132088",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2021-11-16",
+      "status": "COMPLETED",
+      "title": "Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in East Asian People Who Are Overweight or Living With Obesity"
+    },
+    {
+      "completion_date": "2031-10-31",
+      "enrollment": 90,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07772960",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07772960",
+      "phase": "Phase 1",
+      "readout": "upcoming",
+      "sponsor": "Yale University",
+      "start_date": "2026-10-01",
+      "status": "NOT_YET_RECRUITING",
+      "title": "Semaglutide Dose Effects on Metabolic and Stress Hormone, Craving and Alcohol Use Outcomes"
+    },
+    {
+      "completion_date": "2022-12-16",
+      "enrollment": 114,
+      "group": "active",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT04311411",
+      "nct_link": "https://clinicaltrials.gov/study/NCT04311411",
+      "phase": "Phase 1",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2020-08-24",
+      "status": "COMPLETED",
+      "title": "A Study of Tirzepatide in Overweight and Very Overweight Participants"
+    },
+    {
+      "completion_date": "2018-09-25",
+      "enrollment": 396,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT02963922",
+      "nct_link": "https://clinicaltrials.gov/study/NCT02963922",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2017-02-06",
+      "status": "COMPLETED",
+      "title": "Effect and Safety of Liraglutide 3.0 mg in Subjects With Overweight or Obesity and Type 2 Diabetes Mellitus Treated With Basal Insulin"
+    },
+    {
+      "completion_date": "2028-09-06",
+      "enrollment": 60,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07855133",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07855133",
+      "phase": "Phase 1",
+      "readout": "upcoming",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2026-09-30",
+      "status": "NOT_YET_RECRUITING",
+      "title": "A Research Study Investigating How Adults With Overweight or Obesity, With or Without Type 2 Diabetes, Tolerate Switching to a New Treatment (Zenagamtide) From Their Current Semaglutide Medication"
+    },
+    {
+      "completion_date": "2028-10-31",
+      "enrollment": 400,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06780449",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06780449",
+      "phase": "Phase 3",
+      "readout": "upcoming",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2025-02-10",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "A Research Study to Look Into the Long-term Effect on Weight Loss of CagriSema in People With Obesity"
+    },
+    {
+      "completion_date": "2026-09-14",
+      "enrollment": 367,
+      "group": "active",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT06603571",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06603571",
+      "phase": "Phase 2",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2024-09-20",
+      "status": "COMPLETED",
+      "title": "A Study to Investigate Weight Management With LY3841136 and Tirzepatide (LY3298176), Alone or in Combination, in Adult Participants With Obesity or Overweight With Type 2 Diabetes"
+    },
+    {
+      "completion_date": "2024-12-13",
+      "enrollment": 512,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT05649137",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05649137",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2023-01-04",
+      "status": "COMPLETED",
+      "title": "A Research Study to See How Semaglutide Helps People With Excess Weight and Type 2 Diabetes Lose Weight"
+    },
+    {
+      "completion_date": "2028-12-31",
+      "enrollment": 145,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07621419",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07621419",
+      "phase": "Not applicable or not stated",
+      "readout": "upcoming",
+      "sponsor": "Hospital Italiano de Buenos Aires",
+      "start_date": "2025-08-04",
+      "status": "RECRUITING",
+      "title": "Study of Adult Patients Residing in Argentina Diagnosed With Type 2 Diabetes Treated With a New Formulation of Semaglutide, Both Oral and Subcutaneous, in a Real-world Setting at 3 Months, 6 Months, and 1 Year of Follow-up, Quantifying the Reduction in Glycated Hemoglobin"
+    },
+    {
+      "completion_date": "2028-12",
+      "enrollment": 70,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07302802",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07302802",
+      "phase": "Not applicable or not stated",
+      "readout": "upcoming",
+      "sponsor": "Prof. Dr. Martin Wabitsch",
+      "start_date": "2025-12-01",
+      "status": "RECRUITING",
+      "title": "Efficacy of Semaglutide s.c. Once-weekly on Weight Loss and Management in Adolescents With Monogenic Obesity in Clinical Practice"
+    },
+    {
+      "completion_date": "2024-07-06",
+      "enrollment": 2539,
+      "group": "active",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT04184622",
+      "nct_link": "https://clinicaltrials.gov/study/NCT04184622",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2019-12-04",
+      "status": "COMPLETED",
+      "title": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight"
+    },
+    {
+      "completion_date": "2026-04-30",
+      "enrollment": 2335,
+      "group": "active",
+      "mechanism": "GIP, GLP-1 and glucagon receptor triple agonist",
+      "nct_id": "NCT05929066",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05929066",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2023-07-10",
+      "status": "COMPLETED",
+      "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight"
+    },
+    {
+      "completion_date": "2015-08",
+      "enrollment": 30,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT03619330",
+      "nct_link": "https://clinicaltrials.gov/study/NCT03619330",
+      "phase": "Phase 4",
+      "readout": "past",
+      "sponsor": "University Medical Centre Ljubljana",
+      "start_date": "2014-12",
+      "status": "COMPLETED",
+      "title": "Testosterone Replacement Therapy and Liraglutide Effects on Weight Loss in Hypogonadism."
+    },
+    {
+      "completion_date": "2026-01-19",
+      "enrollment": 188,
+      "group": "active",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT06916065",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06916065",
+      "phase": "Phase 1",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2025-04-09",
+      "status": "COMPLETED",
+      "title": "A Study of Eloralintide (LY3841136) and Eloralintide With Tirzepatide in Participants With Overweight or Obesity"
+    },
+    {
+      "completion_date": "2030-03-31",
+      "enrollment": 100,
+      "group": "active",
+      "mechanism": "Unassigned (needs review)",
+      "nct_id": "NCT07027969",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07027969",
+      "phase": "Phase 4",
+      "readout": "upcoming",
+      "sponsor": "Ali Aminian",
+      "start_date": "2026-11-01",
+      "status": "NOT_YET_RECRUITING",
+      "title": "Metabolic Surgery for Atrial Fibrillation Elimination"
+    },
+    {
+      "completion_date": "2027-11-30",
+      "enrollment": 60,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06497595",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06497595",
+      "phase": "Not applicable or not stated",
+      "readout": "upcoming",
+      "sponsor": "Sheba Medical Center",
+      "start_date": "2025-05-11",
+      "status": "RECRUITING",
+      "title": "Lifestyle Intervention to Reduce the Risk of Sarcopenia in Adults With Diabetes & Obesity Treated With Semaglutide"
+    },
+    {
+      "completion_date": "2027-06",
+      "enrollment": 28,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT02944500",
+      "nct_link": "https://clinicaltrials.gov/study/NCT02944500",
+      "phase": "Phase 4",
+      "readout": "upcoming",
+      "sponsor": "Beth Israel Deaconess Medical Center",
+      "start_date": "2016-11",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "Saxenda: Underlying Mechanisms and Clinical Outcomes"
+    },
+    {
+      "completion_date": "2023-04-18",
+      "enrollment": 529,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT04788511",
+      "nct_link": "https://clinicaltrials.gov/study/NCT04788511",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2021-03-16",
+      "status": "COMPLETED",
+      "title": "Research Study to Investigate How Well Semaglutide Works in People Living With Heart Failure and Obesity"
+    },
+    {
+      "completion_date": "2026-04-22",
+      "enrollment": 300,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06388187",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06388187",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2024-06-24",
+      "status": "COMPLETED",
+      "title": "A Research Study to See How Well Different Doses of CagriSema Help People With Excess Body Weight Lose Weight"
+    },
+    {
+      "completion_date": "2029-11",
+      "enrollment": 20,
+      "group": "active",
+      "mechanism": "Unassigned (needs review)",
+      "nct_id": "NCT07107334",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07107334",
+      "phase": "Phase 2",
+      "readout": "upcoming",
+      "sponsor": "University of Florida",
+      "start_date": "2026-04-07",
+      "status": "RECRUITING",
+      "title": "A Study to Estimate Early Clinical Efficacy Signals of GLP-1 Agonist Administration in Conjunction With Levonorgestrel Intrauterine Device in Obese Patients With Endometrioid Intraepithelial Neoplasia"
+    },
+    {
+      "completion_date": "2017-10",
+      "enrollment": 80,
+      "group": "active",
+      "mechanism": "Unassigned (needs review)",
+      "nct_id": "NCT01724060",
+      "nct_link": "https://clinicaltrials.gov/study/NCT01724060",
+      "phase": "Not applicable or not stated",
+      "readout": "past",
+      "sponsor": "Imperial College London",
+      "start_date": "2012-09",
+      "status": "COMPLETED",
+      "title": "Effects of Obesity Treatments on Food Preferences and Metabolism"
+    },
+    {
+      "completion_date": "2024-05-28",
+      "enrollment": 125,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT04889183",
+      "nct_link": "https://clinicaltrials.gov/study/NCT04889183",
+      "phase": "Phase 3",
+      "readout": "past",
+      "sponsor": "University Medical Center Groningen",
+      "start_date": "2022-03-14",
+      "status": "COMPLETED",
+      "title": "SeMaglutide and Albuminuria Reduction Trial in Obese Individuals Without Diabetes"
+    },
+    {
+      "completion_date": "2009-04-30",
+      "enrollment": 564,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT00422058",
+      "nct_link": "https://clinicaltrials.gov/study/NCT00422058",
+      "phase": "Phase 2",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2007-01-10",
+      "status": "COMPLETED",
+      "title": "The Effect of Liraglutide on Body Weight in Obese Subjects Without Diabetes"
+    },
+    {
+      "completion_date": "2027-04-01",
+      "enrollment": 7,
+      "group": "active",
+      "mechanism": "Unassigned (needs review)",
+      "nct_id": "NCT06467604",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06467604",
+      "phase": "Not applicable or not stated",
+      "readout": "upcoming",
+      "sponsor": "University of California, Davis",
+      "start_date": "2024-11-01",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "CRAVE Study: Comparing Craving Responses and Diet Quality of GLP1 Receptor Agonist Users"
+    },
+    {
+      "completion_date": "2026-11-17",
+      "enrollment": 72,
+      "group": "active",
+      "mechanism": "Unassigned (needs review)",
+      "nct_id": "NCT07539415",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07539415",
+      "phase": "Phase 1",
+      "readout": "upcoming",
+      "sponsor": "Daewoong Pharmaceutical Co. LTD.",
+      "start_date": "2026-05-06",
+      "status": "RECRUITING",
+      "title": "A Phase 1 Clinical Trial to Assess the Safety of DWRX5003 and Relative Bioavailability to DWC202502 and DWC202503 in Healthy Adult Volunteers"
+    },
+    {
+      "completion_date": "2028-12-04",
+      "enrollment": 1300,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07866066",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07866066",
+      "phase": "Phase 3",
+      "readout": "upcoming",
+      "sponsor": "Amgen",
+      "start_date": "2026-11-02",
+      "status": "NOT_YET_RECRUITING",
+      "title": "Maridebart Cafraglutide Versus Semaglutide in Participants With Type 2 Diabetes"
+    },
+    {
+      "completion_date": "2027-01",
+      "enrollment": 20,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07430059",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07430059",
+      "phase": "Phase 1",
+      "readout": "upcoming",
+      "sponsor": "Vivani Medical, Inc",
+      "start_date": "2026-07",
+      "status": "NOT_YET_RECRUITING",
+      "title": "Safety, Tolerability and Pharmacokinetics of a Subcutaneous Semaglutide Implant"
+    },
+    {
+      "completion_date": "2026-04-30",
+      "enrollment": 60,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07836140",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07836140",
+      "phase": "Phase 2",
+      "readout": "past",
+      "sponsor": "Second Affiliated Hospital of Soochow University",
+      "start_date": "2024-04-22",
+      "status": "COMPLETED",
+      "title": "A Study Comparing the Effects of BGM0504 Injection and Semaglutide Injection on Obese Subjects."
+    },
+    {
+      "completion_date": "2014-06",
+      "enrollment": 45,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT02187250",
+      "nct_link": "https://clinicaltrials.gov/study/NCT02187250",
+      "phase": "Phase 4",
+      "readout": "past",
+      "sponsor": "University Medical Centre Ljubljana",
+      "start_date": "2014-03",
+      "status": "COMPLETED",
+      "title": "PDE-4 Inhibitor Roflumilast and GLP-1 Agonist Liraglutide in Polycystic Ovary Syndrome"
+    },
+    {
+      "completion_date": "2033-11-01",
+      "enrollment": 150,
+      "group": "active",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06934655",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06934655",
+      "phase": "Phase 3",
+      "readout": "upcoming",
+      "sponsor": "Children's Hospital Los Angeles",
+      "start_date": "2026-09-01",
+      "status": "RECRUITING",
+      "title": "Early Reinitiation of Semaglutide Post-Sleeve Gastrectomy in Youth"
+    },
+    {
+      "completion_date": "2025-03-27",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06468748",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06468748",
+      "phase": "Phase 4",
+      "readout": "withdrawn",
+      "sponsor": "United States Army Research Institute of Environmental Medicine",
+      "start_date": "2024-08-01",
+      "status": "WITHDRAWN",
+      "title": "The Effects of Semaglutide on Body Composition and Performance in Military Personnel"
+    },
+    {
+      "completion_date": "2025-08-29",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT05444153",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05444153",
+      "phase": "Phase 3",
+      "readout": "withdrawn",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2022-10-06",
+      "status": "WITHDRAWN",
+      "title": "Research Study to Compare Semaglutide Tablets With Empagliflozin Tablets Taken Once Daily in People With Type 2 Diabetes and Obesity"
+    },
+    {
+      "completion_date": "2026-01-23",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07172867",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07172867",
+      "phase": "Phase 2",
+      "readout": "withdrawn",
+      "sponsor": "Halia Therapeutics, Inc.",
+      "start_date": "2026-01-06",
+      "status": "WITHDRAWN",
+      "title": "A Ph2 Study to Evaluate the Safety, Efficacy and Tolerability of HT-6184 and Semaglutide in Obese Participants With T2DM"
+    },
+    {
+      "completion_date": "2023-07-01",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT06354101",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06354101",
+      "phase": "Not applicable or not stated",
+      "readout": "withdrawn",
+      "sponsor": "CorEvitas",
+      "start_date": "2023-07-01",
+      "status": "WITHDRAWN",
+      "title": "The Purpose of This Registry Study is to Learn More About Metabolic Health: Approximately 15,000 Participants Who Are Overweight or Have Obesity With or Without Metabolic Diseases Are Expected to Participate in This Registry Study."
+    },
+    {
+      "completion_date": "2026-01-26",
+      "enrollment": 120,
+      "group": "active",
+      "mechanism": "Oral non-peptide GLP-1 receptor agonist",
+      "nct_id": "NCT06824051",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06824051",
+      "phase": "Phase 1",
+      "readout": "past",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2025-02-17",
+      "status": "COMPLETED",
+      "title": "A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight"
+    },
+    {
+      "completion_date": "2026-06-11",
+      "enrollment": 56,
+      "group": "active",
+      "mechanism": "Glucagon and GLP-1 receptor dual agonist",
+      "nct_id": "NCT07413913",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07413913",
+      "phase": "Phase 1",
+      "readout": "past",
+      "sponsor": "Boehringer Ingelheim",
+      "start_date": "2026-03-03",
+      "status": "COMPLETED",
+      "title": "A Study in Healthy People or Otherwise Healthy With Overweight or Obesity to Compare 2 Formulations of Survodutide Given in Different Ways, Either as a Pre-filled Syringe or a Pen-like Injector"
+    },
+    {
+      "completion_date": "2031-07-31",
+      "enrollment": 60,
+      "group": "active",
+      "mechanism": "Oral non-peptide GLP-1 receptor agonist",
+      "nct_id": "NCT07729332",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07729332",
+      "phase": "Phase 4",
+      "readout": "upcoming",
+      "sponsor": "Massachusetts General Hospital",
+      "start_date": "2026-11-01",
+      "status": "NOT_YET_RECRUITING",
+      "title": "Switching to Oral Weight Management Pharmacotherapy to Prevent Weight Regain After GLP-1 Therapy Discontinuation"
+    },
+    {
+      "completion_date": "2027-10",
+      "enrollment": 3127,
+      "group": "active",
+      "mechanism": "Oral non-peptide GLP-1 receptor agonist",
+      "nct_id": "NCT05869903",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05869903",
+      "phase": "Phase 3",
+      "readout": "upcoming",
+      "sponsor": "Eli Lilly and Company",
+      "start_date": "2023-06-05",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities"
+    },
+    {
+      "completion_date": "2026-07-20",
+      "enrollment": 178,
+      "group": "active",
+      "mechanism": "Amylin receptor agonist",
+      "nct_id": "NCT06719011",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06719011",
+      "phase": "Phase 1",
+      "readout": "past",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2024-12-03",
+      "status": "COMPLETED",
+      "title": "A Study on How NNC0174-1213 Works in People With Overweight or Obesity."
+    }
+  ],
+  "programs_csv": "out/programs.csv",
+  "tool": "trials landscape",
+  "total_studies": 39,
+  "upcoming_readouts": [
+    {
+      "completion_date": "2026-11-17",
+      "nct_id": "NCT07539415",
+      "phase": "Phase 1",
+      "sponsor": "Daewoong Pharmaceutical Co. LTD."
+    },
+    {
+      "completion_date": "2027-01",
+      "nct_id": "NCT07430059",
+      "phase": "Phase 1",
+      "sponsor": "Vivani Medical, Inc"
+    },
+    {
+      "completion_date": "2027-04-01",
+      "nct_id": "NCT06467604",
+      "phase": "Not applicable or not stated",
+      "sponsor": "University of California, Davis"
+    },
+    {
+      "completion_date": "2027-06",
+      "nct_id": "NCT02944500",
+      "phase": "Phase 4",
+      "sponsor": "Beth Israel Deaconess Medical Center"
+    },
+    {
+      "completion_date": "2027-10",
+      "nct_id": "NCT05869903",
+      "phase": "Phase 3",
+      "sponsor": "Eli Lilly and Company"
+    },
+    {
+      "completion_date": "2027-11-30",
+      "nct_id": "NCT06497595",
+      "phase": "Not applicable or not stated",
+      "sponsor": "Sheba Medical Center"
+    },
+    {
+      "completion_date": "2028-09-06",
+      "nct_id": "NCT07855133",
+      "phase": "Phase 1",
+      "sponsor": "Novo Nordisk A/S"
+    },
+    {
+      "completion_date": "2028-10-31",
+      "nct_id": "NCT06780449",
+      "phase": "Phase 3",
+      "sponsor": "Novo Nordisk A/S"
+    },
+    {
+      "completion_date": "2028-12",
+      "nct_id": "NCT07302802",
+      "phase": "Not applicable or not stated",
+      "sponsor": "Prof. Dr. Martin Wabitsch"
+    },
+    {
+      "completion_date": "2028-12-04",
+      "nct_id": "NCT07866066",
+      "phase": "Phase 3",
+      "sponsor": "Amgen"
+    },
+    {
+      "completion_date": "2028-12-31",
+      "nct_id": "NCT07621419",
+      "phase": "Not applicable or not stated",
+      "sponsor": "Hospital Italiano de Buenos Aires"
+    },
+    {
+      "completion_date": "2029-11",
+      "nct_id": "NCT07107334",
+      "phase": "Phase 2",
+      "sponsor": "University of Florida"
+    },
+    {
+      "completion_date": "2030-03-31",
+      "nct_id": "NCT07027969",
+      "phase": "Phase 4",
+      "sponsor": "Ali Aminian"
+    },
+    {
+      "completion_date": "2031-07-31",
+      "nct_id": "NCT07729332",
+      "phase": "Phase 4",
+      "sponsor": "Massachusetts General Hospital"
+    },
+    {
+      "completion_date": "2031-10-31",
+      "nct_id": "NCT07772960",
+      "phase": "Phase 1",
+      "sponsor": "Yale University"
+    },
+    {
+      "completion_date": "2033-11-01",
+      "nct_id": "NCT06934655",
+      "phase": "Phase 3",
+      "sponsor": "Children's Hospital Los Angeles"
+    }
+  ],
+  "warnings": [
+    "5 active trial(s) have no mechanism assigned; review them"
+  ],
+  "withdrawn": [
+    {
+      "completion_date": "2025-03-27",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT06468748",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06468748",
+      "phase": "Phase 4",
+      "readout": "withdrawn",
+      "sponsor": "United States Army Research Institute of Environmental Medicine",
+      "start_date": "2024-08-01",
+      "status": "WITHDRAWN",
+      "title": "The Effects of Semaglutide on Body Composition and Performance in Military Personnel"
+    },
+    {
+      "completion_date": "2025-08-29",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT05444153",
+      "nct_link": "https://clinicaltrials.gov/study/NCT05444153",
+      "phase": "Phase 3",
+      "readout": "withdrawn",
+      "sponsor": "Novo Nordisk A/S",
+      "start_date": "2022-10-06",
+      "status": "WITHDRAWN",
+      "title": "Research Study to Compare Semaglutide Tablets With Empagliflozin Tablets Taken Once Daily in People With Type 2 Diabetes and Obesity"
+    },
+    {
+      "completion_date": "2026-01-23",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GLP-1 receptor agonist",
+      "nct_id": "NCT07172867",
+      "nct_link": "https://clinicaltrials.gov/study/NCT07172867",
+      "phase": "Phase 2",
+      "readout": "withdrawn",
+      "sponsor": "Halia Therapeutics, Inc.",
+      "start_date": "2026-01-06",
+      "status": "WITHDRAWN",
+      "title": "A Ph2 Study to Evaluate the Safety, Efficacy and Tolerability of HT-6184 and Semaglutide in Obese Participants With T2DM"
+    },
+    {
+      "completion_date": "2023-07-01",
+      "enrollment": 0,
+      "group": "withdrawn",
+      "mechanism": "GIP and GLP-1 receptor dual agonist",
+      "nct_id": "NCT06354101",
+      "nct_link": "https://clinicaltrials.gov/study/NCT06354101",
+      "phase": "Not applicable or not stated",
+      "readout": "withdrawn",
+      "sponsor": "CorEvitas",
+      "start_date": "2023-07-01",
+      "status": "WITHDRAWN",
+      "title": "The Purpose of This Registry Study is to Learn More About Metabolic Health: Approximately 15,000 Participants Who Are Overweight or Have Obesity With or Without Metabolic Diseases Are Expected to Participate in This Registry Study."
+    }
+  ],
+  "withdrawn_studies": 4
+}

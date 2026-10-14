@@ -1,0 +1,9 @@
+{
+ "connector": "pubmed",
+ "count": 0,
+ "pmids": [],
+ "query_translation": "zzqxjk[Title/Abstract] AND \"quantum frobnication\"[Title/Abstract]",
+ "records": [],
+ "retrieved_at": "2026-10-14T15:09:53+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=zzqxjk%5BTitle%2FAbstract%5D+AND+%22quantum+frobnication%22%5BTitle%2FAbstract%5D&retmax=5&retmode=json&sort=relevance"
+}

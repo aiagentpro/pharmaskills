@@ -1,0 +1,18 @@
+id: crf-cdash-003
+skill: crf-cdash
+tags: [verification]
+prompt: "Resolve the collected AE values to controlled terminology submission values with term codes and codelist ids."
+inputs: [fixtures/fields/ae.csv, fixtures/ct_subset.txt]
+checks:
+  - type: exact_value
+    path: out/cdash_ae.json
+    key: fields.4.values.0.codelist_code
+    value: C66769
+  - type: exact_value
+    path: out/cdash_ae.json
+    key: fields.4.values.0.term_code
+    value: C41338
+  - type: exact_value
+    path: out/cdash_ae.json
+    key: ct_version
+    value: ct_subset

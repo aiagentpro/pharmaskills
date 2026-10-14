@@ -1,0 +1,262 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "cdash_metadata": "authored-0.1",
+  "ct_version": "ct_subset",
+  "fields": [
+    {
+      "cdash_label": "Adverse event term",
+      "codelist": null,
+      "core": "HR",
+      "field_label": "Adverse event term",
+      "flag": "",
+      "match": "exact",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [],
+      "variable": "AETERM"
+    },
+    {
+      "cdash_label": "Adverse event start date",
+      "codelist": null,
+      "core": "HR",
+      "field_label": "Start date",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [],
+      "variable": "AESTDAT"
+    },
+    {
+      "cdash_label": "Adverse event end date",
+      "codelist": null,
+      "core": "RC",
+      "field_label": "End date",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [],
+      "variable": "AEENDAT"
+    },
+    {
+      "cdash_label": "Adverse event ongoing",
+      "codelist": "NY",
+      "core": "RC",
+      "field_label": "Ongoing",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "Y",
+          "term_code": "C49488",
+          "value": "Y"
+        },
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "N",
+          "term_code": "C49487",
+          "value": "N"
+        }
+      ],
+      "variable": "AEONGO"
+    },
+    {
+      "cdash_label": "Severity",
+      "codelist": "AESEV",
+      "core": "HR",
+      "field_label": "Severity",
+      "flag": "",
+      "match": "exact",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "AESEV",
+          "codelist_code": "C66769",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "MILD",
+          "term_code": "C41338",
+          "value": "MILD"
+        },
+        {
+          "codelist": "AESEV",
+          "codelist_code": "C66769",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "MODERATE",
+          "term_code": "C41339",
+          "value": "MODERATE"
+        },
+        {
+          "codelist": "AESEV",
+          "codelist_code": "C66769",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "SEVERE",
+          "term_code": "C41340",
+          "value": "SEVERE"
+        }
+      ],
+      "variable": "AESEV"
+    },
+    {
+      "cdash_label": "Serious event",
+      "codelist": "NY",
+      "core": "HR",
+      "field_label": "Serious",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "Y",
+          "term_code": "C49488",
+          "value": "Y"
+        },
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "N",
+          "term_code": "C49487",
+          "value": "N"
+        }
+      ],
+      "variable": "AESER"
+    },
+    {
+      "cdash_label": "Causality",
+      "codelist": null,
+      "core": "HR",
+      "field_label": "Relationship to study drug",
+      "flag": "variable metadata uncertain: CDASH uses a sponsor-defined causality scale; no standard codelist is assumed here.",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": true,
+      "values": [],
+      "variable": "AEREL"
+    },
+    {
+      "cdash_label": "Action taken with study treatment",
+      "codelist": "ACN",
+      "core": "HR",
+      "field_label": "Action taken with study drug",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "ACN",
+          "codelist_code": "C66767",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "DOSE NOT CHANGED",
+          "term_code": "C49504",
+          "value": "DOSE NOT CHANGED"
+        },
+        {
+          "codelist": "ACN",
+          "codelist_code": "C66767",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "DRUG INTERRUPTED",
+          "term_code": "C49501",
+          "value": "DRUG INTERRUPTED"
+        },
+        {
+          "codelist": "ACN",
+          "codelist_code": "C66767",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "DRUG WITHDRAWN",
+          "term_code": "C49502",
+          "value": "DRUG WITHDRAWN"
+        }
+      ],
+      "variable": "AEACN"
+    },
+    {
+      "cdash_label": "Outcome of adverse event",
+      "codelist": "OUT",
+      "core": "RC",
+      "field_label": "Outcome",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "OUT",
+          "codelist_code": "C66768",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "RECOVERED/RESOLVED",
+          "term_code": "C49498",
+          "value": "RECOVERED/RESOLVED"
+        },
+        {
+          "codelist": "OUT",
+          "codelist_code": "C66768",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "RECOVERING/RESOLVING",
+          "term_code": "C49496",
+          "value": "RECOVERING/RESOLVING"
+        },
+        {
+          "codelist": "OUT",
+          "codelist_code": "C66768",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "NOT RECOVERED/NOT RESOLVED",
+          "term_code": "C49494",
+          "value": "NOT RECOVERED/NOT RESOLVED"
+        },
+        {
+          "codelist": "OUT",
+          "codelist_code": "C66768",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "FATAL",
+          "term_code": "C48275",
+          "value": "FATAL"
+        },
+        {
+          "codelist": "OUT",
+          "codelist_code": "C66768",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "UNKNOWN",
+          "term_code": "C17998",
+          "value": "UNKNOWN"
+        }
+      ],
+      "variable": "AEOUT"
+    }
+  ],
+  "form": "AE",
+  "mapped": 9,
+  "missing_highly_recommended": [],
+  "passed": true,
+  "tool": "cdash map",
+  "unknown_fields": [],
+  "unresolved_values": []
+}

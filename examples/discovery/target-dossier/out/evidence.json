@@ -1,0 +1,139 @@
+{
+ "target": {
+  "symbol": "EGFR",
+  "ensembl_id": "ENSG00000146648",
+  "uniprot": "P00533",
+  "disease_query": "non-small cell lung cancer",
+  "disease_id": "MONDO_0005233"
+ },
+ "evidence_level": "high",
+ "versions": {
+  "open_targets": "Open Targets Platform 26.09 (API 26.9.0)",
+  "chembl": "ChEMBL_37",
+  "uniprot": "UniProtKB REST, retrieved 2026-10-14",
+  "pubmed": "NCBI E-utilities, retrieved 2026-10-14"
+ },
+ "approved_drugs": [
+  {
+   "name": "gefitinib",
+   "chembl_id": "CHEMBL939",
+   "max_phase": "4.0",
+   "first_approval": 2003,
+   "egfr_activity_records": 463
+  },
+  {
+   "name": "erlotinib",
+   "chembl_id": "CHEMBL553",
+   "max_phase": "4.0",
+   "first_approval": 2004,
+   "egfr_activity_records": 349
+  },
+  {
+   "name": "osimertinib",
+   "chembl_id": "CHEMBL3353410",
+   "max_phase": "4.0",
+   "first_approval": 2015,
+   "egfr_activity_records": 485
+  }
+ ],
+ "approved_drug_count": 3,
+ "claims": [
+  {
+   "claim": "EGFR resolves to Ensembl ENSG00000146648 (epidermal growth factor receptor)",
+   "source": "Open Targets",
+   "source_id": "ENSG00000146648",
+   "url": "https://platform.opentargets.org/target/ENSG00000146648",
+   "retrieved_at": "2026-10-14T15:01:39+00:00"
+  },
+  {
+   "claim": "Association of EGFR with non-small cell lung carcinoma has overall score 0.850; EGFR has 5860 associated diseases in total",
+   "source": "Open Targets",
+   "source_id": "ENSG00000146648:MONDO_0005233",
+   "url": "https://platform.opentargets.org/evidence/ENSG00000146648/MONDO_0005233",
+   "retrieved_at": "2026-10-14T15:02:00+00:00"
+  },
+  {
+   "claim": "Association of EGFR with lung adenocarcinoma has overall score 0.774; EGFR has 5860 associated diseases in total",
+   "source": "Open Targets",
+   "source_id": "ENSG00000146648:MONDO_0005061",
+   "url": "https://platform.opentargets.org/evidence/ENSG00000146648/MONDO_0005061",
+   "retrieved_at": "2026-10-14T15:02:00+00:00"
+  },
+  {
+   "claim": "Tractability: small-molecule approved drug (SM Approved Drug true) and antibody approved drug (AB Approved Drug true)",
+   "source": "Open Targets",
+   "source_id": "ENSG00000146648:tractability",
+   "url": "https://platform.opentargets.org/target/ENSG00000146648",
+   "retrieved_at": "2026-10-14T15:01:41+00:00"
+  },
+  {
+   "claim": "UniProtKB reviewed entry P00533 (EGFR_HUMAN), receptor tyrosine kinase, 1210 amino acids, Homo sapiens",
+   "source": "UniProt",
+   "source_id": "UniProt:P00533",
+   "url": "https://rest.uniprot.org/uniprotkb/P00533",
+   "retrieved_at": "2026-10-14T15:01:42+00:00"
+  },
+  {
+   "claim": "gefitinib (CHEMBL939) has ChEMBL max phase 4.0 (first approval 2003) and 463 activity records against EGFR (CHEMBL203)",
+   "source": "ChEMBL",
+   "source_id": "CHEMBL939",
+   "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL939/",
+   "retrieved_at": "2026-10-14T15:12:12+00:00"
+  },
+  {
+   "claim": "erlotinib (CHEMBL553) has ChEMBL max phase 4.0 (first approval 2004) and 349 activity records against EGFR (CHEMBL203)",
+   "source": "ChEMBL",
+   "source_id": "CHEMBL553",
+   "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL553/",
+   "retrieved_at": "2026-10-14T15:12:17+00:00"
+  },
+  {
+   "claim": "osimertinib (CHEMBL3353410) has ChEMBL max phase 4.0 (first approval 2015) and 485 activity records against EGFR (CHEMBL203)",
+   "source": "ChEMBL",
+   "source_id": "CHEMBL3353410",
+   "url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL3353410/",
+   "retrieved_at": "2026-10-14T15:12:07+00:00"
+  },
+  {
+   "claim": "Review-type paper on EGFR in non-small cell lung cancer: The changing treatment landscape of EGFR-mutant non-small-cell lung cancer. (2025)",
+   "source": "PubMed",
+   "source_id": "PMID:39614090",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39614090/",
+   "retrieved_at": "2026-10-14T15:01:54+00:00"
+  },
+  {
+   "claim": "Review-type paper on EGFR in non-small cell lung cancer: Mechanisms and management of 3rd\u2011generation EGFR\u2011TKI resistance in advanced non\u2011small cell lung cancer (Review). (2021)",
+   "source": "PubMed",
+   "source_id": "PMID:34558640",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34558640/",
+   "retrieved_at": "2026-10-14T15:01:54+00:00"
+  },
+  {
+   "claim": "Review-type paper on EGFR in non-small cell lung cancer: The prevalence of EGFR mutation in patients with non-small cell lung cancer: a systematic review and meta-analysis. (2016)",
+   "source": "PubMed",
+   "source_id": "PMID:27738317",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27738317/",
+   "retrieved_at": "2026-10-14T15:01:54+00:00"
+  },
+  {
+   "claim": "Review-type paper on EGFR in non-small cell lung cancer: Rare epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer. (2020)",
+   "source": "PubMed",
+   "source_id": "PMID:31562956",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31562956/",
+   "retrieved_at": "2026-10-14T15:01:54+00:00"
+  },
+  {
+   "claim": "Review-type paper on EGFR in non-small cell lung cancer: Neoadjuvant EGFR-TKI therapy in Non-Small cell lung cancer. (2024)",
+   "source": "PubMed",
+   "source_id": "PMID:38636443",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38636443/",
+   "retrieved_at": "2026-10-14T15:01:54+00:00"
+  }
+ ],
+ "warnings": [],
+ "data_needed": [
+  "safety liabilities",
+  "expression in vital tissues",
+  "clinical pipeline and competition beyond approved drugs"
+ ]
+}

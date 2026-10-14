@@ -1,0 +1,4985 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05132088",
+     "briefTitle": "Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in East Asian People Who Are Overweight or Living With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-11-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-09-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-07-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight and Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 201,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "semaglutide 50 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07772960",
+     "briefTitle": "Semaglutide Dose Effects on Metabolic and Stress Hormone, Craving and Alcohol Use Outcomes"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-10-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2031-10-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2031-10-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Yale University"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Alcohol Use Disorder (AUD)",
+      "Obesity (BMI Equal to or >30)"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 90,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      },
+      {
+       "name": "Semaglutide 1.0 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide 2.0 mg",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04311411",
+     "briefTitle": "A Study of Tirzepatide in Overweight and Very Overweight Participants"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-08-24",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-12-16",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-12-16",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 114,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      },
+      {
+       "name": "Liraglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02963922",
+     "briefTitle": "Effect and Safety of Liraglutide 3.0 mg in Subjects With Overweight or Obesity and Type 2 Diabetes Mellitus Treated With Basal Insulin"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2017-02-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2018-09-25",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-09-10",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 396,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Liraglutide 3.0 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07855133",
+     "briefTitle": "A Research Study Investigating How Adults With Overweight or Obesity, With or Without Type 2 Diabetes, Tolerate Switching to a New Treatment (Zenagamtide) From Their Current Semaglutide Medication"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-09-30",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-09-06",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-09-06",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity",
+      "Type 2 Diabetes"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 60,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Zenagamtide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06780449",
+     "briefTitle": "A Research Study to Look Into the Long-term Effect on Weight Loss of CagriSema in People With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2025-02-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2028-10-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-08-28",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 400,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Cagrilintide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo cagrilintide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06603571",
+     "briefTitle": "A Study to Investigate Weight Management With LY3841136 and Tirzepatide (LY3298176), Alone or in Combination, in Adult Participants With Obesity or Overweight With Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-09-20",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-09-14",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-07-01",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 367,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "LY3841136",
+       "type": "DRUG"
+      },
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05649137",
+     "briefTitle": "A Research Study to See How Semaglutide Helps People With Excess Weight and Type 2 Diabetes Lose Weight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-01-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-12-13",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-10-28",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Diabetes Mellitus, Type 2"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 512,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07621419",
+     "briefTitle": "Study of Adult Patients Residing in Argentina Diagnosed With Type 2 Diabetes Treated With a New Formulation of Semaglutide, Both Oral and Subcutaneous, in a Real-world Setting at 3 Months, 6 Months, and 1 Year of Follow-up, Quantifying the Reduction in Glycated Hemoglobin"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2025-08-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2028-12-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-12-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Hospital Italiano de Buenos Aires"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 145,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07302802",
+     "briefTitle": "Efficacy of Semaglutide s.c. Once-weekly on Weight Loss and Management in Adolescents With Monogenic Obesity in Clinical Practice"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2025-12-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2028-12",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-06",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Prof. Dr. Martin Wabitsch"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Monogenic Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 70,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide (administered by PDS290 pen-injector)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "France"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04184622",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-12-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-07-06",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-04-01",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 2539,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05929066",
+     "briefTitle": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-07-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-04-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-04-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight",
+      "Osteoarthritis, Knee",
+      "Obstructive Sleep Apnea"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 2335,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Retatrutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03619330",
+     "briefTitle": "Testosterone Replacement Therapy and Liraglutide Effects on Weight Loss in Hypogonadism."
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2014-12"
+     },
+     "completionDateStruct": {
+      "date": "2015-08",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2015-08",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University Medical Centre Ljubljana"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypogonadism",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 30,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Testosterone",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Slovenia"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06916065",
+     "briefTitle": "A Study of Eloralintide (LY3841136) and Eloralintide With Tirzepatide in Participants With Overweight or Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2025-04-09",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-01-19",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-01-19",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 188,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Eloralintide and Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Eloralintide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07027969",
+     "briefTitle": "Metabolic Surgery for Atrial Fibrillation Elimination"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-11-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2030-03-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2029-12-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Ali Aminian"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Atrial Fibrillation",
+      "Obesity and Obesity-related Medical Conditions"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 100,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Roux-en-Y Gastric Bypass or Sleeve Gastrectomy",
+       "type": "PROCEDURE"
+      },
+      {
+       "name": "Anti-Obesity Medication (AOM) treatment",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06497595",
+     "briefTitle": "Lifestyle Intervention to Reduce the Risk of Sarcopenia in Adults With Diabetes & Obesity Treated With Semaglutide"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2025-05-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2027-11-30",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-09-30",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sheba Medical Center"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Mellitus in Obese"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 60,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Wegovy (2.4 Mg Dose) + exercise & nutrition",
+       "type": "BEHAVIORAL"
+      },
+      {
+       "name": "Wegovy (2.4 Mg Dose) + usual care",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02944500",
+     "briefTitle": "Saxenda: Underlying Mechanisms and Clinical Outcomes"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2016-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Beth Israel Deaconess Medical Center"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 28,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04788511",
+     "briefTitle": "Research Study to Investigate How Well Semaglutide Works in People Living With Heart Failure and Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-03-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-04-18",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-04-18",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 529,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06388187",
+     "briefTitle": "A Research Study to See How Well Different Doses of CagriSema Help People With Excess Body Weight Lose Weight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-06-24",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-04-22",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-04-22",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 300,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Cagrilintide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07107334",
+     "briefTitle": "A Study to Estimate Early Clinical Efficacy Signals of GLP-1 Agonist Administration in Conjunction With Levonorgestrel Intrauterine Device in Obese Patients With Endometrioid Intraepithelial Neoplasia"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-04-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2029-11",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-11",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University of Florida"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Endometrioid Endometrial Adenocarcinoma"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 20,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Glucagon-like peptide 1 receptor agonist",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01724060",
+     "briefTitle": "Effects of Obesity Treatments on Food Preferences and Metabolism"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-09"
+     },
+     "completionDateStruct": {
+      "date": "2017-10",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-10",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Imperial College London"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Type 2 Diabetes Mellitus"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 80,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": []
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04889183",
+     "briefTitle": "SeMaglutide and Albuminuria Reduction Trial in Obese Individuals Without Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-03-14",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-05-28",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-05-28",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University Medical Center Groningen"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Albuminuria"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 125,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00422058",
+     "briefTitle": "The Effect of Liraglutide on Body Weight in Obese Subjects Without Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2007-01-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2009-04-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2007-09-13",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 564,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "orlistat",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Sweden"
+      },
+      {
+       "country": "Sweden"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06467604",
+     "briefTitle": "CRAVE Study: Comparing Craving Responses and Diet Quality of GLP1 Receptor Agonist Users"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2024-11-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2027-04-01",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-03-12",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University of California, Davis"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 7,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Surveys",
+       "type": "BEHAVIORAL"
+      },
+      {
+       "name": "Indirect Calorimetry",
+       "type": "OTHER"
+      },
+      {
+       "name": "Body composition",
+       "type": "OTHER"
+      },
+      {
+       "name": "Anthropometrics",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07539415",
+     "briefTitle": "A Phase 1 Clinical Trial to Assess the Safety of DWRX5003 and Relative Bioavailability to DWC202502 and DWC202503 in Healthy Adult Volunteers"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-05-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-11-17",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-10-27",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Daewoong Pharmaceutical Co. LTD."
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity & Overweight",
+      "Type 2 Diabetes"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 72,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "DWRX5003",
+       "type": "DRUG"
+      },
+      {
+       "name": "DWC202502",
+       "type": "DRUG"
+      },
+      {
+       "name": "DWC202503",
+       "type": "DRUG"
+      },
+      {
+       "name": "DWRX5003P",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "South Korea"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07866066",
+     "briefTitle": "Maridebart Cafraglutide Versus Semaglutide in Participants With Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-11-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-12-04",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-09-04",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Amgen"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 1300,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Maridebart cafraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07430059",
+     "briefTitle": "Safety, Tolerability and Pharmacokinetics of a Subcutaneous Semaglutide Implant"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-07",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-01",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-12",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Vivani Medical, Inc"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity & Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 20,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide Implant (NPM-139)",
+       "type": "COMBINATION_PRODUCT"
+      },
+      {
+       "name": "Semaglutide (Wegovy) weekly injection",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07836140",
+     "briefTitle": "A Study Comparing the Effects of BGM0504 Injection and Semaglutide Injection on Obese Subjects."
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-04-22",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-04-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-04-25",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Second Affiliated Hospital of Soochow University"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity / Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 60,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "BGM0504 Administered SC",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "China"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02187250",
+     "briefTitle": "PDE-4 Inhibitor Roflumilast and GLP-1 Agonist Liraglutide in Polycystic Ovary Syndrome"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2014-03"
+     },
+     "completionDateStruct": {
+      "date": "2014-06",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2014-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University Medical Centre Ljubljana"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "PCOS",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 45,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "metformin",
+       "type": "DRUG"
+      },
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "roflumilast",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Slovenia"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06934655",
+     "briefTitle": "Early Reinitiation of Semaglutide Post-Sleeve Gastrectomy in Youth"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-09-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2033-11-01",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2030-11-01",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Children's Hospital Los Angeles"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Pediatric Obesity",
+      "Metabolic and Bariatric Surgery",
+      "Semaglutide"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 150,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide 2.4 mg",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06468748",
+     "briefTitle": "The Effects of Semaglutide on Body Composition and Performance in Military Personnel"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2024-08-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-03-27",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-03-27",
+      "type": "ACTUAL"
+     },
+     "whyStopped": "lack of funding"
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "United States Army Research Institute of Environmental Medicine"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05444153",
+     "briefTitle": "Research Study to Compare Semaglutide Tablets With Empagliflozin Tablets Taken Once Daily in People With Type 2 Diabetes and Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2022-10-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2025-08-29",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-10-02",
+      "type": "ESTIMATED"
+     },
+     "whyStopped": "Sponsor decision"
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Empagliflozin",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07172867",
+     "briefTitle": "A Ph2 Study to Evaluate the Safety, Efficacy and Tolerability of HT-6184 and Semaglutide in Obese Participants With T2DM"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2026-01-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-01-23",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-01-23",
+      "type": "ACTUAL"
+     },
+     "whyStopped": "Business decision to move away from this indication with this intervention, and low enrollment."
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Halia Therapeutics, Inc."
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "HT-6184",
+       "type": "DRUG"
+      },
+      {
+       "name": "HT-6184 Matching Placebo",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide 1 mg",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United Arab Emirates"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06354101",
+     "briefTitle": "The Purpose of This Registry Study is to Learn More About Metabolic Health: Approximately 15,000 Participants Who Are Overweight or Have Obesity With or Without Metabolic Diseases Are Expected to Participate in This Registry Study."
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2023-07-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-07-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-07-01",
+      "type": "ACTUAL"
+     },
+     "whyStopped": "Terminated by sponsor before enrolling any patients into the study."
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "CorEvitas"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolic Health"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06824051",
+     "briefTitle": "A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2025-02-17",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-01-26",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-01-26",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 120,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Orforglipron",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07413913",
+     "briefTitle": "A Study in Healthy People or Otherwise Healthy With Overweight or Obesity to Compare 2 Formulations of Survodutide Given in Different Ways, Either as a Pre-filled Syringe or a Pen-like Injector"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2026-03-03",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-06-11",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-05-28",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Boehringer Ingelheim"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Healthy",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 56,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Survodutide formulation A",
+       "type": "COMBINATION_PRODUCT"
+      },
+      {
+       "name": "Survodutide formulation B2",
+       "type": "COMBINATION_PRODUCT"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07729332",
+     "briefTitle": "Switching to Oral Weight Management Pharmacotherapy to Prevent Weight Regain After GLP-1 Therapy Discontinuation"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-11-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2031-07-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2031-07-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Massachusetts General Hospital"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 60,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Phentermine Pill",
+       "type": "DRUG"
+      },
+      {
+       "name": "Orforglipron",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05869903",
+     "briefTitle": "A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2023-06-05",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2027-10",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-07-25",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight",
+      "Overweight or Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 3127,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Orforglipron",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06719011",
+     "briefTitle": "A Study on How NNC0174-1213 Works in People With Overweight or Obesity."
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-12-03",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-07-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-07-20",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 178,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "NNC0174-1213 A",
+       "type": "DRUG"
+      },
+      {
+       "name": "Cagrilintide B",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo A (NNC0174 1213 A)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}

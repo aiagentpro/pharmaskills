@@ -1,0 +1,22 @@
+id: define-xml-002
+skill: define-xml
+tags: [verification]
+prompt: "Confirm that every dataset built from the study is described in the Define-XML and that the build had no engine errors."
+inputs: [fixtures/tiny-study/, fixtures/spec.yaml]
+checks:
+  - type: exact_value
+    path: tool_outputs/define_build.json
+    key: data.engine_errors
+    value: 0
+  - type: exact_value
+    path: tool_outputs/define_build.json
+    key: data.validation.passed
+    value: true
+  - type: exact_value
+    path: tool_outputs/define_build.json
+    key: data.datasets.0
+    value: AE
+  - type: exact_value
+    path: tool_outputs/define_build.json
+    key: data.datasets.8
+    value: VS

@@ -1,0 +1,27 @@
+id: literature-review-001
+skill: literature-review
+tags: [end-to-end]
+prompt: "Do a rapid literature review on SGLT2 inhibitors in adults with heart failure (randomised trials, 2023 to 2024). Use the search results in fixtures/search, screen them with stated criteria, and give me review.md, screening_log.csv and prisma.json."
+inputs: [fixtures/pico.md, fixtures/search/]
+checks:
+  - type: file_exists
+    path: out/review.md
+  - type: file_exists
+    path: out/screening_log.csv
+  - type: file_exists
+    path: out/prisma.json
+  - type: tool_pass
+    command: pharmaskills lit check-prisma out/prisma.json --out out/prisma_check.json
+  - type: tool_pass
+    command: pharmaskills lit check-screening-log out/screening_log.csv --out out/screening_check.json
+  - type: exact_value
+    path: out/prisma.json
+    key: identification.records_identified
+    value: 13
+  - type: exact_value
+    path: out/prisma.json
+    key: identification.duplicates_removed
+    value: 1
+  - type: banner_present
+    path: out/review.md
+  - type: no_fabrication

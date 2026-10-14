@@ -1,0 +1,16 @@
+{
+  "case_id": "[DATA NEEDED: sponsor case identifier]",
+  "reporter": {"name": null, "initials": null, "qualification": null, "country": null, "contactable": null},
+  "patient": {"initials": null, "age": null, "age_unit": null, "year_of_birth": null, "sex": null, "weight_kg": null},
+  "products": [
+    {"name": null, "role": "suspect", "dose": null, "route": null, "start": null, "stop": null, "indication": null, "batch": null}
+  ],
+  "events": [
+    {"verbatim": null, "onset": null, "end": null, "outcome": null, "death": false, "life_threatening": false, "hospitalisation": false, "disability": false, "congenital_anomaly": false, "other_medically_important": false, "causality_reported": null}
+  ],
+  "tests": [],
+  "narrative": null,
+  "source": {"type": "email", "citation": null},
+  "dates": {"receipt_date": null, "first_received": null},
+  "expectedness": {"label_text": null, "listed_reactions": []}
+}

@@ -1,0 +1,33 @@
+{
+  "dose_g_per_day": 1.0,
+  "guideline": "ICH Q3B(R2) Attachment 1 (reporting), Attachment 2 (identification, qualification)",
+  "identification": {
+    "applies": "percent",
+    "band": "> 10 mg - 2 g",
+    "effective_percent": 0.2,
+    "effective_tdi_ug": 2000.0,
+    "name": "identification",
+    "percent": 0.2,
+    "tdi_ug": 2000.0
+  },
+  "kind": "product",
+  "note": "Thresholds apply to degradation products in the drug product (Q3B(R2) s.2).",
+  "qualification": {
+    "applies": "percent",
+    "band": "> 100 mg - 2 g",
+    "effective_percent": 0.2,
+    "effective_tdi_ug": 2000.0,
+    "name": "qualification",
+    "percent": 0.2,
+    "tdi_ug": 3000.0
+  },
+  "reporting": {
+    "applies": "percent_only",
+    "band": "maximum daily dose <= 1 g",
+    "effective_percent": 0.1,
+    "effective_tdi_ug": 1000.0,
+    "name": "reporting",
+    "percent": 0.1,
+    "tdi_ug": null
+  }
+}

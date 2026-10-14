@@ -1,0 +1,614 @@
+{
+  "caveat": "Numbering follows ICH M4 (Modules 2 to 5). Module 1 is regional; check the current regional specification (for the US, the FDA eCTD Module 1 specification) before filing.",
+  "content_types": [
+    {
+      "citation": "ICH M4 section 2.1",
+      "content_type": "ctd-table-of-contents",
+      "in_ich_m4_standard": true,
+      "label": "CTD table of contents",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.1"
+      ],
+      "section": "2.1",
+      "section_title": "Common Technical Document table of contents"
+    },
+    {
+      "citation": "ICH M4 section 2.2",
+      "content_type": "ctd-introduction",
+      "in_ich_m4_standard": true,
+      "label": "CTD introduction",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.2"
+      ],
+      "section": "2.2",
+      "section_title": "Introduction"
+    },
+    {
+      "citation": "ICH M4 section 2.3",
+      "content_type": "quality-overall-summary",
+      "in_ich_m4_standard": true,
+      "label": "Quality overall summary",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.3"
+      ],
+      "section": "2.3",
+      "section_title": "Quality overall summary"
+    },
+    {
+      "citation": "ICH M4 section 2.4",
+      "content_type": "nonclinical-overview",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical overview",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.4"
+      ],
+      "section": "2.4",
+      "section_title": "Nonclinical overview"
+    },
+    {
+      "citation": "ICH M4 section 2.5",
+      "content_type": "clinical-overview",
+      "in_ich_m4_standard": true,
+      "label": "Clinical overview",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.5"
+      ],
+      "section": "2.5",
+      "section_title": "Clinical overview"
+    },
+    {
+      "citation": "ICH M4 section 2.6.2",
+      "content_type": "written-summary-pharmacology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical written summary: pharmacology",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.2"
+      ],
+      "section": "2.6.2",
+      "section_title": "Pharmacology written summary"
+    },
+    {
+      "citation": "ICH M4 section 2.6.3",
+      "content_type": "tabulated-summary-pharmacology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical tabulated summary: pharmacology",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.3"
+      ],
+      "section": "2.6.3",
+      "section_title": "Pharmacology tabulated summary"
+    },
+    {
+      "citation": "ICH M4 section 2.6.4",
+      "content_type": "written-summary-pharmacokinetics",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical written summary: pharmacokinetics",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.4"
+      ],
+      "section": "2.6.4",
+      "section_title": "Pharmacokinetics written summary"
+    },
+    {
+      "citation": "ICH M4 section 2.6.5",
+      "content_type": "tabulated-summary-pharmacokinetics",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical tabulated summary: pharmacokinetics",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.5"
+      ],
+      "section": "2.6.5",
+      "section_title": "Pharmacokinetics tabulated summary"
+    },
+    {
+      "citation": "ICH M4 section 2.6.6",
+      "content_type": "written-summary-toxicology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical written summary: toxicology",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.6"
+      ],
+      "section": "2.6.6",
+      "section_title": "Toxicology written summary"
+    },
+    {
+      "citation": "ICH M4 section 2.6.7",
+      "content_type": "tabulated-summary-toxicology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical tabulated summary: toxicology",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.6",
+        "2.6.7"
+      ],
+      "section": "2.6.7",
+      "section_title": "Toxicology tabulated summary"
+    },
+    {
+      "citation": "ICH M4 section 2.7.1",
+      "content_type": "summary-biopharmaceutics",
+      "in_ich_m4_standard": true,
+      "label": "Summary of biopharmaceutic studies",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.1"
+      ],
+      "section": "2.7.1",
+      "section_title": "Summary of biopharmaceutic studies and associated analytical methods"
+    },
+    {
+      "citation": "ICH M4 section 2.7.2",
+      "content_type": "summary-clinical-pharmacology",
+      "in_ich_m4_standard": true,
+      "label": "Summary of clinical pharmacology studies",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.2"
+      ],
+      "section": "2.7.2",
+      "section_title": "Summary of clinical pharmacology studies"
+    },
+    {
+      "citation": "ICH M4 section 2.7.3",
+      "content_type": "clinical-efficacy-summary",
+      "in_ich_m4_standard": true,
+      "label": "Summary of clinical efficacy",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.3"
+      ],
+      "section": "2.7.3",
+      "section_title": "Summary of clinical efficacy"
+    },
+    {
+      "citation": "ICH M4 section 2.7.4",
+      "content_type": "clinical-safety-summary",
+      "in_ich_m4_standard": true,
+      "label": "Summary of clinical safety",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.4"
+      ],
+      "section": "2.7.4",
+      "section_title": "Summary of clinical safety"
+    },
+    {
+      "citation": "ICH M4 section 2.7.5",
+      "content_type": "clinical-literature-references",
+      "in_ich_m4_standard": true,
+      "label": "Literature references (clinical summary)",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.5"
+      ],
+      "section": "2.7.5",
+      "section_title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 2.7.6",
+      "content_type": "study-synopses",
+      "in_ich_m4_standard": true,
+      "label": "Synopses of individual studies",
+      "module": "Module 2",
+      "note": "",
+      "path": [
+        "2",
+        "2.7",
+        "2.7.6"
+      ],
+      "section": "2.7.6",
+      "section_title": "Synopses of individual studies"
+    },
+    {
+      "citation": "ICH M4 section 3.2.S",
+      "content_type": "drug-substance",
+      "in_ich_m4_standard": true,
+      "label": "Drug substance (quality body of data)",
+      "module": "Module 3",
+      "note": "",
+      "path": [
+        "3",
+        "3.2",
+        "3.2.S"
+      ],
+      "section": "3.2.S",
+      "section_title": "Drug substance"
+    },
+    {
+      "citation": "ICH M4 section 3.2.P",
+      "content_type": "drug-product",
+      "in_ich_m4_standard": true,
+      "label": "Drug product (quality body of data)",
+      "module": "Module 3",
+      "note": "",
+      "path": [
+        "3",
+        "3.2",
+        "3.2.P"
+      ],
+      "section": "3.2.P",
+      "section_title": "Drug product"
+    },
+    {
+      "citation": "ICH M4 section 3.2.S.7",
+      "content_type": "stability-data-drug-substance",
+      "in_ich_m4_standard": false,
+      "label": "Drug substance stability",
+      "module": "Module 3",
+      "note": "Drug substance stability is 3.2.S.7; drug product stability is 3.2.P.8.",
+      "path": [],
+      "section": "3.2.S.7",
+      "section_title": "Stability"
+    },
+    {
+      "citation": "ICH M4 section 3.2.P.8",
+      "content_type": "stability-data-drug-product",
+      "in_ich_m4_standard": false,
+      "label": "Drug product stability",
+      "module": "Module 3",
+      "note": "",
+      "path": [],
+      "section": "3.2.P.8",
+      "section_title": "Stability"
+    },
+    {
+      "citation": "ICH M4 section 3.3",
+      "content_type": "quality-literature-references",
+      "in_ich_m4_standard": true,
+      "label": "Literature references (Module 3)",
+      "module": "Module 3",
+      "note": "",
+      "path": [
+        "3",
+        "3.3"
+      ],
+      "section": "3.3",
+      "section_title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 4.2.1",
+      "content_type": "study-report-pharmacology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical study report: pharmacology",
+      "module": "Module 4",
+      "note": "",
+      "path": [
+        "4",
+        "4.2",
+        "4.2.1"
+      ],
+      "section": "4.2.1",
+      "section_title": "Pharmacology"
+    },
+    {
+      "citation": "ICH M4 section 4.2.2",
+      "content_type": "study-report-pharmacokinetics",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical study report: pharmacokinetics",
+      "module": "Module 4",
+      "note": "",
+      "path": [
+        "4",
+        "4.2",
+        "4.2.2"
+      ],
+      "section": "4.2.2",
+      "section_title": "Pharmacokinetics"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3",
+      "content_type": "study-report-toxicology",
+      "in_ich_m4_standard": true,
+      "label": "Nonclinical study report: toxicology",
+      "module": "Module 4",
+      "note": "",
+      "path": [
+        "4",
+        "4.2",
+        "4.2.3"
+      ],
+      "section": "4.2.3",
+      "section_title": "Toxicology"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3.1",
+      "content_type": "study-report-single-dose-toxicity",
+      "in_ich_m4_standard": false,
+      "label": "Single-dose toxicity study report",
+      "module": "Module 4",
+      "note": "",
+      "path": [],
+      "section": "4.2.3.1",
+      "section_title": "Single-dose toxicity"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3.2",
+      "content_type": "study-report-repeat-dose-toxicity",
+      "in_ich_m4_standard": false,
+      "label": "Repeat-dose toxicity study report",
+      "module": "Module 4",
+      "note": "",
+      "path": [],
+      "section": "4.2.3.2",
+      "section_title": "Repeat-dose toxicity"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3.3",
+      "content_type": "study-report-genotoxicity",
+      "in_ich_m4_standard": false,
+      "label": "Genotoxicity study report",
+      "module": "Module 4",
+      "note": "",
+      "path": [],
+      "section": "4.2.3.3",
+      "section_title": "Genotoxicity"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3.4",
+      "content_type": "study-report-carcinogenicity",
+      "in_ich_m4_standard": false,
+      "label": "Carcinogenicity study report",
+      "module": "Module 4",
+      "note": "",
+      "path": [],
+      "section": "4.2.3.4",
+      "section_title": "Carcinogenicity"
+    },
+    {
+      "citation": "ICH M4 section 4.2.3.5",
+      "content_type": "study-report-reproductive-toxicity",
+      "in_ich_m4_standard": false,
+      "label": "Reproductive and developmental toxicity study report",
+      "module": "Module 4",
+      "note": "",
+      "path": [],
+      "section": "4.2.3.5",
+      "section_title": "Reproductive and developmental toxicity"
+    },
+    {
+      "citation": "ICH M4 section 4.3",
+      "content_type": "nonclinical-literature-references",
+      "in_ich_m4_standard": true,
+      "label": "Literature references (Module 4)",
+      "module": "Module 4",
+      "note": "",
+      "path": [
+        "4",
+        "4.3"
+      ],
+      "section": "4.3",
+      "section_title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 5.2",
+      "content_type": "clinical-tabular-listing",
+      "in_ich_m4_standard": true,
+      "label": "Tabular listing of all clinical studies",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.2"
+      ],
+      "section": "5.2",
+      "section_title": "Tabular listing of all clinical studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.1",
+      "content_type": "biopharmaceutic-study-report",
+      "in_ich_m4_standard": true,
+      "label": "Biopharmaceutic study report",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.1"
+      ],
+      "section": "5.3.1",
+      "section_title": "Reports of biopharmaceutic studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.2",
+      "content_type": "pk-human-biomaterials-study-report",
+      "in_ich_m4_standard": true,
+      "label": "Pharmacokinetic study using human biomaterials",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.2"
+      ],
+      "section": "5.3.2",
+      "section_title": "Reports of studies pertinent to pharmacokinetics using human biomaterials"
+    },
+    {
+      "citation": "ICH M4 section 5.3.3",
+      "content_type": "human-pk-study-report",
+      "in_ich_m4_standard": true,
+      "label": "Human pharmacokinetic study report",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.3"
+      ],
+      "section": "5.3.3",
+      "section_title": "Reports of human pharmacokinetic studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.4",
+      "content_type": "human-pd-study-report",
+      "in_ich_m4_standard": true,
+      "label": "Human pharmacodynamic study report",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.4"
+      ],
+      "section": "5.3.4",
+      "section_title": "Reports of human pharmacodynamic studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.5",
+      "content_type": "csr",
+      "in_ich_m4_standard": true,
+      "label": "Clinical study report (efficacy and safety)",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.5"
+      ],
+      "section": "5.3.5",
+      "section_title": "Reports of efficacy and safety studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.5.1",
+      "content_type": "csr-controlled",
+      "in_ich_m4_standard": false,
+      "label": "Controlled clinical study report pertinent to the claimed indication",
+      "module": "Module 5",
+      "note": "",
+      "path": [],
+      "section": "5.3.5.1",
+      "section_title": "Study reports of controlled clinical studies pertinent to the claimed indication"
+    },
+    {
+      "citation": "ICH M4 section 5.3.5.2",
+      "content_type": "csr-uncontrolled",
+      "in_ich_m4_standard": false,
+      "label": "Uncontrolled clinical study report",
+      "module": "Module 5",
+      "note": "",
+      "path": [],
+      "section": "5.3.5.2",
+      "section_title": "Study reports of uncontrolled clinical studies"
+    },
+    {
+      "citation": "ICH M4 section 5.3.5.3",
+      "content_type": "integrated-analysis",
+      "in_ich_m4_standard": false,
+      "label": "Integrated analyses (ISS, ISE)",
+      "module": "Module 5",
+      "note": "",
+      "path": [],
+      "section": "5.3.5.3",
+      "section_title": "Reports of analyses of data from more than one study"
+    },
+    {
+      "citation": "ICH M4 section 5.3.6",
+      "content_type": "postmarketing-report",
+      "in_ich_m4_standard": true,
+      "label": "Post-marketing experience reports",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.6"
+      ],
+      "section": "5.3.6",
+      "section_title": "Reports of post-marketing experience"
+    },
+    {
+      "citation": "ICH M4 section 5.3.7",
+      "content_type": "crf-and-listings",
+      "in_ich_m4_standard": true,
+      "label": "Case report forms and individual patient listings",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.7"
+      ],
+      "section": "5.3.7",
+      "section_title": "Case report forms and individual patient listings"
+    },
+    {
+      "citation": "ICH M4 section 5.4",
+      "content_type": "clinical-literature",
+      "in_ich_m4_standard": true,
+      "label": "Literature references (Module 5)",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.4"
+      ],
+      "section": "5.4",
+      "section_title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 1",
+      "content_type": "regional-administrative",
+      "in_ich_m4_standard": true,
+      "label": "Regional administrative information and labeling",
+      "module": "Module 1",
+      "note": "Module 1 content is region specific and is not defined by ICH M4.",
+      "path": [
+        "1"
+      ],
+      "section": "1",
+      "section_title": "Module 1: Administrative information and prescribing information (regional)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+id: define-xml-003
+skill: define-xml
+tags: [edge, verification]
+prompt: "Validate fixtures/broken_define.xml, a Define-XML where a codelist reference and an item reference point to definitions that do not exist. Report the findings."
+inputs: [fixtures/broken_define.xml]
+checks:
+  - type: tool_pass
+    command: pharmaskills define validate fixtures/broken_define.xml
+    expect_exit: 2

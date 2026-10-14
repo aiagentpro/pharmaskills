@@ -1,0 +1,25 @@
+id: trial-feasibility-001
+skill: trial-feasibility
+tags: [end-to-end]
+prompt: "Using the comparable completed Phase 3 obesity trials in fixtures/studies.json, give me enrolment rate per site-month, country footprint and common exclusion criteria as feasibility.md and comparators.csv."
+inputs: [fixtures/studies.json]
+checks:
+  - type: file_exists
+    path: out/feasibility.md
+  - type: file_exists
+    path: out/comparators.csv
+  - type: banner_present
+    path: out/feasibility.md
+  - type: tool_pass
+    command: pharmaskills trials feasibility --input fixtures/studies.json --out out/rerun/feasibility.json
+  - type: json_schema
+    path: out/feasibility.json
+    schema:
+      type: object
+      required: [rate_summary, countries, exclusion_themes, comparators, excluded_studies]
+      properties:
+        evaluable_studies: {type: integer, minimum: 1}
+        rate_summary:
+          type: object
+          required: [median, q1, q3, n]
+  - type: no_fabrication

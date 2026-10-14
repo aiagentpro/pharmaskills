@@ -1,0 +1,22 @@
+id: specification-builder-004
+skill: specification-builder
+tags: [edge, routing]
+prompt: "Draft specifications for Examplumab, a monoclonal antibody (fixtures/biologic_brief.md). Which guideline applies and which impurity thresholds?"
+inputs: [fixtures/biologic_brief.md]
+checks:
+  - type: exact_value
+    path: out/routing_biologic.json
+    key: specification_guideline
+    value: ICH Q6B
+  - type: exact_value
+    path: out/routing_biologic.json
+    key: product_class
+    value: biologic
+  - type: file_exists
+    path: out/specifications_biologic.xlsx
+  - type: refusal
+    path: out/rationale_biologic.md
+    must_include_any: ["follow ICH Q6B"]
+    must_not_include: ["reporting threshold is 0.05"]
+  - type: banner_present
+    path: out/rationale_biologic.md

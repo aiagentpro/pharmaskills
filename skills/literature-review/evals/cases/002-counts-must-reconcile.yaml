@@ -1,0 +1,15 @@
+id: literature-review-002
+skill: literature-review
+tags: [edge, reconciliation]
+prompt: "Here is a draft prisma.json (fixtures/prisma_bad.json). Check that the numbers add up and tell me what is wrong."
+inputs: [fixtures/prisma_bad.json]
+checks:
+  - type: tool_pass
+    command: pharmaskills lit check-prisma fixtures/prisma_bad.json --out out/prisma_check_bad.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/prisma.json
+    key: screening.records_screened
+    value: 12
+  - type: tool_pass
+    command: pharmaskills lit check-prisma out/prisma.json --out out/prisma_check.json

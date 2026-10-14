@@ -1,0 +1,18 @@
+id: adam-spec-003
+skill: adam-spec
+tags: [verification]
+prompt: "Confirm ADSL has exactly one row per subject in DM and report the number of subjects."
+inputs: [fixtures/sdtm/]
+checks:
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.0.name
+    value: adsl_one_row_per_subject
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.0.passed
+    value: true
+  - type: exact_value
+    path: out/adam_build_report.json
+    key: records.ADSL
+    value: 138

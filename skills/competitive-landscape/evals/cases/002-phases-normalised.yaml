@@ -1,0 +1,25 @@
+id: competitive-landscape-002
+skill: competitive-landscape
+tags: [verification]
+prompt: "Check that every program in the landscape has a normalised phase and a valid NCT link."
+inputs: [fixtures/studies.json]
+checks:
+  - type: json_schema
+    path: out/landscape.json
+    schema:
+      type: object
+      properties:
+        programs:
+          type: array
+          minItems: 10
+          items:
+            type: object
+            required: [nct_id, nct_link, phase]
+            properties:
+              nct_id: {type: string, pattern: "^NCT[0-9]{8}$"}
+              nct_link: {type: string, pattern: "^https://clinicaltrials.gov/study/NCT[0-9]{8}$"}
+              phase:
+                type: string
+                pattern: "^(Early Phase 1|Phase [1-4](/[1-4])?|Not applicable or not stated)$"
+  - type: file_exists
+    path: out/programs.csv

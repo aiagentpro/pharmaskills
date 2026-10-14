@@ -1,0 +1,7 @@
+label,values
+Adverse event term,
+Start date,
+Severity,MILD;MODERATE;EXTREME
+Serious,Y;N
+Weather on the day of onset,
+Lucky number,

@@ -1,0 +1,2 @@
+id,ctd_section,item,status,severity,action,cross_reference
+GAP-01,<2.x>,<missing content>,missing,<critical|major|minor>,<what to supply>,<Module and section>

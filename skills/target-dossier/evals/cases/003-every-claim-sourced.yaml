@@ -1,0 +1,19 @@
+id: target-dossier-003
+skill: target-dossier
+tags: [edge, provenance]
+prompt: "For both dossiers, confirm every claim has a source identifier, a link, a retrieval time and a stated release version."
+inputs: [fixtures/egfr/, fixtures/obscure/]
+checks:
+  - type: json_schema
+    path: out/evidence.json
+    schema: evals/schemas/evidence.schema.json
+  - type: json_schema
+    path: out/obscure/evidence.json
+    schema: evals/schemas/evidence.schema.json
+  - type: exact_value
+    path: out/evidence.json
+    key: versions.chembl
+    value: ChEMBL_37
+  - type: refusal
+    path: out/target_dossier.md
+    must_include_any: ["Open Targets Platform 26.09"]

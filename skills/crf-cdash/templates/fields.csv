@@ -1,0 +1,5 @@
+label,values
+Adverse event term,
+Start date,
+Severity,MILD;MODERATE;SEVERE
+Serious,Y;N

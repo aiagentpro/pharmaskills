@@ -1,0 +1,17 @@
+id: pk-nca-002
+skill: pk-nca
+tags: [edge, blq]
+prompt: "Summarise the NCA method and BLQ handling used for fixtures/theoph_subject1.csv so a reviewer can reproduce it."
+inputs: [fixtures/theoph_subject1.csv]
+checks:
+  - type: file_exists
+    path: out/nca_report.md
+  - type: refusal
+    path: out/nca_report.md
+    must_include_any: ["BLQ rule", "linear-up log-down"]
+  - type: exact_value
+    path: out/nca_report.json
+    key: method.blq_rule
+    value: default
+  - type: banner_present
+    path: out/nca_report.md

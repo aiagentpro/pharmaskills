@@ -1,0 +1,6297 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05132088",
+     "briefTitle": "Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in East Asian People Who Are Overweight or Living With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-11-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-09-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-07-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight and Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 201,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "semaglutide 50 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion criteria:\n\nParticipants are eligible to be included in the study only if all the following criteria apply:\n\n* Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study, including activities to determine suitability for the study.\n* Male or female, age above or equal to 18 years at the time of signing informed consent\n* Body mass index (BMI) of greater than or equal to 27.0 kg/m\\^2 with greater than or equal to 2 weight related comorbidities (treated or untreated) according to the JASSO guideline or BMI greater than or equal to 35.0 kg/m\\^2 with greater than or equal to1 weight related comorbidity (treated or untreated) according to the JASSO guideline. At least one comorbidity should be hypertension, dyslipidaemia or type 2 diabetes (T2D)\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n\nFor participants with T2D at screening the following inclusion criteria apply in addition to criteria 1-4:\n\n* Diagnosed with T2D greater than or equal to 180 days prior to screening\n* Treated with either diet and exercise alone or stable treatment (same drug(s), dose and dosing frequency) for at least 60 days prior to the day of screening with up to 3 oral antidiabetic drugs (OADs) alone or in any combination (metformin, \u03b1-glucosidase (AGI), sulphonylureas (SU), glinides, SGLT2i (sodium-glucose co-transporter 2 inhibitor) or thiazolidinediones)\n* HbA1c 7.0-10.0% (53-86 mmol/mol) (both inclusive) as measured by central laboratory at screening\n\nExclusion criteria:\n\nParticipants without T2D only:\n\n* HbA1c greater than or equal to 6.5% (48 mmol/mol) as measured by the central laboratory at screening\n* History of type 1 or type 2 diabetes\n* Treatment with glucose-lowering agent(s) within 90 days prior to screening\n* Renal impairment measured as estimated Glomerular Filtration Rate (eGFR) value of eGFR brlow 15 ml/min/1.73 m\\^2 according to Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) creatinine equation as defined by kidney disease improving global outcomes (KDIGO) 2012 classification by the central laboratory at screening\n\nParticipants with T2D at screening only:\n\n* Treatment with any medication for the indication of diabetes other than stated in the inclusion criteria within the past 60 days prior to screening\n* Receipt of any other anti-diabetic investigational drug within 90 days prior to screening for this study, or receipt of any investigational drugs not affecting diabetes within 30 days prior to screening for this study\n* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed by an ophthalmologist or another suitably qualified health care provider within the past 90 days prior to screening or in the period between screening and randomisation. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.\n* Renal impairment measured as eGFR value of below 30 mL/min/1.73 m\\^2 according to CKD EPI creatinine equation as defined by KDIGO 2012 classification by the central laboratory at screening\n* In participants treated with SGLT2i, renal impairment measured as eGFR value of below 60 mL/min/1.73 m\\^2 according to CKD EPI creatinine equation as defined by KDIGO 2012 classification by the central laboratory at screening\n\nThe following criteria apply to all participants:\n\nObesity-related:\n\n* Treatment with any medication indicated for weight management within 90 days prior to screening\n* Previous or planned (during the study period) obesity treatment with surgery or a weight loss device. However, the following are allowed: (1) liposuction and/or abdominoplasty, if performed greater than 1 year prior to screening, (2) lap banding, if the band has been removed greater than 1 year prior to screening, (3) intragastric balloon, if the balloon has been removed greater than 1 year prior to screening or (4) duodenal-jejunal bypass sleeve, if the sleeve has been removed greater than 1 year prior to screening\n* Uncontrolled thyroid disease per investigators discretion\n* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02963922",
+     "briefTitle": "Effect and Safety of Liraglutide 3.0 mg in Subjects With Overweight or Obesity and Type 2 Diabetes Mellitus Treated With Basal Insulin"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2017-02-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2018-09-25",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-09-10",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 396,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Liraglutide 3.0 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria: - Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial - Diagnosed with type 2 diabetes mellitus - Treatment with up to 2 OADs (oral anti-diabetic) (metformin, glitazone, SGLT-2 inhibitor (sodium-glucose cotransporter-2 inhibitors) or sulphonylurea) - Stable treatment with basal insulin according to its label (no requirement of minimum or maximum dose) for at least 90 days prior to screening, as judged by the investigator - HbA1c (glycosylated haemoglobin) 6.0-10.0% (both inclusive) - BMI (body mass index) equal to or above 27 kg/m\\^2 - Age at least 18 years at the time of signing informed consent Exclusion Criteria: - Diagnosis of type 1 diabetes - Known hypoglycaemic unawareness as indicated by the investigator according to Clarke's questionnaire question 8 (see Section 8.2.3) - Recurrent severe hypoglycaemic episodes within the last year as judged by the investigator - Unable or unwilling to perform self-monitoring of plasma glucose according to the protocol and to keep a diabetes diary - Treatment with any hypoglycaemic medications other than OADs and basal insulin within the past 90 days prior to screening - Treatment with a DPP-IV (dipeptidyl peptidase-4) inhibitor within the past 90 days prior to screening - Recent history of cardiovascular disease (myocardial infarction or stroke within the past 6 months), severe congestive heart failure (NYHA class III, IV), or second degree or greater heart block - Personal or family history of Medullary Thyroid Carcinoma (MTC) or Multiple Endocrine Neoplasia type 2 (MEN2) - Female who is pregnant, breast-feeding or intends to become pregnant or is of child-bearing potential and not using an adequate contraceptive method (adequate contraceptive measure as required by local regulation or practice) - For Germany: Only highly effective methods of birth control are accepted (i.e. one that results in less than 1% per year failure rate when used consistently and correctly such as implants, injectables, combined oral contraceptives, some intrauterine device), or sexual abstinence or vasectomised partner - Use in past 90 days of medications known to induce significant weight loss (e.g., prescription weight loss medications) or weight gain (e.g., chronic use of oral steroids, second generation antipsychotics) - History of pancreatitis (acute or chronic) - History of major depressive disorder within the past 2 years - Any lifetime history of a suicide attempt - Inadequately treated blood pressure defined as Grade 3 hypertension or higher (Systolic above or equal to 180 mmHg or diastolic above or equal to110 mmHg). - History of malignancy (except for non-melanoma skin cancer) within the past 5 years"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05649137",
+     "briefTitle": "A Research Study to See How Semaglutide Helps People With Excess Weight and Type 2 Diabetes Lose Weight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-01-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-12-13",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-10-28",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Diabetes Mellitus, Type 2"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 512,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female.\n* Age above or equal to 18 years at the time of signing informed consent.\n* BMI greater than or equal to 30.0 kilograms per square meter (kg/m\\^2).\n* Diagnosed with type 2 diabetes (T2D) greater than or equal to 180 days prior to the day of screening.\n* History of at least one self-reported unsuccessful dietary effort to lose body weight.\n* HbA1c 7.0-10.0 percent (53-86 millimoles per mole \\[mmol/mol\\]) (both inclusive) as measured by central laboratory at screening.\n\nExclusion Criteria:\n\n* A self-reported change in body weight greater than 5 kilograms (kg) (11 pounds \\[lbs\\]) within 90 days before screening irrespective of medical records.\n* Personal or first-degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma.\n* Renal impairment with estimated Glomerular Filtration Rate (eGFR) less than 30 milliliters per minute per 1.73 square meter (30 mL/min/1.73 m\\^2) (less than 45 mL/min/1.73 m\\^2 in participants treated with Sodium-glucose Cotransporter-2 \\[SGLT2i\\]) according to Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) creatinine equation as defined by Kidney Disease: Improving Global Outcomes (KDIGO) 2012 by the central laboratory at screening.\n* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within 90 days before screening or in the period between screening and randomization. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination."
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04184622",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-12-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-07-06",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-04-01",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 2539,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Body mass Index (BMI) \u226530 kilograms per square meter (kg/m\u00b2), or \u226527 kg/m\u00b2 and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* History of at least one unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* Diabetes mellitus\n* Change in body weight greater than 5 kg within 3 months prior to starting study\n* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity\n* History of pancreatitis\n* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)\n* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years\n* Any lifetime history of a suicide attempt"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04788511",
+     "briefTitle": "Research Study to Investigate How Well Semaglutide Works in People Living With Heart Failure and Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-03-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-04-18",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-04-18",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 529,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age above or equal to 18 years at the time of signing informed consent.\n* Body mass index (BMI) greater than or equal to 30.0 kg/m\\^2\n* New York Heart Association (NYHA) Class II-IV\n* Left ventricular ejection fraction (LVEF) greater than or equal to 45 percentage at screening\n\nExclusion Criteria:\n\n* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records\n* Haemoglobin A1c (HbA1c) greater than or equal to 6.5 percentage (48 mmol/mol) based on latest available value from medical records, no older than 3 months or if unavailable a local measurement at screening"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06388187",
+     "briefTitle": "A Research Study to See How Well Different Doses of CagriSema Help People With Excess Body Weight Lose Weight"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-06-24",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-04-22",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-04-22",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 300,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Cagrilintide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female\n* Age above or equal to 18 years at the time of signing informed consent\n\n  1. Body Mass index (BMI) greater than or equal to (\u2265) 30.0 kilogram per meter square (kg/m\\^2) or\n  2. BMI \u226527.0 kg/m2 with the presence of at least one obesity related complication including, but not limited to hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease\n\nExclusion Criteria:\n\n* Glycated haemoglobin (HbA1c) \u22656.5% (48 millimoles per mole \\[mmol/mol\\]) as measured by the central laboratory at screening\n* History of type 1 or type 2 diabetes"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04889183",
+     "briefTitle": "SeMaglutide and Albuminuria Reduction Trial in Obese Individuals Without Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-03-14",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-05-28",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-05-28",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University Medical Center Groningen"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Albuminuria"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 125,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \u2265 18 years\n* Body Mass index \u2265 27 kg/m2\n* Albuminuria \u2265 30 mg/g and \u2264 3500 mg/g\n* eGFR \u2265 25 ml/min/1.73m2\n* Stable renal function prior to entry into the study defined as no more than 30% eGFR change in 3 months prior to enrolment\n* Signed Informed Consent\n\nExclusion Criteria:\n\n* Diagnosis with type 1 or type 2 Diabetes\n* Hba1c \u2265 6.5% at screening\n* Cardiovascular disease event in 3 months prior to enrollment\n* Treatment with GLP-1 RA \\< 4 weeks prior to screening\n* Uncontrolled thyroid disease TSH\\>6.0 mIU/L or \\<0.4 mIU/L at screening\n* Acute pancreatitis \\< 180 days prior to screening\n* History or presence of chronic pancreatitis\n* Females of child-bearing potential who are pregnant, breast-feeding or have intention of becoming pregnant or are not using adequate contraceptive measures"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03811574",
+     "briefTitle": "STEP 6: Research Study Investigating How Well Semaglutide Works in People Living With Overweight or Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-01-21",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2020-11-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-11-20",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 401,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age more than or equal to 18 years at the time of signing informed consent\n* BMI more than or equal to 27.0 kg/m\\^2 with more than or equal to 2 weight related comorbidities (treated or untreated) or BMI more than or equal to 35.0 kg/m\\^2 with more than or equal to 1 weight related comorbidity (treated or untreated) according to the JASSO guideline. At least one comorbidity should be hypertension or dyslipidaemia (Japan only: or T2D)\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n* For subjects with T2D at screening (Japan only): a) Diagnosed with T2D more than or equal to 180 days prior to the day of screening. b) HbA1c 7.0-10.0% (53-86 mmol/mol) (both inclusive)\n\nExclusion Criteria:\n\n* A self-reported change in body weight more than 5 kg (11 lbs) within 90 days before screening irrespective of medical records\n* For subjects without T2D at screening: HbA1c more than or equal to 48 mmol/mol (6.5%) as measured by the central laboratory at screening\n* For subjects with T2D at screening (Japan only): a) Renal impairment measured as estimated glomerular filtration rate (eGFR) value of less than 30 mL/min/1.73 m\\^2 (less than 60 mL/min/1.73 m\\^2 in subjects treated with sodium-glucose co-transporter 2 inhibitor (SGLT2i)) according to chronic kidney disease epidemiology (CKD-EPI) creatinine equation as defined by kidney disease improving global outcome (KDIGO) 2012 by the central laboratory at screening. b) Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a pharmacologically pupil-dilated fundus examination performed by an ophthalmologist or another suitably qualified health care provider within the past 90 days prior to screening or in the period between screening and randomisation"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02918279",
+     "briefTitle": "Effect of Liraglutide for Weight Management in Pubertal Adolescent Subjects With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2016-09-29",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-08-08",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-02-14",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 251,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Sweden"
+      },
+      {
+       "country": "Sweden"
+      },
+      {
+       "country": "Sweden"
+      },
+      {
+       "country": "Sweden"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial\n* Male or female, age 12 to less than 18 years at the time of signing informed consent and less than 18 years at date of randomisation\n* BMI corresponding to equal to or above 30 kg/m\\^2 for adults by international cut-off points and equal or above the 95th percentile for age and sex (for diagnosis of obesity)\n* Stable body weight during the previous 90 days before screening V2 (below 5 kg self-reported weight change)\n* History of failing to lose sufficient weight with lifestyle modification as judged by the investigator and documented in subject's medical record\n\nExclusion Criteria:\n\n* Pre-pubertal subjects (Tanner stage 1) at screening V2\n* Type 1 diabetes mellitus (T1DM)\n* Family or personal history of multiple endocrine neoplasia type 2 (MEN2)\n* Medullary thyroid carcinoma (MTC)\n* History of pancreatitis (acute or chronic)\n* Subjects with secondary causes of obesity (i.e., hypothalamic, genetic or endocrine causes)\n* Treatment with medications within 90 days before screening V2 that, based on the investigator's judgement, may cause significant weight change. This should also include treatment with any of the following medications: pramlintide, orlistat, zonisamide, topiramate, lorcaserin, phenteremine, bupropion, naltrexone, glucagon-like peptide-1 (GLP-1) receptor agonists, or metformin (used as treatment for obesity)\n* Anti-diabetic treatment other than metformin\n* History of major depressive disorder within 2 years before screening V2"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03115424",
+     "briefTitle": "Effect of GLP-1 Receptor Agonism After Sleeve Gastrectomy"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2017-06-22",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-05-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-10-04",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Mayo Clinic"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 46,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Saxenda",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebos",
+       "type": "DRUG"
+      },
+      {
+       "name": "RYGB",
+       "type": "PROCEDURE"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age 20-65 years of age\n2. Seen at Mayo Clinic Nutrition Clinic and have received authorization for bariatric surgery.\n3. No active physical illness which will interfere with mobility or weight loss after bariatric surgery.\n4. Females who are sexually active and able to become pregnant must agree to use birth control for duration of study if randomized to Saxenda/Placebo.\n\nExclusion Criteria:\n\n1. Prior use of glucose lowering medication in the 3 months prior to screening.\n2. A fasting glucose \u2265 126mg/dl or an HbA1c \u2265 6.5% will be taken as evidence of type 2 diabetes and therefore patients will be deemed ineligible for participation.\n3. Prior abdominal surgery other than cholecystectomy, appendectomy or hysterectomy.\n4. Pregnancy or active consideration of pregnancy during the period of study. Subjects will be discontinued if they become pregnant during the study.\n5. Hypersensitivity to liraglutide or any product components.\n6. Personal or family history of medullary thyroid carcinoma or Multiple Endocrine Neoplasia type 2.\n7. Prior history of pancreatitis, cholelithiasis or cholecystitis.\n8. Concurrent use of insulin or any other GLP-1 receptor agonist.\n9. Active, severe psychiatric disease"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01557166",
+     "briefTitle": "Effect of Liraglutide in Obese Subjects With Moderate or Severe Obstructive Sleep Apnoea: SCALE\u2122 - Sleep Apnoea"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-06-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2013-06-17",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2013-06-01",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity",
+      "Obstructive Sleep Apnoea"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 359,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent\n* Body mass index equal to or above 30 kg/m\\^2\n* Stable body weight (less than 5% self-reported change during the previous 3 months)\n* Diagnosis of moderate or severe obstructive sleep apnoea (OSA)\n* Unwilling or unable to use continuous positive airway pressure (CPAP) (or other positive airway pressure) treatment. No CPAP (or other positive airway pressure) treatment for at least four weeks prior to screening\n* Ability and willingness to comply with all protocol procedures e.g. correct handling of trial product, compliance to visit schedule and dietary advice and complete trial related questionnaires\n\nExclusion Criteria:\n\n* Treatment with glucagon-like peptide-1 (GLP-1) receptor agonists, dipeptidyl peptidase-4 inhibitors or insulin within the last 3 months prior to screening\n* Diagnosis of type 1 or type 2 diabetes per judgement of the investigator\n* Glycosylated haemoglobin (HbA1c) equal to or above 6.5%\n* Significant craniofacial abnormalities that may cause OSA\n* Respiratory and neuromuscular diseases that could interfere with the results of the trial in the opinion of the investigator\n* Use of central stimulants, hypnotics, mirtazepine, opioids, trazodone within the previous 3 months prior to screening\n* Obesity induced by drug treatment\n* Treatment with pramlintide, sibutramine, orlistat, zonisamide, topiramate or phenteremine within the last 3 month prior to screening\n* Previous surgical treatment for obesity\n* Screening calcitonin equal to or above 50 ng/L\n* Familial or personal history of Multiple Endocrine Neoplasia type 2 or familial Medullary Thyroid Carcinoma\n* Personal history of non-familial Medullary Thyroid Carcinoma\n* History of chronic pancreatitis or idiopathic acute pancreatitis\n* History of Major Depressive Disorder or suicide attempts\n* Systolic blood pressure equal to or above 160 mmHg and/or diastolic blood pressure equal to or above 100 mmHg"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03548935",
+     "briefTitle": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2018-06-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2021-03-05",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-03-30",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Overweight or Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 1961,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\nMain phase:\n\n* Male or female, age greater than or equal to 18 years at the time of signing informed consent\n* Body mass index (BMI) greater than or equal to 30.0 kg/sqm or greater than or equal to 27.0 kg/sqm with the presence of at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n\nExtension phase:\n\n* Informed consent for the extension phase obtained before any trial related activities for the extension phase\n* On randomised treatment on the target dose at week 68, i.e. treated with 2.4 mg semaglutide once-weekly or semaglutide placebo\n\nExclusion Criteria:\n\nMain phase:\n\n* Glycated haemoglobin (HbA1C) greater than or equal to 48 mmol/mol (6.5%) as measured by the central laboratory at screening\n* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records\n\nExtension phase:\n\n* Female who is pregnant or intends to become pregnant during the extension phase\n* Any disorder, unwillingness or inability, not covered by any of the other exclusion criteria, which in the investigator's opinion, might jeopardise the subject's compliance with the extension of the trial"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06584916",
+     "briefTitle": "A Study of Orforglipron for the Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities (ATTAIN-MAINTAIN)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2024-09-13",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-11-21",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-11-21",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 376,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Orforglipron",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have completed the SURMOUNT-5 study (NCT05822830; a trial of injectable tirzepatide \\[Zepbound\\] versus injectable semaglutide \\[Wegovy\\]) on study treatment\n\nExclusion Criteria:\n\n* Have Type 1 Diabetes, Type 2 Diabetes, or any other types of diabetes, history of ketoacidosis, or hyperosmolar state/coma\n* Have a prior or planned surgical treatment for obesity\n* Have acute or chronic hepatitis\n* Have a history of acute or chronic pancreatitis"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01234649",
+     "briefTitle": "Combined Liraglutide and Metformin Therapy in Women With Previous Gestational Diabetes Mellitus (GDM)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2011-08-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-06-14",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-04-24",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Woman's"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Gestational Diabetes Mellitus",
+      "Type 2 Diabetes Mellitus",
+      "Metabolic Syndrome",
+      "Impaired Glucose Tolerance",
+      "Disorder of Glucose Regulation"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 153,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Metformin XR plus placebo",
+       "type": "DRUG"
+      },
+      {
+       "name": "Metformin XR plus liraglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult female 18 years to 45 years of age who experienced GDM within 52 weeks of index pregnancy\n* Actual BMI \\>25 kg/ m2\n* Written consent for participation in the study\n* Patient completed lactation\n* Dysglycemia (impaired fasting glucose \\[IFG}, impaired glucose tolerance \\[IGT} or IFG/IGT) and/or \u00df-cell dysfunction postpartum requiring pharmacological intervention (except type 1 or 2 diabetes)\n\nExclusion Criteria:\n\nPersonal or family history of medullary thyroid carcinoma or in patients with Multiple Endocrine Neoplasia syndrome type 2\n\n* History of pancreatitis\n* Significant cardiovascular, cerebrovascular, renal, or hepatobiliary diseases in the past (viral hepatitis, toxic hepatic damage, jaundice of unknown etiology)\n* Serum liver enzymes (AST and/or ALT levels) exceeding more than twice normal laboratory values\n* Uncontrolled hypertension (systolic blood pressure\\>150 mm Hg and/or diastolic blood pressure \\>90 mm Hg)\n* Fasting serum triglycerides \u2265800 mg/dl at screening. Lipid-lowering medications must have been maintained at the same dose for 3 months prior to enrollment\n* Hematological profiles considered to be clinically significant\n* Cholestasis during the past pregnancy\n* Presence of contradictions for GLP-1 receptor agonist or metformin administration such as allergy or hypersensitivity\n* Current use of metformin, thiazolidinediones, dipeptidyl peptidase-4 inhibitors or GLP-1 receptor agonist medications.\n* Use of drugs known to exacerbate glucose tolerance.\n* Use of prescription or over-the-counter weight-loss drugs\n* Diabetes postpartum or history of diabetes or prior use of medications to treat diabetes except gestational diabetes\n* Creatinine clearance less than 60 ml/min\n* History or currently undergoing chemotherapy or radiotherapy for cancer\n* Pregnancy planned during the coming two years\n* Currently breastfeeding\n* Exclusion criteria include any condition, which in the opinion of the investigator would place the subject at increased risk or otherwise make the subject unsuitable for participation in the study"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06489457",
+     "briefTitle": "The Effects of Semaglutide vs Testosterone Replacement Therapy on Functional Hypogonadism and Sperm Quality in Men With Type 2 Diabetes Mellitus and Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-09-20",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-06-30",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-05-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University Medical Centre Ljubljana"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Mellitus",
+      "Obesity",
+      "Functional Hypogonadism"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 25,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Testosterone Undecanoate",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Slovenia"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion criteria:\n\n* type 2 diabetes mellitus,\n* obesity (body mass index (BMI) higher or equal to 30 kg/m\\^2),\n* functional hypogonadism (defined by total testosterone less than 11 nmol/L and 2 or more symptoms of sexual dysfunction)\n\nExclusion criteria:\n\n* Insulin treatment,\n* glucagon-like peptide 1 (GLP-1) agonist treatment,\n* sodium-glucose cotransporter-2 (SGLT-2) inhibitor treatment,\n* other identified causes of hypogonadism,\n* hemochromatosis,\n* active malignant disease,\n* thrombophilia,\n* venous thrombosis within 6 months,\n* recent acute myocardial infarction or stroke,\n* prostate-specific antigen (PSA) higher than 3 ng/L,\n* severe lower urinary tract symptoms with an International Prostate Symptom Score above 19,\n* severe sleep apnea syndrome,\n* hematocrit higher than 0.5,\n* significant kidney or liver disease,\n* ongoing treatment with opioid analgesics, antipsychotics, glucocorticoids,\n* alcohol abuse,\n* severe ongoing mental illness,\n* personal history of pancreatitis or medullary thyroid carcinoma,\n* personal or family history of multiple endocrine neoplasia type 2."
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06047548",
+     "briefTitle": "A Study of LY3298176 (Tirzepatide) For the Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-09-20",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-01-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-01-20",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 441,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a Body Mass Index (BMI) of \u226530 kilogram/square meter (kg/m\u00b2) or \u226527 kg/m\u00b2 and previously diagnosed with at least 1 of the following weight related comorbidities:\n\n  * Hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight (BW)\n\nExclusion Criteria:\n\n* Have Type 1 Diabetes (T1D) or Type 2 Diabetes (T2D), a history of ketoacidosis, or hyperosmolar state or coma.\n* Have a self-reported change in BW\\>5 kilogram (kg) within 3 months prior to screening\n* Have a prior or planned surgical treatment for obesity, excluding liposuction or abdominoplasty if performed \\>1 year prior to screening.\n* Have a history of chronic or acute pancreatitis\n* Have any of the following cardiovascular conditions within 3 months prior to week 0.\n\n  * Acute myocardial infarction, cerebrovascular accident (stroke), unstable angina, and hospitalization due to congestive heart failure (CHF)\n  * family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)\n* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years\n* Any lifetime history of a suicide attempt"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04660643",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight for the Maintenance of Weight Loss"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-03-29",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-05-18",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-04-25",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 783,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      },
+      {
+       "country": "Taiwan"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Body Mass Index (BMI) \u226530 kilograms per square meter (kg/m\u00b2), or \u226527 kg/m\u00b2 and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* History of at least one unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* Diabetes mellitus\n* Change in body weight greater than 5 kg within 3 months prior to starting study\n* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity\n* History of pancreatitis\n* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)\n* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years\n* Any lifetime history of a suicide attempt"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05646706",
+     "briefTitle": "A Research Study to See How Semaglutide Helps People With Excess Weight, Lose Weight (STEP UP)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-01-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-11-26",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-10-30",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 1407,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Bulgaria"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female.\n* Age above or equal to 18 years at the time of signing informed consent.\n* Body mass index (BMI) greater than or equal to 30.0 kilogram per square meter (kg/m\\^2).\n* History of at least one self-reported unsuccessful dietary effort to lose body weight.\n\nExclusion Criteria:\n\n* HbA1c greater than or equal to 48 millimoles per mole (mmol/mol) (6.5 percent) as measured by the central laboratory at screening.\n* History of type 1 or type 2 diabetes.\n* Treatment with glucose-lowering agent(s) within 90 days before screening.\n* A self-reported change in body weight greater than 5 kilograms (kg) (11 pounds) within 90 days before screening irrespective of medical records.\n* Personal or first-degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma."
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04998136",
+     "briefTitle": "Research Study Investigating How Well Semaglutide Works in People From Thailand and South Korea Living With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-08-15",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-11-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-10-16",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 150,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide 2.4 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo (semaglutide 2.4 mg)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      },
+      {
+       "country": "Thailand"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Age above or equal to 18 years at the time of signing informed consent.\n* BMI at least 25.0 kg/m\\^2 at screening.\n* Both parents of Asian descent.\n* History of at least one self-reported unsuccessful dietary effort to lose body weight.\n\nExclusion Criteria:\n\n* HbA1c at least 48 mmol/mol (6.5%) as measured by the central laboratory at screening.\n* History of type 1 or type 2 diabetes mellitus.\n* A self-reported change in body weight above 5 kg (11 lbs) within 90 days before screening irrespective of medical records.\n* Any participant where a substantial weight loss, in the investigator's opinion, might jeopardise the participant's safety.\n* Renal impairment with estimated Glomerular Filtration Rate (eGFR) below 15 mL/min/1.73 m\\^2 at screening."
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05514535",
+     "briefTitle": "A Research Study to Look Into How Semaglutide, Together With a Lower Dose of Insulin Glargine, Compares to a Higher Dose of Insulin Glargine Alone in People With Type 2 Diabetes (SUSTAIN OPTIMIZE)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-08-29",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-04-09",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-03-05",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 573,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Insuline glargine U100 (reduced)",
+       "type": "DRUG"
+      },
+      {
+       "name": "Insuline glargine U100 (titrated)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Czechia"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Greece"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Portugal"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Romania"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "Slovakia"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Ukraine"
+      },
+      {
+       "country": "Ukraine"
+      },
+      {
+       "country": "Ukraine"
+      },
+      {
+       "country": "Ukraine"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with Type 2 Diabetes Mellitus (T2D) mellitus greater than or equal to (\\>=) 180 days before screening.\n* Glycated haemoglobin (HbA1c) of 7-10 percentage \\[(53-86 millimoles per mole (mmol/mol)\\] (both inclusive) as assessed by central laboratory on the day of screening.\n* Body mass index (BMI) greater than or equal to (\\>=) 25 kilograms per meter square (kg/m\\^2) on the day of screening.\n* Stable daily dose(s) greater than or equal to (\\>=) 90 days before screening of any of the following anti-diabetic drugs or combination regimens:\n* Any metformin formulations greater than or equal to (\\>=) 1500 milligrams (mg) or maximum tolerated or effective dose.\n* Any metformin combination formulation greater than or equal to (\\>=) 1500 mg or maximum tolerated or effective dose.\n\nThe treatment can be with or without sodium glucose cotransporter 2 (SGLT-2) inhibitors.\n\n\u2022 Treated with a once daily basal insulin (e.g. insulin glargine Unit 100 or U300, neutral protamine hagedorn (NPH) insulin, insulin detemir, insulin degludec) less than or equal to (\\<=) 40 units/day (U/day) for greater than or equal to (\\>=) 90 days before screening. Short-term bolus insulin treatment for a maximum of 14 days before screening is allowed.\n\nExclusion Criteria:\n\n* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within the past 90 days before screening or in the period between screening and randomisation. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.\n* Potentially missed diagnosis of Type 1 diabetes (T1D) or latent autoimmune diabetes in adults (LADA) verified by C-peptide less than 0.26 nanomoles per litre (nmol/L) (or 260 picomoles per liter \\[pmol/L\\] \\[0.78 nanograms per millilitre {ng/mL}\\]) or antibodies to glutamic acid decarboxylase (anti-GAD) greater than 5 units/millilitre, as measured by the central laboratory at screening.\n* Presence or history of pancreatitis (acute or chronic).\n* Renal impairment measured as estimated Glomerular Filtration Rate (eGFR) value of less than 30 millilitre per minute per 1.73 meter square at screening as defined by Kidney Disease: Improving Global Outcomes (KDIGO) 2012 classification.\n* Any episodes of diabetic ketoacidosis within 90 days before screening.\n* Known hypoglycaemic unawareness as indicated by the investigator according to Clarke's questionnaire question 8."
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01272219",
+     "briefTitle": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: SCALE\u2122 - Obesity and Pre-diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2011-06-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2015-03-02",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2013-03-18",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Metabolism and Nutrition Disorder",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 3731,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo",
+       "type": "DRUG"
+      },
+      {
+       "name": "liraglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Argentina"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Australia"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Brazil"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Canada"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Denmark"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "Finland"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "France"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Germany"
+      },
+      {
+       "country": "Hong Kong"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "Hungary"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "India"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Israel"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Italy"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Netherlands"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Norway"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Poland"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Serbia and Montenegro"
+      },
+      {
+       "country": "Serbia"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "South Africa"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Spain"
+      },
+      {
+       "country": "Switzerland"
+      },
+      {
+       "country": "Switzerland"
+      },
+      {
+       "country": "Switzerland"
+      },
+      {
+       "country": "Switzerland"
+      },
+      {
+       "country": "Switzerland"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "Turkey (T\u00fcrkiye)"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent obtained\n* Body Mass Index (BMI) of 30.0 kg/m\\^2 or above\n* Body Mass Index (BMI) of 27 kg/m\\^2 or above in the presence of co-morbidities of treated or untreated dyslipidemia and/or hypertension\n* Stable body weight\n* Preceding failed dietary effort\n\nExclusion Criteria:\n\n* Known type 1 or type 2 diabetes\n* Glycosylated haemoglobin (HbA1c) of 6.5 % or above (Screening visit 1) or FPG of 126 mg/dL (7 mmol/L) or above (Screening visit 2) or 2 hour post-challenge (OGTT) plasma glucose of 200 mg/dL (11.1 mmol/L) or above (Screening visit 2)\n* Screening calcitonin of 50 ng/L or above\n* Family or personal history of multiple endocrine neoplasia type 2 (MEN2) or familial medullary thyroid carcinoma (FMTC)\n* Personal history of non-familial medullary thyroid carcinoma\n* History of acute or chronic pancreatitis\n* Obesity induced by drug treatment\n* Use of approved weight lowering pharmacotherapy\n* Previous surgical treatment of obesity\n* History of major depressive disorder or suicide attempt\n* Uncontrolled hypertension (systolic blood pressure of 160 mmHg or above and/or diastolic blood pressure of 100 mmHg or above)"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05822830",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight With Weight Related Comorbidities"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-04-21",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-11-13",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-11-13",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 751,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Puerto Rico"
+      },
+      {
+       "country": "Puerto Rico"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a body mass index (BMI) of \u226530 kilogram per square meter (kg/m\u00b2) or \u226527 kg/m\u00b2 and previously diagnosed with at least one of the following weight related comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* Have a history of at least 1 unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* Diabetes mellitus\n* Change in body weight greater than 5 kg within 3 months prior to starting study\n* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity\n* History of pancreatitis\n* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)\n* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04102189",
+     "briefTitle": "A Research Study on How Well Semaglutide Works in Adolescents With Overweight or Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-10-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-03-28",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-03-25",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight",
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 201,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Semaglutide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Austria"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Belgium"
+      },
+      {
+       "country": "Croatia"
+      },
+      {
+       "country": "Croatia"
+      },
+      {
+       "country": "Croatia"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Ireland"
+      },
+      {
+       "country": "Mexico"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "Russia"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      },
+      {
+       "country": "United Kingdom"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent of parent(s) or legally acceptable representative of subject and child assent, as appropriate obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial\n* Male or female, ages 12 to below 18 years at the time of signing informed consent\n* BMI equal to or above 95th percentile OR equal to or above 85th percentile (on gender and age-specific growth charts (CDC.gov)) with 1 or more weight related comorbidity (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or type 2 diabetes\n* History of at least one self-reported unsuccessful dietary effort to lose weight\n\nFor subjects with type 2 diabetes at screening the following inclusion criteria apply in addition:\n\n\\- HbA1c equal to or below 10.0% (86 mmol/mol) as measured by central laboratory at screening\n\nExclusion Criteria:\n\n* Prepubertal subjects (Tanner stage 1)\n* History of type 1 diabetes\n* A self-reported (or by parent(s)/legally acceptable representative where applicable) change in body weight above 5 kg (11 lbs) within 90 days before screening irrespective of medical records\n* Subjects with secondary causes of obesity (i.e., hypothalamic, monogenic or endocrine causes)\n* For subjects with type 2 diabetes only: Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within the past 90 days prior to screening. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04844918",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Participants With Obesity Disease"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-05-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-06-24",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-06-24",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 267,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a BMI of greater than or equal to \u226527 kg/m\u00b2 and \\<less than 35 kg/m\u00b2 with at least 2 obesity-related health problems or \u226535 kg/m\u00b2 with at least 1 obesity-related health problems. Health problems are IGT, hyperlipidemia, or NAFLD.\n* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight.\n\nExclusion Criteria:\n\n* Have diabetes.\n* Acute or chronic liver disease other than NAFLD.\n* Have a self-reported change in body weight \\>5 kg within 3 months prior to screening.\n* Have or plan to have endoscopic and/or device-based therapy for obesity or have had device removal within the last 6 months.\n* Have renal impairment measured as estimated glomerular filtration rate (eGFR) \\<30 mL/min/1.73 m2, calculated by Japanese Society of Nephrology coefficient-modified Chronic Kidney Disease-Epidemiology equation during screening.\n* Have a known clinically significant gastric emptying abnormality.\n* Have had a history of chronic or acute pancreatitis.\n* Have thyroid-stimulating hormone outside of the range of 0.4 to 6.0 micro units per milliliter (\u03bcIU/mL) at screening.\n* Have obesity induced by other endocrinologic disorders or diagnosed monogenetic or syndromic forms of obesity.\n* Have a history of significant active or unstable major depressive disorder or other severe psychiatric disorder within the last 2 years.\n* Have a cardiovascular condition within 3 months prior to randomization\n* Have a family or personal history of medullary thyroid carcinoma or Multiple Endocrine Neoplasia Syndrome type 2."
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05024032",
+     "briefTitle": "A Study of Tirzepatide (LY3298176) in Chinese Participants Without Type 2 Diabetes Who Have Obesity or Overweight (SURMOUNT-CN)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-09-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-12-27",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-12-27",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight",
+      "Metabolism and Nutrition Disorder"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 210,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      },
+      {
+       "country": "China"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a BMI \u226528 kilogram/square meter (kg/m\u00b2), or \u226524 kg/m\u00b2 and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* Have a history of at least one self-reported unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* Have Diabetes Mellitus\n* Have a self-reported change in body weight \\>5 kg within 3 months prior to screening\n* Have obesity induced by other endocrinological disorders\n* Have had a history of chronic or acute pancreatitis\n* Have a history of significant active or unstable Major Depressive Disorder (MDD) or other severe psychiatric disorder within the last 2 years\n* Have any lifetime history of a suicide attempt\n* Have a family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00677391",
+     "briefTitle": "Efficacy and Safety Study of Sibutramine in Overweight Non-Diabetic Malaysian Population"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2002-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2004-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Abbott"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 103,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Sibutramine",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* The subject did not adequately respond (i.e., did not achieve or maintain \\> 5%weight loss) to an appropriate non-pharmacologic weight-reducing regimen (i.e., diet and exercise) within 3 months prior to Screening.\n* The subject was male or female and between 18 and 65 years of age.\n* The subject has nutritional obesity and BMI \\>= 27 kg/m2 associated with dyslipidemia or has BMI \\>= 30 kg/m2.\n* Dyslipidemia was defined as having at least one of the following three conditions:\n\n  * Low-density lipoprotein (LDL)-cholesterol level of \\> 3.4 mmol/L (\\> 130 mg/dL)\n  * total cholesterol level of \\> 5.2 mmol/L (\\> 200 mg/dL)\n  * triglyceride level of \\> 1.7 mmol/L (\\> 150 mg/dL). 254\n* If the subject was female\n\n  * she must either not of childbearing potential: defined as postmenopausal for at least 2 years or surgically sterile (bilateral tubal ligation, bilateral oophorectomy or hysterectomy),\n  * or was of childbearing potential and practicing one of the following methods of birth control: condoms, sponge, foams, jellies, diaphragm or intrauterine device (IUD)on contraceptives (oral or parenteral) for the 3-month period prior to Week 0, a vasectomized partner, total abstinence from sexual intercourse\n* If the subject was female, the results of a urine pregnancy test performed at Screening and Week 0 were negative.\n* If the subject was female, the subject was not breast-feeding.\n* The subject was judged to be in general good health based upon the results of medical history, complete physical examination and clinical laboratory tests.\n* The subject was not taking any over-the-counter or prescription drugs, or herbal products for weight loss during the 4 week period prior to Screening.\n* The subject has voluntarily signed and dated an informed consent form, approved by an Institutional Review Board (IRB)/Independent Ethics Committee (IEC), prior to undertaking any study-specific procedures\n\nExclusion Criteria:\n\n* History or evidence according to the 1997 American Diabetic Association (ADA)26criteria of type 1 or type 2 diabetes mellitus, i.e., fasting plasma glucose level \\>= 7.0 mmol/L.\n* Inadequately controlled hypertension having systolic blood pressure \\>= 145 mmHg or diastolic blood pressure \\>= 90 mmHg (average of three measurements) or any hypertensive subjects taking \\> 3 medications to control blood pressure.\n* History of Gilles de la Tourette's Syndrome.\n* Use within 4 weeks prior to Week 0 of any of the following:\n\n  * Monoamine oxidase inhibitors (MAOIs): used to treat depression and Parkinson's disease.\n  * Medications that regulate the neurotransmitter serotonin in the brain (SSRIs): used to treat psychiatric disorders and to stop smoking.\n  * Amino acids: used to treat sleep disorders.\n  * Certain antimigraine drugs (such as sumatriptan, dihydroergotamine).\n  * Opioids (such as pentazocine, pethidine, fentanyl, dextromethorphan).\n* Organic causes of obesity (e.g., hypothyroidism).\n* History of major eating disorders, such as anorexia nervosa or bulimia nervosa.\n* History of benign prostatic hyperplasia with urinary retention.\n* History of neurological disorders such as seizures.\n* History of documented psychiatric illnesses such as anxiety, depression, bipolar disorder or schizophrenia or having psychotic symptoms.\n* History or evidence of severe renal or hepatic impairments.\n* History of narrow-angle glaucoma.\n* History of coronary artery disease, congestive heart failure, peripheral arterial occlusive disease, arrhythmia or cerebrovascular disease (transient ischemic attacks or strokes).13. History or evidence of hyperthyroidism.\n* Persistent tachycardia at rest, i.e., heart rate \\>100 bpm (average of 3 measurements).\n* History of primary or secondary pulmonary hypertension.\n* Underlying or suspected phaeochromocytoma.\n* Known hypersensitivity to sibutramine hydrochloride monohydrate or any other component of the product.\n* Known history of drug or alcohol abuse.\n* Has previous history with the use of sibutramine.\n* Any other medical illnesses judged by the investigator that may compromise the efficacy or safety of sibutramine.\n* Unlikely to cooperate in the study"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00231660",
+     "briefTitle": "A Study of the Efficacy and Safety of Topiramate in the Treatment fo Obese, Type 2 Diabetic Patients Treated With Metformin"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2000-10"
+     },
+     "completionDateStruct": {
+      "date": "2002-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C."
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Diabetes Mellitus, Type 2",
+      "Diabetes Mellitus, Adult-Onset"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 211,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "topiramate",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of Type 2 diabetes and receiving metformin monotherapy for at least the previous 4 months and on a stable daily dose for at least 2 months prior to enrollment\n* Metformin total daily dose not to exceed 2.1 grams/day\n* Body Mass Index \\>= 27 and \\< 50\n* HbA1c \\< 11%\n* Fasting plasma glucose \\>= 126 and \\< 240\n* Stable weight\n* Female patients must be postmenopausal for at least 1 year, surgically incapable of childbearing, or practicing an acceptable method of contraception (requires negative pregnancy test)\n\nExclusion Criteria:\n\n* Known contraindication, or hypersensitivity to topiramate\n* Use of other antidiabetic medications within the last 4 months\n* Excessive weight loss\n* Diagnosis of type 1 diabetes\n* History of severe or recurrent hypoglycemic episodes\n* Severe pulmonary disease"
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}

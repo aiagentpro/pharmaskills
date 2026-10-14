@@ -1,0 +1,29 @@
+{
+  "criteria": [
+    {
+      "met": true,
+      "name": "identifiable reporter",
+      "reason": "reporter identified by name, initials, qualification or country"
+    },
+    {
+      "met": true,
+      "name": "identifiable patient",
+      "reason": "patient identified by initials, age, year of birth or sex"
+    },
+    {
+      "met": true,
+      "name": "suspect product",
+      "reason": "1 suspect product(s)"
+    },
+    {
+      "met": true,
+      "name": "adverse event",
+      "reason": "2 adverse event(s)"
+    }
+  ],
+  "message": "valid case: all four minimum criteria are met",
+  "missing": [],
+  "note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "valid": true
+}

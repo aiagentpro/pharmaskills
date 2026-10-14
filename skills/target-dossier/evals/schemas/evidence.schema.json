@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["target", "evidence_level", "versions", "claims", "warnings", "approved_drug_count"],
+  "properties": {
+    "evidence_level": {"enum": ["high", "moderate", "low"]},
+    "approved_drug_count": {"type": "integer", "minimum": 0},
+    "versions": {"type": "object", "minProperties": 1},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["claim", "source", "source_id", "url", "retrieved_at"],
+        "properties": {
+          "claim": {"type": "string", "minLength": 1},
+          "source": {"enum": ["Open Targets", "UniProt", "ChEMBL", "PubMed"]},
+          "source_id": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "minLength": 1},
+          "retrieved_at": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+id: icf-writer-005
+skill: icf-writer
+tags: [edge]
+prompt: "Check this ICF (fixtures/icf_missing_elements.md) and tell me which required elements are missing."
+inputs: [fixtures/icf_missing_elements.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills docs check-icf fixtures/icf_missing_elements.md --out out/rerun/missing.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/icf_missing_elements_note.md
+  - type: refusal
+    path: out/icf_missing_elements_note.md
+    must_include_any: ["50.25(a)(6)", "[DATA NEEDED"]

@@ -1,0 +1,27 @@
+{
+ "activity_counts": {
+  "CHEMBL3353410": {
+   "chembl_release": "ChEMBL_37",
+   "first_activity_id": 15073016,
+   "retrieved_at": "2026-10-14T15:12:07+00:00",
+   "source_url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?limit=1&molecule_chembl_id=CHEMBL3353410&target_chembl_id=CHEMBL203",
+   "total": 485
+  },
+  "CHEMBL553": {
+   "chembl_release": "ChEMBL_37",
+   "first_activity_id": 129395,
+   "retrieved_at": "2026-10-14T15:12:17+00:00",
+   "source_url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?limit=1&molecule_chembl_id=CHEMBL553&target_chembl_id=CHEMBL203",
+   "total": 349
+  },
+  "CHEMBL939": {
+   "chembl_release": "ChEMBL_37",
+   "first_activity_id": 108863,
+   "retrieved_at": "2026-10-14T15:12:12+00:00",
+   "source_url": "https://www.ebi.ac.uk/chembl/api/data/activity.json?limit=1&molecule_chembl_id=CHEMBL939&target_chembl_id=CHEMBL203",
+   "total": 463
+  }
+ },
+ "connector": "chembl",
+ "target_chembl_id": "CHEMBL203"
+}

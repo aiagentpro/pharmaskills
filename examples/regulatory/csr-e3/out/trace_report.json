@@ -1,0 +1,1849 @@
+{
+  "document": "csr_sections.docx",
+  "inconsistent_count": 0,
+  "inconsistent_percentages": [],
+  "messages": [],
+  "numbers_checked": 64,
+  "passed": true,
+  "source_link_requirement": "Every traced number carries the table id and source file of the TLF output it was found in (CSR source-link requirement). Untraceable numbers are flagged and must be resolved by a person; this tool never edits or invents values.",
+  "sources": [
+    "t14_1_1_demographics.csv",
+    "t14_1_2_disposition.csv",
+    "t14_3_1_ae_overview.csv",
+    "t14_3_2_ae_by_soc_pt.csv"
+  ],
+  "tables_indexed": 4,
+  "traced": [
+    {
+      "context": "...red and thirty-eight subjects were screened and 18 were screen failures, leaving 120 randomised an...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "18",
+      "sources": [
+        {
+          "cell": "18",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 3, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...e screened and 18 were screen failures, leaving 120 randomised and treated subjects: 61 on placebo...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "120",
+      "sources": [
+        {
+          "cell": "120",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...s, leaving 120 randomised and treated subjects: 61 on placebo and 59 on Active 10 mg (Tables 14.1....",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "61",
+      "sources": [
+        {
+          "cell": "61",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 2, column 2",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...domised and treated subjects: 61 on placebo and 59 on Active 10 mg (Tables 14.1.1 and 14.1.2). Com...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "59",
+      "sources": [
+        {
+          "cell": "59",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...reated subjects: 61 on placebo and 59 on Active 10 mg (Tables 14.1.1 and 14.1.2). Completed week 1...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...(Tables 14.1.1 and 14.1.2). Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2). Any...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "52",
+      "sources": [
+        {
+          "cell": "52",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...and 14.1.2). Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2). Any adverse event:...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "48",
+      "sources": [
+        {
+          "cell": "48",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 3",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...2). Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2). Any adverse event: 38 placeb...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...Active 10 mg (Table 14.1.2). Any adverse event: 38 placebo and 47 Active 10 mg subjects (Table 14....",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "38",
+      "sources": [
+        {
+          "cell": "38",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 2, column 2",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...able 14.1.2). Any adverse event: 38 placebo and 47 Active 10 mg subjects (Table 14.3.1). [DATA NEE...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "47",
+      "sources": [
+        {
+          "cell": "47.2",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "47",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...2). Any adverse event: 38 placebo and 47 Active 10 mg subjects (Table 14.3.1). [DATA NEEDED: effic...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 11,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "Study PSK-001 evaluates Study Drug X 10 mg versus placebo in a synthetic indication (pr...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 27,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...ry objective: assess the effect of Study Drug X 10 mg versus placebo (protocol PSK-001, section 1....",
+      "file": "t14_1_1_demographics.csv",
+      "line": 29,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...states the objective as comparing Study Drug X 10 mg with placebo on safety and tolerability (SAP...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 29,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...screening, then treatment with visits at weeks 2, 4, 8 and 12 (protocol PSK-001, section 1.2).",
+      "file": "t14_3_2_ae_by_soc_pt.csv",
+      "line": 33,
+      "method": "direct",
+      "number": "2",
+      "sources": [
+        {
+          "cell": "2",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.2"
+    },
+    {
+      "context": "...reening, then treatment with visits at weeks 2, 4, 8 and 12 (protocol PSK-001, section 1.2).",
+      "file": "t14_3_2_ae_by_soc_pt.csv",
+      "line": 33,
+      "method": "direct",
+      "number": "4",
+      "sources": [
+        {
+          "cell": "4",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 6, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "4",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 7, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "4",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 10, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.2"
+    },
+    {
+      "context": "...ning, then treatment with visits at weeks 2, 4, 8 and 12 (protocol PSK-001, section 1.2).",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 33,
+      "method": "direct",
+      "number": "8",
+      "sources": [
+        {
+          "cell": "8",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 3, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...then treatment with visits at weeks 2, 4, 8 and 12 (protocol PSK-001, section 1.2).",
+      "file": "t14_1_2_disposition.csv",
+      "line": 33,
+      "method": "direct",
+      "number": "12",
+      "sources": [
+        {
+          "cell": "Completed week 12",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 1",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "12",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 12, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "Treatments are Study Drug X 10 mg (Active 10 mg arm) and placebo.",
+      "file": "t14_1_1_demographics.csv",
+      "line": 45,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "Treatments are Study Drug X 10 mg (Active 10 mg arm) and placebo.",
+      "file": "t14_1_1_demographics.csv",
+      "line": 45,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "Of 138 subjects screened, 18 were screen failures and...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "138",
+      "sources": [
+        {
+          "cell": "138",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 2, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "Of 138 subjects screened, 18 were screen failures and 120 were randomised an...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "18",
+      "sources": [
+        {
+          "cell": "18",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 3, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...subjects screened, 18 were screen failures and 120 were randomised and treated. Completed week 12:...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "120",
+      "sources": [
+        {
+          "cell": "120",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...were randomised and treated. Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2).",
+      "file": "t14_1_2_disposition.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "52",
+      "sources": [
+        {
+          "cell": "52",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 2",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...and treated. Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2).",
+      "file": "t14_1_2_disposition.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "48",
+      "sources": [
+        {
+          "cell": "48",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 3",
+          "table_id": "14.1.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...ed. Completed week 12: 52 placebo and 48 Active 10 mg (Table 14.1.2).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 83,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "The safety set comprised 61 placebo and 59 Active 10 mg subjects (Table 14....",
+      "file": "t14_1_1_demographics.csv",
+      "line": 89,
+      "method": "direct",
+      "number": "61",
+      "sources": [
+        {
+          "cell": "61",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 2, column 2",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "The safety set comprised 61 placebo and 59 Active 10 mg subjects (Table 14.1.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 89,
+      "method": "direct",
+      "number": "59",
+      "sources": [
+        {
+          "cell": "59",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...e safety set comprised 61 placebo and 59 Active 10 mg subjects (Table 14.1.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 89,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...43.2 years on placebo and 47.2 years on Active 10 mg. Males: 32 placebo and 29 Active 10 mg. Fema...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...placebo and 47.2 years on Active 10 mg. Males: 32 placebo and 29 Active 10 mg. Females: 29 placeb...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "32",
+      "sources": [
+        {
+          "cell": "32",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "....2 years on Active 10 mg. Males: 32 placebo and 29 Active 10 mg. Females: 29 placebo and 30 Active...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "29",
+      "sources": [
+        {
+          "cell": "29",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 4, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "29",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 5, column 2",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...n Active 10 mg. Males: 32 placebo and 29 Active 10 mg. Females: 29 placebo and 30 Active 10 mg (Ta...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...Males: 32 placebo and 29 Active 10 mg. Females: 29 placebo and 30 Active 10 mg (Table 14.1.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "29",
+      "sources": [
+        {
+          "cell": "29",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 4, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "29",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 5, column 2",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...bo and 29 Active 10 mg. Females: 29 placebo and 30 Active 10 mg (Table 14.1.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "30",
+      "sources": [
+        {
+          "cell": "30",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 5, column 3",
+          "table_id": "14.1.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...Active 10 mg. Females: 29 placebo and 30 Active 10 mg (Table 14.1.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 91,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "Any adverse event was reported by 38 placebo and 47 Active 10 mg subjects. Any serio...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "38",
+      "sources": [
+        {
+          "cell": "38",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 2, column 2",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...ny adverse event was reported by 38 placebo and 47 Active 10 mg subjects. Any serious adverse even...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "47",
+      "sources": [
+        {
+          "cell": "47.2",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "47",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...event was reported by 38 placebo and 47 Active 10 mg subjects. Any serious adverse event: 3 place...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...tive 10 mg subjects. Any serious adverse event: 3 placebo and 6 Active 10 mg subjects. Any severe...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "3",
+      "sources": [
+        {
+          "cell": "3",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...jects. Any serious adverse event: 3 placebo and 6 Active 10 mg subjects. Any severe adverse event...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "6",
+      "sources": [
+        {
+          "cell": "6",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 6, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 11, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...y serious adverse event: 3 placebo and 6 Active 10 mg subjects. Any severe adverse event: 8 placeb...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...ctive 10 mg subjects. Any severe adverse event: 8 placebo and 11 Active 10 mg subjects. Any relat...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "8",
+      "sources": [
+        {
+          "cell": "8",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 3, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...bjects. Any severe adverse event: 8 placebo and 11 Active 10 mg subjects. Any related adverse even...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "11",
+      "sources": [
+        {
+          "cell": "11",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 4, column 3",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...y severe adverse event: 8 placebo and 11 Active 10 mg subjects. Any related adverse event: 28 plac...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...tive 10 mg subjects. Any related adverse event: 28 placebo and 39 Active 10 mg subjects (Table 14....",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "28",
+      "sources": [
+        {
+          "cell": "28",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 5, column 2",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...ects. Any related adverse event: 28 placebo and 39 Active 10 mg subjects (Table 14.3.1).",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "39",
+      "sources": [
+        {
+          "cell": "39",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 5, column 3",
+          "table_id": "14.3.1"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...related adverse event: 28 placebo and 39 Active 10 mg subjects (Table 14.3.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 109,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...ed term (Table 14.3.2): dyspnea was reported by 12 placebo and 6 Active 10 mg subjects, vomiting b...",
+      "file": "t14_1_2_disposition.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "12",
+      "sources": [
+        {
+          "cell": "Completed week 12",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 5, column 1",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "12",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 12, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.2"
+    },
+    {
+      "context": "...14.3.2): dyspnea was reported by 12 placebo and 6 Active 10 mg subjects, vomiting by 5 placebo an...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "6",
+      "sources": [
+        {
+          "cell": "6",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 6, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 11, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...dyspnea was reported by 12 placebo and 6 Active 10 mg subjects, vomiting by 5 placebo and 14 Activ...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...lacebo and 6 Active 10 mg subjects, vomiting by 5 placebo and 14 Active 10 mg subjects, back pain...",
+      "file": "t14_3_2_ae_by_soc_pt.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "5",
+      "sources": [
+        {
+          "cell": "5",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 4, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "5",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 5, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "5",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 5, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "5",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 10, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.2"
+    },
+    {
+      "context": "...ctive 10 mg subjects, vomiting by 5 placebo and 14 Active 10 mg subjects, back pain by 3 placebo a...",
+      "file": "t14_3_2_ae_by_soc_pt.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "14",
+      "sources": [
+        {
+          "cell": "14",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 4, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.2"
+    },
+    {
+      "context": "...g subjects, vomiting by 5 placebo and 14 Active 10 mg subjects, back pain by 3 placebo and 10 Acti...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...cebo and 14 Active 10 mg subjects, back pain by 3 placebo and 10 Active 10 mg subjects, and nause...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "3",
+      "sources": [
+        {
+          "cell": "3",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...tive 10 mg subjects, back pain by 3 placebo and 10 Active 10 mg subjects, and nausea by 2 placebo...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...subjects, back pain by 3 placebo and 10 Active 10 mg subjects, and nausea by 2 placebo and 8 Acti...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...ebo and 10 Active 10 mg subjects, and nausea by 2 placebo and 8 Active 10 mg subjects.",
+      "file": "t14_3_2_ae_by_soc_pt.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "2",
+      "sources": [
+        {
+          "cell": "2",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.2"
+    },
+    {
+      "context": "...ive 10 mg subjects, and nausea by 2 placebo and 8 Active 10 mg subjects.",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "8",
+      "sources": [
+        {
+          "cell": "8",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 4, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 3, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "8",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "...subjects, and nausea by 2 placebo and 8 Active 10 mg subjects.",
+      "file": "t14_1_1_demographics.csv",
+      "line": 111,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "Serious adverse events: 3 placebo and 6 Active 10 mg subjects (Table 14.3...",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 115,
+      "method": "direct",
+      "number": "3",
+      "sources": [
+        {
+          "cell": "3",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 2",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "3",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 13, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "Serious adverse events: 3 placebo and 6 Active 10 mg subjects (Table 14.3.1).",
+      "file": "t14_3_1_ae_overview.csv",
+      "line": 115,
+      "method": "direct",
+      "number": "6",
+      "sources": [
+        {
+          "cell": "6",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 3, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 2, column 3",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 6, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 9, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "6",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 11, column 3",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.3.1"
+    },
+    {
+      "context": "Serious adverse events: 3 placebo and 6 Active 10 mg subjects (Table 14.3.1).",
+      "file": "t14_1_1_demographics.csv",
+      "line": 115,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    },
+    {
+      "context": "...es, adverse events were reported by more Active 10 mg than placebo subjects (Table 14.3.1). [DATA...",
+      "file": "t14_1_1_demographics.csv",
+      "line": 129,
+      "method": "direct",
+      "number": "10",
+      "sources": [
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_1_demographics.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.1"
+        },
+        {
+          "cell": "Active 10 mg",
+          "file": "t14_1_2_disposition.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.1.2"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_1_ae_overview.csv",
+          "location": "row 1, column 3",
+          "table_id": "14.3.1"
+        },
+        {
+          "cell": "Active 10 mg n",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 1, column 4",
+          "table_id": "14.3.2"
+        },
+        {
+          "cell": "10",
+          "file": "t14_3_2_ae_by_soc_pt.csv",
+          "location": "row 8, column 4",
+          "table_id": "14.3.2"
+        }
+      ],
+      "table_id": "14.1.1"
+    }
+  ],
+  "traced_count": 64,
+  "untraceable": [],
+  "untraceable_count": 0
+}

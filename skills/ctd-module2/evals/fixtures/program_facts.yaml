@@ -1,0 +1,7 @@
+# Synthetic program facts for the CTD Module 2 skill.
+product: Study Drug X
+region: US FDA with ICH
+indication: "[DATA NEEDED: proposed indication]"
+studies:
+  nonclinical: [PH-101, TOX-201]
+  clinical: [PSK-001]

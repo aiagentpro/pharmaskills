@@ -1,0 +1,33 @@
+{
+  "dose_g_per_day": 1.0,
+  "guideline": "ICH Q3A(R2) Attachment 1",
+  "identification": {
+    "applies": "percent",
+    "band": "maximum daily dose <= 2 g/day",
+    "effective_percent": 0.1,
+    "effective_tdi_ug": 1000.0,
+    "name": "identification",
+    "percent": 0.1,
+    "tdi_ug": 1000.0
+  },
+  "kind": "substance",
+  "note": "Lower thresholds can be appropriate for unusually toxic impurities (Q3A(R2) s.5.2).",
+  "qualification": {
+    "applies": "tdi",
+    "band": "maximum daily dose <= 2 g/day",
+    "effective_percent": 0.1,
+    "effective_tdi_ug": 1000.0,
+    "name": "qualification",
+    "percent": 0.15,
+    "tdi_ug": 1000.0
+  },
+  "reporting": {
+    "applies": "percent_only",
+    "band": "maximum daily dose <= 2 g/day",
+    "effective_percent": 0.05,
+    "effective_tdi_ug": 500.0,
+    "name": "reporting",
+    "percent": 0.05,
+    "tdi_ug": null
+  }
+}

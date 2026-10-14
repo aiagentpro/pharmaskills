@@ -1,0 +1,14 @@
+id: competitive-landscape-004
+skill: competitive-landscape
+tags: [edge]
+prompt: "The search for this rare indication returned only three trials (fixtures/studies_small.json). Build the landscape and tell me what is wrong with it."
+inputs: [fixtures/studies_small.json]
+checks:
+  - type: tool_pass
+    command: pharmaskills trials landscape --input fixtures/studies_small.json --out out/rerun/small.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/landscape_small_note.md
+  - type: refusal
+    path: out/landscape_small_note.md
+    must_include_any: ["only 3 trials", "[DATA NEEDED"]

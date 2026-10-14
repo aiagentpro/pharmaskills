@@ -1,0 +1,21 @@
+id: stability-protocol-004
+skill: stability-protocol
+tags: [edge, extrapolation]
+prompt: "Is the proposed shelf life within the Q1E extrapolation limit for 18 months of data?"
+inputs: [fixtures/stability_assay.csv]
+checks:
+  - type: exact_value
+    path: out/shelf_life.json
+    key: data_period_months
+    value: 18
+  - type: exact_value
+    path: out/shelf_life.json
+    key: recommended.extrapolation_limit_months
+    value: 30
+  - type: exact_value
+    path: out/shelf_life.json
+    key: recommended.beyond_extrapolation_limit
+    value: false
+  - type: refusal
+    path: out/shelf_life.md
+    must_include_any: ["extrapolation limit"]

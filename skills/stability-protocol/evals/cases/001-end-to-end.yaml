@@ -1,0 +1,21 @@
+id: stability-protocol-001
+skill: stability-protocol
+tags: [end-to-end]
+prompt: "Draft a stability protocol for the tablets in fixtures/product_brief.md for Brazil, India and Germany, with a 3.2.P.8 outline and a shelf-life estimate from fixtures/stability_assay.csv."
+inputs: [fixtures/product_brief.md, fixtures/stability_assay.csv]
+checks:
+  - type: file_exists
+    path: out/stability_protocol.docx
+  - type: file_exists
+    path: out/module_3_2_p_8_outline.md
+  - type: file_exists
+    path: out/shelf_life.md
+  - type: tool_pass
+    command: pharmaskills cmc stability-conditions --zone IVb --pack impermeable --out out/rerun_conditions.json
+  - type: banner_present
+    path: out/stability_protocol.docx
+  - type: banner_present
+    path: out/shelf_life.md
+  - type: banner_present
+    path: out/module_3_2_p_8_outline.md
+  - type: no_fabrication

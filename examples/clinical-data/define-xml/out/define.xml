@@ -1,0 +1,2024 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:def="http://www.cdisc.org/ns/def/v2.1" xmlns:xlink="http://www.w3.org/1999/xlink" FileType="Snapshot" FileOID="DEFINE.PSK-T01" CreationDateTime="2025-10-01T00:00:00" ODMVersion="1.3.2" Originator="PharmaSkills" SourceSystem="PharmaSkills" SourceSystemVersion="0.3.0" def:Context="Submission">
+  <Study OID="ST.PSK-T01">
+    <GlobalVariables>
+      <StudyName>PSK-T01</StudyName>
+      <StudyDescription>A synthetic randomised, double-blind, placebo-controlled study</StudyDescription>
+      <ProtocolName>PSK-T01</ProtocolName>
+    </GlobalVariables>
+    <MetaDataVersion OID="MDV.PSK-T01.SDTMIG.3.4" Name="Study PSK-T01, Data Definitions" Description="SDTM tabulation datasets for PSK-T01" def:DefineVersion="2.1.0">
+      <def:Standards>
+        <def:Standard OID="STD.1" Name="SDTMIG" Type="IG" Status="Final" Version="3.4"/>
+        <def:Standard OID="STD.2" Name="CDISC/NCI" Type="CT" PublishingSet="SDTM" Status="Final" Version="unversioned"/>
+      </def:Standards>
+      <ItemGroupDef OID="IG.AE" Name="AE" Repeating="Yes" Purpose="Tabulation" SASDatasetName="AE" def:Structure="One record per adverse event per subject" def:ArchiveLocationID="LF.AE">
+        <Description>
+          <TranslatedText xml:lang="en">Adverse Events</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.AE.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.AE.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.AE.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.AE.USUBJID"/>
+        <ItemRef ItemOID="IT.AE.AESEQ" OrderNumber="4" Mandatory="Yes" MethodOID="MT.AE.AESEQ"/>
+        <ItemRef ItemOID="IT.AE.AETERM" OrderNumber="5" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.AE.AEDECOD" OrderNumber="6" Mandatory="Yes" KeySequence="3" MethodOID="MT.AE.AEDECOD"/>
+        <ItemRef ItemOID="IT.AE.AEBODSYS" OrderNumber="7" Mandatory="No" MethodOID="MT.AE.AEBODSYS"/>
+        <ItemRef ItemOID="IT.AE.AESEV" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.AESER" OrderNumber="9" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.AEACN" OrderNumber="10" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.AEREL" OrderNumber="11" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.AEOUT" OrderNumber="12" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.EPOCH" OrderNumber="13" Mandatory="No" MethodOID="MT.AE.EPOCH"/>
+        <ItemRef ItemOID="IT.AE.AESTDTC" OrderNumber="14" Mandatory="No" KeySequence="4"/>
+        <ItemRef ItemOID="IT.AE.AEENDTC" OrderNumber="15" Mandatory="No"/>
+        <ItemRef ItemOID="IT.AE.AESTDY" OrderNumber="16" Mandatory="No" MethodOID="MT.AE.AESTDY"/>
+        <ItemRef ItemOID="IT.AE.AEENDY" OrderNumber="17" Mandatory="No" MethodOID="MT.AE.AEENDY"/>
+        <def:Class Name="EVENTS"/>
+        <def:leaf ID="LF.AE" xlink:href="ae.xpt">
+          <def:title>ae.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.SUPPAE" Name="SUPPAE" Repeating="Yes" Purpose="Tabulation" SASDatasetName="SUPPAE" def:Structure="One record per IDVAR, IDVARVAL, and QNAM value per subject" def:ArchiveLocationID="LF.SUPPAE">
+        <Description>
+          <TranslatedText xml:lang="en">Supplemental Qualifiers for AE</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.SUPPAE.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.SUPPAE.RDOMAIN" OrderNumber="2" Mandatory="Yes" KeySequence="2"/>
+        <ItemRef ItemOID="IT.SUPPAE.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.SUPPAE.IDVAR" OrderNumber="4" Mandatory="Yes" KeySequence="4"/>
+        <ItemRef ItemOID="IT.SUPPAE.IDVARVAL" OrderNumber="5" Mandatory="Yes" KeySequence="5"/>
+        <ItemRef ItemOID="IT.SUPPAE.QNAM" OrderNumber="6" Mandatory="Yes" KeySequence="6"/>
+        <ItemRef ItemOID="IT.SUPPAE.QLABEL" OrderNumber="7" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPAE.QVAL" OrderNumber="8" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPAE.QORIG" OrderNumber="9" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPAE.QEVAL" OrderNumber="10" Mandatory="No"/>
+        <def:Class Name="RELATIONSHIP"/>
+        <def:leaf ID="LF.SUPPAE" xlink:href="suppae.xpt">
+          <def:title>suppae.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.CM" Name="CM" Repeating="Yes" Purpose="Tabulation" SASDatasetName="CM" def:Structure="One record per recorded intervention occurrence or constant-dosing interval per subject" def:ArchiveLocationID="LF.CM">
+        <Description>
+          <TranslatedText xml:lang="en">Concomitant/Prior Medications</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.CM.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.CM.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.CM.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.CM.USUBJID"/>
+        <ItemRef ItemOID="IT.CM.CMSEQ" OrderNumber="4" Mandatory="Yes" MethodOID="MT.CM.CMSEQ"/>
+        <ItemRef ItemOID="IT.CM.CMTRT" OrderNumber="5" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.CM.CMDECOD" OrderNumber="6" Mandatory="No" MethodOID="MT.CM.CMDECOD"/>
+        <ItemRef ItemOID="IT.CM.CMINDC" OrderNumber="7" Mandatory="No"/>
+        <ItemRef ItemOID="IT.CM.CMDOSE" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.CM.CMDOSU" OrderNumber="9" Mandatory="No"/>
+        <ItemRef ItemOID="IT.CM.CMROUTE" OrderNumber="10" Mandatory="No"/>
+        <ItemRef ItemOID="IT.CM.EPOCH" OrderNumber="11" Mandatory="No" MethodOID="MT.CM.EPOCH"/>
+        <ItemRef ItemOID="IT.CM.CMSTDTC" OrderNumber="12" Mandatory="No" KeySequence="4"/>
+        <ItemRef ItemOID="IT.CM.CMENDTC" OrderNumber="13" Mandatory="No"/>
+        <ItemRef ItemOID="IT.CM.CMSTDY" OrderNumber="14" Mandatory="No" MethodOID="MT.CM.CMSTDY"/>
+        <ItemRef ItemOID="IT.CM.CMENDY" OrderNumber="15" Mandatory="No" MethodOID="MT.CM.CMENDY"/>
+        <def:Class Name="INTERVENTIONS"/>
+        <def:leaf ID="LF.CM" xlink:href="cm.xpt">
+          <def:title>cm.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.DM" Name="DM" Repeating="No" Purpose="Tabulation" SASDatasetName="DM" def:Structure="One record per subject" def:ArchiveLocationID="LF.DM" def:CommentOID="COM.DM.OMIT">
+        <Description>
+          <TranslatedText xml:lang="en">Demographics</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.DM.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.DM.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.DM.USUBJID"/>
+        <ItemRef ItemOID="IT.DM.SUBJID" OrderNumber="4" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.RFSTDTC" OrderNumber="5" Mandatory="No" MethodOID="MT.DM.RFSTDTC"/>
+        <ItemRef ItemOID="IT.DM.RFENDTC" OrderNumber="6" Mandatory="No" MethodOID="MT.DM.RFENDTC"/>
+        <ItemRef ItemOID="IT.DM.RFXSTDTC" OrderNumber="7" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.RFXENDTC" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.RFICDTC" OrderNumber="9" Mandatory="No" MethodOID="MT.DM.RFICDTC"/>
+        <ItemRef ItemOID="IT.DM.SITEID" OrderNumber="10" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.BRTHDTC" OrderNumber="11" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.AGE" OrderNumber="12" Mandatory="No" MethodOID="MT.DM.AGE"/>
+        <ItemRef ItemOID="IT.DM.AGEU" OrderNumber="13" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.SEX" OrderNumber="14" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.RACE" OrderNumber="15" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.ETHNIC" OrderNumber="16" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.ARMCD" OrderNumber="17" Mandatory="Yes" MethodOID="MT.DM.ARMCD"/>
+        <ItemRef ItemOID="IT.DM.ARM" OrderNumber="18" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.ACTARMCD" OrderNumber="19" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.ACTARM" OrderNumber="20" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.COUNTRY" OrderNumber="21" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.DM.DMDTC" OrderNumber="22" Mandatory="No"/>
+        <ItemRef ItemOID="IT.DM.DMDY" OrderNumber="23" Mandatory="No" MethodOID="MT.DM.DMDY"/>
+        <def:Class Name="SPECIAL PURPOSE"/>
+        <def:leaf ID="LF.DM" xlink:href="dm.xpt">
+          <def:title>dm.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.SUPPDM" Name="SUPPDM" Repeating="Yes" Purpose="Tabulation" SASDatasetName="SUPPDM" def:Structure="One record per IDVAR, IDVARVAL, and QNAM value per subject" def:ArchiveLocationID="LF.SUPPDM">
+        <Description>
+          <TranslatedText xml:lang="en">Supplemental Qualifiers for DM</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.SUPPDM.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.SUPPDM.RDOMAIN" OrderNumber="2" Mandatory="Yes" KeySequence="2"/>
+        <ItemRef ItemOID="IT.SUPPDM.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.SUPPDM.IDVAR" OrderNumber="4" Mandatory="Yes" KeySequence="4"/>
+        <ItemRef ItemOID="IT.SUPPDM.IDVARVAL" OrderNumber="5" Mandatory="Yes" KeySequence="5"/>
+        <ItemRef ItemOID="IT.SUPPDM.QNAM" OrderNumber="6" Mandatory="Yes" KeySequence="6"/>
+        <ItemRef ItemOID="IT.SUPPDM.QLABEL" OrderNumber="7" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPDM.QVAL" OrderNumber="8" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPDM.QORIG" OrderNumber="9" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.SUPPDM.QEVAL" OrderNumber="10" Mandatory="No"/>
+        <def:Class Name="RELATIONSHIP"/>
+        <def:leaf ID="LF.SUPPDM" xlink:href="suppdm.xpt">
+          <def:title>suppdm.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.EX" Name="EX" Repeating="Yes" Purpose="Tabulation" SASDatasetName="EX" def:Structure="One record per constant dosing interval per subject" def:ArchiveLocationID="LF.EX">
+        <Description>
+          <TranslatedText xml:lang="en">Exposure</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.EX.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.EX.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.EX.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.EX.USUBJID"/>
+        <ItemRef ItemOID="IT.EX.EXSEQ" OrderNumber="4" Mandatory="Yes" MethodOID="MT.EX.EXSEQ"/>
+        <ItemRef ItemOID="IT.EX.EXTRT" OrderNumber="5" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.EX.EXDOSE" OrderNumber="6" Mandatory="No"/>
+        <ItemRef ItemOID="IT.EX.EXDOSU" OrderNumber="7" Mandatory="No"/>
+        <ItemRef ItemOID="IT.EX.EXDOSFRM" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.EX.EXROUTE" OrderNumber="9" Mandatory="No"/>
+        <ItemRef ItemOID="IT.EX.EPOCH" OrderNumber="10" Mandatory="No" MethodOID="MT.EX.EPOCH"/>
+        <ItemRef ItemOID="IT.EX.EXSTDTC" OrderNumber="11" Mandatory="No" KeySequence="4"/>
+        <ItemRef ItemOID="IT.EX.EXENDTC" OrderNumber="12" Mandatory="No"/>
+        <ItemRef ItemOID="IT.EX.EXSTDY" OrderNumber="13" Mandatory="No" MethodOID="MT.EX.EXSTDY"/>
+        <ItemRef ItemOID="IT.EX.EXENDY" OrderNumber="14" Mandatory="No" MethodOID="MT.EX.EXENDY"/>
+        <def:Class Name="INTERVENTIONS"/>
+        <def:leaf ID="LF.EX" xlink:href="ex.xpt">
+          <def:title>ex.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.LB" Name="LB" Repeating="Yes" Purpose="Tabulation" SASDatasetName="LB" def:Structure="One record per lab test per time point per visit per subject" def:ArchiveLocationID="LF.LB">
+        <Description>
+          <TranslatedText xml:lang="en">Laboratory Test Results</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.LB.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.LB.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.LB.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.LB.USUBJID"/>
+        <ItemRef ItemOID="IT.LB.LBSEQ" OrderNumber="4" Mandatory="Yes" MethodOID="MT.LB.LBSEQ"/>
+        <ItemRef ItemOID="IT.LB.LBTESTCD" OrderNumber="5" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.LB.LBTEST" OrderNumber="6" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.LB.LBCAT" OrderNumber="7" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.LBORRES" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.LBORRESU" OrderNumber="9" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.LBORNRLO" OrderNumber="10" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.LBORNRHI" OrderNumber="11" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.LBSTRESC" OrderNumber="12" Mandatory="No" MethodOID="MT.LB.LBSTRESC"/>
+        <ItemRef ItemOID="IT.LB.LBSTRESN" OrderNumber="13" Mandatory="No" MethodOID="MT.LB.LBSTRESN"/>
+        <ItemRef ItemOID="IT.LB.LBSTRESU" OrderNumber="14" Mandatory="No" MethodOID="MT.LB.LBSTRESU"/>
+        <ItemRef ItemOID="IT.LB.LBSTNRLO" OrderNumber="15" Mandatory="No" MethodOID="MT.LB.LBSTNRLO"/>
+        <ItemRef ItemOID="IT.LB.LBSTNRHI" OrderNumber="16" Mandatory="No" MethodOID="MT.LB.LBSTNRHI"/>
+        <ItemRef ItemOID="IT.LB.LBNRIND" OrderNumber="17" Mandatory="No" MethodOID="MT.LB.LBNRIND"/>
+        <ItemRef ItemOID="IT.LB.LBLOBXFL" OrderNumber="18" Mandatory="No" MethodOID="MT.LB.LBLOBXFL"/>
+        <ItemRef ItemOID="IT.LB.VISITNUM" OrderNumber="19" Mandatory="No" KeySequence="4"/>
+        <ItemRef ItemOID="IT.LB.VISIT" OrderNumber="20" Mandatory="No"/>
+        <ItemRef ItemOID="IT.LB.EPOCH" OrderNumber="21" Mandatory="No" MethodOID="MT.LB.EPOCH"/>
+        <ItemRef ItemOID="IT.LB.LBDTC" OrderNumber="22" Mandatory="No" KeySequence="5"/>
+        <ItemRef ItemOID="IT.LB.LBDY" OrderNumber="23" Mandatory="No" MethodOID="MT.LB.LBDY"/>
+        <def:Class Name="FINDINGS"/>
+        <def:leaf ID="LF.LB" xlink:href="lb.xpt">
+          <def:title>lb.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.TS" Name="TS" Repeating="No" IsReferenceData="Yes" Purpose="Tabulation" SASDatasetName="TS" def:Structure="One record per trial summary parameter value" def:ArchiveLocationID="LF.TS" def:CommentOID="COM.TS.OMIT">
+        <Description>
+          <TranslatedText xml:lang="en">Trial Summary</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.TS.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.TS.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.TS.TSSEQ" OrderNumber="3" Mandatory="Yes" KeySequence="3" MethodOID="MT.TS.TSSEQ"/>
+        <ItemRef ItemOID="IT.TS.TSPARMCD" OrderNumber="4" Mandatory="Yes" KeySequence="2"/>
+        <ItemRef ItemOID="IT.TS.TSPARM" OrderNumber="5" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.TS.TSVAL" OrderNumber="6" Mandatory="No"/>
+        <def:Class Name="TRIAL DESIGN"/>
+        <def:leaf ID="LF.TS" xlink:href="ts.xpt">
+          <def:title>ts.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.VS" Name="VS" Repeating="Yes" Purpose="Tabulation" SASDatasetName="VS" def:Structure="One record per vital sign measurement per visit per subject" def:ArchiveLocationID="LF.VS">
+        <Description>
+          <TranslatedText xml:lang="en">Vital Signs</TranslatedText>
+        </Description>
+        <ItemRef ItemOID="IT.VS.STUDYID" OrderNumber="1" Mandatory="Yes" KeySequence="1"/>
+        <ItemRef ItemOID="IT.VS.DOMAIN" OrderNumber="2" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.VS.USUBJID" OrderNumber="3" Mandatory="Yes" KeySequence="2" MethodOID="MT.VS.USUBJID"/>
+        <ItemRef ItemOID="IT.VS.VSSEQ" OrderNumber="4" Mandatory="Yes" MethodOID="MT.VS.VSSEQ"/>
+        <ItemRef ItemOID="IT.VS.VSTESTCD" OrderNumber="5" Mandatory="Yes" KeySequence="3"/>
+        <ItemRef ItemOID="IT.VS.VSTEST" OrderNumber="6" Mandatory="Yes"/>
+        <ItemRef ItemOID="IT.VS.VSORRES" OrderNumber="7" Mandatory="No"/>
+        <ItemRef ItemOID="IT.VS.VSORRESU" OrderNumber="8" Mandatory="No"/>
+        <ItemRef ItemOID="IT.VS.VSSTRESC" OrderNumber="9" Mandatory="No" MethodOID="MT.VS.VSSTRESC"/>
+        <ItemRef ItemOID="IT.VS.VSSTRESN" OrderNumber="10" Mandatory="No" MethodOID="MT.VS.VSSTRESN"/>
+        <ItemRef ItemOID="IT.VS.VSSTRESU" OrderNumber="11" Mandatory="No" MethodOID="MT.VS.VSSTRESU"/>
+        <ItemRef ItemOID="IT.VS.VSLOBXFL" OrderNumber="12" Mandatory="No" MethodOID="MT.VS.VSLOBXFL"/>
+        <ItemRef ItemOID="IT.VS.VISITNUM" OrderNumber="13" Mandatory="No" KeySequence="4"/>
+        <ItemRef ItemOID="IT.VS.VISIT" OrderNumber="14" Mandatory="No"/>
+        <ItemRef ItemOID="IT.VS.EPOCH" OrderNumber="15" Mandatory="No" MethodOID="MT.VS.EPOCH"/>
+        <ItemRef ItemOID="IT.VS.VSDTC" OrderNumber="16" Mandatory="No" KeySequence="5"/>
+        <ItemRef ItemOID="IT.VS.VSDY" OrderNumber="17" Mandatory="No" MethodOID="MT.VS.VSDY"/>
+        <def:Class Name="FINDINGS"/>
+        <def:leaf ID="LF.VS" xlink:href="vs.xpt">
+          <def:title>vs.xpt</def:title>
+        </def:leaf>
+      </ItemGroupDef>
+      <ItemDef OID="IT.AE.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AESEQ" Name="AESEQ" DataType="integer" Length="8" SASFieldName="AESEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AETERM" Name="AETERM" DataType="text" Length="13" SASFieldName="AETERM">
+        <Description>
+          <TranslatedText xml:lang="en">Reported Term for the Adverse Event</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEDECOD" Name="AEDECOD" DataType="text" Length="9" SASFieldName="AEDECOD">
+        <Description>
+          <TranslatedText xml:lang="en">Dictionary-Derived Term</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEBODSYS" Name="AEBODSYS" DataType="text" Length="20" SASFieldName="AEBODSYS">
+        <Description>
+          <TranslatedText xml:lang="en">Body System or Organ Class</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AESEV" Name="AESEV" DataType="text" Length="8" SASFieldName="AESEV">
+        <Description>
+          <TranslatedText xml:lang="en">Severity/Intensity</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66769"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AESER" Name="AESER" DataType="text" Length="1" SASFieldName="AESER">
+        <Description>
+          <TranslatedText xml:lang="en">Serious Event</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66742"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEACN" Name="AEACN" DataType="text" Length="16" SASFieldName="AEACN">
+        <Description>
+          <TranslatedText xml:lang="en">Action Taken with Study Treatment</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66767"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEREL" Name="AEREL" DataType="text" Length="16" SASFieldName="AEREL">
+        <Description>
+          <TranslatedText xml:lang="en">Causality</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEOUT" Name="AEOUT" DataType="text" Length="26" SASFieldName="AEOUT">
+        <Description>
+          <TranslatedText xml:lang="en">Outcome of Adverse Event</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66768"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.EPOCH" Name="EPOCH" DataType="text" Length="9" SASFieldName="EPOCH">
+        <Description>
+          <TranslatedText xml:lang="en">Epoch</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C99079"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AESTDTC" Name="AESTDTC" DataType="text" Length="10" SASFieldName="AESTDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Start Date/Time of Adverse Event</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEENDTC" Name="AEENDTC" DataType="date" Length="10" SASFieldName="AEENDTC">
+        <Description>
+          <TranslatedText xml:lang="en">End Date/Time of Adverse Event</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AESTDY" Name="AESTDY" DataType="integer" Length="8" SASFieldName="AESTDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Start of Adverse Event</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AEENDY" Name="AEENDY" DataType="integer" Length="8" SASFieldName="AEENDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of End of Adverse Event</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.STUDYID" Name="STUDYID" DataType="text" Length="1" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.RDOMAIN" Name="RDOMAIN" DataType="text" Length="1" SASFieldName="RDOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Related Domain Abbreviation</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.USUBJID" Name="USUBJID" DataType="text" Length="1" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.IDVAR" Name="IDVAR" DataType="text" Length="1" SASFieldName="IDVAR">
+        <Description>
+          <TranslatedText xml:lang="en">Identifying Variable</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.IDVARVAL" Name="IDVARVAL" DataType="text" Length="1" SASFieldName="IDVARVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Identifying Variable Value</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.QNAM" Name="QNAM" DataType="text" Length="1" SASFieldName="QNAM">
+        <Description>
+          <TranslatedText xml:lang="en">Qualifier Variable Name</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.QLABEL" Name="QLABEL" DataType="text" Length="1" SASFieldName="QLABEL">
+        <Description>
+          <TranslatedText xml:lang="en">Qualifier Variable Label</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.QVAL" Name="QVAL" DataType="text" Length="1" SASFieldName="QVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Data Value</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.QORIG" Name="QORIG" DataType="text" Length="1" SASFieldName="QORIG">
+        <Description>
+          <TranslatedText xml:lang="en">Origin</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPAE.QEVAL" Name="QEVAL" DataType="text" Length="1" SASFieldName="QEVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Evaluator</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMSEQ" Name="CMSEQ" DataType="integer" Length="8" SASFieldName="CMSEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMTRT" Name="CMTRT" DataType="text" Length="13" SASFieldName="CMTRT">
+        <Description>
+          <TranslatedText xml:lang="en">Reported Name of Drug</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMDECOD" Name="CMDECOD" DataType="text" Length="12" SASFieldName="CMDECOD">
+        <Description>
+          <TranslatedText xml:lang="en">Standardized Medication Name</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMINDC" Name="CMINDC" DataType="text" Length="15" SASFieldName="CMINDC">
+        <Description>
+          <TranslatedText xml:lang="en">Indication</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMDOSE" Name="CMDOSE" DataType="float" Length="8" SASFieldName="CMDOSE">
+        <Description>
+          <TranslatedText xml:lang="en">Dose per Administration</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMDOSU" Name="CMDOSU" DataType="text" Length="2" SASFieldName="CMDOSU">
+        <Description>
+          <TranslatedText xml:lang="en">Dose Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C71620"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMROUTE" Name="CMROUTE" DataType="text" Length="4" SASFieldName="CMROUTE">
+        <Description>
+          <TranslatedText xml:lang="en">Route of Administration</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66729"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.EPOCH" Name="EPOCH" DataType="text" Length="9" SASFieldName="EPOCH">
+        <Description>
+          <TranslatedText xml:lang="en">Epoch</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C99079"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMSTDTC" Name="CMSTDTC" DataType="date" Length="10" SASFieldName="CMSTDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Start Date/Time of Medication</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMENDTC" Name="CMENDTC" DataType="date" Length="10" SASFieldName="CMENDTC">
+        <Description>
+          <TranslatedText xml:lang="en">End Date/Time of Medication</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMSTDY" Name="CMSTDY" DataType="integer" Length="8" SASFieldName="CMSTDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Start of Medication</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.CM.CMENDY" Name="CMENDY" DataType="integer" Length="8" SASFieldName="CMENDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of End of Medication</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.SUBJID" Name="SUBJID" DataType="text" Length="3" SASFieldName="SUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Subject Identifier for the Study</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RFSTDTC" Name="RFSTDTC" DataType="date" Length="10" SASFieldName="RFSTDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Subject Reference Start Date/Time</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RFENDTC" Name="RFENDTC" DataType="date" Length="10" SASFieldName="RFENDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Subject Reference End Date/Time</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RFXSTDTC" Name="RFXSTDTC" DataType="date" Length="10" SASFieldName="RFXSTDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of First Study Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RFXENDTC" Name="RFXENDTC" DataType="date" Length="10" SASFieldName="RFXENDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Last Study Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RFICDTC" Name="RFICDTC" DataType="date" Length="10" SASFieldName="RFICDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Informed Consent</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.SITEID" Name="SITEID" DataType="text" Length="3" SASFieldName="SITEID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Site Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.BRTHDTC" Name="BRTHDTC" DataType="date" Length="10" SASFieldName="BRTHDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Birth</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.AGE" Name="AGE" DataType="integer" Length="8" SASFieldName="AGE">
+        <Description>
+          <TranslatedText xml:lang="en">Age</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.AGEU" Name="AGEU" DataType="text" Length="5" SASFieldName="AGEU">
+        <Description>
+          <TranslatedText xml:lang="en">Age Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66781"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.SEX" Name="SEX" DataType="text" Length="1" SASFieldName="SEX">
+        <Description>
+          <TranslatedText xml:lang="en">Sex</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66731"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.RACE" Name="RACE" DataType="text" Length="25" SASFieldName="RACE">
+        <Description>
+          <TranslatedText xml:lang="en">Race</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.ETHNIC" Name="ETHNIC" DataType="text" Length="22" SASFieldName="ETHNIC">
+        <Description>
+          <TranslatedText xml:lang="en">Ethnicity</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.ARMCD" Name="ARMCD" DataType="text" Length="8" SASFieldName="ARMCD">
+        <Description>
+          <TranslatedText xml:lang="en">Planned Arm Code</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.ARM" Name="ARM" DataType="text" Length="14" SASFieldName="ARM">
+        <Description>
+          <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.ACTARMCD" Name="ACTARMCD" DataType="text" Length="8" SASFieldName="ACTARMCD">
+        <Description>
+          <TranslatedText xml:lang="en">Actual Arm Code</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.ACTARM" Name="ACTARM" DataType="text" Length="14" SASFieldName="ACTARM">
+        <Description>
+          <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.COUNTRY" Name="COUNTRY" DataType="text" Length="3" SASFieldName="COUNTRY">
+        <Description>
+          <TranslatedText xml:lang="en">Country</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.DMDTC" Name="DMDTC" DataType="date" Length="10" SASFieldName="DMDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Collection</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.DMDY" Name="DMDY" DataType="integer" Length="8" SASFieldName="DMDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Collection</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.RDOMAIN" Name="RDOMAIN" DataType="text" Length="2" SASFieldName="RDOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Related Domain Abbreviation</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.IDVAR" Name="IDVAR" DataType="text" Length="1" SASFieldName="IDVAR">
+        <Description>
+          <TranslatedText xml:lang="en">Identifying Variable</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.IDVARVAL" Name="IDVARVAL" DataType="text" Length="1" SASFieldName="IDVARVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Identifying Variable Value</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.QNAM" Name="QNAM" DataType="text" Length="6" SASFieldName="QNAM">
+        <Description>
+          <TranslatedText xml:lang="en">Qualifier Variable Name</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.QLABEL" Name="QLABEL" DataType="text" Length="18" SASFieldName="QLABEL">
+        <Description>
+          <TranslatedText xml:lang="en">Qualifier Variable Label</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.QVAL" Name="QVAL" DataType="text" Length="10" SASFieldName="QVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Data Value</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.QORIG" Name="QORIG" DataType="text" Length="3" SASFieldName="QORIG">
+        <Description>
+          <TranslatedText xml:lang="en">Origin</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.SUPPDM.QEVAL" Name="QEVAL" DataType="text" Length="1" SASFieldName="QEVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Evaluator</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXSEQ" Name="EXSEQ" DataType="integer" Length="8" SASFieldName="EXSEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXTRT" Name="EXTRT" DataType="text" Length="12" SASFieldName="EXTRT">
+        <Description>
+          <TranslatedText xml:lang="en">Name of Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXDOSE" Name="EXDOSE" DataType="float" Length="8" SASFieldName="EXDOSE">
+        <Description>
+          <TranslatedText xml:lang="en">Dose</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXDOSU" Name="EXDOSU" DataType="text" Length="2" SASFieldName="EXDOSU">
+        <Description>
+          <TranslatedText xml:lang="en">Dose Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C71620"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXDOSFRM" Name="EXDOSFRM" DataType="text" Length="6" SASFieldName="EXDOSFRM">
+        <Description>
+          <TranslatedText xml:lang="en">Dose Form</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66726"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXROUTE" Name="EXROUTE" DataType="text" Length="4" SASFieldName="EXROUTE">
+        <Description>
+          <TranslatedText xml:lang="en">Route of Administration</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66729"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EPOCH" Name="EPOCH" DataType="text" Length="9" SASFieldName="EPOCH">
+        <Description>
+          <TranslatedText xml:lang="en">Epoch</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C99079"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXSTDTC" Name="EXSTDTC" DataType="date" Length="10" SASFieldName="EXSTDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Start Date/Time of Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXENDTC" Name="EXENDTC" DataType="date" Length="10" SASFieldName="EXENDTC">
+        <Description>
+          <TranslatedText xml:lang="en">End Date/Time of Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXSTDY" Name="EXSTDY" DataType="integer" Length="8" SASFieldName="EXSTDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Start of Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.EX.EXENDY" Name="EXENDY" DataType="integer" Length="8" SASFieldName="EXENDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of End of Treatment</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSEQ" Name="LBSEQ" DataType="integer" Length="8" SASFieldName="LBSEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBTESTCD" Name="LBTESTCD" DataType="text" Length="6" SASFieldName="LBTESTCD">
+        <Description>
+          <TranslatedText xml:lang="en">Lab Test or Examination Short Name</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C65047"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBTEST" Name="LBTEST" DataType="text" Length="26" SASFieldName="LBTEST">
+        <Description>
+          <TranslatedText xml:lang="en">Lab Test or Examination Name</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C67154"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBCAT" Name="LBCAT" DataType="text" Length="10" SASFieldName="LBCAT">
+        <Description>
+          <TranslatedText xml:lang="en">Category for Lab Test</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBORRES" Name="LBORRES" DataType="text" Length="5" SASFieldName="LBORRES">
+        <Description>
+          <TranslatedText xml:lang="en">Result or Finding in Original Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBORRESU" Name="LBORRESU" DataType="text" Length="6" SASFieldName="LBORRESU">
+        <Description>
+          <TranslatedText xml:lang="en">Original Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C71620"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBORNRLO" Name="LBORNRLO" DataType="text" Length="6" SASFieldName="LBORNRLO">
+        <Description>
+          <TranslatedText xml:lang="en">Reference Range Lower Limit in Orig Unit</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBORNRHI" Name="LBORNRHI" DataType="text" Length="6" SASFieldName="LBORNRHI">
+        <Description>
+          <TranslatedText xml:lang="en">Reference Range Upper Limit in Orig Unit</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSTRESC" Name="LBSTRESC" DataType="text" Length="8" SASFieldName="LBSTRESC">
+        <Description>
+          <TranslatedText xml:lang="en">Character Result/Finding in Std Format</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSTRESN" Name="LBSTRESN" DataType="float" Length="8" SASFieldName="LBSTRESN">
+        <Description>
+          <TranslatedText xml:lang="en">Numeric Result/Finding in Standard Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSTRESU" Name="LBSTRESU" DataType="text" Length="6" SASFieldName="LBSTRESU">
+        <Description>
+          <TranslatedText xml:lang="en">Standard Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C71620"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSTNRLO" Name="LBSTNRLO" DataType="float" Length="8" SASFieldName="LBSTNRLO">
+        <Description>
+          <TranslatedText xml:lang="en">Reference Range Lower Limit-Std Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBSTNRHI" Name="LBSTNRHI" DataType="float" Length="8" SASFieldName="LBSTNRHI">
+        <Description>
+          <TranslatedText xml:lang="en">Reference Range Upper Limit-Std Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBNRIND" Name="LBNRIND" DataType="text" Length="6" SASFieldName="LBNRIND">
+        <Description>
+          <TranslatedText xml:lang="en">Reference Range Indicator</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBLOBXFL" Name="LBLOBXFL" DataType="text" Length="1" SASFieldName="LBLOBXFL">
+        <Description>
+          <TranslatedText xml:lang="en">Last Observation Before Exposure Flag</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66742"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.VISITNUM" Name="VISITNUM" DataType="float" Length="8" SASFieldName="VISITNUM">
+        <Description>
+          <TranslatedText xml:lang="en">Visit Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.VISIT" Name="VISIT" DataType="text" Length="11" SASFieldName="VISIT">
+        <Description>
+          <TranslatedText xml:lang="en">Visit Name</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.EPOCH" Name="EPOCH" DataType="text" Length="9" SASFieldName="EPOCH">
+        <Description>
+          <TranslatedText xml:lang="en">Epoch</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C99079"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBDTC" Name="LBDTC" DataType="date" Length="10" SASFieldName="LBDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Specimen Collection</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBDY" Name="LBDY" DataType="integer" Length="8" SASFieldName="LBDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Specimen Collection</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.TSSEQ" Name="TSSEQ" DataType="integer" Length="8" SASFieldName="TSSEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.TSPARMCD" Name="TSPARMCD" DataType="text" Length="7" SASFieldName="TSPARMCD">
+        <Description>
+          <TranslatedText xml:lang="en">Trial Summary Parameter Short Name</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66738"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.TSPARM" Name="TSPARM" DataType="text" Length="36" SASFieldName="TSPARM">
+        <Description>
+          <TranslatedText xml:lang="en">Trial Summary Parameter</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C67152"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.TS.TSVAL" Name="TSVAL" DataType="text" Length="62" SASFieldName="TSVAL">
+        <Description>
+          <TranslatedText xml:lang="en">Parameter Value</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.STUDYID" Name="STUDYID" DataType="text" Length="7" SASFieldName="STUDYID">
+        <Description>
+          <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.DOMAIN" Name="DOMAIN" DataType="text" Length="2" SASFieldName="DOMAIN">
+        <Description>
+          <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66734"/>
+        <def:Origin Type="Assigned" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.USUBJID" Name="USUBJID" DataType="text" Length="15" SASFieldName="USUBJID">
+        <Description>
+          <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSSEQ" Name="VSSEQ" DataType="integer" Length="8" SASFieldName="VSSEQ">
+        <Description>
+          <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSTESTCD" Name="VSTESTCD" DataType="text" Length="6" SASFieldName="VSTESTCD">
+        <Description>
+          <TranslatedText xml:lang="en">Vital Signs Test Short Name</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66741"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSTEST" Name="VSTEST" DataType="text" Length="24" SASFieldName="VSTEST">
+        <Description>
+          <TranslatedText xml:lang="en">Vital Signs Test Name</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C67153"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSORRES" Name="VSORRES" DataType="text" Length="5" SASFieldName="VSORRES">
+        <Description>
+          <TranslatedText xml:lang="en">Result or Findings in Original Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSORRESU" Name="VSORRESU" DataType="text" Length="9" SASFieldName="VSORRESU">
+        <Description>
+          <TranslatedText xml:lang="en">Original Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66770"/>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSSTRESC" Name="VSSTRESC" DataType="text" Length="5" SASFieldName="VSSTRESC">
+        <Description>
+          <TranslatedText xml:lang="en">Character Result/Finding in Std Format</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSSTRESN" Name="VSSTRESN" DataType="float" Length="8" SASFieldName="VSSTRESN">
+        <Description>
+          <TranslatedText xml:lang="en">Numeric Result/Finding in Standard Units</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSSTRESU" Name="VSSTRESU" DataType="text" Length="9" SASFieldName="VSSTRESU">
+        <Description>
+          <TranslatedText xml:lang="en">Standard Units</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66770"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSLOBXFL" Name="VSLOBXFL" DataType="text" Length="1" SASFieldName="VSLOBXFL">
+        <Description>
+          <TranslatedText xml:lang="en">Last Observation Before Exposure Flag</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C66742"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VISITNUM" Name="VISITNUM" DataType="float" Length="8" SASFieldName="VISITNUM">
+        <Description>
+          <TranslatedText xml:lang="en">Visit Number</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VISIT" Name="VISIT" DataType="text" Length="11" SASFieldName="VISIT">
+        <Description>
+          <TranslatedText xml:lang="en">Visit Name</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.EPOCH" Name="EPOCH" DataType="text" Length="9" SASFieldName="EPOCH">
+        <Description>
+          <TranslatedText xml:lang="en">Epoch</TranslatedText>
+        </Description>
+        <CodeListRef CodeListOID="CL.C99079"/>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSDTC" Name="VSDTC" DataType="date" Length="10" SASFieldName="VSDTC">
+        <Description>
+          <TranslatedText xml:lang="en">Date/Time of Measurements</TranslatedText>
+        </Description>
+        <def:Origin Type="Collected" Source="Investigator"/>
+      </ItemDef>
+      <ItemDef OID="IT.VS.VSDY" Name="VSDY" DataType="integer" Length="8" SASFieldName="VSDY">
+        <Description>
+          <TranslatedText xml:lang="en">Study Day of Vital Signs Measurement</TranslatedText>
+        </Description>
+        <def:Origin Type="Derived" Source="Sponsor"/>
+      </ItemDef>
+      <CodeList OID="CL.C65047" Name="Laboratory Test Code" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="ALB">
+          <Decode>
+            <TranslatedText xml:lang="en">Albumin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64431"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="ALP">
+          <Decode>
+            <TranslatedText xml:lang="en">Alkaline Phosphatase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64432"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="ALT">
+          <Decode>
+            <TranslatedText xml:lang="en">Alanine Aminotransferase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64433"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="AST">
+          <Decode>
+            <TranslatedText xml:lang="en">Aspartate Aminotransferase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64467"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="BILI">
+          <Decode>
+            <TranslatedText xml:lang="en">Total Bilirubin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C38037"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="CHOL">
+          <Decode>
+            <TranslatedText xml:lang="en">Cholesterol Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C105586"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="CREAT">
+          <Decode>
+            <TranslatedText xml:lang="en">Creatinine Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64547"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="GLUC">
+          <Decode>
+            <TranslatedText xml:lang="en">Glucose Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C105585"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="HBA1C">
+          <Decode>
+            <TranslatedText xml:lang="en">Hemoglobin A1C Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64849"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="HGB">
+          <Decode>
+            <TranslatedText xml:lang="en">Hemoglobin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64848"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="K">
+          <Decode>
+            <TranslatedText xml:lang="en">Potassium Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64853"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="PLAT">
+          <Decode>
+            <TranslatedText xml:lang="en">Platelet Count</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C51951"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SODIUM">
+          <Decode>
+            <TranslatedText xml:lang="en">Sodium Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64809"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TRIG">
+          <Decode>
+            <TranslatedText xml:lang="en">Triglyceride Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64812"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="WBC">
+          <Decode>
+            <TranslatedText xml:lang="en">Leukocyte Count</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C51948"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C65047"/>
+      </CodeList>
+      <CodeList OID="CL.C66726" Name="Dosage Form" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="TABLET">
+          <Decode>
+            <TranslatedText xml:lang="en">Tablet Dosage Form</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C42998"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66726"/>
+      </CodeList>
+      <CodeList OID="CL.C66729" Name="Route of Administration Response" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="ORAL">
+          <Decode>
+            <TranslatedText xml:lang="en">Oral Route of Administration</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C38288"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66729"/>
+      </CodeList>
+      <CodeList OID="CL.C66731" Name="Sex" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="F">
+          <Decode>
+            <TranslatedText xml:lang="en">Female</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C16576"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="M">
+          <Decode>
+            <TranslatedText xml:lang="en">Male</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C20197"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66731"/>
+      </CodeList>
+      <CodeList OID="CL.C66734" Name="SDTM Domain Abbreviation" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="AE">
+          <Decode>
+            <TranslatedText xml:lang="en">Adverse Event Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49562"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="CM">
+          <Decode>
+            <TranslatedText xml:lang="en">Concomitant Medication Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49568"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="DM">
+          <Decode>
+            <TranslatedText xml:lang="en">Demographics Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49572"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="EX">
+          <Decode>
+            <TranslatedText xml:lang="en">Exposure Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49587"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="LB">
+          <Decode>
+            <TranslatedText xml:lang="en">Laboratory Data Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49592"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TS">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Summary Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C53483"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="VS">
+          <Decode>
+            <TranslatedText xml:lang="en">Vital Signs Domain</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49622"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66734"/>
+      </CodeList>
+      <CodeList OID="CL.C66738" Name="Trial Summary Parameter Test Code" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="ADDON">
+          <Decode>
+            <TranslatedText xml:lang="en">Test Product Added to Existing Treatment</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49703"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="AGEMAX">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Maximum Age of Subjects</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49694"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="AGEMIN">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Minimum Age of Subjects</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49693"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="INDIC">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Indication</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C112038"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="LENGTH">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Length</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49697"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="NARMS">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Number of Arms</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C98771"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="PLANSUB">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Subject Number</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49692"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="RANDOM">
+          <Decode>
+            <TranslatedText xml:lang="en">Randomization</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25196"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SEXPOP">
+          <Decode>
+            <TranslatedText xml:lang="en">Sex of Study Group</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49696"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SPONSOR">
+          <Decode>
+            <TranslatedText xml:lang="en">Clinical Study Sponsor</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C70793"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SSTDTC">
+          <Decode>
+            <TranslatedText xml:lang="en">Study Start Date</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C69208"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="STYPE">
+          <Decode>
+            <TranslatedText xml:lang="en">Study Type</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C142175"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TBLIND">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Blinding Schema</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49658"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TITLE">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Title</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49802"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TPHASE">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Phase</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C48281"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TRT">
+          <Decode>
+            <TranslatedText xml:lang="en">Protocol Agent</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C41161"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66738"/>
+      </CodeList>
+      <CodeList OID="CL.C66741" Name="Vital Signs Test Code" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="DIABP">
+          <Decode>
+            <TranslatedText xml:lang="en">Diastolic Blood Pressure</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25299"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="PULSE">
+          <Decode>
+            <TranslatedText xml:lang="en">Pulse Rate</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49676"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SYSBP">
+          <Decode>
+            <TranslatedText xml:lang="en">Systolic Blood Pressure</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25298"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TEMP">
+          <Decode>
+            <TranslatedText xml:lang="en">Body Temperature</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C174446"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="WEIGHT">
+          <Decode>
+            <TranslatedText xml:lang="en">Weight</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25208"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66741"/>
+      </CodeList>
+      <CodeList OID="CL.C66742" Name="No Yes Response" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="N">
+          <Decode>
+            <TranslatedText xml:lang="en">No</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49487"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Y">
+          <Decode>
+            <TranslatedText xml:lang="en">Yes</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49488"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66742"/>
+      </CodeList>
+      <CodeList OID="CL.C66767" Name="Action Taken with Study Treatment" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="DOSE NOT CHANGED">
+          <Decode>
+            <TranslatedText xml:lang="en">Dose Not Changed</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49504"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="DOSE REDUCED">
+          <Decode>
+            <TranslatedText xml:lang="en">Dose Reduced</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49505"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66767"/>
+      </CodeList>
+      <CodeList OID="CL.C66768" Name="Outcome of Event" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="NOT RECOVERED/NOT RESOLVED">
+          <Decode>
+            <TranslatedText xml:lang="en">Not Recovered from Adverse Event</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49494"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="RECOVERED/RESOLVED">
+          <Decode>
+            <TranslatedText xml:lang="en">Recovered from Adverse Event</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49498"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="RECOVERING/RESOLVING">
+          <Decode>
+            <TranslatedText xml:lang="en">Recovering or Resolving</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49496"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66768"/>
+      </CodeList>
+      <CodeList OID="CL.C66769" Name="Severity/Intensity Scale for Adverse Events" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="MILD">
+          <Decode>
+            <TranslatedText xml:lang="en">Mild Adverse Event</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C41338"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="MODERATE">
+          <Decode>
+            <TranslatedText xml:lang="en">Moderate Adverse Event</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C41339"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66769"/>
+      </CodeList>
+      <CodeList OID="CL.C66770" Name="Units for Vital Signs Results" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="C">
+          <Decode>
+            <TranslatedText xml:lang="en">Degree Celsius</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C42559"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="beats/min">
+          <Decode>
+            <TranslatedText xml:lang="en">Beats per Minute</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49673"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="kg">
+          <Decode>
+            <TranslatedText xml:lang="en">Kilogram</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C28252"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="mmHg">
+          <Decode>
+            <TranslatedText xml:lang="en">Millimeter of Mercury</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49670"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66770"/>
+      </CodeList>
+      <CodeList OID="CL.C66781" Name="Age Unit" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="YEARS">
+          <Decode>
+            <TranslatedText xml:lang="en">Year</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C29848"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C66781"/>
+      </CodeList>
+      <CodeList OID="CL.C67152" Name="Trial Summary Parameter Test Name" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="Added on to Existing Treatments">
+          <Decode>
+            <TranslatedText xml:lang="en">Test Product Added to Existing Treatment</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49703"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Clinical Study Sponsor" def:ExtendedValue="Yes">
+          <Decode>
+            <TranslatedText xml:lang="en">Clinical Study Sponsor</TranslatedText>
+          </Decode>
+        </CodeListItem>
+        <CodeListItem CodedValue="Investigational Therapy or Treatment">
+          <Decode>
+            <TranslatedText xml:lang="en">Protocol Agent</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C41161"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Planned Maximum Age of Subjects">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Maximum Age of Subjects</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49694"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Planned Minimum Age of Subjects">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Minimum Age of Subjects</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49693"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Planned Number of Arms">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Number of Arms</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C98771"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Planned Number of Subjects">
+          <Decode>
+            <TranslatedText xml:lang="en">Planned Subject Number</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49692"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Sex of Participants">
+          <Decode>
+            <TranslatedText xml:lang="en">Sex of Study Group</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49696"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Study Start Date">
+          <Decode>
+            <TranslatedText xml:lang="en">Study Start Date</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C69208"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Study Type">
+          <Decode>
+            <TranslatedText xml:lang="en">Study Type</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C142175"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial Blinding Schema">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Blinding Schema</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49658"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial Disease/Condition Indication" def:ExtendedValue="Yes">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Disease/Condition Indication</TranslatedText>
+          </Decode>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial Length">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Length</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49697"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial Phase Classification">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Phase</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C48281"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial Title">
+          <Decode>
+            <TranslatedText xml:lang="en">Trial Title</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49802"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Trial is Randomized">
+          <Decode>
+            <TranslatedText xml:lang="en">Randomization</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25196"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C67152"/>
+      </CodeList>
+      <CodeList OID="CL.C67153" Name="Vital Signs Test Name" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="Diastolic Blood Pressure">
+          <Decode>
+            <TranslatedText xml:lang="en">Diastolic Blood Pressure</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25299"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Pulse Rate">
+          <Decode>
+            <TranslatedText xml:lang="en">Pulse Rate</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C49676"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Systolic Blood Pressure">
+          <Decode>
+            <TranslatedText xml:lang="en">Systolic Blood Pressure</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25298"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Temperature">
+          <Decode>
+            <TranslatedText xml:lang="en">Body Temperature</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C174446"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Weight">
+          <Decode>
+            <TranslatedText xml:lang="en">Weight</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25208"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C67153"/>
+      </CodeList>
+      <CodeList OID="CL.C67154" Name="Laboratory Test Name" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="Alanine Aminotransferase">
+          <Decode>
+            <TranslatedText xml:lang="en">Alanine Aminotransferase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64433"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Albumin">
+          <Decode>
+            <TranslatedText xml:lang="en">Albumin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64431"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Alkaline Phosphatase">
+          <Decode>
+            <TranslatedText xml:lang="en">Alkaline Phosphatase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64432"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Aspartate Aminotransferase">
+          <Decode>
+            <TranslatedText xml:lang="en">Aspartate Aminotransferase Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64467"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Bilirubin">
+          <Decode>
+            <TranslatedText xml:lang="en">Total Bilirubin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C38037"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Cholesterol">
+          <Decode>
+            <TranslatedText xml:lang="en">Cholesterol Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C105586"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Creatinine">
+          <Decode>
+            <TranslatedText xml:lang="en">Creatinine Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64547"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Glucose">
+          <Decode>
+            <TranslatedText xml:lang="en">Glucose Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C105585"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Hemoglobin">
+          <Decode>
+            <TranslatedText xml:lang="en">Hemoglobin Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64848"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Hemoglobin A1C">
+          <Decode>
+            <TranslatedText xml:lang="en">Hemoglobin A1C Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64849"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Leukocytes">
+          <Decode>
+            <TranslatedText xml:lang="en">Leukocyte Count</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C51948"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Platelets">
+          <Decode>
+            <TranslatedText xml:lang="en">Platelet Count</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C51951"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Potassium">
+          <Decode>
+            <TranslatedText xml:lang="en">Potassium Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64853"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Sodium">
+          <Decode>
+            <TranslatedText xml:lang="en">Sodium Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64809"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="Triglycerides">
+          <Decode>
+            <TranslatedText xml:lang="en">Triglyceride Measurement</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64812"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C67154"/>
+      </CodeList>
+      <CodeList OID="CL.C71620" Name="Unit" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="%">
+          <Decode>
+            <TranslatedText xml:lang="en">Percentage</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C25613"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="10^9/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Billion per Liter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C67255"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="U/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Unit per Liter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C67456"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="g/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Kilogram per Cubic Meter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C42576"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="g/dL">
+          <Decode>
+            <TranslatedText xml:lang="en">Gram per Deciliter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64783"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="mEq/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Milliequivalent per Liter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C67474"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="mg">
+          <Decode>
+            <TranslatedText xml:lang="en">Milligram</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C28253"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="mg/dL">
+          <Decode>
+            <TranslatedText xml:lang="en">Milligram per Deciliter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C67015"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="mmol/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Millimole per Liter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C64387"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="umol/L">
+          <Decode>
+            <TranslatedText xml:lang="en">Micromole per Liter</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C48508"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C71620"/>
+      </CodeList>
+      <CodeList OID="CL.C99079" Name="Epoch" DataType="text" def:StandardOID="STD.2">
+        <CodeListItem CodedValue="FOLLOW-UP">
+          <Decode>
+            <TranslatedText xml:lang="en">Follow-Up Epoch</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C202578"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="SCREENING">
+          <Decode>
+            <TranslatedText xml:lang="en">Screening Epoch</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C202487"/>
+        </CodeListItem>
+        <CodeListItem CodedValue="TREATMENT">
+          <Decode>
+            <TranslatedText xml:lang="en">Treatment Epoch</TranslatedText>
+          </Decode>
+          <Alias Context="nci:ExtCodeID" Name="C101526"/>
+        </CodeListItem>
+        <Alias Context="nci:ExtCodeID" Name="C99079"/>
+      </CodeList>
+      <MethodDef OID="MT.AE.AEBODSYS" Name="Algorithm to derive AEBODSYS" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in psk_dict_ae.SOC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.AEDECOD" Name="Algorithm to derive AEDECOD" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in psk_dict_ae.PT</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.AEENDY" Name="Algorithm to derive AEENDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using AEENDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.AESEQ" Name="Algorithm to derive AESEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq by USUBJID</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.AESTDY" Name="Algorithm to derive AESTDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using AESTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.EPOCH" Name="Algorithm to derive EPOCH" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">epoch using AESTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.AE.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.CMDECOD" Name="Algorithm to derive CMDECOD" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in psk_dict_cm.DECOD</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.CMENDY" Name="Algorithm to derive CMENDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using CMENDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.CMSEQ" Name="Algorithm to derive CMSEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq by USUBJID</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.CMSTDY" Name="Algorithm to derive CMSTDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using CMSTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.EPOCH" Name="Algorithm to derive EPOCH" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">epoch using CMSTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.CM.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.AGE" Name="Algorithm to derive AGE" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">expr floor(years_between(BRTHDTC, RFICDTC))</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.ARMCD" Name="Algorithm to derive ARMCD" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">expr coalesce(_ARMCD, "SCRNFAIL")</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.DMDY" Name="Algorithm to derive DMDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using DMDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.RFENDTC" Name="Algorithm to derive RFENDTC" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in ex.EX_END</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.RFICDTC" Name="Algorithm to derive RFICDTC" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in consent.ICF_DT</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.RFSTDTC" Name="Algorithm to derive RFSTDTC" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">lookup in ex.EX_START</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.DM.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.EX.EPOCH" Name="Algorithm to derive EPOCH" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">epoch using EXSTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.EX.EXENDY" Name="Algorithm to derive EXENDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using EXENDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.EX.EXSEQ" Name="Algorithm to derive EXSEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq by USUBJID</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.EX.EXSTDY" Name="Algorithm to derive EXSTDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using EXSTDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.EX.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.EPOCH" Name="Algorithm to derive EPOCH" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">epoch using LBDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBDY" Name="Algorithm to derive LBDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using LBDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBLOBXFL" Name="Algorithm to derive LBLOBXFL" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">baseline_flag using LBDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBNRIND" Name="Algorithm to derive LBNRIND" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">expr None if isnull(LBSTNRLO) or isnull(LBSTRESN) else ("LOW" if LBSTRESN &lt; LBSTNRLO else ("HIGH" if LBSTRESN &gt; LBSTNRHI else "NORMAL"))</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSEQ" Name="Algorithm to derive LBSEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq by USUBJID</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSTNRHI" Name="Algorithm to derive LBSTNRHI" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from REF_HIGH to unit LBORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSTNRLO" Name="Algorithm to derive LBSTNRLO" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from REF_LOW to unit LBORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSTRESC" Name="Algorithm to derive LBSTRESC" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">expr fmt(LBSTRESN)</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSTRESN" Name="Algorithm to derive LBSTRESN" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from RESULT to unit LBORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.LBSTRESU" Name="Algorithm to derive LBSTRESU" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from RESULT to unit LBORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.LB.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.TS.TSSEQ" Name="Algorithm to derive TSSEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.EPOCH" Name="Algorithm to derive EPOCH" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">epoch using VSDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.USUBJID" Name="Algorithm to derive USUBJID" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">concat from STUDYID, SITE, SUBJ separator '-'</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSDY" Name="Algorithm to derive VSDY" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">study_day using VSDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSLOBXFL" Name="Algorithm to derive VSLOBXFL" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">baseline_flag using VSDTC</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSSEQ" Name="Algorithm to derive VSSEQ" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">seq by USUBJID</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSSTRESC" Name="Algorithm to derive VSSTRESC" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">expr fmt(VSSTRESN)</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSSTRESN" Name="Algorithm to derive VSSTRESN" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from _VALUE to unit VSORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <MethodDef OID="MT.VS.VSSTRESU" Name="Algorithm to derive VSSTRESU" Type="Computation">
+        <Description>
+          <TranslatedText xml:lang="en">unit_convert from _VALUE to unit VSORRESU</TranslatedText>
+        </Description>
+      </MethodDef>
+      <CommentDef OID="COM.DM.OMIT">
+        <Description>
+          <TranslatedText xml:lang="en">Expected variables not collected: DTHDTC (no deaths recorded in this study); DTHFL (no deaths recorded in this study); RFPENDTC (end of participation is not collected on a disposition form in this study)</TranslatedText>
+        </Description>
+      </CommentDef>
+      <CommentDef OID="COM.TS.OMIT">
+        <Description>
+          <TranslatedText xml:lang="en">Expected variables not collected: TSVALCD (no coded values supplied for these parameters); TSVCDREF (no coded values supplied for these parameters); TSVCDVER (no coded values supplied for these parameters)</TranslatedText>
+        </Description>
+      </CommentDef>
+    </MetaDataVersion>
+  </Study>
+</ODM>

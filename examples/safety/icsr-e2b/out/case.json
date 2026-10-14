@@ -1,0 +1,18 @@
+{
+  "case_id": "PSK-EX-0001",
+  "reporter": {"name": "Dr A. Example", "qualification": "physician", "country": "DE", "contactable": true},
+  "patient": {"initials": "B.K.", "age": 67, "age_unit": "year", "sex": "female"},
+  "products": [
+    {"name": "Testamide", "role": "suspect", "dose": "20 mg once daily", "route": "oral", "start": "2026-02-02", "stop": "2026-03-09", "indication": "hypertension"},
+    {"name": "amlodipine", "role": "concomitant", "dose": "5 mg once daily", "route": "oral"}
+  ],
+  "events": [
+    {"verbatim": "acute liver failure", "onset": "2026-03-09", "end": "2026-03-15", "outcome": "fatal", "death": true, "hospitalisation": true, "causality_reported": "possibly related (reporter)"},
+    {"verbatim": "nausea", "onset": "2026-02-20", "outcome": "recovered"}
+  ],
+  "tests": [{"name": "ALT", "date": "2026-03-10", "result": "1450", "unit": "U/L"}],
+  "narrative": "A 67 year old female patient started Testamide 20 mg orally once daily on 2026-02-02 for hypertension. Mild nausea began about 2026-02-20 and resolved without treatment. On 2026-03-09 she was admitted to hospital with acute liver failure and Testamide was stopped. ALT was 1450 U/L on 2026-03-10. The patient died on 2026-03-15. No autopsy was performed. The reporter considered the event possibly related to Testamide.",
+  "source": {"type": "email", "citation": "Email from reporting physician dated 2026-03-18"},
+  "dates": {"receipt_date": "2026-03-18", "first_received": "2026-03-18"},
+  "expectedness": {"label_text": null, "listed_reactions": []}
+}

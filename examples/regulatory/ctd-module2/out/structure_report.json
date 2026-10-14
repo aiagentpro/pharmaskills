@@ -1,0 +1,107 @@
+{
+  "document": "module2_combined.docx",
+  "headings_found": 45,
+  "missing_optional": [
+    "1",
+    "3.2.A",
+    "3.2.R",
+    "3.3",
+    "4.3",
+    "5.3.6",
+    "5.3.7",
+    "5.4"
+  ],
+  "missing_optional_detail": [
+    {
+      "citation": "ICH M4 section 1",
+      "id": "1",
+      "title": "Module 1: Administrative information and prescribing information (regional)"
+    },
+    {
+      "citation": "ICH M4 section 3.2.A",
+      "id": "3.2.A",
+      "title": "Appendices"
+    },
+    {
+      "citation": "ICH M4 section 3.2.R",
+      "id": "3.2.R",
+      "title": "Regional information"
+    },
+    {
+      "citation": "ICH M4 section 3.3",
+      "id": "3.3",
+      "title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 4.3",
+      "id": "4.3",
+      "title": "Literature references"
+    },
+    {
+      "citation": "ICH M4 section 5.3.6",
+      "id": "5.3.6",
+      "title": "Reports of post-marketing experience"
+    },
+    {
+      "citation": "ICH M4 section 5.3.7",
+      "id": "5.3.7",
+      "title": "Case report forms and individual patient listings"
+    },
+    {
+      "citation": "ICH M4 section 5.4",
+      "id": "5.4",
+      "title": "Literature references"
+    }
+  ],
+  "missing_required": [],
+  "missing_required_detail": [],
+  "out_of_order": [],
+  "out_of_order_detail": [],
+  "passed": true,
+  "present": [
+    "2",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.6.1",
+    "2.6.2",
+    "2.6.3",
+    "2.6.4",
+    "2.6.5",
+    "2.6.6",
+    "2.6.7",
+    "2.7",
+    "2.7.1",
+    "2.7.2",
+    "2.7.3",
+    "2.7.4",
+    "2.7.5",
+    "2.7.6",
+    "3",
+    "3.1",
+    "3.2",
+    "3.2.S",
+    "3.2.P",
+    "4",
+    "4.1",
+    "4.2",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "5",
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5"
+  ],
+  "source_url": "https://www.ich.org/page/ctd",
+  "standard": "ich-m4",
+  "standard_title": "ICH M4 Common Technical Document"
+}

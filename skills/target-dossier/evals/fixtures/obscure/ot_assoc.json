@@ -1,0 +1,46 @@
+{
+ "connector": "opentargets",
+ "data": {
+  "association_count": 31,
+  "associations": [
+   {
+    "disease": "neurodegenerative disease",
+    "disease_id": "MONDO_0005559",
+    "score": 0.30642588855820646
+   },
+   {
+    "disease": "trauma complication",
+    "disease_id": "EFO_0009888",
+    "score": 0.05722597323719964
+   },
+   {
+    "disease": "cataract",
+    "disease_id": "MONDO_0005129",
+    "score": 0.05722597323719964
+   },
+   {
+    "disease": "atrial fibrillation",
+    "disease_id": "MONDO_0004981",
+    "score": 0.02839263101944124
+   },
+   {
+    "disease": "duodenal ulcer",
+    "disease_id": "MONDO_0005412",
+    "score": 0.019486167479707064
+   }
+  ],
+  "id": "ENSG00000131591",
+  "kind": "target",
+  "name": "chromosome 1 open reading frame 159",
+  "symbol": "C1orf159",
+  "view": "associations"
+ },
+ "meta": {
+  "citations": [
+   "ENSG00000131591"
+  ],
+  "platform_release": "26.09 (API 26.9.0)"
+ },
+ "retrieved_at": "2026-10-14T15:02:27+00:00",
+ "source_url": "https://platform.opentargets.org/target/ENSG00000131591"
+}

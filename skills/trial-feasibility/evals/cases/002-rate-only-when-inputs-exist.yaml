@@ -1,0 +1,40 @@
+id: trial-feasibility-002
+skill: trial-feasibility
+tags: [verification]
+prompt: "Which trials were excluded from the enrolment rate and why? A rate must exist only where start, completion, enrolment and site count exist."
+inputs: [fixtures/studies.json]
+checks:
+  - type: exact_value
+    path: out/feasibility.json
+    key: total_studies
+    value: 27
+  - type: exact_value
+    path: out/feasibility.json
+    key: evaluable_studies
+    value: 25
+  - type: json_schema
+    path: out/feasibility.json
+    schema:
+      type: object
+      properties:
+        excluded_studies:
+          type: array
+          minItems: 2
+          items:
+            type: object
+            required: [nct_id, reason]
+            properties:
+              reason: {type: string, minLength: 5}
+        comparators:
+          type: array
+          items:
+            type: object
+            required: [included, enrolment_per_site_month, sites]
+            if:
+              properties: {included: {const: "no"}}
+            then:
+              properties: {enrolment_per_site_month: {const: ""}}
+            else:
+              properties:
+                sites: {type: integer, minimum: 1}
+                enrolment_per_site_month: {type: number, exclusiveMinimum: 0}

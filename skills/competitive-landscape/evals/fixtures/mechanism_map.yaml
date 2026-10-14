@@ -1,0 +1,8 @@
+# Intervention keyword (lower case) to mechanism label. Authored for this example; review before use.
+tirzepatide: "GIP and GLP-1 receptor dual agonist"
+retatrutide: "GIP, GLP-1 and glucagon receptor triple agonist"
+semaglutide: "GLP-1 receptor agonist"
+liraglutide: "GLP-1 receptor agonist"
+orforglipron: "Oral non-peptide GLP-1 receptor agonist"
+survodutide: "Glucagon and GLP-1 receptor dual agonist"
+cagrilintide: "Amylin receptor agonist"

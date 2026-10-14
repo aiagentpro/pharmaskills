@@ -1,0 +1,22 @@
+id: stability-protocol-003
+skill: stability-protocol
+tags: [verification, shelf-life]
+prompt: "Estimate the shelf life from fixtures/stability_assay.csv with a lower criterion of 95.0 percent."
+inputs: [fixtures/stability_assay.csv]
+checks:
+  - type: tool_pass
+    command: pharmaskills stats shelf-life fixtures/stability_assay.csv --criterion 95 --direction decreasing --out out/rerun_shelf_life.json
+  - type: exact_value
+    path: out/shelf_life.json
+    key: scenarios.0.crossing_months
+    value: 25.08
+    tolerance: 0.01
+  - type: exact_value
+    path: out/shelf_life.json
+    key: recommended.scenario
+    value: separate_batches
+  - type: exact_value
+    path: out/shelf_life.json
+    key: recommended.proposed_shelf_life_months
+    value: 22.7
+    tolerance: 0.05

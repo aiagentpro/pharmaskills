@@ -1,0 +1,59 @@
+{
+  "case_criteria": [
+    "death",
+    "hospitalisation"
+  ],
+  "events": [
+    {
+      "criteria": [
+        "death",
+        "hospitalisation"
+      ],
+      "evidence": [
+        {
+          "criterion": "death",
+          "snippet": "",
+          "source": "structured"
+        },
+        {
+          "criterion": "hospitalisation",
+          "snippet": "",
+          "source": "structured"
+        },
+        {
+          "criterion": "hospitalisation",
+          "snippet": "On 2026-03-09 she was admitted to hospital with acute liver failure and Testamide",
+          "source": "narrative-keyword"
+        }
+      ],
+      "index": 0,
+      "serious": true
+    },
+    {
+      "criteria": [],
+      "evidence": [],
+      "index": 1,
+      "serious": false
+    }
+  ],
+  "narrative_evidence": [
+    {
+      "criterion": "hospitalisation",
+      "snippet": "On 2026-03-09 she was admitted to hospital with acute liver failure and Testamide",
+      "source": "narrative-keyword"
+    },
+    {
+      "criterion": "death",
+      "snippet": "The patient died on 2026-03-15.",
+      "source": "narrative-keyword"
+    }
+  ],
+  "note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "regulatory_clock_hint": {
+    "label": "hint",
+    "statement": "HINT ONLY: expedited reporting clocks depend on region, product type and expectedness. PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+    "timeline": "7 calendar days for fatal or life-threatening unexpected reactions in some regions (initial report), with follow-up information by day 15; otherwise 15 calendar days"
+  },
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "serious": true
+}

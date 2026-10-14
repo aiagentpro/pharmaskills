@@ -1,0 +1,174 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "result": {
+    "achieved_power": null,
+    "assumptions": [
+      "Proportional hazards over follow-up.",
+      "Schoenfeld approximation; events (not patients) drive power.",
+      "2-sided test at alpha = 0.05; allocation ratio n2/n1 = 1.0.",
+      "Overall probability of an event by end of follow-up = 0.6.",
+      "No dropout inflation applied."
+    ],
+    "design": "logrank",
+    "events": 247,
+    "formula": "d = (z_{1-a} + z_{power})^2 (1 + k)^2 / (k (ln HR)^2); N = d / P(event) when an overall event probability is supplied",
+    "inputs": {
+      "alpha": 0.05,
+      "dropout": 0.0,
+      "event_prob": 0.6,
+      "hazard_ratio": 0.7,
+      "power": 0.8,
+      "ratio": 1.0,
+      "sides": 2
+    },
+    "n_group1": 206,
+    "n_group1_enrolled": 206,
+    "n_group2": 206,
+    "n_group2_enrolled": 206,
+    "n_total": 412,
+    "n_total_enrolled": 412
+  },
+  "sensitivity": [
+    {
+      "effect_scale": 0.8,
+      "events": 386,
+      "n_group1": 322,
+      "n_total": 644,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 0.8,
+      "events": 442,
+      "n_group1": 369,
+      "n_total": 738,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 0.8,
+      "events": 517,
+      "n_group1": 431,
+      "n_total": 862,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 0.8,
+      "events": 639,
+      "n_group1": 533,
+      "n_total": 1066,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 0.9,
+      "events": 305,
+      "n_group1": 255,
+      "n_total": 510,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 0.9,
+      "events": 349,
+      "n_group1": 291,
+      "n_total": 582,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 0.9,
+      "events": 408,
+      "n_group1": 340,
+      "n_total": 680,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 0.9,
+      "events": 505,
+      "n_group1": 421,
+      "n_total": 842,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.0,
+      "events": 247,
+      "n_group1": 206,
+      "n_total": 412,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.0,
+      "events": 283,
+      "n_group1": 236,
+      "n_total": 472,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.0,
+      "events": 331,
+      "n_group1": 276,
+      "n_total": 552,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.0,
+      "events": 409,
+      "n_group1": 341,
+      "n_total": 682,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.1,
+      "events": 204,
+      "n_group1": 170,
+      "n_total": 340,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.1,
+      "events": 234,
+      "n_group1": 195,
+      "n_total": 390,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.1,
+      "events": 274,
+      "n_group1": 229,
+      "n_total": 458,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.1,
+      "events": 338,
+      "n_group1": 282,
+      "n_total": 564,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.2,
+      "events": 172,
+      "n_group1": 144,
+      "n_total": 288,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.2,
+      "events": 197,
+      "n_group1": 165,
+      "n_total": 330,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.2,
+      "events": 230,
+      "n_group1": 192,
+      "n_total": 384,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.2,
+      "events": 284,
+      "n_group1": 237,
+      "n_total": 474,
+      "power": 0.95
+    }
+  ],
+  "tool": "stats sample-size"
+}

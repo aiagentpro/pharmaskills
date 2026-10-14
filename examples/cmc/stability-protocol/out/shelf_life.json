@@ -1,0 +1,139 @@
+{
+  "assumptions": [
+    "Linear change with time, normally distributed residuals, constant variance.",
+    "Shelf life = first time the one-sided confidence bound of the mean line meets the acceptance criterion (ICH Q1E).",
+    "Poolability tested by ANCOVA at the 0.25 level: slopes first, then intercepts given a common slope.",
+    "Search horizon for the crossing: max(4 x data period, 36 months).",
+    "Data are assumed free of out-of-trend or out-of-specification results; transformations (e.g. log) are not applied."
+  ],
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "bound_used": "lower",
+  "confidence_one_sided": 0.95,
+  "criterion": 95.0,
+  "data_period_months": 18.0,
+  "direction": "decreasing",
+  "extrapolation_rule": "at most 2x the real-time data period and at most +12 months",
+  "per_batch": [
+    {
+      "batch": "A",
+      "intercept": 100.15428571428566,
+      "max_time": 18.0,
+      "n": 6,
+      "r2": 0.9957701116518752,
+      "slope_per_month": -0.17761904761904493
+    },
+    {
+      "batch": "B",
+      "intercept": 99.74857142857138,
+      "max_time": 18.0,
+      "n": 6,
+      "r2": 0.9985336591868472,
+      "slope_per_month": -0.20190476190475995
+    },
+    {
+      "batch": "C",
+      "intercept": 100.47714285714285,
+      "max_time": 18.0,
+      "n": 6,
+      "r2": 0.9932516367298987,
+      "slope_per_month": -0.1638095238095232
+    }
+  ],
+  "poolability": {
+    "alpha": 0.25,
+    "intercepts": {
+      "F": 96.15493623051505,
+      "df": [
+        2,
+        14
+      ],
+      "p": 6.626072380926644e-09,
+      "poolable": false
+    },
+    "recommended_scenario": "separate_batches",
+    "slopes": {
+      "F": 11.864978902954435,
+      "df": [
+        2,
+        12
+      ],
+      "p": 0.0014351340091119569,
+      "poolable": false
+    }
+  },
+  "pooled_fit": {
+    "df": 16,
+    "intercept": 100.12666666666667,
+    "residual_mse": 0.2166458333333336,
+    "slope_per_month": -0.18111111111111083
+  },
+  "recommended": {
+    "beyond_extrapolation_limit": false,
+    "crossing_by_line_months": {
+      "A": 27.854806581743606,
+      "B": 22.73412722399897,
+      "C": 31.934124547978218
+    },
+    "crossing_months": 22.73412722399897,
+    "description": "separate line per batch; worst batch governs",
+    "extrapolation_limit_months": 30.0,
+    "flag": "Crossing at 22.7 months extrapolates beyond the 18 months of data; allowed only if Q1E conditions (no significant change on accelerated, little variability, supporting mechanism) are justified.",
+    "proposed_shelf_life_months": 22.7,
+    "residual_df": 12,
+    "residual_mse": 0.006583333333333018,
+    "scenario": "separate_batches",
+    "status": "extrapolated"
+  },
+  "scenarios": [
+    {
+      "beyond_extrapolation_limit": false,
+      "crossing_by_line_months": {
+        "all batches": 25.076170229657027
+      },
+      "crossing_months": 25.076170229657027,
+      "description": "single common regression line (common slope and intercept)",
+      "extrapolation_limit_months": 30.0,
+      "flag": "Crossing at 25.1 months extrapolates beyond the 18 months of data; allowed only if Q1E conditions (no significant change on accelerated, little variability, supporting mechanism) are justified.",
+      "proposed_shelf_life_months": 25.0,
+      "residual_df": 16,
+      "residual_mse": 0.2166458333333336,
+      "scenario": "pooled",
+      "status": "extrapolated"
+    },
+    {
+      "beyond_extrapolation_limit": false,
+      "crossing_by_line_months": {
+        "A": 27.506877213983763,
+        "B": 24.33229650720372,
+        "C": 29.79653194735195
+      },
+      "crossing_months": 24.33229650720372,
+      "description": "common slope, separate intercepts; worst batch governs",
+      "extrapolation_limit_months": 30.0,
+      "flag": "Crossing at 24.3 months extrapolates beyond the 18 months of data; allowed only if Q1E conditions (no significant change on accelerated, little variability, supporting mechanism) are justified.",
+      "proposed_shelf_life_months": 24.3,
+      "residual_df": 14,
+      "residual_mse": 0.016801587301587293,
+      "scenario": "common_slope",
+      "status": "extrapolated"
+    },
+    {
+      "beyond_extrapolation_limit": false,
+      "crossing_by_line_months": {
+        "A": 27.854806581743606,
+        "B": 22.73412722399897,
+        "C": 31.934124547978218
+      },
+      "crossing_months": 22.73412722399897,
+      "description": "separate line per batch; worst batch governs",
+      "extrapolation_limit_months": 30.0,
+      "flag": "Crossing at 22.7 months extrapolates beyond the 18 months of data; allowed only if Q1E conditions (no significant change on accelerated, little variability, supporting mechanism) are justified.",
+      "proposed_shelf_life_months": 22.7,
+      "residual_df": 12,
+      "residual_mse": 0.006583333333333018,
+      "scenario": "separate_batches",
+      "status": "extrapolated"
+    }
+  ],
+  "tool": "stats shelf-life"
+}

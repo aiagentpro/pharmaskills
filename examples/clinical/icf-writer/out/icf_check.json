@@ -1,0 +1,267 @@
+{
+  "additional_checks": [
+    {
+      "chance_explained": true,
+      "citation": "21 CFR 50.25(a)(1) and (a)(2)",
+      "evidence": [
+        {
+          "line": 31,
+          "match": "randomi",
+          "snippet": "put in a study group by chance, like flipping a coin. This is called randomisation. A computer will do it, and you and the study doctor cannot cho",
+          "type": "phrase"
+        },
+        {
+          "line": 17,
+          "match": "1 in ",
+          "snippet": "This is a research study. We are testing a new medicine called PSK-201 in people with type 2 diabetes. All of the people in this study take metf",
+          "type": "phrase"
+        }
+      ],
+      "id": "placebo_randomisation",
+      "label": "Placebo design: explanation of randomisation and chance of placebo",
+      "present": true,
+      "randomisation_explained": true
+    }
+  ],
+  "document": "icf.docx",
+  "elements": [
+    {
+      "citation": "21 CFR 50.25(a)(1)",
+      "evidence": [
+        {
+          "line": 3,
+          "match": "research study",
+          "snippet": "ource data and current guidance before use. Consent to take part in a research study Generated on 2026-10-14 Study PSK-201-DM2-01: a study of PSK-201 add",
+          "type": "phrase"
+        },
+        {
+          "line": 29,
+          "match": "You will be asked",
+          "snippet": "roblems you have; check the diary where you note any low blood sugar. You will be asked to take one tablet each day. You will keep taking your metformin as b",
+          "type": "phrase"
+        }
+      ],
+      "id": "a1",
+      "kind": "basic",
+      "label": "Research statement, purposes, duration, procedures, experimental procedures",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(2)",
+      "evidence": [
+        {
+          "line": 14,
+          "match": "risk",
+          "snippet": "o looks like the medicine but has no active drug in it. The study has risks. The main ones are listed below. There may be risks we do not know y",
+          "type": "phrase"
+        }
+      ],
+      "id": "a2",
+      "kind": "basic",
+      "label": "Foreseeable risks or discomforts",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(3)",
+      "evidence": [
+        {
+          "line": 15,
+          "match": "benefit",
+          "snippet": "ow. There may be risks we do not know yet. You may not get any direct benefit. Taking part is your choice. Why is this study being done? This is a",
+          "type": "phrase"
+        }
+      ],
+      "id": "a3",
+      "kind": "basic",
+      "label": "Reasonably expected benefits",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(4)",
+      "evidence": [
+        {
+          "line": 45,
+          "match": "alternative",
+          "snippet": "her choices do I have? You do not have to be in this study. There are alternative treatments you could choose instead of being in this study. Your othe",
+          "type": "phrase"
+        }
+      ],
+      "id": "a4",
+      "kind": "basic",
+      "label": "Alternative procedures or treatments",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(5)",
+      "evidence": [
+        {
+          "line": 55,
+          "match": "confidential",
+          "snippet": "y] How will my information be kept private? We will keep your records confidential as far as the law allows. Your name will not be on study samples or o",
+          "type": "phrase"
+        },
+        {
+          "line": 56,
+          "match": "FDA",
+          "snippet": "onsor, the ethics committee, and the US Food and Drug Administration (FDA). Your identity may be seen by these groups. Your information will no",
+          "type": "phrase"
+        }
+      ],
+      "id": "a5",
+      "kind": "basic",
+      "label": "Confidentiality of records and possible FDA access",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(6)",
+      "evidence": [
+        {
+          "line": 53,
+          "match": "injur",
+          "snippet": "pays for medical treatment and any compensation for research-related injury] How will my information be kept private? We will keep your records",
+          "type": "phrase"
+        }
+      ],
+      "id": "a6",
+      "kind": "basic",
+      "label": "Compensation and medical treatment for injury (more than minimal risk)",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(7)",
+      "evidence": [
+        {
+          "line": 63,
+          "match": "contact",
+          "snippet": "formed of any significant new findings as soon as possible. Who can I contact with questions? If you have questions about the study or think you ha",
+          "type": "phrase"
+        },
+        {
+          "line": 65,
+          "match": "your rights",
+          "snippet": "A NEEDED: name and 24-hour phone number]. If you have questions about your rights as a research participant, call the ethics committee: [DATA NEEDED: c",
+          "type": "phrase"
+        }
+      ],
+      "id": "a7",
+      "kind": "basic",
+      "label": "Contacts for questions, subjects' rights and research-related injury",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(a)(8)",
+      "evidence": [
+        {
+          "line": 58,
+          "match": "voluntary",
+          "snippet": "identify you. Taking part is your choice Taking part in this study is voluntary. You may refuse to take part. You may also stop at any time. If you s",
+          "type": "phrase"
+        },
+        {
+          "line": 58,
+          "match": "stop at any time",
+          "snippet": "in this study is voluntary. You may refuse to take part. You may also stop at any time. If you say no or stop, you will not be penalised. You will not lose",
+          "type": "phrase"
+        }
+      ],
+      "id": "a8",
+      "kind": "basic",
+      "label": "Voluntary participation, refusal and withdrawal without penalty",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(1)",
+      "evidence": [
+        {
+          "line": 41,
+          "match": "unborn",
+          "snippet": "in. Pregnancy and breastfeeding We do not know if PSK-201 can harm an unborn baby or a baby who is breastfed. You cannot take part if you are preg",
+          "type": "phrase"
+        }
+      ],
+      "id": "b1",
+      "kind": "additional",
+      "label": "Unforeseeable risks to the subject, embryo or fetus",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(2)",
+      "evidence": [
+        {
+          "line": 60,
+          "match": "without your consent",
+          "snippet": "y medicine. The study doctor or sponsor may take you out of the study without your consent. This could happen if it is not safe for you to continue, if you do n",
+          "type": "phrase"
+        }
+      ],
+      "id": "b2",
+      "kind": "additional",
+      "label": "Termination by the investigator without the subject's consent",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(3)",
+      "evidence": [
+        {
+          "line": 51,
+          "match": "cost to you",
+          "snippet": "e study medicine, study visits and study tests will be provided at no cost to you. You and your insurance will not be charged for them. [DATA NEEDED: t",
+          "type": "phrase"
+        }
+      ],
+      "id": "b3",
+      "kind": "additional",
+      "label": "Additional costs to the subject",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(4)",
+      "evidence": [
+        {
+          "line": 59,
+          "match": "consequences of",
+          "snippet": "not change. If you leave the study, please tell the study doctor. The consequences of stopping are that you will no longer take the study medicine. You may",
+          "type": "phrase"
+        }
+      ],
+      "id": "b4",
+      "kind": "additional",
+      "label": "Consequences of withdrawal and orderly termination",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(5)",
+      "evidence": [
+        {
+          "line": 61,
+          "match": "new information",
+          "snippet": "llow the study plan, or if the study is stopped. Will I be told about new information? We will tell you if we learn something new that may change your mind",
+          "type": "phrase"
+        }
+      ],
+      "id": "b5",
+      "kind": "additional",
+      "label": "Significant new findings will be provided to the subject",
+      "present": true
+    },
+    {
+      "citation": "21 CFR 50.25(b)(6)",
+      "evidence": [
+        {
+          "line": 18,
+          "match": "About 204 people",
+          "snippet": "tal medicine. It is not approved for use outside of research studies. About 204 people will take part in this study. What will happen if I take part? If you",
+          "type": "phrase"
+        }
+      ],
+      "id": "b6",
+      "kind": "additional",
+      "label": "Approximate number of subjects",
+      "present": true
+    }
+  ],
+  "missing_additional": [],
+  "missing_basic": [],
+  "note": "Detection is by wording evidence only. Additional elements (b) apply 'when appropriate'; element (a)(6) applies to research of more than minimal risk. A qualified person must judge adequacy.",
+  "passed": true
+}

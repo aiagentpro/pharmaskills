@@ -1,0 +1,20 @@
+# Synthetic product data (invented). Not a real product.
+product:
+  proprietary_name: "[DATA NEEDED: proprietary name]"
+  established_name: Examplformin hydrochloride
+  dosage_form: film-coated tablet
+  strength: 500 mg
+  route: oral
+  pharmacologic_class: biguanide (as claimed by the sponsor)
+  applicant: Example Pharma Ltd (synthetic)
+region: US
+comparator_drug_name: metformin
+proposed_indication: >-
+  adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes
+  mellitus
+proposed_dosage: 500 mg orally twice daily with meals
+proposed_contraindications:
+  - hypersensitivity to examplformin
+storage: Store at 20 C to 25 C (68 F to 77 F)
+boxed_warning: >-
+  sponsor safety assessment pending; the class comparator carries a boxed warning

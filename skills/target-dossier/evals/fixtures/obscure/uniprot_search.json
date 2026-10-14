@@ -1,0 +1,37 @@
+{
+ "connector": "uniprot",
+ "data": {
+  "entries": [
+   {
+    "accession": "Q96HA4",
+    "entry_name": "CA159_HUMAN",
+    "function": "",
+    "gene": "C1orf159",
+    "length": 380,
+    "organism": "Homo sapiens",
+    "protein_name": "Uncharacterized protein C1orf159",
+    "reviewed": true,
+    "taxon_id": 9606
+   },
+   {
+    "accession": "A0ACI8RDF0",
+    "entry_name": "A0ACI8RDF0_HUMAN",
+    "function": "",
+    "gene": "C1orf159",
+    "length": 232,
+    "organism": "Homo sapiens",
+    "protein_name": "Chromosome 1 open reading frame 159",
+    "reviewed": false,
+    "taxon_id": 9606
+   }
+  ]
+ },
+ "meta": {
+  "citations": [
+   "UniProt:Q96HA4",
+   "UniProt:A0ACI8RDF0"
+  ]
+ },
+ "retrieved_at": "2026-10-14T15:02:20+00:00",
+ "source_url": "https://rest.uniprot.org/uniprotkb/search?query=gene%3AC1orf159+AND+organism_id%3A9606&size=2&format=json"
+}

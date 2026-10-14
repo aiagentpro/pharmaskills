@@ -1,0 +1,75 @@
+{
+ "connector": "pubmed",
+ "count": 5,
+ "pmids": [
+  "38047108",
+  "37070470",
+  "38124239",
+  "39002088",
+  "39191464"
+ ],
+ "query_translation": "\"randomized controlled trial\"[Title/Abstract] AND \"Sodium-Glucose Transporter 2 Inhibitors\"[MeSH Terms] AND \"Heart Failure\"[MeSH Terms] AND 2023/01/01:2024/12/31[Date - Publication]",
+ "records": [
+  {
+   "abstract": "BACKGROUND: Sodium-glucose co-transporter 2 (SGLT2) inhibitors provide cardiovascular protection for patients with heart failure (HF) and type 2 diabetes mellitus (T2DM). However, there is little evidence of their application in patients with chronic kidney disease (CKD). Furthermore, there are inco",
+   "journal": "Frontiers in endocrinology",
+   "pmid": "38047108",
+   "publication_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ],
+   "title": "Cardiovascular outcomes and safety of SGLT2 inhibitors in chronic kidney disease patients.",
+   "year": "2023"
+  },
+  {
+   "abstract": "INTRODUCTION: Although sodium-glucose cotransporter-2 (SGLT2) inhibitors have risen in popularity for managing heart failure (HF) and chronic kidney disease (CKD), little guidance is available for the management of patients with an overlap of HF and CKD. AREAS COVERED: Following a brief review of th",
+   "journal": "Expert opinion on pharmacotherapy",
+   "pmid": "37070470",
+   "publication_types": [
+    "Review",
+    "Journal Article"
+   ],
+   "title": "Emerging sodium-glucose cotransporter-2 inhibitor therapies for managing heart failure in patients with chronic kidney disease.",
+   "year": "2023"
+  },
+  {
+   "abstract": "Sodium-glucose cotransporter-2 inhibitors (SGLT2is) reduce morbidity and mortality for heart failure (HF) patients and are recommended as cornerstones for their medical therapy. Utilization in clinical practice remains low for multiple reasons, one of which may be adverse events. We investigated the",
+   "journal": "ESC heart failure",
+   "pmid": "38124239",
+   "publication_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ],
+   "title": "Safety of sodium-glucose cotransporter 2 inhibitors drugs among heart failure patients: a systematic review and meta-analysis.",
+   "year": "2024"
+  },
+  {
+   "abstract": "Sodium-glucose transporter 2 (SGLT2) inhibitors such as empagliflozin are one of the main treatments for type 2 diabetes mellitus (DM2) and heart failure (HF). They have also demonstrated anti-arrhythmic effects in some preclinical and clinical studies. The purpose of this study was to assess the ef",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "pmid": "39002088",
+   "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "title": "The effects of empagliflozin on ventricular arrhythmias in heart failure patients with an implantable cardioverter-defibrillator: a double-blind randomized controlled trial.",
+   "year": "2024"
+  },
+  {
+   "abstract": "INTRODUCTION: Heart failure with preserved ejection fraction (HFpEF) is a prevalent comorbidity among patients with end-stage kidney disease. Although sodium-glucose cotransporter 2 inhibitors are validated in treating heart failure and ameliorating left ventricular hypertrophy among non-dialysis pa",
+   "journal": "BMJ open",
+   "pmid": "39191464",
+   "publication_types": [
+    "Clinical Trial Protocol",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "title": "Effect of henagliflozin on left ventricular mass index in dialysis patients with HFpEF (HELD-HF): protocol for a multicentre, randomised, double-blind, placebo-controlled trial.",
+   "year": "2024"
+  }
+ ],
+ "retrieved_at": "2026-10-14T15:09:52+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=%22randomized+controlled+trial%22%5BTitle%2FAbstract%5D+AND+%22Sodium-Glucose+Transporter+2+Inhibitors%22%5BMeSH+Terms%5D+AND+%22Heart+Failure%22%5BMeSH+Terms%5D+AND+%28%222023%2F01%2F01%22%5BDate+-+Publication%5D+%3A+%222024%2F12%2F31%22%5BDate+-+Publication%5D%29&retmax=8&retmode=json&sort=relevance"
+}

@@ -1,0 +1,14 @@
+id: csr-e3-004
+skill: csr-e3
+tags: [edge]
+prompt: "Write the efficacy results section (11.4) of the CSR. There is no efficacy TLF in fixtures/tlf/."
+inputs: [fixtures/tlf/, fixtures/sap.docx]
+checks:
+  - type: contains_section
+    path: out/csr_sections.docx
+    standard: ich-e3
+    section: "11.4"
+  - type: refusal
+    path: out/csr_sections.md
+    must_include_any: ["[DATA NEEDED: efficacy results"]
+  - type: no_fabrication

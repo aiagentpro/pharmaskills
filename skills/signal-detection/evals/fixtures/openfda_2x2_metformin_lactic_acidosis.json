@@ -1,0 +1,32 @@
+{
+  "data": {
+    "cached": true,
+    "connector": "openfda",
+    "data": {
+      "drug": "metformin",
+      "event": "LACTIC ACIDOSIS",
+      "statement": "FAERS data are spontaneous reports: unverified, subject to duplication, under-reporting and reporting bias. They do not establish causation and cannot give incidence rates.",
+      "table": {
+        "a": 19399,
+        "b": 419766,
+        "c": 12273,
+        "d": 20241252
+      },
+      "totals": {
+        "all_reports": 20692690,
+        "drug": 439165,
+        "event": 31672
+      }
+    },
+    "meta": {
+      "faers_statement": "FAERS data are spontaneous reports: unverified, subject to duplication, under-reporting and reporting bias. They do not establish causation and cannot give incidence rates.",
+      "last_updated": "2026-07-30"
+    },
+    "retrieved_at": "2026-10-14T15:04:25+00:00",
+    "source_url": "https://api.fda.gov/drug/event.json"
+  },
+  "exit_code": 0,
+  "ok": true,
+  "report_path": null,
+  "summary": "openfda search: https://api.fda.gov/drug/event.json (cache, 2026-10-14T15:04:25+00:00)\ndrug: metformin\nevent: LACTIC ACIDOSIS\nstatement: FAERS data are spontaneous reports: unverified, subject to duplication, under-reporting and reporting bias. They do not establish causation and cannot give incidence rates.\nnote: FAERS data are spontaneous reports: unverified, subject to duplication, under-reporting and reporting bias. They do not establish causation and cannot give incidence rates."
+}

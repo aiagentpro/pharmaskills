@@ -1,0 +1,15 @@
+id: sample-size-004
+skill: sample-size
+tags: [verification]
+prompt: "Same design as the main case but we expect 15 percent dropout. What do we enrol?"
+checks:
+  - type: exact_value
+    path: out/sample_size_dropout15.json
+    key: result.n_group1_enrolled
+    value: 102
+  - type: exact_value
+    path: out/sample_size_dropout15.json
+    key: result.n_group1
+    value: 86
+  - type: tool_pass
+    command: pharmaskills stats sample-size --design two-means --delta 0.5 --sd 1 --power 0.9 --alpha 0.05 --dropout 0.15 --out out/rerun/dr.json

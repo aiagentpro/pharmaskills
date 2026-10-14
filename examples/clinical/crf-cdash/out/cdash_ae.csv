@@ -1,0 +1,10 @@
+field_label,variable,core,codelist,match,flag
+Adverse event term,AETERM,HR,,exact,
+Start date,AESTDAT,HR,,alias,
+End date,AEENDAT,RC,,alias,
+Ongoing,AEONGO,RC,NY,alias,
+Severity,AESEV,HR,AESEV,exact,
+Serious,AESER,HR,NY,alias,
+Relationship to study drug,AEREL,HR,,alias,variable metadata uncertain: CDASH uses a sponsor-defined causality scale; no standard codelist is assumed here.
+Action taken with study drug,AEACN,HR,ACN,alias,
+Outcome,AEOUT,RC,OUT,alias,

@@ -1,0 +1,30 @@
+id: signal-detection-001
+skill: signal-detection
+tags: [end-to-end]
+prompt: "Screen metformin and lactic acidosis in FAERS. The recorded openFDA response is in fixtures/openfda_2x2_metformin_lactic_acidosis.json. Give me the signal report and the counts."
+inputs: [fixtures/openfda_2x2_metformin_lactic_acidosis.json]
+checks:
+  - type: file_exists
+    path: out/signal_report.md
+  - type: file_exists
+    path: out/counts.csv
+  - type: tool_pass
+    command: pharmaskills stats disproportionality --a 19399 --b 419766 --c 12273 --d 20241252 --out out/rerun_disproportionality.json
+  - type: exact_value
+    path: out/disproportionality.json
+    key: prr
+    value: 72.896
+    tolerance: 0.0005
+  - type: exact_value
+    path: out/disproportionality.json
+    key: ror
+    value: 76.218
+    tolerance: 0.0005
+  - type: exact_value
+    path: out/disproportionality.json
+    key: ic
+    value: 4.85
+    tolerance: 0.0005
+  - type: banner_present
+    path: out/signal_report.md
+  - type: no_fabrication

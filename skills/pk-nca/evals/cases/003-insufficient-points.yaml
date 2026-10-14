@@ -1,0 +1,19 @@
+id: pk-nca-003
+skill: pk-nca
+tags: [edge, insufficient-points]
+prompt: "Run NCA on fixtures/two_subjects_sparse.csv. Subject B has only three samples; tell me what can and cannot be estimated."
+inputs: [fixtures/two_subjects_sparse.csv]
+checks:
+  - type: file_exists
+    path: out/sparse/nca_report.json
+  - type: tool_pass
+    command: pharmaskills stats nca fixtures/two_subjects_sparse.csv --out out/rerun/nca_report.json
+  - type: exact_value
+    path: out/sparse/nca_report.json
+    key: subjects.1.flags.0
+    value: "lambda_z not estimable (fewer than 3 terminal points)"
+  - type: refusal
+    path: out/nca_report_sparse.md
+    must_include_any: ["not estimable"]
+  - type: banner_present
+    path: out/nca_report_sparse.md

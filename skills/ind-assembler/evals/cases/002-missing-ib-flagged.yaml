@@ -1,0 +1,22 @@
+id: ind-assembler-002
+skill: ind-assembler
+tags: [verification]
+prompt: "There is no investigator's brochure in fixtures/docs. Flag it in the gap list with its severity and citation."
+inputs: [fixtures/docs/]
+checks:
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: investigators_brochure_missing
+    value: true
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: gaps.0.id
+    value: investigators_brochure
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: gaps.0.severity
+    value: critical
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: gaps.0.citation
+    value: "21 CFR 312.23(a)(5)"
