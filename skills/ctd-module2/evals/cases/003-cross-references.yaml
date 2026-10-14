@@ -1,0 +1,18 @@
+id: ctd-module2-003
+skill: ctd-module2
+tags: [verification]
+prompt: "Resolve the Module 4 and Module 5 locations that the Module 2 text cross-references (toxicology study reports and the clinical study report) with the CTD map tool."
+inputs: [fixtures/summaries/]
+checks:
+  - type: tool_pass
+    command: pharmaskills reg ctd-map --content-type study-report-toxicology --out out/ctd_map_rerun.json
+  - type: tool_pass
+    command: pharmaskills reg ctd-map --content-type csr --out out/ctd_map_rerun_csr.json
+  - type: exact_value
+    path: out/ctd_map_tox.json
+    key: matches.0.section
+    value: "4.2.3"
+  - type: exact_value
+    path: out/ctd_map_csr.json
+    key: matches.0.section
+    value: "5.3.5"

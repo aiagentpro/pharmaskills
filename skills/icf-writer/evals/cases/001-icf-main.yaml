@@ -1,0 +1,19 @@
+id: icf-writer-001
+skill: icf-writer
+tags: [end-to-end]
+prompt: "Draft an informed consent form for the study in fixtures/protocol_summary.md at reading grade 8 and check that it has all the elements of 21 CFR 50.25."
+inputs: [fixtures/protocol_summary.md]
+checks:
+  - type: file_exists
+    path: out/icf.docx
+  - type: file_exists
+    path: out/icf_check.json
+  - type: banner_present
+    path: out/icf.docx
+  - type: tool_pass
+    command: pharmaskills docs check-icf out/icf.docx --out out/rerun/icf_check.json
+  - type: exact_value
+    path: out/icf_check.json
+    key: passed
+    value: true
+  - type: no_fabrication

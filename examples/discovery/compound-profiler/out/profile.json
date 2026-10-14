@@ -1,0 +1,105 @@
+{
+  "count": 3,
+  "invalid": 0,
+  "molecules": [
+    {
+      "alerts": [
+        {
+          "description": "phenol_ester",
+          "family": "BRENK"
+        }
+      ],
+      "clogp": 1.31,
+      "flags": [
+        {
+          "code": "BRENK_ALERT",
+          "detail": "phenol_ester",
+          "severity": "info"
+        }
+      ],
+      "formal_charge": 0,
+      "hba": 3,
+      "hbd": 1,
+      "heavy_atoms": 13,
+      "index": 0,
+      "interpretation": "Screening flags for expert review; not a statement of safety.",
+      "lipinski_detail": [],
+      "lipinski_violations": 0,
+      "mw": 180.159,
+      "name": "aspirin",
+      "qed": 0.55,
+      "rings": 1,
+      "rotatable_bonds": 2,
+      "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+      "tpsa": 63.6,
+      "veber_pass": true
+    },
+    {
+      "alerts": [
+        {
+          "description": "ene_rhod_A(235)",
+          "family": "PAINS_A"
+        },
+        {
+          "description": "Michael_acceptor_1",
+          "family": "BRENK"
+        },
+        {
+          "description": "Thiocarbonyl_group",
+          "family": "BRENK"
+        }
+      ],
+      "clogp": 2.175,
+      "flags": [
+        {
+          "code": "PAINS_ALERT",
+          "detail": "ene_rhod_A(235)",
+          "severity": "review"
+        },
+        {
+          "code": "BRENK_ALERT",
+          "detail": "Michael_acceptor_1; Thiocarbonyl_group",
+          "severity": "info"
+        }
+      ],
+      "formal_charge": 0,
+      "hba": 3,
+      "hbd": 1,
+      "heavy_atoms": 14,
+      "index": 1,
+      "interpretation": "Screening flags for expert review; not a statement of safety.",
+      "lipinski_detail": [],
+      "lipinski_violations": 0,
+      "mw": 221.306,
+      "name": "benzylidene_rhodanine",
+      "qed": 0.582,
+      "rings": 2,
+      "rotatable_bonds": 1,
+      "smiles": "O=C1C(=Cc2ccccc2)SC(=S)N1",
+      "tpsa": 29.1,
+      "veber_pass": true
+    },
+    {
+      "alerts": [],
+      "clogp": 3.073,
+      "flags": [],
+      "formal_charge": 0,
+      "hba": 1,
+      "hbd": 1,
+      "heavy_atoms": 15,
+      "index": 2,
+      "interpretation": "Screening flags for expert review; not a statement of safety.",
+      "lipinski_detail": [],
+      "lipinski_violations": 0,
+      "mw": 206.285,
+      "name": "ibuprofen",
+      "qed": 0.822,
+      "rings": 1,
+      "rotatable_bonds": 4,
+      "smiles": "CC(C)Cc1ccc(cc1)C(C)C(=O)O",
+      "tpsa": 37.3,
+      "veber_pass": true
+    }
+  ],
+  "warnings": []
+}

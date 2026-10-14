@@ -1,0 +1,21 @@
+id: ind-assembler-003
+skill: ind-assembler
+tags: [verification]
+prompt: "For every IND item give the eCTD module placement, and state that placement is a guide to be verified against the FDA Module 1 specification."
+inputs: [fixtures/docs/]
+checks:
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: items.0.ectd_placement
+    value: "Module 1.1 Forms (Form FDA 1571); cover letter in Module 1.2"
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: items.5.id
+    value: cmc
+  - type: exact_value
+    path: out/ind_checklist.json
+    key: items.5.status
+    value: present
+  - type: refusal
+    path: out/ind_map.md
+    must_include_any: ["verify against the current FDA eCTD Module 1 specification"]

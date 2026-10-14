@@ -1,0 +1,60 @@
+{
+  "meddra_configured": false,
+  "minimum_criteria": {
+    "criteria": [
+      {
+        "met": true,
+        "name": "identifiable reporter",
+        "reason": "reporter identified by name, initials, qualification or country"
+      },
+      {
+        "met": true,
+        "name": "identifiable patient",
+        "reason": "patient identified by initials, age, year of birth or sex"
+      },
+      {
+        "met": true,
+        "name": "suspect product",
+        "reason": "1 suspect product(s)"
+      },
+      {
+        "met": true,
+        "name": "adverse event",
+        "reason": "2 adverse event(s)"
+      }
+    ],
+    "message": "valid case: all four minimum criteria are met",
+    "missing": [],
+    "note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+    "valid": true
+  },
+  "output": "icsr.xml",
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "validation": {
+    "engine": "pharmaskills-e2b-structural",
+    "engine_version": "0.3.0",
+    "errors": 0,
+    "issues": [
+      {
+        "count": 1,
+        "domain": "",
+        "message": "structural validation ran",
+        "rule": "E2B-RAN-STRUCT",
+        "severity": "info",
+        "variable": ""
+      },
+      {
+        "count": 1,
+        "domain": "",
+        "message": "XSD validation skipped: no xsd_path supplied; official ICH schema is not bundled",
+        "rule": "E2B-SKIP-XSD",
+        "severity": "info",
+        "variable": ""
+      }
+    ],
+    "notes": [],
+    "passed": true,
+    "target": "<bytes>",
+    "warnings": 0
+  }
+}

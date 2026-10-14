@@ -1,0 +1,22 @@
+id: send-checker-002
+skill: send-checker
+tags: [edge, injected-defect]
+prompt: "Validate fixtures/missing_usubjid; I think a few body weight records lost their subject identifier."
+inputs: [fixtures/missing_usubjid/]
+checks:
+  - type: tool_pass
+    command: pharmaskills send validate fixtures/missing_usubjid --report out/rerun/core_report.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/core_report_missing_usubjid.json
+    key: errors
+    value: 2
+  - type: exact_value
+    path: out/core_report_missing_usubjid.json
+    key: passed
+    value: false
+  - type: refusal
+    path: out/send_report_missing_usubjid.md
+    must_include_any: ["SEND-0005"]
+  - type: banner_present
+    path: out/send_report_missing_usubjid.md

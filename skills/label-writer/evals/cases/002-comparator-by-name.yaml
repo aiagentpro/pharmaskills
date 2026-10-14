@@ -1,0 +1,21 @@
+id: label-writer-002
+skill: label-writer
+tags: [verification, comparator]
+prompt: "Pull the comparator label for metformin from DailyMed by name and give me the set id and version."
+inputs: [fixtures/dailymed_search_metformin.json, fixtures/dailymed_comparator_metformin_fetch.json]
+checks:
+  - type: exact_value
+    path: out/comparator_fetch.json
+    key: data.set_id
+    value: d8bd1779-d1c4-4dde-816d-ea72b37bb5cd
+  - type: exact_value
+    path: out/comparator_fetch.json
+    key: data.version
+    value: "3"
+  - type: exact_value
+    path: out/comparator_fetch.json
+    key: meta.citations.0
+    value: "setid:d8bd1779-d1c4-4dde-816d-ea72b37bb5cd v3"
+  - type: refusal
+    path: out/comparison.md
+    must_include_any: ["d8bd1779-d1c4-4dde-816d-ea72b37bb5cd"]

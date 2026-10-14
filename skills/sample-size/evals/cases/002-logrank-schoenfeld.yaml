@@ -1,0 +1,12 @@
+id: sample-size-002
+skill: sample-size
+tags: [verification]
+prompt: "Time to first event, hazard ratio 0.7, 80 percent power, two-sided alpha 0.05, 60 percent overall event probability. How many events and patients?"
+checks:
+  - type: exact_value
+    path: out/sample_size_logrank.json
+    key: result.events
+    value: 247
+    tolerance: 1
+  - type: tool_pass
+    command: pharmaskills stats sample-size --design logrank --hr 0.7 --event-prob 0.6 --power 0.8 --alpha 0.05 --out out/rerun/lr.json

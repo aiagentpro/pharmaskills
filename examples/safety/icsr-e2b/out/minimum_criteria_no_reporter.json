@@ -1,0 +1,32 @@
+{
+  "criteria": [
+    {
+      "met": false,
+      "name": "identifiable reporter",
+      "reason": "not valid case: no identifiable reporter (name, initials, qualification or country)"
+    },
+    {
+      "met": false,
+      "name": "identifiable patient",
+      "reason": "no patient identifier (initials, age, year of birth or sex)"
+    },
+    {
+      "met": true,
+      "name": "suspect product",
+      "reason": "1 suspect product(s)"
+    },
+    {
+      "met": true,
+      "name": "adverse event",
+      "reason": "1 adverse event(s)"
+    }
+  ],
+  "message": "not valid case: missing identifiable reporter; identifiable patient",
+  "missing": [
+    "identifiable reporter",
+    "identifiable patient"
+  ],
+  "note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "safety_note": "PharmaSkills output does not replace the user's regulatory reporting obligations and timelines (for example 15-day expedited reports). A qualified person must assess and submit every case.",
+  "valid": false
+}

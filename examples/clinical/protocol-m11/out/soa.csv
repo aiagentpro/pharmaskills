@@ -1,0 +1,19 @@
+item,SCR,BL,W2,W4,W8,W12,FU
+visit_name,Screening,Baseline,Week 2,Week 4,Week 8,Week 12 (end of treatment),Week 16 (follow-up)
+nominal_day,-28,1,15,29,57,85,113
+window,-28 to -1 d,n/a,+/-3 d,+/-3 d,+/-3 d,+/-3 d,+/-7 d
+Informed consent,X,,,,,,
+Eligibility review,X,X,,,,,
+Demographics and medical history,X,,,,,,
+Physical examination,X,X,,,,X,X
+Vital signs,X,X,X,X,X,X,X
+12-lead ECG,X,,,,,X,
+Pregnancy test (women who can become pregnant),X,X,X,X,X,X,X
+HbA1c,X,X,,X,X,X,
+Safety laboratory tests,X,X,,X,,X,X
+Randomisation,,X,,,,,
+Study drug dispensing,,X,X,X,X,,
+Study drug accountability,,,X,X,X,X,
+Concomitant medications,X,X,X,X,X,X,X
+Adverse events,X,X,X,X,X,X,X
+Hypoglycaemia diary review,,X,X,X,X,X,X

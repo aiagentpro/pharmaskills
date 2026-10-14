@@ -115,3 +115,28 @@ def test_out_of_order_detected() -> None:
 def test_section_present_by_title_without_number() -> None:
     std = load_standard("ich-e3")
     assert section_present(["Safety evaluation"], std.by_id()["12"])
+
+
+def test_a_heading_satisfies_only_one_section() -> None:
+    """Suffix title matches must not let one heading stand in for two sections."""
+    from pharmaskills.standards.loader import Section, Standard
+
+    std = Standard(
+        id="x",
+        title="X",
+        citation_prefix="X",
+        sections=[
+            Section(id="H1", title="Indications and usage"),
+            Section(id="1", title="Indications and usage"),
+        ],
+    )
+    rep = check_headings(["Highlights: Indications and usage"], std)
+    assert rep.present == ["H1"] and rep.missing_required == ["1"]
+    both = check_headings(["Highlights: Indications and usage", "1 Indications and usage"], std)
+    assert both.passed and both.present == ["H1", "1"]
+
+
+def test_numbered_heading_wins_over_title_suffix() -> None:
+    std = load_standard("us-pi")
+    heads = [f"{s.id} {s.title}" for s in std.sections if s.required]
+    assert check_headings(heads, std).passed

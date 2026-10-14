@@ -1,0 +1,77 @@
+{
+ "target": {
+  "symbol": "C1orf159",
+  "ensembl_id": "ENSG00000131591",
+  "uniprot": "Q96HA4",
+  "disease_query": null,
+  "disease_id": null
+ },
+ "evidence_level": "low",
+ "versions": {
+  "open_targets": "Open Targets Platform 26.09 (API 26.9.0)",
+  "chembl": "ChEMBL_37",
+  "uniprot": "UniProtKB REST, retrieved 2026-10-14",
+  "pubmed": "NCBI E-utilities, retrieved 2026-10-14"
+ },
+ "approved_drugs": [],
+ "approved_drug_count": 0,
+ "claims": [
+  {
+   "claim": "C1orf159 resolves to Ensembl ENSG00000131591 (chromosome 1 open reading frame 159)",
+   "source": "Open Targets",
+   "source_id": "ENSG00000131591",
+   "url": "https://platform.opentargets.org/target/ENSG00000131591",
+   "retrieved_at": "2026-10-14T15:02:19+00:00"
+  },
+  {
+   "claim": "Highest Open Targets association is neurodegenerative disease with score 0.306; 31 associated diseases in total",
+   "source": "Open Targets",
+   "source_id": "ENSG00000131591:MONDO_0005559",
+   "url": "https://platform.opentargets.org/evidence/ENSG00000131591/MONDO_0005559",
+   "retrieved_at": "2026-10-14T15:02:27+00:00"
+  },
+  {
+   "claim": "Tractability: only the antibody-modality flag 'UniProt SigP or TMHMM' is true; no small-molecule or clinical-stage tractability flags",
+   "source": "Open Targets",
+   "source_id": "ENSG00000131591:tractability",
+   "url": "https://platform.opentargets.org/target/ENSG00000131591",
+   "retrieved_at": "2026-10-14T15:02:28+00:00"
+  },
+  {
+   "claim": "UniProtKB reviewed entry Q96HA4 (CA159_HUMAN) is named 'Uncharacterized protein C1orf159', 380 amino acids, with no function annotation",
+   "source": "UniProt",
+   "source_id": "UniProt:Q96HA4",
+   "url": "https://rest.uniprot.org/uniprotkb/Q96HA4",
+   "retrieved_at": "2026-10-14T15:02:20+00:00"
+  },
+  {
+   "claim": "ChEMBL molecule text search for C1orf159 returned 0 records",
+   "source": "ChEMBL",
+   "source_id": "ChEMBL_37:search:C1orf159",
+   "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=C1orf159&limit=3",
+   "retrieved_at": "2026-10-14T15:02:30+00:00"
+  },
+  {
+   "claim": "PubMed record mentioning C1orf159 in title or abstract: Functional Annotation of Bipolar Disorder 2 Risk Location Implicates Novel Susceptibility Genes. (2025)",
+   "source": "PubMed",
+   "source_id": "PMID:39809235",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39809235/",
+   "retrieved_at": "2026-10-14T15:02:31+00:00"
+  },
+  {
+   "claim": "PubMed record mentioning C1orf159 in title or abstract: Animal and plant protein intake during infancy and childhood DNA methylation: a meta-analysis in the NutriPROGRAM consortium. (2024)",
+   "source": "PubMed",
+   "source_id": "PMID:38198623",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38198623/",
+   "retrieved_at": "2026-10-14T15:02:31+00:00"
+  }
+ ],
+ "warnings": [
+  "LOW EVIDENCE: highest association score is below 0.5, no ChEMBL molecules were found, two PubMed records mention the gene and UniProt has no function annotation; do not prioritise this target on the current evidence"
+ ],
+ "data_needed": [
+  "safety liabilities",
+  "expression in vital tissues",
+  "disease hypothesis from the user"
+ ]
+}

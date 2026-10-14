@@ -1,0 +1,4 @@
+id,item,citation,severity,action,ectd_placement
+investigators_brochure,Investigator's brochure,21 CFR 312.23(a)(5),critical,Provide: Investigator's brochure,Module 1 (regional) investigator's brochure leaf; verify against Module 1 spec
+additional_information,Additional information,21 CFR 312.23(a)(10),major,Provide: Additional information,Module 1 (regional) other correspondence or additional information
+relevant_information,Relevant information,21 CFR 312.23(a)(11),major,Provide: Relevant information,Module 1 (regional) as requested by FDA

@@ -1,0 +1,12 @@
+{
+  "document": "icf.docx",
+  "flesch_kincaid_grade": 4.73,
+  "flesch_reading_ease": 78.14,
+  "method": "syllable heuristic: vowel groups with silent-e and -ed adjustments",
+  "passed": true,
+  "result": "pass",
+  "sentences": 136,
+  "syllables": 1822,
+  "target_grade": 8.0,
+  "words": 1295
+}

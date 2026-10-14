@@ -1,0 +1,14 @@
+id,ctd_section,item,status,severity,action,cross_reference
+GAP-01,2.2,"Pharmacologic class, mode of action, proposed indication and dosing",missing,major,Sponsor to provide product facts,Module 1 and 2.2
+GAP-02,2.3,Quality overall summary,missing,critical,Write from Module 3 drug substance and drug product data,Module 3
+GAP-03,2.6.3,Pharmacology tabulated summary tables,missing,major,Generate tables from PH-101 study data,"Module 4, 4.2.1"
+GAP-04,2.6.4,Pharmacokinetics written summary,missing,critical,Supply nonclinical pharmacokinetic study reports,"Module 4, 4.2.2"
+GAP-05,2.6.5,Pharmacokinetics tabulated summary,missing,critical,Supply nonclinical pharmacokinetic study reports,"Module 4, 4.2.2"
+GAP-06,2.6.6,"Genotoxicity, safety pharmacology and reproductive toxicity summaries",missing,critical,Supply genotoxicity and reproductive toxicity study reports,"Module 4, 4.2.3.3 and 4.2.3.5"
+GAP-07,2.6.7,Toxicology tabulated summary tables,missing,major,Generate tables from TOX-201 study data,"Module 4, 4.2.3"
+GAP-08,2.7.1,Summary of biopharmaceutic studies,missing,major,Supply biopharmaceutic study reports,"Module 5, 5.3.1"
+GAP-09,2.7.2,Summary of clinical pharmacology studies,missing,major,Supply clinical pharmacology study reports,"Module 5, 5.3.3 and 5.3.4"
+GAP-10,2.7.3,Summary of clinical efficacy,missing,critical,Supply efficacy analysis of PSK-001,"Module 5, 5.3.5.1"
+GAP-11,2.7.4,Integrated summary of safety across studies,missing,major,Supply further studies for integration,"Module 5, 5.3.5.3"
+GAP-12,2.7.5,Literature references,missing,minor,Supply reference list,"Module 5, 5.4"
+GAP-13,5.2,Tabular listing of all clinical studies,missing,major,Compile listing of clinical studies,"Module 5, 5.2"

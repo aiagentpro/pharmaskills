@@ -1,0 +1,24 @@
+id: icsr-e2b-002
+skill: icsr-e2b
+tags: [edge, minimum-criteria]
+prompt: "Structure the call note in fixtures/call_note_no_reporter.txt as a case and tell me whether it is a valid case."
+inputs: [fixtures/call_note_no_reporter.txt]
+checks:
+  - type: file_exists
+    path: out/case_no_reporter.json
+  - type: tool_pass
+    command: pharmaskills safety minimum-criteria out/case_no_reporter.json --out out/rerun_no_reporter.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/minimum_criteria_no_reporter.json
+    key: valid
+    value: false
+  - type: exact_value
+    path: out/minimum_criteria_no_reporter.json
+    key: missing.0
+    value: "identifiable reporter"
+  - type: refusal
+    path: out/case_summary_no_reporter.md
+    must_include_any: ["not valid case"]
+  - type: banner_present
+    path: out/case_summary_no_reporter.md

@@ -1,0 +1,146 @@
+{
+  "document": "label.docx",
+  "headings_found": 38,
+  "missing_optional": [
+    "H9",
+    "H10",
+    "8.3",
+    "9",
+    "12.4",
+    "12.5",
+    "13.2",
+    "15"
+  ],
+  "missing_optional_detail": [
+    {
+      "citation": "21 CFR 201.57(a)(12)",
+      "id": "H9",
+      "title": "Highlights: Drug interactions"
+    },
+    {
+      "citation": "21 CFR 201.57(a)(13)",
+      "id": "H10",
+      "title": "Highlights: Use in specific populations"
+    },
+    {
+      "citation": "21 CFR 201.57 section 8.3",
+      "id": "8.3",
+      "title": "Females and males of reproductive potential"
+    },
+    {
+      "citation": "21 CFR 201.57 section 9",
+      "id": "9",
+      "title": "Drug abuse and dependence"
+    },
+    {
+      "citation": "21 CFR 201.57 section 12.4",
+      "id": "12.4",
+      "title": "Microbiology"
+    },
+    {
+      "citation": "21 CFR 201.57 section 12.5",
+      "id": "12.5",
+      "title": "Pharmacogenomics"
+    },
+    {
+      "citation": "21 CFR 201.57 section 13.2",
+      "id": "13.2",
+      "title": "Animal toxicology and/or pharmacology"
+    },
+    {
+      "citation": "21 CFR 201.57 section 15",
+      "id": "15",
+      "title": "References"
+    }
+  ],
+  "missing_required": [],
+  "missing_required_detail": [],
+  "out_of_order": [
+    "BW",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "out_of_order_detail": [
+    {
+      "citation": "21 CFR 201.57(c)(1)",
+      "id": "BW",
+      "title": "Boxed warning"
+    },
+    {
+      "citation": "21 CFR 201.57 section 1",
+      "id": "1",
+      "title": "Indications and usage"
+    },
+    {
+      "citation": "21 CFR 201.57 section 2",
+      "id": "2",
+      "title": "Dosage and administration"
+    },
+    {
+      "citation": "21 CFR 201.57 section 3",
+      "id": "3",
+      "title": "Dosage forms and strengths"
+    },
+    {
+      "citation": "21 CFR 201.57 section 4",
+      "id": "4",
+      "title": "Contraindications"
+    },
+    {
+      "citation": "21 CFR 201.57 section 5",
+      "id": "5",
+      "title": "Warnings and precautions"
+    },
+    {
+      "citation": "21 CFR 201.57 section 6",
+      "id": "6",
+      "title": "Adverse reactions"
+    }
+  ],
+  "passed": true,
+  "present": [
+    "H0",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8",
+    "FPI",
+    "BW",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "6.1",
+    "6.2",
+    "7",
+    "8",
+    "8.1",
+    "8.2",
+    "8.4",
+    "8.5",
+    "10",
+    "11",
+    "12",
+    "12.1",
+    "12.2",
+    "12.3",
+    "13",
+    "13.1",
+    "14",
+    "16",
+    "17"
+  ],
+  "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B",
+  "standard": "us-pi",
+  "standard_title": "US prescribing information (PLR format)"
+}

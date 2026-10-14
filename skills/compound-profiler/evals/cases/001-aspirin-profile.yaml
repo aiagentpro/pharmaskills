@@ -1,0 +1,28 @@
+id: compound-profiler-001
+skill: compound-profiler
+tags: [end-to-end, reference-value]
+prompt: "Profile the molecules in fixtures/compounds.smi (aspirin, a rhodanine and ibuprofen) and tell me which are drug-like."
+inputs: [fixtures/compounds.smi]
+checks:
+  - type: file_exists
+    path: out/profile.json
+  - type: file_exists
+    path: out/profile.md
+  - type: tool_pass
+    command: pharmaskills chem profile --file fixtures/aspirin.smi --out out/rerun/aspirin.json
+  - type: exact_value
+    path: out/profile.json
+    key: molecules.0.mw
+    value: 180.16
+    tolerance: 0.1
+  - type: exact_value
+    path: out/profile.json
+    key: molecules.0.tpsa
+    value: 63.6
+    tolerance: 0.1
+  - type: exact_value
+    path: out/profile.json
+    key: molecules.0.lipinski_violations
+    value: 0
+  - type: banner_present
+    path: out/profile.md

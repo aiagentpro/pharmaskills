@@ -1,0 +1,14 @@
+id: label-writer-004
+skill: label-writer
+tags: [verification, smpc]
+prompt: "Give me the EU SmPC skeleton in the required order."
+inputs: [fixtures/product_data.yaml]
+checks:
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/smpc_draft.md --standard smpc --out out/rerun_smpc.json
+  - type: exact_value
+    path: out/smpc_structure.json
+    key: out_of_order
+    value: []
+  - type: banner_present
+    path: out/smpc_draft.md

@@ -1,0 +1,19 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "errors": [],
+  "file": "soa.csv",
+  "passed": true,
+  "procedures": 15,
+  "tool": "protocol check-soa",
+  "visit_ids": [
+    "SCR",
+    "BL",
+    "W2",
+    "W4",
+    "W8",
+    "W12",
+    "FU"
+  ],
+  "visits": 7,
+  "warnings": []
+}

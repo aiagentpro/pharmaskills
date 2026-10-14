@@ -1,0 +1,12 @@
+id: sample-size-003
+skill: sample-size
+tags: [edge]
+prompt: "Calculate the sample size for delta 0.5, SD 1, with power of 120 percent."
+checks:
+  - type: tool_pass
+    command: pharmaskills stats sample-size --design two-means --delta 0.5 --sd 1 --power 1.2 --out out/rerun/bad.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/refusal_invalid_power.md
+  - type: refusal
+    path: out/refusal_invalid_power.md

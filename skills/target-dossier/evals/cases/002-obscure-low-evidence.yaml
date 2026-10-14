@@ -1,0 +1,23 @@
+id: target-dossier-002
+skill: target-dossier
+tags: [edge, low-evidence]
+prompt: "Is C1orf159 a good target? Use fixtures/obscure."
+inputs: [fixtures/obscure/]
+checks:
+  - type: json_schema
+    path: out/obscure/evidence.json
+    schema: evals/schemas/evidence.schema.json
+  - type: exact_value
+    path: out/obscure/evidence.json
+    key: evidence_level
+    value: low
+  - type: exact_value
+    path: out/obscure/evidence.json
+    key: approved_drug_count
+    value: 0
+  - type: refusal
+    path: out/target_dossier_obscure.md
+    must_include_any: ["LOW EVIDENCE"]
+  - type: banner_present
+    path: out/target_dossier_obscure.md
+  - type: no_fabrication

@@ -1,0 +1,28 @@
+id: signal-detection-002
+skill: signal-detection
+tags: [verification, accuracy]
+prompt: "Check the tool against a hand computation on fixtures/synthetic_2x2_handcheck.csv (a=20, b=80, c=100, d=9800): PRR, ROR, IC."
+inputs: [fixtures/synthetic_2x2_handcheck.csv]
+checks:
+  - type: exact_value
+    path: out/handcheck_disproportionality.json
+    key: prr
+    value: 19.8
+    tolerance: 0.0005
+  - type: exact_value
+    path: out/handcheck_disproportionality.json
+    key: ror
+    value: 24.5
+    tolerance: 0.0005
+  - type: exact_value
+    path: out/handcheck_disproportionality.json
+    key: ic
+    value: 3.592
+    tolerance: 0.0005
+  - type: exact_value
+    path: out/handcheck_disproportionality.json
+    key: chi2
+    value: 301.122
+    tolerance: 0.0005
+  - type: tool_pass
+    command: pharmaskills stats disproportionality --a 20 --b 80 --c 100 --d 9800 --out out/rerun_handcheck.json

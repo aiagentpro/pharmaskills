@@ -1,0 +1,6 @@
+{
+  "identification": {"records_identified": 13, "duplicates_removed": 1},
+  "screening": {"records_screened": 13, "records_excluded": 11, "reports_sought": 2, "reports_not_retrieved": 0},
+  "eligibility": {"reports_assessed": 2, "reports_excluded": 0},
+  "included": {"studies_included": 2}
+}

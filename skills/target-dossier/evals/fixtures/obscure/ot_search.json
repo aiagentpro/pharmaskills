@@ -1,0 +1,29 @@
+{
+ "connector": "opentargets",
+ "data": {
+  "hits": [
+   {
+    "description": "chromosome 1 open reading frame 159",
+    "entity": "target",
+    "id": "ENSG00000131591",
+    "name": "C1orf159"
+   },
+   {
+    "description": "novel transcript, antisense to C1orf159",
+    "entity": "target",
+    "id": "ENSG00000285812",
+    "name": "ENSG00000285812"
+   }
+  ],
+  "total": 2
+ },
+ "meta": {
+  "citations": [
+   "ENSG00000131591",
+   "ENSG00000285812"
+  ],
+  "platform_release": "26.09 (API 26.9.0)"
+ },
+ "retrieved_at": "2026-10-14T15:02:19+00:00",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

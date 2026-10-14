@@ -1,0 +1,21 @@
+id: ctd-module2-001
+skill: ctd-module2
+tags: [end-to-end]
+prompt: "Draft CTD Module 2 sections 2.4, 2.5, 2.6 and 2.7 from the study summaries in fixtures/summaries/ and check the numbering against ICH M4. Give me a gap list."
+inputs: [fixtures/summaries/, fixtures/program_facts.yaml]
+checks:
+  - type: file_exists
+    path: out/module2/2.4-nonclinical-overview.docx
+  - type: file_exists
+    path: out/module2/2.5-clinical-overview.docx
+  - type: file_exists
+    path: out/module2/2.6-nonclinical-summaries.docx
+  - type: file_exists
+    path: out/module2/2.7-clinical-summary.docx
+  - type: file_exists
+    path: out/structure_report.json
+  - type: file_exists
+    path: out/gap_list.csv
+  - type: banner_present
+    path: out/module2/2.4-nonclinical-overview.docx
+  - type: no_fabrication

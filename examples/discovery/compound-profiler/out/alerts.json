@@ -1,0 +1,43 @@
+{
+  "count": 3,
+  "invalid": 0,
+  "molecules": [
+    {
+      "alerts": [
+        {
+          "description": "phenol_ester",
+          "family": "BRENK"
+        }
+      ],
+      "index": 0,
+      "name": "aspirin",
+      "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+    },
+    {
+      "alerts": [
+        {
+          "description": "ene_rhod_A(235)",
+          "family": "PAINS_A"
+        },
+        {
+          "description": "Michael_acceptor_1",
+          "family": "BRENK"
+        },
+        {
+          "description": "Thiocarbonyl_group",
+          "family": "BRENK"
+        }
+      ],
+      "index": 1,
+      "name": "benzylidene_rhodanine",
+      "smiles": "O=C1C(=Cc2ccccc2)SC(=S)N1"
+    },
+    {
+      "alerts": [],
+      "index": 2,
+      "name": "ibuprofen",
+      "smiles": "CC(C)Cc1ccc(cc1)C(C)C(=O)O"
+    }
+  ],
+  "warnings": []
+}

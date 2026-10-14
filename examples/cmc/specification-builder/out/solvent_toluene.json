@@ -1,0 +1,11 @@
+{
+  "avoid": false,
+  "dose_g_per_day": 1.0,
+  "guideline": "ICH Q3C(R8) Table 2",
+  "name": "toluene",
+  "note": "Class 2: limit the amount in drug products.",
+  "option1_ppm": 890.0,
+  "option2_ppm": 8900.0,
+  "pde_mg_per_day": 8.9,
+  "solvent_class": 2
+}

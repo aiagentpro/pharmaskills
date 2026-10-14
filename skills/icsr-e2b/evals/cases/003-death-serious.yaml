@@ -1,0 +1,24 @@
+id: icsr-e2b-003
+skill: icsr-e2b
+tags: [verification, seriousness]
+prompt: "The patient in fixtures/email_report.txt died. Assess seriousness and expectedness against the label in fixtures/label_listed.json."
+inputs: [fixtures/email_report.txt, fixtures/label_listed.json]
+checks:
+  - type: tool_pass
+    command: pharmaskills safety seriousness out/case.json --out out/rerun_seriousness.json
+  - type: exact_value
+    path: out/seriousness.json
+    key: serious
+    value: true
+  - type: exact_value
+    path: out/seriousness.json
+    key: case_criteria.0
+    value: death
+  - type: exact_value
+    path: out/expectedness.json
+    key: events.0.status
+    value: not_listed
+  - type: exact_value
+    path: out/expectedness.json
+    key: events.1.status
+    value: listed

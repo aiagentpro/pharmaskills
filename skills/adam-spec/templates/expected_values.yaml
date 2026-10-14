@@ -1,0 +1,13 @@
+# Hand-built expected values for `pharmaskills adam test --expected`.
+# Compute every value from the raw SDTM records yourself. Never copy them from a build output.
+adsl:
+  subjects:
+    # USUBJID: {SAFFL: Y, TRT01A: "<arm text>", TRTSDT: "YYYY-MM-DD", TRTEDT: "YYYY-MM-DD"}
+  counts:
+    # SAFFL: {Y: <n>, N: <n>}
+adae:
+  records:
+    # - {USUBJID: "<id>", AESEQ: <n>, TRTEMFL: Y}      # on treatment
+    # - {USUBJID: "<id>", AESEQ: <n>, TRTEMFL: null}   # starts before first dose
+  counts:
+    # TRTEMFL: {Y: <n>}

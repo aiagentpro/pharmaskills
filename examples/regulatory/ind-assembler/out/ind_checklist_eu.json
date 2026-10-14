@@ -1,0 +1,309 @@
+{
+  "documents_considered": [
+    "cmc_drug_substance_drug_product.md",
+    "ind_cover_letter_form_1571.md",
+    "introductory_statement_general_investigational_plan.md",
+    "pharmacology_toxicology_summary.md",
+    "previous_human_experience.md",
+    "protocol_PSK-001.docx",
+    "table_of_contents.md"
+  ],
+  "ectd_caveat": "eCTD placement is a guide only. Verify against the current FDA eCTD Module 1 specification and technical conformance guide before building the submission. Entries marked confidence=low are the least certain.",
+  "forms": {
+    "form_fda_1571": [
+      {
+        "field": "sponsor_name",
+        "label": "Name of sponsor",
+        "provided": true
+      },
+      {
+        "field": "sponsor_address",
+        "label": "Address of sponsor",
+        "provided": false
+      },
+      {
+        "field": "sponsor_telephone",
+        "label": "Telephone number",
+        "provided": false
+      },
+      {
+        "field": "date_of_submission",
+        "label": "Date of submission",
+        "provided": false
+      },
+      {
+        "field": "drug_name",
+        "label": "Name of drug (generic and trade)",
+        "provided": true
+      },
+      {
+        "field": "indication",
+        "label": "Proposed indication",
+        "provided": false
+      },
+      {
+        "field": "phase",
+        "label": "Phase(s) of clinical investigation",
+        "provided": false
+      },
+      {
+        "field": "ind_number",
+        "label": "IND number, if previously assigned",
+        "provided": false
+      },
+      {
+        "field": "serial_number",
+        "label": "Serial number",
+        "provided": false
+      },
+      {
+        "field": "submission_type",
+        "label": "Type of submission",
+        "provided": false
+      },
+      {
+        "field": "contents_list",
+        "label": "Content of application (checklist of items)",
+        "provided": false
+      },
+      {
+        "field": "irb_commitment",
+        "label": "Commitment to IRB review",
+        "provided": false
+      },
+      {
+        "field": "regulatory_compliance_commitment",
+        "label": "Commitment to comply with 21 CFR parts 312, 50, 56",
+        "provided": false
+      },
+      {
+        "field": "cro_transfer",
+        "label": "Transfer of obligations to a CRO, if any",
+        "provided": false
+      },
+      {
+        "field": "authorized_official",
+        "label": "Name and title of authorised official",
+        "provided": false
+      },
+      {
+        "field": "signature",
+        "label": "Signature",
+        "provided": false
+      }
+    ],
+    "form_fda_1572": [
+      {
+        "field": "investigator_name_address",
+        "label": "1. Name and address of investigator",
+        "provided": false
+      },
+      {
+        "field": "education_training",
+        "label": "2. Education, training and experience (CV)",
+        "provided": false
+      },
+      {
+        "field": "study_site_facility",
+        "label": "3. Facility where the investigation will be conducted",
+        "provided": false
+      },
+      {
+        "field": "clinical_lab",
+        "label": "4. Clinical laboratory facility",
+        "provided": false
+      },
+      {
+        "field": "irb",
+        "label": "5. Name and address of the IRB",
+        "provided": false
+      },
+      {
+        "field": "subinvestigators",
+        "label": "6. Names of sub-investigators",
+        "provided": false
+      },
+      {
+        "field": "protocol_identification",
+        "label": "7. Protocol identification",
+        "provided": false
+      },
+      {
+        "field": "commitments",
+        "label": "8. Commitments",
+        "provided": false
+      },
+      {
+        "field": "signature_date",
+        "label": "9. Signature and date",
+        "provided": false
+      }
+    ],
+    "note": "Field lists follow the public layout of Forms FDA 1571 and 1572; confirm item numbering against the current form version."
+  },
+  "gaps": [
+    {
+      "action": "Provide: Investigator's brochure",
+      "citation": "21 CFR 312.23(a)(5)",
+      "id": "investigators_brochure",
+      "severity": "critical",
+      "title": "Investigator's brochure"
+    },
+    {
+      "action": "Provide: Additional information",
+      "citation": "21 CFR 312.23(a)(10)",
+      "id": "additional_information",
+      "severity": "major",
+      "title": "Additional information"
+    },
+    {
+      "action": "Provide: Relevant information",
+      "citation": "21 CFR 312.23(a)(11)",
+      "id": "relevant_information",
+      "severity": "major",
+      "title": "Relevant information"
+    }
+  ],
+  "gaps_csv": "ind_gaps_eu.csv",
+  "investigators_brochure_missing": true,
+  "items": [
+    {
+      "citation": "21 CFR 312.23(a)(1)",
+      "confidence": "high",
+      "critical": false,
+      "ectd_placement": "Module 1.1 Forms (Form FDA 1571); cover letter in Module 1.2",
+      "evidence": [
+        {
+          "file": "ind_cover_letter_form_1571.md",
+          "via": "file name"
+        }
+      ],
+      "id": "cover_sheet",
+      "status": "present",
+      "title": "Cover sheet (Form FDA 1571)"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(2)",
+      "confidence": "medium",
+      "critical": false,
+      "ectd_placement": "Generated by the eCTD backbone and index; no separate leaf document",
+      "evidence": [
+        {
+          "file": "table_of_contents.md",
+          "via": "file name"
+        }
+      ],
+      "id": "table_of_contents",
+      "status": "present",
+      "title": "Table of contents"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(3)",
+      "confidence": "low",
+      "critical": false,
+      "ectd_placement": "Module 1 (regional; commonly a Module 1 leaf, verify section number)",
+      "evidence": [
+        {
+          "file": "introductory_statement_general_investigational_plan.md",
+          "via": "file name"
+        }
+      ],
+      "id": "intro_statement_gip",
+      "status": "present",
+      "title": "Introductory statement and general investigational plan"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(5)",
+      "confidence": "low",
+      "critical": true,
+      "ectd_placement": "Module 1 (regional) investigator's brochure leaf; verify against Module 1 spec",
+      "evidence": [],
+      "id": "investigators_brochure",
+      "status": "missing",
+      "title": "Investigator's brochure"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(6)",
+      "confidence": "low",
+      "critical": false,
+      "ectd_placement": "Module 5.3.5 clinical study reports area, protocol leaf (verify placement)",
+      "evidence": [
+        {
+          "file": "protocol_PSK-001.docx",
+          "via": "file name"
+        }
+      ],
+      "id": "protocol",
+      "status": "present",
+      "title": "Clinical protocol(s)"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(7)",
+      "confidence": "high",
+      "critical": false,
+      "ectd_placement": "Module 3 (3.2.S drug substance, 3.2.P drug product); Module 2.3 summary",
+      "evidence": [
+        {
+          "file": "cmc_drug_substance_drug_product.md",
+          "via": "file name"
+        }
+      ],
+      "id": "cmc",
+      "status": "present",
+      "title": "Chemistry, manufacturing and control information"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(8)",
+      "confidence": "high",
+      "critical": false,
+      "ectd_placement": "Module 4 (4.2.1 to 4.2.3); Modules 2.4 and 2.6 summaries",
+      "evidence": [
+        {
+          "file": "pharmacology_toxicology_summary.md",
+          "via": "file name"
+        }
+      ],
+      "id": "pharm_tox",
+      "status": "present",
+      "title": "Pharmacology and toxicology information"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(9)",
+      "confidence": "medium",
+      "critical": false,
+      "ectd_placement": "Module 5 (5.3) and Module 2.7 where studies exist; otherwise Module 1",
+      "evidence": [
+        {
+          "file": "previous_human_experience.md",
+          "via": "file name"
+        }
+      ],
+      "id": "previous_human_experience",
+      "status": "present",
+      "title": "Previous human experience"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(10)",
+      "confidence": "low",
+      "critical": false,
+      "ectd_placement": "Module 1 (regional) other correspondence or additional information",
+      "evidence": [],
+      "id": "additional_information",
+      "status": "missing",
+      "title": "Additional information"
+    },
+    {
+      "citation": "21 CFR 312.23(a)(11)",
+      "confidence": "low",
+      "critical": false,
+      "ectd_placement": "Module 1 (regional) as requested by FDA",
+      "evidence": [],
+      "id": "relevant_information",
+      "status": "missing",
+      "title": "Relevant information"
+    }
+  ],
+  "non_us": true,
+  "non_us_note": "Non-US program: a clinical trial application under EU CTR 536/2014 (CTIS) has a different dossier (Annex I: cover letter, application form, protocol, investigator's brochure, GMP and IMP dossier, assessment of the benefit-risk). Use a separate EU checklist; this one covers the US IND only.",
+  "regulation": "21 CFR 312.23(a)"
+}

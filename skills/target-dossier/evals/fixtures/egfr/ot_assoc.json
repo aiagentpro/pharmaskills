@@ -1,0 +1,61 @@
+{
+ "connector": "opentargets",
+ "data": {
+  "association_count": 5860,
+  "associations": [
+   {
+    "disease": "non-small cell lung carcinoma",
+    "disease_id": "MONDO_0005233",
+    "score": 0.8503239816603523
+   },
+   {
+    "disease": "lung adenocarcinoma",
+    "disease_id": "MONDO_0005061",
+    "score": 0.7744562914488016
+   },
+   {
+    "disease": "cancer",
+    "disease_id": "MONDO_0004992",
+    "score": 0.7369034892013269
+   },
+   {
+    "disease": "head and neck squamous cell carcinoma",
+    "disease_id": "MONDO_0010150",
+    "score": 0.7252247339566977
+   },
+   {
+    "disease": "lung cancer",
+    "disease_id": "MONDO_0008903",
+    "score": 0.7173442514015181
+   },
+   {
+    "disease": "breast cancer",
+    "disease_id": "MONDO_0007254",
+    "score": 0.6827418446468533
+   },
+   {
+    "disease": "colorectal adenocarcinoma",
+    "disease_id": "MONDO_0005008",
+    "score": 0.6754513550151908
+   },
+   {
+    "disease": "glioblastoma",
+    "disease_id": "MONDO_0018177",
+    "score": 0.664960901578177
+   }
+  ],
+  "id": "ENSG00000146648",
+  "kind": "target",
+  "name": "epidermal growth factor receptor",
+  "symbol": "EGFR",
+  "view": "associations"
+ },
+ "meta": {
+  "citations": [
+   "ENSG00000146648"
+  ],
+  "platform_release": "26.09 (API 26.9.0)"
+ },
+ "retrieved_at": "2026-10-14T15:02:00+00:00",
+ "source_url": "https://platform.opentargets.org/target/ENSG00000146648"
+}

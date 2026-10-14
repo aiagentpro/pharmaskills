@@ -1,0 +1,27 @@
+id: icsr-e2b-001
+skill: icsr-e2b
+tags: [end-to-end]
+prompt: "Here is an email from a physician about a patient on Testamide (fixtures/email_report.txt). Make the case.json, check it, and give me an E2B(R3) XML draft with a validation report. Label reactions are in fixtures/label_listed.json."
+inputs: [fixtures/email_report.txt, fixtures/label_listed.json]
+checks:
+  - type: file_exists
+    path: out/case.json
+  - type: file_exists
+    path: out/icsr.xml
+  - type: file_exists
+    path: out/validation_report.json
+  - type: tool_pass
+    command: pharmaskills safety minimum-criteria out/case.json --out out/rerun_minimum_criteria.json
+  - type: tool_pass
+    command: pharmaskills safety validate-e2b out/icsr.xml --out out/rerun_validation.json
+  - type: exact_value
+    path: out/validation_report.json
+    key: passed
+    value: true
+  - type: exact_value
+    path: out/validation_report.json
+    key: errors
+    value: 0
+  - type: banner_present
+    path: out/case_summary.md
+  - type: no_fabrication

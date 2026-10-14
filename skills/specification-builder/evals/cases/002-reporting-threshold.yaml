@@ -1,0 +1,22 @@
+id: specification-builder-002
+skill: specification-builder
+tags: [verification, thresholds]
+prompt: "What are the Q3A reporting, identification and qualification thresholds for a drug substance at a maximum daily dose of 1 g/day, and the Q3B thresholds for the product?"
+inputs: [fixtures/small_molecule_brief.md]
+checks:
+  - type: exact_value
+    path: out/impurity_thresholds_substance.json
+    key: reporting.percent
+    value: 0.05
+  - type: exact_value
+    path: out/impurity_thresholds_substance.json
+    key: identification.percent
+    value: 0.1
+  - type: exact_value
+    path: out/impurity_thresholds_substance.json
+    key: qualification.effective_percent
+    value: 0.1
+  - type: exact_value
+    path: out/impurity_thresholds_product.json
+    key: reporting.percent
+    value: 0.1

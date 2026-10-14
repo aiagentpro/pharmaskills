@@ -1,0 +1,25 @@
+id: sample-size-001
+skill: sample-size
+tags: [end-to-end]
+prompt: "Justify the sample size for a two-arm trial with a continuous primary endpoint: difference 0.5 SD, 90 percent power, two-sided alpha 0.05, 1:1. Give me sample_size.md with formula, inputs, result and a sensitivity table."
+checks:
+  - type: file_exists
+    path: out/sample_size.md
+  - type: banner_present
+    path: out/sample_size.md
+  - type: tool_pass
+    command: pharmaskills stats sample-size --design two-means --delta 0.5 --sd 1 --power 0.9 --alpha 0.05 --out out/rerun/ss.json
+  - type: exact_value
+    path: out/sample_size.json
+    key: result.n_group1
+    value: 86
+  - type: json_schema
+    path: out/sample_size.json
+    schema:
+      type: object
+      required: [result, sensitivity]
+      properties:
+        result:
+          type: object
+          required: [formula, inputs, n_group1, n_total]
+        sensitivity: {type: array, minItems: 4}

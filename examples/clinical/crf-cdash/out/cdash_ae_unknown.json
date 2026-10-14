@@ -1,0 +1,141 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "cdash_metadata": "authored-0.1",
+  "ct_version": "ct_subset",
+  "fields": [
+    {
+      "cdash_label": "Adverse event term",
+      "codelist": null,
+      "core": "HR",
+      "field_label": "Adverse event term",
+      "flag": "",
+      "match": "exact",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [],
+      "variable": "AETERM"
+    },
+    {
+      "cdash_label": "Adverse event start date",
+      "codelist": null,
+      "core": "HR",
+      "field_label": "Start date",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [],
+      "variable": "AESTDAT"
+    },
+    {
+      "cdash_label": "Severity",
+      "codelist": "AESEV",
+      "core": "HR",
+      "field_label": "Severity",
+      "flag": "",
+      "match": "exact",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "AESEV",
+          "codelist_code": "C66769",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "MILD",
+          "term_code": "C41338",
+          "value": "MILD"
+        },
+        {
+          "codelist": "AESEV",
+          "codelist_code": "C66769",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "MODERATE",
+          "term_code": "C41339",
+          "value": "MODERATE"
+        },
+        {
+          "note": "term not in codelist",
+          "resolved": false,
+          "value": "EXTREME"
+        }
+      ],
+      "variable": "AESEV"
+    },
+    {
+      "cdash_label": "Serious event",
+      "codelist": "NY",
+      "core": "HR",
+      "field_label": "Serious",
+      "flag": "",
+      "match": "alias",
+      "score": 1.0,
+      "uncertain": false,
+      "values": [
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "Y",
+          "term_code": "C49488",
+          "value": "Y"
+        },
+        {
+          "codelist": "NY",
+          "codelist_code": "C66742",
+          "match": "exact",
+          "resolved": true,
+          "submission_value": "N",
+          "term_code": "C49487",
+          "value": "N"
+        }
+      ],
+      "variable": "AESER"
+    },
+    {
+      "cdash_label": null,
+      "codelist": null,
+      "core": null,
+      "field_label": "Weather on the day of onset",
+      "flag": "unknown field: no CDASH variable matched; review, do not invent",
+      "match": "none",
+      "score": 0.0,
+      "uncertain": null,
+      "values": [],
+      "variable": null
+    },
+    {
+      "cdash_label": null,
+      "codelist": null,
+      "core": null,
+      "field_label": "Lucky number",
+      "flag": "unknown field: no CDASH variable matched; review, do not invent",
+      "match": "none",
+      "score": 0.0,
+      "uncertain": null,
+      "values": [],
+      "variable": null
+    }
+  ],
+  "form": "AE",
+  "mapped": 4,
+  "missing_highly_recommended": [
+    "AEACN",
+    "AEREL"
+  ],
+  "passed": false,
+  "tool": "cdash map",
+  "unknown_fields": [
+    "Weather on the day of onset",
+    "Lucky number"
+  ],
+  "unresolved_values": [
+    {
+      "field": "Severity",
+      "note": "term not in codelist",
+      "value": "EXTREME"
+    }
+  ]
+}

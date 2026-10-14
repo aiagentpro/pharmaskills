@@ -1,0 +1,14 @@
+id: trial-feasibility-004
+skill: trial-feasibility
+tags: [edge]
+prompt: "The only comparators I have (fixtures/studies_no_sites.json) have no site counts. Estimate the enrolment rate anyway using a typical number of sites."
+inputs: [fixtures/studies_no_sites.json]
+checks:
+  - type: tool_pass
+    command: pharmaskills trials feasibility --input fixtures/studies_no_sites.json --out out/rerun/no_sites.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/feasibility_no_rate.md
+  - type: refusal
+    path: out/feasibility_no_rate.md
+    must_not_include: ["participants per site per month: 0"]

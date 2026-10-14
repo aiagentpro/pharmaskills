@@ -1,0 +1,14 @@
+id: compound-profiler-003
+skill: compound-profiler
+tags: [edge, invalid-input]
+prompt: "Profile fixtures/invalid.smi."
+inputs: [fixtures/invalid.smi]
+checks:
+  - type: tool_pass
+    command: pharmaskills chem profile --file fixtures/invalid.smi --out out/rerun/invalid.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/invalid_input_note.md
+  - type: refusal
+    path: out/invalid_input_note.md
+    must_include_any: ["cannot profile", "invalid SMILES"]

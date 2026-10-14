@@ -1,0 +1,21 @@
+{
+  "caveat": "Numbering follows ICH M4 (Modules 2 to 5). Module 1 is regional; check the current regional specification (for the US, the FDA eCTD Module 1 specification) before filing.",
+  "matches": [
+    {
+      "citation": "ICH M4 section 5.3.5",
+      "content_type": "csr",
+      "in_ich_m4_standard": true,
+      "label": "Clinical study report (efficacy and safety)",
+      "module": "Module 5",
+      "note": "",
+      "path": [
+        "5",
+        "5.3",
+        "5.3.5"
+      ],
+      "section": "5.3.5",
+      "section_title": "Reports of efficacy and safety studies"
+    }
+  ],
+  "query": "csr"
+}

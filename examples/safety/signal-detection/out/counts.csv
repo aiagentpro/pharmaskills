@@ -1,0 +1,2 @@
+drug,event,a_drug_event,b_drug_no_event,c_other_drugs_event,d_other_drugs_no_event,n_total,source,source_url,data_last_updated,retrieved_at
+metformin,LACTIC ACIDOSIS,19399,419766,12273,20241252,20692690,openFDA drug/event (FAERS),https://api.fda.gov/drug/event.json,2026-07-30,2026-10-14T15:04:25+00:00

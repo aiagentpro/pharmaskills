@@ -1,0 +1,104 @@
+{
+  "engine": "pharmaskills-native-send",
+  "engine_version": "0.3.0",
+  "errors": 2,
+  "issues": [
+    {
+      "count": 0,
+      "domain": "BW",
+      "message": "DOMAIN value does not equal the dataset name",
+      "rule": "SEND-0003",
+      "severity": "error",
+      "variable": "DOMAIN"
+    },
+    {
+      "count": 2,
+      "domain": "BW",
+      "message": "Required variable contains null values",
+      "rule": "SEND-0005",
+      "severity": "error",
+      "variable": "USUBJID"
+    },
+    {
+      "count": 0,
+      "domain": "BW",
+      "message": "--SEQ is not unique within the subject",
+      "rule": "SEND-0006",
+      "severity": "error",
+      "variable": "BWSEQ"
+    },
+    {
+      "count": 0,
+      "domain": "BW",
+      "message": "Value is outside the built-in code list sanity check",
+      "rule": "SEND-0008",
+      "severity": "warning",
+      "variable": "BWSTRESU"
+    },
+    {
+      "count": 0,
+      "domain": "DM",
+      "message": "DOMAIN value does not equal the dataset name",
+      "rule": "SEND-0003",
+      "severity": "error",
+      "variable": "DOMAIN"
+    },
+    {
+      "count": 0,
+      "domain": "DM",
+      "message": "SEX value is not in the controlled terminology",
+      "rule": "SEND-0007",
+      "severity": "error",
+      "variable": "SEX"
+    },
+    {
+      "count": 0,
+      "domain": "EX",
+      "message": "DOMAIN value does not equal the dataset name",
+      "rule": "SEND-0003",
+      "severity": "error",
+      "variable": "DOMAIN"
+    },
+    {
+      "count": 0,
+      "domain": "EX",
+      "message": "--SEQ is not unique within the subject",
+      "rule": "SEND-0006",
+      "severity": "error",
+      "variable": "EXSEQ"
+    },
+    {
+      "count": 0,
+      "domain": "EX",
+      "message": "Value is outside the built-in code list sanity check",
+      "rule": "SEND-0008",
+      "severity": "warning",
+      "variable": "EXROUTE"
+    },
+    {
+      "count": 0,
+      "domain": "TS",
+      "message": "DOMAIN value does not equal the dataset name",
+      "rule": "SEND-0003",
+      "severity": "error",
+      "variable": "DOMAIN"
+    },
+    {
+      "count": 0,
+      "domain": "TS",
+      "message": "--SEQ is not unique within the subject",
+      "rule": "SEND-0006",
+      "severity": "error",
+      "variable": "TSSEQ"
+    }
+  ],
+  "notes": [
+    "CDISC CORE did NOT run for this report. These are PharmaSkills native structural SEND checks, not CORE rules. Configure PHARMASKILLS_CORE_PATH and re-run for submission-grade SEND conformance.",
+    "XPT v5: variable names up to 8 characters, labels up to 40 characters.",
+    "Datasets checked: BW, DM, EX, TS",
+    "No CORE executable is configured (set PHARMASKILLS_CORE_PATH or [core] executable)."
+  ],
+  "passed": false,
+  "target": "skills/send-checker/evals/fixtures/missing_usubjid",
+  "warnings": 0
+}

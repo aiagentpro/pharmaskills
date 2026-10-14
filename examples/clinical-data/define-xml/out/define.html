@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Define-XML 2.1 - PSK-T01</title><style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--mut:#555;--line:#c8c8c8;--hd:#eef1f5}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e8e8;--mut:#a0a0a0;
+--line:#444;--hd:#23272e}}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;margin:0 auto;
+max-width:1200px;padding:16px}
+table{border-collapse:collapse;width:100%;margin:8px 0 24px}
+caption{text-align:left;font-weight:600;padding:4px 0}
+th,td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+th{background:var(--hd)}
+a{color:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px}
+.mut{color:var(--mut)}
+</style></head><body>
+<a class="skip" href="#datasets">Skip to datasets</a>
+<header><h1>Define-XML 2.1: PSK-T01</h1>
+<p class="mut">Metadata version Study PSK-T01, Data Definitions; ODM 1.3.2; created 2025-10-01T00:00:00</p></header>
+<nav aria-label="Sections"><ul>
+<li><a href="#standards">Standards</a></li>
+<li><a href="#datasets">Datasets</a></li>
+<li><a href="#codelists">Codelists</a></li>
+<li><a href="#methods">Methods</a></li></ul></nav><main>
+<section id="standards"><h2>Standards</h2><table><caption>Standards</caption>
+<tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Version</th><th scope="col">Status</th></tr>
+<tr><td>SDTMIG</td><td>IG</td><td>3.4</td><td>Final</td></tr>
+<tr><td>CDISC/NCI</td><td>CT</td><td>unversioned</td><td>Final</td></tr>
+</table></section>
+<section id="datasets"><h2>Datasets</h2><table><caption>Datasets</caption>
+<tr><th scope="col">Dataset</th><th scope="col">Description</th><th scope="col">Class</th><th scope="col">Structure</th><th scope="col">Repeating</th><th scope="col">Keys</th><th scope="col">File</th></tr>
+<tr><td><a href="#ds-IG.AE">AE</a></td><td>Adverse Events</td><td>EVENTS</td><td>One record per adverse event per subject</td><td>Yes</td><td>STUDYID, USUBJID, AEDECOD, AESTDTC</td><td>ae.xpt</td></tr>
+<tr><td><a href="#ds-IG.SUPPAE">SUPPAE</a></td><td>Supplemental Qualifiers for AE</td><td>RELATIONSHIP</td><td>One record per IDVAR, IDVARVAL, and QNAM value per subject</td><td>Yes</td><td>STUDYID, RDOMAIN, USUBJID, IDVAR, IDVARVAL, QNAM</td><td>suppae.xpt</td></tr>
+<tr><td><a href="#ds-IG.CM">CM</a></td><td>Concomitant/Prior Medications</td><td>INTERVENTIONS</td><td>One record per recorded intervention occurrence or constant-dosing interval per subject</td><td>Yes</td><td>STUDYID, USUBJID, CMTRT, CMSTDTC</td><td>cm.xpt</td></tr>
+<tr><td><a href="#ds-IG.DM">DM</a></td><td>Demographics</td><td>SPECIAL PURPOSE</td><td>One record per subject</td><td>No</td><td>STUDYID, USUBJID</td><td>dm.xpt</td></tr>
+<tr><td><a href="#ds-IG.SUPPDM">SUPPDM</a></td><td>Supplemental Qualifiers for DM</td><td>RELATIONSHIP</td><td>One record per IDVAR, IDVARVAL, and QNAM value per subject</td><td>Yes</td><td>STUDYID, RDOMAIN, USUBJID, IDVAR, IDVARVAL, QNAM</td><td>suppdm.xpt</td></tr>
+<tr><td><a href="#ds-IG.EX">EX</a></td><td>Exposure</td><td>INTERVENTIONS</td><td>One record per constant dosing interval per subject</td><td>Yes</td><td>STUDYID, USUBJID, EXTRT, EXSTDTC</td><td>ex.xpt</td></tr>
+<tr><td><a href="#ds-IG.LB">LB</a></td><td>Laboratory Test Results</td><td>FINDINGS</td><td>One record per lab test per time point per visit per subject</td><td>Yes</td><td>STUDYID, USUBJID, LBTESTCD, VISITNUM, LBDTC</td><td>lb.xpt</td></tr>
+<tr><td><a href="#ds-IG.TS">TS</a></td><td>Trial Summary</td><td>TRIAL DESIGN</td><td>One record per trial summary parameter value</td><td>No</td><td>STUDYID, TSPARMCD, TSSEQ</td><td>ts.xpt</td></tr>
+<tr><td><a href="#ds-IG.VS">VS</a></td><td>Vital Signs</td><td>FINDINGS</td><td>One record per vital sign measurement per visit per subject</td><td>Yes</td><td>STUDYID, USUBJID, VSTESTCD, VISITNUM, VSDTC</td><td>vs.xpt</td></tr>
+</table></section>
+<section id="ds-IG.AE">
+<h2>AE - Adverse Events</h2>
+<table><caption>Variables of AE</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.USUBJID">MT.AE.USUBJID</a></td></tr>
+<tr><td>4</td><td>AESEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.AESEQ">MT.AE.AESEQ</a></td></tr>
+<tr><td>5</td><td>AETERM</td><td>Reported Term for the Adverse Event</td><td>text</td><td>13</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>6</td><td>AEDECOD</td><td>Dictionary-Derived Term</td><td>text</td><td>9</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.AEDECOD">MT.AE.AEDECOD</a></td></tr>
+<tr><td>7</td><td>AEBODSYS</td><td>Body System or Organ Class</td><td>text</td><td>20</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.AEBODSYS">MT.AE.AEBODSYS</a></td></tr>
+<tr><td>8</td><td>AESEV</td><td>Severity/Intensity</td><td>text</td><td>8</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66769">CL.C66769</a></td><td></td></tr>
+<tr><td>9</td><td>AESER</td><td>Serious Event</td><td>text</td><td>1</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66742">CL.C66742</a></td><td></td></tr>
+<tr><td>10</td><td>AEACN</td><td>Action Taken with Study Treatment</td><td>text</td><td>16</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66767">CL.C66767</a></td><td></td></tr>
+<tr><td>11</td><td>AEREL</td><td>Causality</td><td>text</td><td>16</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>12</td><td>AEOUT</td><td>Outcome of Adverse Event</td><td>text</td><td>26</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66768">CL.C66768</a></td><td></td></tr>
+<tr><td>13</td><td>EPOCH</td><td>Epoch</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C99079">CL.C99079</a></td><td><a href="#mt-MT.AE.EPOCH">MT.AE.EPOCH</a></td></tr>
+<tr><td>14</td><td>AESTDTC</td><td>Start Date/Time of Adverse Event</td><td>text</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>15</td><td>AEENDTC</td><td>End Date/Time of Adverse Event</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>16</td><td>AESTDY</td><td>Study Day of Start of Adverse Event</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.AESTDY">MT.AE.AESTDY</a></td></tr>
+<tr><td>17</td><td>AEENDY</td><td>Study Day of End of Adverse Event</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.AE.AEENDY">MT.AE.AEENDY</a></td></tr>
+</table></section>
+<section id="ds-IG.SUPPAE">
+<h2>SUPPAE - Supplemental Qualifiers for AE</h2>
+<table><caption>Variables of SUPPAE</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>RDOMAIN</td><td>Related Domain Abbreviation</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>4</td><td>IDVAR</td><td>Identifying Variable</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>5</td><td>IDVARVAL</td><td>Identifying Variable Value</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>6</td><td>QNAM</td><td>Qualifier Variable Name</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>7</td><td>QLABEL</td><td>Qualifier Variable Label</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>8</td><td>QVAL</td><td>Data Value</td><td>text</td><td>1</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>9</td><td>QORIG</td><td>Origin</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>10</td><td>QEVAL</td><td>Evaluator</td><td>text</td><td>1</td><td>No</td><td>Assigned</td><td></td><td></td></tr>
+</table></section>
+<section id="ds-IG.CM">
+<h2>CM - Concomitant/Prior Medications</h2>
+<table><caption>Variables of CM</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.CM.USUBJID">MT.CM.USUBJID</a></td></tr>
+<tr><td>4</td><td>CMSEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.CM.CMSEQ">MT.CM.CMSEQ</a></td></tr>
+<tr><td>5</td><td>CMTRT</td><td>Reported Name of Drug</td><td>text</td><td>13</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>6</td><td>CMDECOD</td><td>Standardized Medication Name</td><td>text</td><td>12</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.CM.CMDECOD">MT.CM.CMDECOD</a></td></tr>
+<tr><td>7</td><td>CMINDC</td><td>Indication</td><td>text</td><td>15</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>8</td><td>CMDOSE</td><td>Dose per Administration</td><td>float</td><td>8</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>9</td><td>CMDOSU</td><td>Dose Units</td><td>text</td><td>2</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C71620">CL.C71620</a></td><td></td></tr>
+<tr><td>10</td><td>CMROUTE</td><td>Route of Administration</td><td>text</td><td>4</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66729">CL.C66729</a></td><td></td></tr>
+<tr><td>11</td><td>EPOCH</td><td>Epoch</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C99079">CL.C99079</a></td><td><a href="#mt-MT.CM.EPOCH">MT.CM.EPOCH</a></td></tr>
+<tr><td>12</td><td>CMSTDTC</td><td>Start Date/Time of Medication</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>13</td><td>CMENDTC</td><td>End Date/Time of Medication</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>14</td><td>CMSTDY</td><td>Study Day of Start of Medication</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.CM.CMSTDY">MT.CM.CMSTDY</a></td></tr>
+<tr><td>15</td><td>CMENDY</td><td>Study Day of End of Medication</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.CM.CMENDY">MT.CM.CMENDY</a></td></tr>
+</table></section>
+<section id="ds-IG.DM">
+<h2>DM - Demographics</h2>
+<p>Expected variables not collected: DTHDTC (no deaths recorded in this study); DTHFL (no deaths recorded in this study); RFPENDTC (end of participation is not collected on a disposition form in this study)</p>
+<table><caption>Variables of DM</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.USUBJID">MT.DM.USUBJID</a></td></tr>
+<tr><td>4</td><td>SUBJID</td><td>Subject Identifier for the Study</td><td>text</td><td>3</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>5</td><td>RFSTDTC</td><td>Subject Reference Start Date/Time</td><td>date</td><td>10</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.RFSTDTC">MT.DM.RFSTDTC</a></td></tr>
+<tr><td>6</td><td>RFENDTC</td><td>Subject Reference End Date/Time</td><td>date</td><td>10</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.RFENDTC">MT.DM.RFENDTC</a></td></tr>
+<tr><td>7</td><td>RFXSTDTC</td><td>Date/Time of First Study Treatment</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>8</td><td>RFXENDTC</td><td>Date/Time of Last Study Treatment</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>9</td><td>RFICDTC</td><td>Date/Time of Informed Consent</td><td>date</td><td>10</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.RFICDTC">MT.DM.RFICDTC</a></td></tr>
+<tr><td>10</td><td>SITEID</td><td>Study Site Identifier</td><td>text</td><td>3</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>11</td><td>BRTHDTC</td><td>Date/Time of Birth</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>12</td><td>AGE</td><td>Age</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.AGE">MT.DM.AGE</a></td></tr>
+<tr><td>13</td><td>AGEU</td><td>Age Units</td><td>text</td><td>5</td><td>No</td><td>Assigned</td><td><a href="#cl-CL.C66781">CL.C66781</a></td><td></td></tr>
+<tr><td>14</td><td>SEX</td><td>Sex</td><td>text</td><td>1</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C66731">CL.C66731</a></td><td></td></tr>
+<tr><td>15</td><td>RACE</td><td>Race</td><td>text</td><td>25</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>16</td><td>ETHNIC</td><td>Ethnicity</td><td>text</td><td>22</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>17</td><td>ARMCD</td><td>Planned Arm Code</td><td>text</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.ARMCD">MT.DM.ARMCD</a></td></tr>
+<tr><td>18</td><td>ARM</td><td>Description of Planned Arm</td><td>text</td><td>14</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>19</td><td>ACTARMCD</td><td>Actual Arm Code</td><td>text</td><td>8</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>20</td><td>ACTARM</td><td>Description of Actual Arm</td><td>text</td><td>14</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>21</td><td>COUNTRY</td><td>Country</td><td>text</td><td>3</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>22</td><td>DMDTC</td><td>Date/Time of Collection</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>23</td><td>DMDY</td><td>Study Day of Collection</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.DM.DMDY">MT.DM.DMDY</a></td></tr>
+</table></section>
+<section id="ds-IG.SUPPDM">
+<h2>SUPPDM - Supplemental Qualifiers for DM</h2>
+<table><caption>Variables of SUPPDM</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>RDOMAIN</td><td>Related Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>4</td><td>IDVAR</td><td>Identifying Variable</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>5</td><td>IDVARVAL</td><td>Identifying Variable Value</td><td>text</td><td>1</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>6</td><td>QNAM</td><td>Qualifier Variable Name</td><td>text</td><td>6</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>7</td><td>QLABEL</td><td>Qualifier Variable Label</td><td>text</td><td>18</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>8</td><td>QVAL</td><td>Data Value</td><td>text</td><td>10</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>9</td><td>QORIG</td><td>Origin</td><td>text</td><td>3</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>10</td><td>QEVAL</td><td>Evaluator</td><td>text</td><td>1</td><td>No</td><td>Assigned</td><td></td><td></td></tr>
+</table></section>
+<section id="ds-IG.EX">
+<h2>EX - Exposure</h2>
+<table><caption>Variables of EX</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.EX.USUBJID">MT.EX.USUBJID</a></td></tr>
+<tr><td>4</td><td>EXSEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.EX.EXSEQ">MT.EX.EXSEQ</a></td></tr>
+<tr><td>5</td><td>EXTRT</td><td>Name of Treatment</td><td>text</td><td>12</td><td>Yes</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>6</td><td>EXDOSE</td><td>Dose</td><td>float</td><td>8</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>7</td><td>EXDOSU</td><td>Dose Units</td><td>text</td><td>2</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C71620">CL.C71620</a></td><td></td></tr>
+<tr><td>8</td><td>EXDOSFRM</td><td>Dose Form</td><td>text</td><td>6</td><td>No</td><td>Assigned</td><td><a href="#cl-CL.C66726">CL.C66726</a></td><td></td></tr>
+<tr><td>9</td><td>EXROUTE</td><td>Route of Administration</td><td>text</td><td>4</td><td>No</td><td>Assigned</td><td><a href="#cl-CL.C66729">CL.C66729</a></td><td></td></tr>
+<tr><td>10</td><td>EPOCH</td><td>Epoch</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C99079">CL.C99079</a></td><td><a href="#mt-MT.EX.EPOCH">MT.EX.EPOCH</a></td></tr>
+<tr><td>11</td><td>EXSTDTC</td><td>Start Date/Time of Treatment</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>12</td><td>EXENDTC</td><td>End Date/Time of Treatment</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>13</td><td>EXSTDY</td><td>Study Day of Start of Treatment</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.EX.EXSTDY">MT.EX.EXSTDY</a></td></tr>
+<tr><td>14</td><td>EXENDY</td><td>Study Day of End of Treatment</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.EX.EXENDY">MT.EX.EXENDY</a></td></tr>
+</table></section>
+<section id="ds-IG.LB">
+<h2>LB - Laboratory Test Results</h2>
+<table><caption>Variables of LB</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.USUBJID">MT.LB.USUBJID</a></td></tr>
+<tr><td>4</td><td>LBSEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBSEQ">MT.LB.LBSEQ</a></td></tr>
+<tr><td>5</td><td>LBTESTCD</td><td>Lab Test or Examination Short Name</td><td>text</td><td>6</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C65047">CL.C65047</a></td><td></td></tr>
+<tr><td>6</td><td>LBTEST</td><td>Lab Test or Examination Name</td><td>text</td><td>26</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C67154">CL.C67154</a></td><td></td></tr>
+<tr><td>7</td><td>LBCAT</td><td>Category for Lab Test</td><td>text</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>8</td><td>LBORRES</td><td>Result or Finding in Original Units</td><td>text</td><td>5</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>9</td><td>LBORRESU</td><td>Original Units</td><td>text</td><td>6</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C71620">CL.C71620</a></td><td></td></tr>
+<tr><td>10</td><td>LBORNRLO</td><td>Reference Range Lower Limit in Orig Unit</td><td>text</td><td>6</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>11</td><td>LBORNRHI</td><td>Reference Range Upper Limit in Orig Unit</td><td>text</td><td>6</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>12</td><td>LBSTRESC</td><td>Character Result/Finding in Std Format</td><td>text</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBSTRESC">MT.LB.LBSTRESC</a></td></tr>
+<tr><td>13</td><td>LBSTRESN</td><td>Numeric Result/Finding in Standard Units</td><td>float</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBSTRESN">MT.LB.LBSTRESN</a></td></tr>
+<tr><td>14</td><td>LBSTRESU</td><td>Standard Units</td><td>text</td><td>6</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C71620">CL.C71620</a></td><td><a href="#mt-MT.LB.LBSTRESU">MT.LB.LBSTRESU</a></td></tr>
+<tr><td>15</td><td>LBSTNRLO</td><td>Reference Range Lower Limit-Std Units</td><td>float</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBSTNRLO">MT.LB.LBSTNRLO</a></td></tr>
+<tr><td>16</td><td>LBSTNRHI</td><td>Reference Range Upper Limit-Std Units</td><td>float</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBSTNRHI">MT.LB.LBSTNRHI</a></td></tr>
+<tr><td>17</td><td>LBNRIND</td><td>Reference Range Indicator</td><td>text</td><td>6</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBNRIND">MT.LB.LBNRIND</a></td></tr>
+<tr><td>18</td><td>LBLOBXFL</td><td>Last Observation Before Exposure Flag</td><td>text</td><td>1</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C66742">CL.C66742</a></td><td><a href="#mt-MT.LB.LBLOBXFL">MT.LB.LBLOBXFL</a></td></tr>
+<tr><td>19</td><td>VISITNUM</td><td>Visit Number</td><td>float</td><td>8</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>20</td><td>VISIT</td><td>Visit Name</td><td>text</td><td>11</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>21</td><td>EPOCH</td><td>Epoch</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C99079">CL.C99079</a></td><td><a href="#mt-MT.LB.EPOCH">MT.LB.EPOCH</a></td></tr>
+<tr><td>22</td><td>LBDTC</td><td>Date/Time of Specimen Collection</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>23</td><td>LBDY</td><td>Study Day of Specimen Collection</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.LB.LBDY">MT.LB.LBDY</a></td></tr>
+</table></section>
+<section id="ds-IG.TS">
+<h2>TS - Trial Summary</h2>
+<p>Expected variables not collected: TSVALCD (no coded values supplied for these parameters); TSVCDREF (no coded values supplied for these parameters); TSVCDVER (no coded values supplied for these parameters)</p>
+<table><caption>Variables of TS</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>TSSEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.TS.TSSEQ">MT.TS.TSSEQ</a></td></tr>
+<tr><td>4</td><td>TSPARMCD</td><td>Trial Summary Parameter Short Name</td><td>text</td><td>7</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C66738">CL.C66738</a></td><td></td></tr>
+<tr><td>5</td><td>TSPARM</td><td>Trial Summary Parameter</td><td>text</td><td>36</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C67152">CL.C67152</a></td><td></td></tr>
+<tr><td>6</td><td>TSVAL</td><td>Parameter Value</td><td>text</td><td>62</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+</table></section>
+<section id="ds-IG.VS">
+<h2>VS - Vital Signs</h2>
+<table><caption>Variables of VS</caption>
+<tr><th scope="col">#</th><th scope="col">Variable</th><th scope="col">Label</th><th scope="col">Type</th><th scope="col">Length</th><th scope="col">Req</th><th scope="col">Origin</th><th scope="col">Codelist</th><th scope="col">Method</th></tr>
+<tr><td>1</td><td>STUDYID</td><td>Study Identifier</td><td>text</td><td>7</td><td>Yes</td><td>Assigned</td><td></td><td></td></tr>
+<tr><td>2</td><td>DOMAIN</td><td>Domain Abbreviation</td><td>text</td><td>2</td><td>Yes</td><td>Assigned</td><td><a href="#cl-CL.C66734">CL.C66734</a></td><td></td></tr>
+<tr><td>3</td><td>USUBJID</td><td>Unique Subject Identifier</td><td>text</td><td>15</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.VS.USUBJID">MT.VS.USUBJID</a></td></tr>
+<tr><td>4</td><td>VSSEQ</td><td>Sequence Number</td><td>integer</td><td>8</td><td>Yes</td><td>Derived</td><td></td><td><a href="#mt-MT.VS.VSSEQ">MT.VS.VSSEQ</a></td></tr>
+<tr><td>5</td><td>VSTESTCD</td><td>Vital Signs Test Short Name</td><td>text</td><td>6</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C66741">CL.C66741</a></td><td></td></tr>
+<tr><td>6</td><td>VSTEST</td><td>Vital Signs Test Name</td><td>text</td><td>24</td><td>Yes</td><td>Collected</td><td><a href="#cl-CL.C67153">CL.C67153</a></td><td></td></tr>
+<tr><td>7</td><td>VSORRES</td><td>Result or Findings in Original Units</td><td>text</td><td>5</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>8</td><td>VSORRESU</td><td>Original Units</td><td>text</td><td>9</td><td>No</td><td>Collected</td><td><a href="#cl-CL.C66770">CL.C66770</a></td><td></td></tr>
+<tr><td>9</td><td>VSSTRESC</td><td>Character Result/Finding in Std Format</td><td>text</td><td>5</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.VS.VSSTRESC">MT.VS.VSSTRESC</a></td></tr>
+<tr><td>10</td><td>VSSTRESN</td><td>Numeric Result/Finding in Standard Units</td><td>float</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.VS.VSSTRESN">MT.VS.VSSTRESN</a></td></tr>
+<tr><td>11</td><td>VSSTRESU</td><td>Standard Units</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C66770">CL.C66770</a></td><td><a href="#mt-MT.VS.VSSTRESU">MT.VS.VSSTRESU</a></td></tr>
+<tr><td>12</td><td>VSLOBXFL</td><td>Last Observation Before Exposure Flag</td><td>text</td><td>1</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C66742">CL.C66742</a></td><td><a href="#mt-MT.VS.VSLOBXFL">MT.VS.VSLOBXFL</a></td></tr>
+<tr><td>13</td><td>VISITNUM</td><td>Visit Number</td><td>float</td><td>8</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>14</td><td>VISIT</td><td>Visit Name</td><td>text</td><td>11</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>15</td><td>EPOCH</td><td>Epoch</td><td>text</td><td>9</td><td>No</td><td>Derived</td><td><a href="#cl-CL.C99079">CL.C99079</a></td><td><a href="#mt-MT.VS.EPOCH">MT.VS.EPOCH</a></td></tr>
+<tr><td>16</td><td>VSDTC</td><td>Date/Time of Measurements</td><td>date</td><td>10</td><td>No</td><td>Collected</td><td></td><td></td></tr>
+<tr><td>17</td><td>VSDY</td><td>Study Day of Vital Signs Measurement</td><td>integer</td><td>8</td><td>No</td><td>Derived</td><td></td><td><a href="#mt-MT.VS.VSDY">MT.VS.VSDY</a></td></tr>
+</table></section>
+<section id="codelists"><h2>Codelists</h2>
+<table id="cl-CL.C65047"><caption>
+Laboratory Test Code (CL.C65047)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>ALB</td><td>Albumin Measurement</td><td>C64431</td><td></td></tr>
+<tr><td>ALP</td><td>Alkaline Phosphatase Measurement</td><td>C64432</td><td></td></tr>
+<tr><td>ALT</td><td>Alanine Aminotransferase Measurement</td><td>C64433</td><td></td></tr>
+<tr><td>AST</td><td>Aspartate Aminotransferase Measurement</td><td>C64467</td><td></td></tr>
+<tr><td>BILI</td><td>Total Bilirubin Measurement</td><td>C38037</td><td></td></tr>
+<tr><td>CHOL</td><td>Cholesterol Measurement</td><td>C105586</td><td></td></tr>
+<tr><td>CREAT</td><td>Creatinine Measurement</td><td>C64547</td><td></td></tr>
+<tr><td>GLUC</td><td>Glucose Measurement</td><td>C105585</td><td></td></tr>
+<tr><td>HBA1C</td><td>Hemoglobin A1C Measurement</td><td>C64849</td><td></td></tr>
+<tr><td>HGB</td><td>Hemoglobin Measurement</td><td>C64848</td><td></td></tr>
+<tr><td>K</td><td>Potassium Measurement</td><td>C64853</td><td></td></tr>
+<tr><td>PLAT</td><td>Platelet Count</td><td>C51951</td><td></td></tr>
+<tr><td>SODIUM</td><td>Sodium Measurement</td><td>C64809</td><td></td></tr>
+<tr><td>TRIG</td><td>Triglyceride Measurement</td><td>C64812</td><td></td></tr>
+<tr><td>WBC</td><td>Leukocyte Count</td><td>C51948</td><td></td></tr>
+</table>
+<table id="cl-CL.C66726"><caption>
+Dosage Form (CL.C66726)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>TABLET</td><td>Tablet Dosage Form</td><td>C42998</td><td></td></tr>
+</table>
+<table id="cl-CL.C66729"><caption>
+Route of Administration Response (CL.C66729)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>ORAL</td><td>Oral Route of Administration</td><td>C38288</td><td></td></tr>
+</table>
+<table id="cl-CL.C66731"><caption>
+Sex (CL.C66731)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>F</td><td>Female</td><td>C16576</td><td></td></tr>
+<tr><td>M</td><td>Male</td><td>C20197</td><td></td></tr>
+</table>
+<table id="cl-CL.C66734"><caption>
+SDTM Domain Abbreviation (CL.C66734)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>AE</td><td>Adverse Event Domain</td><td>C49562</td><td></td></tr>
+<tr><td>CM</td><td>Concomitant Medication Domain</td><td>C49568</td><td></td></tr>
+<tr><td>DM</td><td>Demographics Domain</td><td>C49572</td><td></td></tr>
+<tr><td>EX</td><td>Exposure Domain</td><td>C49587</td><td></td></tr>
+<tr><td>LB</td><td>Laboratory Data Domain</td><td>C49592</td><td></td></tr>
+<tr><td>TS</td><td>Trial Summary Domain</td><td>C53483</td><td></td></tr>
+<tr><td>VS</td><td>Vital Signs Domain</td><td>C49622</td><td></td></tr>
+</table>
+<table id="cl-CL.C66738"><caption>
+Trial Summary Parameter Test Code (CL.C66738)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>ADDON</td><td>Test Product Added to Existing Treatment</td><td>C49703</td><td></td></tr>
+<tr><td>AGEMAX</td><td>Planned Maximum Age of Subjects</td><td>C49694</td><td></td></tr>
+<tr><td>AGEMIN</td><td>Planned Minimum Age of Subjects</td><td>C49693</td><td></td></tr>
+<tr><td>INDIC</td><td>Trial Indication</td><td>C112038</td><td></td></tr>
+<tr><td>LENGTH</td><td>Trial Length</td><td>C49697</td><td></td></tr>
+<tr><td>NARMS</td><td>Planned Number of Arms</td><td>C98771</td><td></td></tr>
+<tr><td>PLANSUB</td><td>Planned Subject Number</td><td>C49692</td><td></td></tr>
+<tr><td>RANDOM</td><td>Randomization</td><td>C25196</td><td></td></tr>
+<tr><td>SEXPOP</td><td>Sex of Study Group</td><td>C49696</td><td></td></tr>
+<tr><td>SPONSOR</td><td>Clinical Study Sponsor</td><td>C70793</td><td></td></tr>
+<tr><td>SSTDTC</td><td>Study Start Date</td><td>C69208</td><td></td></tr>
+<tr><td>STYPE</td><td>Study Type</td><td>C142175</td><td></td></tr>
+<tr><td>TBLIND</td><td>Trial Blinding Schema</td><td>C49658</td><td></td></tr>
+<tr><td>TITLE</td><td>Trial Title</td><td>C49802</td><td></td></tr>
+<tr><td>TPHASE</td><td>Trial Phase</td><td>C48281</td><td></td></tr>
+<tr><td>TRT</td><td>Protocol Agent</td><td>C41161</td><td></td></tr>
+</table>
+<table id="cl-CL.C66741"><caption>
+Vital Signs Test Code (CL.C66741)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>DIABP</td><td>Diastolic Blood Pressure</td><td>C25299</td><td></td></tr>
+<tr><td>PULSE</td><td>Pulse Rate</td><td>C49676</td><td></td></tr>
+<tr><td>SYSBP</td><td>Systolic Blood Pressure</td><td>C25298</td><td></td></tr>
+<tr><td>TEMP</td><td>Body Temperature</td><td>C174446</td><td></td></tr>
+<tr><td>WEIGHT</td><td>Weight</td><td>C25208</td><td></td></tr>
+</table>
+<table id="cl-CL.C66742"><caption>
+No Yes Response (CL.C66742)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>N</td><td>No</td><td>C49487</td><td></td></tr>
+<tr><td>Y</td><td>Yes</td><td>C49488</td><td></td></tr>
+</table>
+<table id="cl-CL.C66767"><caption>
+Action Taken with Study Treatment (CL.C66767)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>DOSE NOT CHANGED</td><td>Dose Not Changed</td><td>C49504</td><td></td></tr>
+<tr><td>DOSE REDUCED</td><td>Dose Reduced</td><td>C49505</td><td></td></tr>
+</table>
+<table id="cl-CL.C66768"><caption>
+Outcome of Event (CL.C66768)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>NOT RECOVERED/NOT RESOLVED</td><td>Not Recovered from Adverse Event</td><td>C49494</td><td></td></tr>
+<tr><td>RECOVERED/RESOLVED</td><td>Recovered from Adverse Event</td><td>C49498</td><td></td></tr>
+<tr><td>RECOVERING/RESOLVING</td><td>Recovering or Resolving</td><td>C49496</td><td></td></tr>
+</table>
+<table id="cl-CL.C66769"><caption>
+Severity/Intensity Scale for Adverse Events (CL.C66769)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>MILD</td><td>Mild Adverse Event</td><td>C41338</td><td></td></tr>
+<tr><td>MODERATE</td><td>Moderate Adverse Event</td><td>C41339</td><td></td></tr>
+</table>
+<table id="cl-CL.C66770"><caption>
+Units for Vital Signs Results (CL.C66770)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>C</td><td>Degree Celsius</td><td>C42559</td><td></td></tr>
+<tr><td>beats/min</td><td>Beats per Minute</td><td>C49673</td><td></td></tr>
+<tr><td>kg</td><td>Kilogram</td><td>C28252</td><td></td></tr>
+<tr><td>mmHg</td><td>Millimeter of Mercury</td><td>C49670</td><td></td></tr>
+</table>
+<table id="cl-CL.C66781"><caption>
+Age Unit (CL.C66781)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>YEARS</td><td>Year</td><td>C29848</td><td></td></tr>
+</table>
+<table id="cl-CL.C67152"><caption>
+Trial Summary Parameter Test Name (CL.C67152)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>Added on to Existing Treatments</td><td>Test Product Added to Existing Treatment</td><td>C49703</td><td></td></tr>
+<tr><td>Clinical Study Sponsor</td><td>Clinical Study Sponsor</td><td></td><td>Yes</td></tr>
+<tr><td>Investigational Therapy or Treatment</td><td>Protocol Agent</td><td>C41161</td><td></td></tr>
+<tr><td>Planned Maximum Age of Subjects</td><td>Planned Maximum Age of Subjects</td><td>C49694</td><td></td></tr>
+<tr><td>Planned Minimum Age of Subjects</td><td>Planned Minimum Age of Subjects</td><td>C49693</td><td></td></tr>
+<tr><td>Planned Number of Arms</td><td>Planned Number of Arms</td><td>C98771</td><td></td></tr>
+<tr><td>Planned Number of Subjects</td><td>Planned Subject Number</td><td>C49692</td><td></td></tr>
+<tr><td>Sex of Participants</td><td>Sex of Study Group</td><td>C49696</td><td></td></tr>
+<tr><td>Study Start Date</td><td>Study Start Date</td><td>C69208</td><td></td></tr>
+<tr><td>Study Type</td><td>Study Type</td><td>C142175</td><td></td></tr>
+<tr><td>Trial Blinding Schema</td><td>Trial Blinding Schema</td><td>C49658</td><td></td></tr>
+<tr><td>Trial Disease/Condition Indication</td><td>Trial Disease/Condition Indication</td><td></td><td>Yes</td></tr>
+<tr><td>Trial Length</td><td>Trial Length</td><td>C49697</td><td></td></tr>
+<tr><td>Trial Phase Classification</td><td>Trial Phase</td><td>C48281</td><td></td></tr>
+<tr><td>Trial Title</td><td>Trial Title</td><td>C49802</td><td></td></tr>
+<tr><td>Trial is Randomized</td><td>Randomization</td><td>C25196</td><td></td></tr>
+</table>
+<table id="cl-CL.C67153"><caption>
+Vital Signs Test Name (CL.C67153)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>Diastolic Blood Pressure</td><td>Diastolic Blood Pressure</td><td>C25299</td><td></td></tr>
+<tr><td>Pulse Rate</td><td>Pulse Rate</td><td>C49676</td><td></td></tr>
+<tr><td>Systolic Blood Pressure</td><td>Systolic Blood Pressure</td><td>C25298</td><td></td></tr>
+<tr><td>Temperature</td><td>Body Temperature</td><td>C174446</td><td></td></tr>
+<tr><td>Weight</td><td>Weight</td><td>C25208</td><td></td></tr>
+</table>
+<table id="cl-CL.C67154"><caption>
+Laboratory Test Name (CL.C67154)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>Alanine Aminotransferase</td><td>Alanine Aminotransferase Measurement</td><td>C64433</td><td></td></tr>
+<tr><td>Albumin</td><td>Albumin Measurement</td><td>C64431</td><td></td></tr>
+<tr><td>Alkaline Phosphatase</td><td>Alkaline Phosphatase Measurement</td><td>C64432</td><td></td></tr>
+<tr><td>Aspartate Aminotransferase</td><td>Aspartate Aminotransferase Measurement</td><td>C64467</td><td></td></tr>
+<tr><td>Bilirubin</td><td>Total Bilirubin Measurement</td><td>C38037</td><td></td></tr>
+<tr><td>Cholesterol</td><td>Cholesterol Measurement</td><td>C105586</td><td></td></tr>
+<tr><td>Creatinine</td><td>Creatinine Measurement</td><td>C64547</td><td></td></tr>
+<tr><td>Glucose</td><td>Glucose Measurement</td><td>C105585</td><td></td></tr>
+<tr><td>Hemoglobin</td><td>Hemoglobin Measurement</td><td>C64848</td><td></td></tr>
+<tr><td>Hemoglobin A1C</td><td>Hemoglobin A1C Measurement</td><td>C64849</td><td></td></tr>
+<tr><td>Leukocytes</td><td>Leukocyte Count</td><td>C51948</td><td></td></tr>
+<tr><td>Platelets</td><td>Platelet Count</td><td>C51951</td><td></td></tr>
+<tr><td>Potassium</td><td>Potassium Measurement</td><td>C64853</td><td></td></tr>
+<tr><td>Sodium</td><td>Sodium Measurement</td><td>C64809</td><td></td></tr>
+<tr><td>Triglycerides</td><td>Triglyceride Measurement</td><td>C64812</td><td></td></tr>
+</table>
+<table id="cl-CL.C71620"><caption>
+Unit (CL.C71620)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>%</td><td>Percentage</td><td>C25613</td><td></td></tr>
+<tr><td>10^9/L</td><td>Billion per Liter</td><td>C67255</td><td></td></tr>
+<tr><td>U/L</td><td>Unit per Liter</td><td>C67456</td><td></td></tr>
+<tr><td>g/L</td><td>Kilogram per Cubic Meter</td><td>C42576</td><td></td></tr>
+<tr><td>g/dL</td><td>Gram per Deciliter</td><td>C64783</td><td></td></tr>
+<tr><td>mEq/L</td><td>Milliequivalent per Liter</td><td>C67474</td><td></td></tr>
+<tr><td>mg</td><td>Milligram</td><td>C28253</td><td></td></tr>
+<tr><td>mg/dL</td><td>Milligram per Deciliter</td><td>C67015</td><td></td></tr>
+<tr><td>mmol/L</td><td>Millimole per Liter</td><td>C64387</td><td></td></tr>
+<tr><td>umol/L</td><td>Micromole per Liter</td><td>C48508</td><td></td></tr>
+</table>
+<table id="cl-CL.C99079"><caption>
+Epoch (CL.C99079)</caption>
+<tr><th scope="col">Coded value</th><th scope="col">Decode</th><th scope="col">NCI code</th><th scope="col">Extended</th></tr>
+<tr><td>FOLLOW-UP</td><td>Follow-Up Epoch</td><td>C202578</td><td></td></tr>
+<tr><td>SCREENING</td><td>Screening Epoch</td><td>C202487</td><td></td></tr>
+<tr><td>TREATMENT</td><td>Treatment Epoch</td><td>C101526</td><td></td></tr>
+</table>
+</section>
+<section id="methods"><h2>Methods</h2><table><caption>Methods</caption>
+<tr><th scope="col">OID</th><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Description</th></tr>
+<tr><td><span id="mt-MT.AE.AEBODSYS">MT.AE.AEBODSYS</span></td><td>Algorithm to derive AEBODSYS</td><td>Computation</td><td>lookup in psk_dict_ae.SOC</td></tr>
+<tr><td><span id="mt-MT.AE.AEDECOD">MT.AE.AEDECOD</span></td><td>Algorithm to derive AEDECOD</td><td>Computation</td><td>lookup in psk_dict_ae.PT</td></tr>
+<tr><td><span id="mt-MT.AE.AEENDY">MT.AE.AEENDY</span></td><td>Algorithm to derive AEENDY</td><td>Computation</td><td>study_day using AEENDTC</td></tr>
+<tr><td><span id="mt-MT.AE.AESEQ">MT.AE.AESEQ</span></td><td>Algorithm to derive AESEQ</td><td>Computation</td><td>seq by USUBJID</td></tr>
+<tr><td><span id="mt-MT.AE.AESTDY">MT.AE.AESTDY</span></td><td>Algorithm to derive AESTDY</td><td>Computation</td><td>study_day using AESTDTC</td></tr>
+<tr><td><span id="mt-MT.AE.EPOCH">MT.AE.EPOCH</span></td><td>Algorithm to derive EPOCH</td><td>Computation</td><td>epoch using AESTDTC</td></tr>
+<tr><td><span id="mt-MT.AE.USUBJID">MT.AE.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.CM.CMDECOD">MT.CM.CMDECOD</span></td><td>Algorithm to derive CMDECOD</td><td>Computation</td><td>lookup in psk_dict_cm.DECOD</td></tr>
+<tr><td><span id="mt-MT.CM.CMENDY">MT.CM.CMENDY</span></td><td>Algorithm to derive CMENDY</td><td>Computation</td><td>study_day using CMENDTC</td></tr>
+<tr><td><span id="mt-MT.CM.CMSEQ">MT.CM.CMSEQ</span></td><td>Algorithm to derive CMSEQ</td><td>Computation</td><td>seq by USUBJID</td></tr>
+<tr><td><span id="mt-MT.CM.CMSTDY">MT.CM.CMSTDY</span></td><td>Algorithm to derive CMSTDY</td><td>Computation</td><td>study_day using CMSTDTC</td></tr>
+<tr><td><span id="mt-MT.CM.EPOCH">MT.CM.EPOCH</span></td><td>Algorithm to derive EPOCH</td><td>Computation</td><td>epoch using CMSTDTC</td></tr>
+<tr><td><span id="mt-MT.CM.USUBJID">MT.CM.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.DM.AGE">MT.DM.AGE</span></td><td>Algorithm to derive AGE</td><td>Computation</td><td>expr floor(years_between(BRTHDTC, RFICDTC))</td></tr>
+<tr><td><span id="mt-MT.DM.ARMCD">MT.DM.ARMCD</span></td><td>Algorithm to derive ARMCD</td><td>Computation</td><td>expr coalesce(_ARMCD, &quot;SCRNFAIL&quot;)</td></tr>
+<tr><td><span id="mt-MT.DM.DMDY">MT.DM.DMDY</span></td><td>Algorithm to derive DMDY</td><td>Computation</td><td>study_day using DMDTC</td></tr>
+<tr><td><span id="mt-MT.DM.RFENDTC">MT.DM.RFENDTC</span></td><td>Algorithm to derive RFENDTC</td><td>Computation</td><td>lookup in ex.EX_END</td></tr>
+<tr><td><span id="mt-MT.DM.RFICDTC">MT.DM.RFICDTC</span></td><td>Algorithm to derive RFICDTC</td><td>Computation</td><td>lookup in consent.ICF_DT</td></tr>
+<tr><td><span id="mt-MT.DM.RFSTDTC">MT.DM.RFSTDTC</span></td><td>Algorithm to derive RFSTDTC</td><td>Computation</td><td>lookup in ex.EX_START</td></tr>
+<tr><td><span id="mt-MT.DM.USUBJID">MT.DM.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.EX.EPOCH">MT.EX.EPOCH</span></td><td>Algorithm to derive EPOCH</td><td>Computation</td><td>epoch using EXSTDTC</td></tr>
+<tr><td><span id="mt-MT.EX.EXENDY">MT.EX.EXENDY</span></td><td>Algorithm to derive EXENDY</td><td>Computation</td><td>study_day using EXENDTC</td></tr>
+<tr><td><span id="mt-MT.EX.EXSEQ">MT.EX.EXSEQ</span></td><td>Algorithm to derive EXSEQ</td><td>Computation</td><td>seq by USUBJID</td></tr>
+<tr><td><span id="mt-MT.EX.EXSTDY">MT.EX.EXSTDY</span></td><td>Algorithm to derive EXSTDY</td><td>Computation</td><td>study_day using EXSTDTC</td></tr>
+<tr><td><span id="mt-MT.EX.USUBJID">MT.EX.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.LB.EPOCH">MT.LB.EPOCH</span></td><td>Algorithm to derive EPOCH</td><td>Computation</td><td>epoch using LBDTC</td></tr>
+<tr><td><span id="mt-MT.LB.LBDY">MT.LB.LBDY</span></td><td>Algorithm to derive LBDY</td><td>Computation</td><td>study_day using LBDTC</td></tr>
+<tr><td><span id="mt-MT.LB.LBLOBXFL">MT.LB.LBLOBXFL</span></td><td>Algorithm to derive LBLOBXFL</td><td>Computation</td><td>baseline_flag using LBDTC</td></tr>
+<tr><td><span id="mt-MT.LB.LBNRIND">MT.LB.LBNRIND</span></td><td>Algorithm to derive LBNRIND</td><td>Computation</td><td>expr None if isnull(LBSTNRLO) or isnull(LBSTRESN) else (&quot;LOW&quot; if LBSTRESN &lt; LBSTNRLO else (&quot;HIGH&quot; if LBSTRESN &gt; LBSTNRHI else &quot;NORMAL&quot;))</td></tr>
+<tr><td><span id="mt-MT.LB.LBSEQ">MT.LB.LBSEQ</span></td><td>Algorithm to derive LBSEQ</td><td>Computation</td><td>seq by USUBJID</td></tr>
+<tr><td><span id="mt-MT.LB.LBSTNRHI">MT.LB.LBSTNRHI</span></td><td>Algorithm to derive LBSTNRHI</td><td>Computation</td><td>unit_convert from REF_HIGH to unit LBORRESU</td></tr>
+<tr><td><span id="mt-MT.LB.LBSTNRLO">MT.LB.LBSTNRLO</span></td><td>Algorithm to derive LBSTNRLO</td><td>Computation</td><td>unit_convert from REF_LOW to unit LBORRESU</td></tr>
+<tr><td><span id="mt-MT.LB.LBSTRESC">MT.LB.LBSTRESC</span></td><td>Algorithm to derive LBSTRESC</td><td>Computation</td><td>expr fmt(LBSTRESN)</td></tr>
+<tr><td><span id="mt-MT.LB.LBSTRESN">MT.LB.LBSTRESN</span></td><td>Algorithm to derive LBSTRESN</td><td>Computation</td><td>unit_convert from RESULT to unit LBORRESU</td></tr>
+<tr><td><span id="mt-MT.LB.LBSTRESU">MT.LB.LBSTRESU</span></td><td>Algorithm to derive LBSTRESU</td><td>Computation</td><td>unit_convert from RESULT to unit LBORRESU</td></tr>
+<tr><td><span id="mt-MT.LB.USUBJID">MT.LB.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.TS.TSSEQ">MT.TS.TSSEQ</span></td><td>Algorithm to derive TSSEQ</td><td>Computation</td><td>seq</td></tr>
+<tr><td><span id="mt-MT.VS.EPOCH">MT.VS.EPOCH</span></td><td>Algorithm to derive EPOCH</td><td>Computation</td><td>epoch using VSDTC</td></tr>
+<tr><td><span id="mt-MT.VS.USUBJID">MT.VS.USUBJID</span></td><td>Algorithm to derive USUBJID</td><td>Computation</td><td>concat from STUDYID, SITE, SUBJ separator &#x27;-&#x27;</td></tr>
+<tr><td><span id="mt-MT.VS.VSDY">MT.VS.VSDY</span></td><td>Algorithm to derive VSDY</td><td>Computation</td><td>study_day using VSDTC</td></tr>
+<tr><td><span id="mt-MT.VS.VSLOBXFL">MT.VS.VSLOBXFL</span></td><td>Algorithm to derive VSLOBXFL</td><td>Computation</td><td>baseline_flag using VSDTC</td></tr>
+<tr><td><span id="mt-MT.VS.VSSEQ">MT.VS.VSSEQ</span></td><td>Algorithm to derive VSSEQ</td><td>Computation</td><td>seq by USUBJID</td></tr>
+<tr><td><span id="mt-MT.VS.VSSTRESC">MT.VS.VSSTRESC</span></td><td>Algorithm to derive VSSTRESC</td><td>Computation</td><td>expr fmt(VSSTRESN)</td></tr>
+<tr><td><span id="mt-MT.VS.VSSTRESN">MT.VS.VSSTRESN</span></td><td>Algorithm to derive VSSTRESN</td><td>Computation</td><td>unit_convert from _VALUE to unit VSORRESU</td></tr>
+<tr><td><span id="mt-MT.VS.VSSTRESU">MT.VS.VSSTRESU</span></td><td>Algorithm to derive VSSTRESU</td><td>Computation</td><td>unit_convert from _VALUE to unit VSORRESU</td></tr>
+</table></section></main></body></html>

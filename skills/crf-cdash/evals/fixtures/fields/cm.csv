@@ -1,0 +1,9 @@
+label,values
+Medication name,
+Indication,
+Dose,
+Dose units,mg
+Route,ORAL
+Start date,
+End date,
+Ongoing,Y;N

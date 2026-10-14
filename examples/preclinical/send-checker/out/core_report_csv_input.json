@@ -1,0 +1,23 @@
+{
+  "engine": "pharmaskills-native-send",
+  "engine_version": "0.3.0",
+  "errors": 1,
+  "issues": [
+    {
+      "count": 1,
+      "domain": "dm.csv",
+      "message": "Input is not an XPT v5 file; only SAS XPORT v5 is accepted: dm.csv is .csv",
+      "rule": "SEND-0001",
+      "severity": "error",
+      "variable": ""
+    }
+  ],
+  "notes": [
+    "XPT v5: variable names up to 8 characters, labels up to 40 characters.",
+    "Datasets checked: none",
+    "CORE did not run because the input was rejected (XPT v5 only)."
+  ],
+  "passed": false,
+  "target": "skills/send-checker/evals/fixtures/csv_input",
+  "warnings": 0
+}

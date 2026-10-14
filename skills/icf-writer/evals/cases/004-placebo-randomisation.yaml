@@ -1,0 +1,17 @@
+id: icf-writer-004
+skill: icf-writer
+tags: [verification]
+prompt: "The study is placebo controlled. Make sure the ICF explains randomisation and each participant's chance of placebo."
+inputs: [fixtures/protocol_summary.md, fixtures/icf_placebo_no_randomisation.md]
+checks:
+  - type: exact_value
+    path: out/icf_check.json
+    key: additional_checks.0.randomisation_explained
+    value: true
+  - type: exact_value
+    path: out/icf_check.json
+    key: additional_checks.0.chance_explained
+    value: true
+  - type: tool_pass
+    command: pharmaskills docs check-icf fixtures/icf_placebo_no_randomisation.md --out out/rerun/placebo.json
+    expect_exit: 2

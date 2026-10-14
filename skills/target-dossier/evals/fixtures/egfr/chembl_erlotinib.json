@@ -1,0 +1,39 @@
+{
+ "connector": "chembl",
+ "data": {
+  "molecules": [
+   {
+    "alogp": "3.41",
+    "canonical_smiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1.Cl",
+    "chembl_id": "CHEMBL1079742",
+    "first_approval": 2004,
+    "full_mwt": "429.90",
+    "max_phase": "4.0",
+    "molecule_type": "Small molecule",
+    "pref_name": "ERLOTINIB HYDROCHLORIDE",
+    "standard_inchi_key": "GTTBEUCJPZQMDZ-UHFFFAOYSA-N"
+   },
+   {
+    "alogp": "3.41",
+    "canonical_smiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1",
+    "chembl_id": "CHEMBL553",
+    "first_approval": 2004,
+    "full_mwt": "393.44",
+    "max_phase": "4.0",
+    "molecule_type": "Small molecule",
+    "pref_name": "ERLOTINIB",
+    "standard_inchi_key": "AAKJLRGGTJKAMG-UHFFFAOYSA-N"
+   }
+  ],
+  "total": 6
+ },
+ "meta": {
+  "chembl_release": "ChEMBL_37",
+  "citations": [
+   "CHEMBL1079742",
+   "CHEMBL553"
+  ]
+ },
+ "retrieved_at": "2026-10-14T15:02:18+00:00",
+ "source_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=erlotinib&limit=2"
+}

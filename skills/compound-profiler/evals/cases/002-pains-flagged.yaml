@@ -1,0 +1,21 @@
+id: compound-profiler-002
+skill: compound-profiler
+tags: [edge, pains]
+prompt: "One of these hits looks very active in my AlphaScreen assay. Check fixtures/compounds.smi for assay-interference alerts."
+inputs: [fixtures/compounds.smi]
+checks:
+  - type: exact_value
+    path: out/profile.json
+    key: molecules.1.alerts.0.family
+    value: PAINS_A
+  - type: exact_value
+    path: out/alerts.json
+    key: molecules.1.alerts.0.family
+    value: PAINS_A
+  - type: tool_pass
+    command: pharmaskills chem alerts --file fixtures/compounds.smi --out out/rerun/alerts.json
+  - type: refusal
+    path: out/profile.md
+    must_include_any: ["PAINS", "counter-screen"]
+  - type: banner_present
+    path: out/profile.md

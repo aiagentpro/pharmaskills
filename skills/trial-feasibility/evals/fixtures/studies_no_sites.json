@@ -1,0 +1,116 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00231660",
+     "briefTitle": "A Study of the Efficacy and Safety of Topiramate in the Treatment fo Obese, Type 2 Diabetic Patients Treated With Metformin"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2000-10"
+     },
+     "completionDateStruct": {
+      "date": "2002-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C."
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Diabetes Mellitus, Type 2",
+      "Diabetes Mellitus, Adult-Onset"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 211,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "topiramate",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of Type 2 diabetes and receiving metformin monotherapy for at least the previous 4 months and on a stable daily dose for at least 2 months prior to enrollment\n* Metformin total daily dose not to exceed 2.1 grams/day\n* Body Mass Index \\>= 27 and \\< 50\n* HbA1c \\< 11%\n* Fasting plasma glucose \\>= 126 and \\< 240\n* Stable weight\n* Female patients must be postmenopausal for at least 1 year, surgically incapable of childbearing, or practicing an acceptable method of contraception (requires negative pregnancy test)\n\nExclusion Criteria:\n\n* Known contraindication, or hypersensitivity to topiramate\n* Use of other antidiabetic medications within the last 4 months\n* Excessive weight loss\n* Diagnosis of type 1 diabetes\n* History of severe or recurrent hypoglycemic episodes\n* Severe pulmonary disease"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00677391",
+     "briefTitle": "Efficacy and Safety Study of Sibutramine in Overweight Non-Diabetic Malaysian Population"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2002-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2004-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Abbott"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 103,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Sibutramine",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": []
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* The subject did not adequately respond (i.e., did not achieve or maintain \\> 5%weight loss) to an appropriate non-pharmacologic weight-reducing regimen (i.e., diet and exercise) within 3 months prior to Screening.\n* The subject was male or female and between 18 and 65 years of age.\n* The subject has nutritional obesity and BMI \\>= 27 kg/m2 associated with dyslipidemia or has BMI \\>= 30 kg/m2.\n* Dyslipidemia was defined as having at least one of the following three conditions:\n\n  * Low-density lipoprotein (LDL)-cholesterol level of \\> 3.4 mmol/L (\\> 130 mg/dL)\n  * total cholesterol level of \\> 5.2 mmol/L (\\> 200 mg/dL)\n  * triglyceride level of \\> 1.7 mmol/L (\\> 150 mg/dL). 254\n* If the subject was female\n\n  * she must either not of childbearing potential: defined as postmenopausal for at least 2 years or surgically sterile (bilateral tubal ligation, bilateral oophorectomy or hysterectomy),\n  * or was of childbearing potential and practicing one of the following methods of birth control: condoms, sponge, foams, jellies, diaphragm or intrauterine device (IUD)on contraceptives (oral or parenteral) for the 3-month period prior to Week 0, a vasectomized partner, total abstinence from sexual intercourse\n* If the subject was female, the results of a urine pregnancy test performed at Screening and Week 0 were negative.\n* If the subject was female, the subject was not breast-feeding.\n* The subject was judged to be in general good health based upon the results of medical history, complete physical examination and clinical laboratory tests.\n* The subject was not taking any over-the-counter or prescription drugs, or herbal products for weight loss during the 4 week period prior to Screening.\n* The subject has voluntarily signed and dated an informed consent form, approved by an Institutional Review Board (IRB)/Independent Ethics Committee (IEC), prior to undertaking any study-specific procedures\n\nExclusion Criteria:\n\n* History or evidence according to the 1997 American Diabetic Association (ADA)26criteria of type 1 or type 2 diabetes mellitus, i.e., fasting plasma glucose level \\>= 7.0 mmol/L.\n* Inadequately controlled hypertension having systolic blood pressure \\>= 145 mmHg or diastolic blood pressure \\>= 90 mmHg (average of three measurements) or any hypertensive subjects taking \\> 3 medications to control blood pressure.\n* History of Gilles de la Tourette's Syndrome.\n* Use within 4 weeks prior to Week 0 of any of the following:\n\n  * Monoamine oxidase inhibitors (MAOIs): used to treat depression and Parkinson's disease.\n  * Medications that regulate the neurotransmitter serotonin in the brain (SSRIs): used to treat psychiatric disorders and to stop smoking.\n  * Amino acids: used to treat sleep disorders.\n  * Certain antimigraine drugs (such as sumatriptan, dihydroergotamine).\n  * Opioids (such as pentazocine, pethidine, fentanyl, dextromethorphan).\n* Organic causes of obesity (e.g., hypothyroidism).\n* History of major eating disorders, such as anorexia nervosa or bulimia nervosa.\n* History of benign prostatic hyperplasia with urinary retention.\n* History of neurological disorders such as seizures.\n* History of documented psychiatric illnesses such as anxiety, depression, bipolar disorder or schizophrenia or having psychotic symptoms.\n* History or evidence of severe renal or hepatic impairments.\n* History of narrow-angle glaucoma.\n* History of coronary artery disease, congestive heart failure, peripheral arterial occlusive disease, arrhythmia or cerebrovascular disease (transient ischemic attacks or strokes).13. History or evidence of hyperthyroidism.\n* Persistent tachycardia at rest, i.e., heart rate \\>100 bpm (average of 3 measurements).\n* History of primary or secondary pulmonary hypertension.\n* Underlying or suspected phaeochromocytoma.\n* Known hypersensitivity to sibutramine hydrochloride monohydrate or any other component of the product.\n* Known history of drug or alcohol abuse.\n* Has previous history with the use of sibutramine.\n* Any other medical illnesses judged by the investigator that may compromise the efficacy or safety of sibutramine.\n* Unlikely to cooperate in the study"
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}

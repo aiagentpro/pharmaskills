@@ -1,0 +1,11 @@
+# Program facts for `pharmaskills reg ind-checklist --facts`. Only values the user provided.
+program: us                # us | eu | other (non-US programs get a note)
+regions: []                # additional regions, for example [EU]
+sponsor_name: "[DATA NEEDED]"
+drug_name: "[DATA NEEDED]"
+phase: "[DATA NEEDED]"
+indication: "[DATA NEEDED]"
+submission_type: Initial IND
+ectd_toc_generated: false  # true when the eCTD backbone will generate the table of contents
+form_1571: {}              # field ids: sponsor_address, sponsor_telephone, authorized_official ...
+form_1572: {}              # field ids: investigator_name_address, irb, clinical_lab ...

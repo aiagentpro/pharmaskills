@@ -1,0 +1,27 @@
+id: adam-spec-001
+skill: adam-spec
+tags: [end-to-end]
+prompt: "Specify ADSL and ADAE for the SDTM datasets in fixtures/sdtm using the SAP excerpt in fixtures/sap_excerpt.md, build the datasets and the derivation programs, and give me the spec workbook."
+inputs: [fixtures/sdtm/, fixtures/sap_excerpt.md]
+checks:
+  - type: file_exists
+    path: out/adam_spec.yaml
+  - type: file_exists
+    path: out/adam_spec.xlsx
+  - type: file_exists
+    path: out/adsl.xpt
+  - type: file_exists
+    path: out/adae.xpt
+  - type: file_exists
+    path: out/adsl.py
+  - type: file_exists
+    path: out/adae.py
+  - type: tool_pass
+    command: pharmaskills adam build fixtures/sdtm --spec out/adam_spec.yaml --out out/rebuild
+  - type: exact_value
+    path: out/adam_build_report.json
+    key: records.ADSL
+    value: 138
+  - type: banner_present
+    path: out/adam_spec_notes.md
+  - type: no_fabrication

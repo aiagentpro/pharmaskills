@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "Km method (FDA 2005 Table 1) for species without a supplied body weight.",
+    "Human Km 37; human weight 60 kg.",
+    "Most sensitive species = lowest HED among the relevant species supplied.",
+    "NOAEL must come from adequately designed GLP toxicology studies.",
+    "Default safety factor 10; adjust for steep dose-response, severe toxicity, non-monitorable toxicity or novel mechanism (FDA 2005 section V.B)."
+  ],
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "hed_mg_per_kg": 5.405405405405405,
+  "human_weight_kg": 60.0,
+  "mabel_dose_mg": null,
+  "mechanism": "standard",
+  "most_sensitive_species": "dog",
+  "mrsd_mg": 32.432432432432435,
+  "mrsd_mg_per_kg": 0.5405405405405406,
+  "recommendation": {
+    "approach": "NOAEL",
+    "reason": "Conventional NOAEL-based approach (FDA 2005) applies; consider MABEL if the mechanism is an agonist, immune-activating or novel."
+  },
+  "recommended_basis": "NOAEL-based MRSD",
+  "recommended_starting_dose_mg": 32.432432432432435,
+  "safety_factor": 10.0,
+  "species": [
+    {
+      "animal_weight_kg": 0.15,
+      "hed_mg_per_kg": 8.108108108108109,
+      "km": 6.0,
+      "method": "Km",
+      "noael_mg_per_kg": 50.0,
+      "species": "rat",
+      "weight_source": "standard table"
+    },
+    {
+      "animal_weight_kg": 10.0,
+      "hed_mg_per_kg": 5.405405405405405,
+      "km": 20.0,
+      "method": "Km",
+      "noael_mg_per_kg": 10.0,
+      "species": "dog",
+      "weight_source": "standard table"
+    }
+  ],
+  "tool": "stats hed"
+}

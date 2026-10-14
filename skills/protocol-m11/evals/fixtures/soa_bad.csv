@@ -1,0 +1,5 @@
+item,SCR,BL,BL,W4
+visit_name,Screening,Baseline,Baseline repeat,Week 4
+nominal_day,-28,1,1,29
+window,around day -28,n/a,,+/-3 d
+Vital signs,X,X,X,X

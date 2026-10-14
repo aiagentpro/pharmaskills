@@ -1,0 +1,107 @@
+# CDASH variable metadata for the forms AE, CM, DM, VS, LB and EX.
+# AUTHORED FOR THIS PROJECT from the public CDASH model and CDASHIG structure (CDISC). It is a
+# working subset, not a copy of the standard. Variable names, core designations and codelists
+# MUST be verified against the CDASHIG version in use before they drive an eCRF build.
+# Entries marked `uncertain: true` are the ones we are least sure of.
+# core: HR = highly recommended, RC = recommended/conditional, O = optional.
+# codelist: submission name of the SDTM/CDASH controlled terminology codelist, when one applies.
+version: "authored-0.1"
+source_note: "CDASH model and CDASHIG, CDISC (https://www.cdisc.org/standards/foundational/cdash)"
+forms:
+  AE:
+    title: Adverse Events
+    variables:
+      - {name: AEYN, label: "Any adverse events", core: RC, codelist: NY, aliases: ["were any adverse events experienced", "any ae", "adverse events occurred"]}
+      - {name: AETERM, label: "Adverse event term", core: HR, aliases: ["reported term for the adverse event", "adverse event", "ae description", "event term", "verbatim term"]}
+      - {name: AESTDAT, label: "Adverse event start date", core: HR, aliases: ["start date", "ae start date", "onset date", "date of onset"]}
+      - {name: AESTTIM, label: "Adverse event start time", core: O, aliases: ["start time", "onset time"]}
+      - {name: AEENDAT, label: "Adverse event end date", core: RC, aliases: ["end date", "ae end date", "resolution date", "stop date"]}
+      - {name: AEENTIM, label: "Adverse event end time", core: O, aliases: ["end time"]}
+      - {name: AEONGO, label: "Adverse event ongoing", core: RC, codelist: NY, aliases: ["ongoing", "ongoing at end of study", "continuing"]}
+      - {name: AESEV, label: "Severity", core: HR, codelist: AESEV, aliases: ["severity intensity", "ae severity", "intensity", "grade"]}
+      - {name: AESER, label: "Serious event", core: HR, codelist: NY, aliases: ["serious", "serious adverse event", "is this a serious ae"]}
+      - {name: AEACN, label: "Action taken with study treatment", core: HR, codelist: ACN, aliases: ["action taken", "action taken with study drug", "study drug action"]}
+      - {name: AEREL, label: "Causality", core: HR, aliases: ["relationship to study drug", "relatedness", "related to study treatment", "relationship"], uncertain: true, note: "CDASH uses a sponsor-defined causality scale; no standard codelist is assumed here."}
+      - {name: AEOUT, label: "Outcome of adverse event", core: RC, codelist: OUT, aliases: ["outcome", "ae outcome"]}
+      - {name: AESCONG, label: "Congenital anomaly or birth defect", core: RC, codelist: NY, aliases: ["congenital anomaly"]}
+      - {name: AESDISAB, label: "Persist or significant disability or incapacity", core: RC, codelist: NY, aliases: ["disability", "significant disability"]}
+      - {name: AESDTH, label: "Results in death", core: RC, codelist: NY, aliases: ["death", "fatal"]}
+      - {name: AESHOSP, label: "Requires or prolongs hospitalization", core: RC, codelist: NY, aliases: ["hospitalization", "hospitalisation", "requires hospitalization"]}
+      - {name: AESLIFE, label: "Is life threatening", core: RC, codelist: NY, aliases: ["life threatening", "life-threatening"]}
+      - {name: AESMIE, label: "Other medically important serious event", core: RC, codelist: NY, aliases: ["medically important", "other medically important event"]}
+  CM:
+    title: Prior and Concomitant Medications
+    variables:
+      - {name: CMYN, label: "Any prior or concomitant medications", core: RC, codelist: NY, aliases: ["were any medications taken", "any medications"]}
+      - {name: CMTRT, label: "Medication name", core: HR, aliases: ["reported name of drug, med, or therapy", "medication", "drug name", "concomitant medication", "treatment name"]}
+      - {name: CMINDC, label: "Indication", core: RC, aliases: ["reason for medication", "indication for use", "medication indication"]}
+      - {name: CMDOSE, label: "Dose", core: RC, aliases: ["dose per administration", "medication dose"]}
+      - {name: CMDOSU, label: "Dose units", core: RC, codelist: UNIT, aliases: ["unit", "dose unit"]}
+      - {name: CMDOSFRM, label: "Dose form", core: O, codelist: FRM, aliases: ["dosage form", "form"]}
+      - {name: CMDOSFRQ, label: "Dosing frequency per interval", core: RC, aliases: ["frequency", "dose frequency"], uncertain: true, note: "Frequency codelist (FREQ) is not in the SDTM CT subset used for tests."}
+      - {name: CMROUTE, label: "Route of administration", core: RC, codelist: ROUTE, aliases: ["route"]}
+      - {name: CMSTDAT, label: "Medication start date", core: HR, aliases: ["start date", "date started", "medication start"]}
+      - {name: CMENDAT, label: "Medication end date", core: HR, aliases: ["end date", "date stopped", "stop date", "medication end"]}
+      - {name: CMONGO, label: "Medication ongoing", core: RC, codelist: NY, aliases: ["ongoing", "continuing"]}
+  DM:
+    title: Demographics
+    variables:
+      - {name: BRTHDAT, label: "Date of birth", core: RC, aliases: ["birth date", "dob", "date of birth"]}
+      - {name: AGE, label: "Age", core: RC, aliases: ["age at screening", "age in years"]}
+      - {name: AGEU, label: "Age units", core: RC, codelist: AGEU, aliases: ["age unit"]}
+      - {name: SEX, label: "Sex", core: HR, codelist: SEX, aliases: ["gender", "sex at birth"]}
+      - {name: RACE, label: "Race", core: HR, codelist: RACE, aliases: ["racial origin", "race of subject"]}
+      - {name: ETHNIC, label: "Ethnicity", core: HR, codelist: ETHNIC, aliases: ["ethnic group", "hispanic or latino"]}
+      - {name: RFICDAT, label: "Informed consent date", core: RC, aliases: ["date of informed consent", "consent date"], uncertain: true, note: "Often collected on a disposition or consent form rather than DM."}
+  VS:
+    title: Vital Signs
+    variables:
+      - {name: VSYN, label: "Were vital signs collected", core: RC, codelist: NY, aliases: ["vital signs done", "vital signs performed"]}
+      - {name: VSDAT, label: "Vital signs date", core: HR, aliases: ["date of measurement", "assessment date", "vital signs collection date"]}
+      - {name: VSTIM, label: "Vital signs time", core: RC, aliases: ["time of measurement", "assessment time"]}
+      - {name: VSTEST, label: "Vital signs test name", core: HR, codelist: VSTEST, aliases: ["test name", "measurement", "vital sign"]}
+      - {name: VSORRES, label: "Vital signs result", core: HR, aliases: ["result", "value", "measurement result"]}
+      - {name: VSORRESU, label: "Vital signs units", core: HR, codelist: VSRESU, aliases: ["units", "result unit", "unit"]}
+      - {name: VSPOS, label: "Position of subject", core: RC, codelist: POSITION, aliases: ["position", "subject position"]}
+      - {name: VSLOC, label: "Location of vital signs measurement", core: RC, aliases: ["location", "site of measurement"], uncertain: true}
+  LB:
+    title: Laboratory Test Results
+    variables:
+      - {name: LBYN, label: "Were laboratory samples collected", core: RC, codelist: NY, aliases: ["labs done", "samples collected"]}
+      - {name: LBDAT, label: "Laboratory collection date", core: HR, aliases: ["collection date", "date of sample", "sample date"]}
+      - {name: LBTIM, label: "Laboratory collection time", core: RC, aliases: ["collection time", "time of sample"]}
+      - {name: LBTEST, label: "Laboratory test name", core: HR, codelist: LBTEST, aliases: ["test name", "analyte", "laboratory test"]}
+      - {name: LBORRES, label: "Laboratory result", core: HR, aliases: ["result", "value", "lab value"]}
+      - {name: LBORRESU, label: "Laboratory result unit", core: HR, codelist: UNIT, aliases: ["units", "result unit", "unit"]}
+      - {name: LBSPEC, label: "Specimen type", core: RC, aliases: ["specimen", "sample type", "material"], uncertain: true}
+      - {name: LBFAST, label: "Fasting status", core: RC, codelist: NY, aliases: ["fasting", "was the subject fasting"]}
+  EX:
+    title: Exposure as Collected
+    variables:
+      - {name: EXYN, label: "Was study treatment administered", core: RC, codelist: NY, aliases: ["study drug given", "treatment administered"]}
+      - {name: EXTRT, label: "Name of study treatment", core: HR, aliases: ["study treatment", "study drug", "treatment name", "treatment"]}
+      - {name: EXDOSE, label: "Dose", core: HR, aliases: ["dose administered", "dose per administration"]}
+      - {name: EXDOSU, label: "Dose units", core: HR, codelist: UNIT, aliases: ["dose unit", "unit"]}
+      - {name: EXDOSFRM, label: "Dose form", core: RC, codelist: FRM, aliases: ["dosage form", "form"]}
+      - {name: EXDOSFRQ, label: "Dosing frequency per interval", core: RC, aliases: ["frequency", "dosing frequency"], uncertain: true}
+      - {name: EXROUTE, label: "Route of administration", core: RC, codelist: ROUTE, aliases: ["route"]}
+      - {name: EXSTDAT, label: "Exposure start date", core: HR, aliases: ["start date", "date of first dose", "administration date"]}
+      - {name: EXSTTIM, label: "Exposure start time", core: RC, aliases: ["start time", "time of dose"]}
+      - {name: EXENDAT, label: "Exposure end date", core: RC, aliases: ["end date", "date of last dose"]}
+      - {name: EXENTIM, label: "Exposure end time", core: O, aliases: ["end time"]}
+# Procedure-row keyword (regular expression, lower case) to the CDASH form that collects it.
+# Authored for this project; confirm with the sponsor's CRF standards.
+procedure_forms:
+  - {pattern: "adverse event", form: AE}
+  - {pattern: "concomitant|prior medication", form: CM}
+  - {pattern: "demograph|medical history", form: DM}
+  - {pattern: "vital sign|blood pressure", form: VS}
+  - {pattern: "laborator|hba1c|pregnancy|glucose|urinalysis|haematolog|hematolog|chemistry", form: LB}
+  - {pattern: "study drug|study treatment|dispens|accountab|exposure", form: EX}
+# Procedures with no variable metadata here. The suggested domain is a hint to verify, not a mapping.
+suggested_other_forms:
+  - {pattern: "physical exam", domain: PE}
+  - {pattern: "ecg|electrocardiogram", domain: EG}
+  - {pattern: "informed consent", domain: DS}
+  - {pattern: "eligib|inclusion|exclusion", domain: IE}
+  - {pattern: "randomi", domain: DS}

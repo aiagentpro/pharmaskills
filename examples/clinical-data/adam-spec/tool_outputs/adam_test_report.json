@@ -1,0 +1,97 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "checks": [
+    {
+      "detail": "138 ADSL rows, 138 unique, 138 DM subjects",
+      "name": "adsl_one_row_per_subject",
+      "passed": true
+    },
+    {
+      "detail": "0 mismatches []",
+      "name": "saffl_derived_from_exposure",
+      "passed": true
+    },
+    {
+      "detail": "168 records compared, 0 mismatches []",
+      "name": "trtemfl_matches_independent_derivation",
+      "passed": true
+    },
+    {
+      "detail": "ADAE 168, AE 168",
+      "name": "adae_row_count_matches_ae",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adsl_subject_PSK-001-101-001",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adsl_subject_PSK-001-101-002",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adsl_subject_PSK-001-101-003",
+      "passed": true
+    },
+    {
+      "detail": "{'Y': 120, 'N': 18} expected {'Y': 120, 'N': 18}",
+      "name": "adsl_counts_SAFFL",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-001_1",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-007_1",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-020_1",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-021_3",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-026_2",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-026_4",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-031_1",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-101-047_2",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "adae_record_PSK-001-102-010_1",
+      "passed": true
+    },
+    {
+      "detail": "{'Y': 161} expected {'Y': 161}",
+      "name": "adae_counts_TRTEMFL",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "tool": "adam test"
+}

@@ -1,0 +1,47 @@
+{
+  "dose_g_per_day": 1.0,
+  "elements": [
+    {
+      "cls": "1",
+      "concentration_ug_per_g": 15.0,
+      "name": "Arsenic",
+      "pde_ug_per_day": 15.0,
+      "risk_assessment": "Class 1: include in the risk assessment for all routes, whether or not added.",
+      "symbol": "As"
+    },
+    {
+      "cls": "1",
+      "concentration_ug_per_g": 5.0,
+      "name": "Cadmium",
+      "pde_ug_per_day": 5.0,
+      "risk_assessment": "Class 1: include in the risk assessment for all routes, whether or not added.",
+      "symbol": "Cd"
+    },
+    {
+      "cls": "1",
+      "concentration_ug_per_g": 30.0,
+      "name": "Mercury",
+      "pde_ug_per_day": 30.0,
+      "risk_assessment": "Class 1: include in the risk assessment for all routes, whether or not added.",
+      "symbol": "Hg"
+    },
+    {
+      "cls": "1",
+      "concentration_ug_per_g": 5.0,
+      "name": "Lead",
+      "pde_ug_per_day": 5.0,
+      "risk_assessment": "Class 1: include in the risk assessment for all routes, whether or not added.",
+      "symbol": "Pb"
+    },
+    {
+      "cls": "2B",
+      "concentration_ug_per_g": 100.0,
+      "name": "Palladium",
+      "pde_ug_per_day": 100.0,
+      "risk_assessment": "Class 2B: assess only if intentionally added (catalysts, reagents) or other source.",
+      "symbol": "Pd"
+    }
+  ],
+  "guideline": "ICH Q3D(R2) Table A.2.1",
+  "route": "oral"
+}

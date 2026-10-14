@@ -1,0 +1,58 @@
+{
+  "document": "smpc_draft.md",
+  "headings_found": 29,
+  "missing_optional": [
+    "11",
+    "12"
+  ],
+  "missing_optional_detail": [
+    {
+      "citation": "EU SmPC guideline section 11",
+      "id": "11",
+      "title": "Dosimetry"
+    },
+    {
+      "citation": "EU SmPC guideline section 12",
+      "id": "12",
+      "title": "Instructions for preparation of radiopharmaceuticals"
+    }
+  ],
+  "missing_required": [],
+  "missing_required_detail": [],
+  "out_of_order": [],
+  "out_of_order_detail": [],
+  "passed": true,
+  "present": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5",
+    "5.1",
+    "5.2",
+    "5.3",
+    "6",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "source_url": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-2_en",
+  "standard": "smpc",
+  "standard_title": "EU Summary of Product Characteristics"
+}

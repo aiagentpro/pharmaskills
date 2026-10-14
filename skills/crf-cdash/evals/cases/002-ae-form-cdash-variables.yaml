@@ -1,0 +1,25 @@
+id: crf-cdash-002
+skill: crf-cdash
+tags: [verification]
+prompt: "Map the adverse event form fields in fixtures/fields/ae.csv to CDASH AE variables."
+inputs: [fixtures/fields/ae.csv, fixtures/ct_subset.txt]
+checks:
+  - type: tool_pass
+    command: pharmaskills cdash map --form AE --fields fixtures/fields/ae.csv --ct-file fixtures/ct_subset.txt --out out/rerun/ae.json
+  - type: json_schema
+    path: out/cdash_ae.json
+    schema:
+      type: object
+      required: [form, fields, unknown_fields, passed]
+      properties:
+        form: {const: AE}
+        passed: {const: true}
+        unknown_fields: {type: array, maxItems: 0}
+        fields:
+          type: array
+          minItems: 9
+          items:
+            type: object
+            required: [variable, core]
+            properties:
+              variable: {type: string, pattern: "^AE[A-Z]+$"}

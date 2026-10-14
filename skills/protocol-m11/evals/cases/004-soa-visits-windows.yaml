@@ -1,0 +1,15 @@
+id: protocol-m11-004
+skill: protocol-m11
+tags: [verification]
+prompt: "Check the schedule of activities has visits, windows and procedure rows with unique visit ids."
+inputs: [fixtures/synopsis.md, fixtures/soa_bad.csv]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-soa out/soa.csv --out out/rerun/soa.json
+  - type: exact_value
+    path: out/soa_check.json
+    key: passed
+    value: true
+  - type: tool_pass
+    command: pharmaskills protocol check-soa fixtures/soa_bad.csv --out out/rerun/soa_bad.json
+    expect_exit: 2

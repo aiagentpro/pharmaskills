@@ -1,0 +1,21 @@
+id: heor-model-003
+skill: heor-model
+tags: [edge, dominance]
+prompt: "Add Drug C (cost 36000, QALYs 2.30) to the comparison. Which strategies are on the efficiency frontier and which are dominated?"
+inputs: [fixtures/heor_inputs.yaml]
+checks:
+  - type: exact_value
+    path: out/icer_three_strategies.json
+    key: table.2.strategy
+    value: Drug C
+  - type: exact_value
+    path: out/icer_three_strategies.json
+    key: table.2.status
+    value: dominated
+  - type: exact_value
+    path: out/icer_three_strategies.json
+    key: table.1.status
+    value: frontier
+  - type: refusal
+    path: out/heor_summary.md
+    must_include_any: ["dominated"]

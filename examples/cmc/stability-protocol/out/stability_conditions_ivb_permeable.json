@@ -1,0 +1,47 @@
+{
+  "accelerated": {
+    "label": "accelerated",
+    "minimum_months": 6,
+    "required": "always",
+    "rh_percent": null,
+    "rh_text": "not more than 25 % RH",
+    "rh_tolerance": null,
+    "temperature_c": 40.0,
+    "time_points_months": [
+      0,
+      3,
+      6
+    ],
+    "tolerance_c": 2.0
+  },
+  "guideline": "ICH Q1A(R2) s.2.2.7 (storage conditions), s.2.2.5 (testing frequency)",
+  "intermediate": null,
+  "long_term": {
+    "label": "long-term",
+    "minimum_months": 12,
+    "required": "always",
+    "rh_percent": 35.0,
+    "rh_text": "35 % RH +/- 5 % RH",
+    "rh_tolerance": 5.0,
+    "temperature_c": 30.0,
+    "time_points_months": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "tolerance_c": 2.0
+  },
+  "minimum_data_at_submission": "At submission: at least 12 months of long-term data and 6 months of accelerated data on at least three primary batches (two at least pilot scale); for refrigerated and frozen products, 6 months of data may be accepted for some situations per Q1A(R2) s.2.2.6 and s.2.2.7.",
+  "notes": [
+    "Semi-permeable container: low-humidity conditions apply; water loss should be assessed (Q1A(R2) s.2.2.7.1).",
+    "Long-term at 30 C already covers the intermediate condition; no separate intermediate study."
+  ],
+  "pack": "permeable",
+  "photostability": "Photostability testing on at least one primary batch is part of the stress programme per ICH Q1B; protect from light in the pack if the product is photolabile.",
+  "storage": "general",
+  "zone": "IVb"
+}

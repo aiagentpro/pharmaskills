@@ -1,0 +1,12 @@
+{
+  "case_id": "PSK-EX-0002",
+  "reporter": {},
+  "patient": {},
+  "products": [{"name": "Testamide", "role": "suspect", "dose": "20 mg once daily", "route": "oral"}],
+  "events": [{"verbatim": "dizziness and fall"}],
+  "tests": [],
+  "narrative": "A caller who declined to give any identifying details reported that a relative took Testamide 20 mg once daily and then became very dizzy and fell. No patient age, sex or initials were given. No further details were available.",
+  "source": {"type": "call_note", "citation": "Call note received 2026-03-20"},
+  "dates": {"receipt_date": "2026-03-20", "first_received": "2026-03-20"},
+  "expectedness": {"label_text": null, "listed_reactions": []}
+}

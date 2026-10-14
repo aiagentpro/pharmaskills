@@ -1,0 +1,12 @@
+id: define-xml-004
+skill: define-xml
+tags: [verification]
+prompt: "Check that every codelist referenced by a variable in the Define-XML resolves to a codelist definition, and render the HTML for review."
+inputs: [fixtures/ct_subset.txt]
+checks:
+  - type: tool_pass
+    command: pharmaskills define validate out/define.xml
+  - type: tool_pass
+    command: pharmaskills define render out/define.xml --out out/rendered.html
+  - type: file_exists
+    path: out/define.html

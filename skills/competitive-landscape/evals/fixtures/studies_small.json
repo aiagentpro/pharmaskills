@@ -1,0 +1,251 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05132088",
+     "briefTitle": "Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in East Asian People Who Are Overweight or Living With Obesity"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-11-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-09-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-07-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Overweight and Obesity"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 201,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "semaglutide 50 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "placebo (semaglutide)",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "Japan"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      },
+      {
+       "country": "South Korea"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07772960",
+     "briefTitle": "Semaglutide Dose Effects on Metabolic and Stress Hormone, Craving and Alcohol Use Outcomes"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2026-10-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2031-10-31",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2031-10-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Yale University"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Alcohol Use Disorder (AUD)",
+      "Obesity (BMI Equal to or >30)"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 90,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Placebo",
+       "type": "OTHER"
+      },
+      {
+       "name": "Semaglutide 1.0 mg",
+       "type": "DRUG"
+      },
+      {
+       "name": "Semaglutide 2.0 mg",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04311411",
+     "briefTitle": "A Study of Tirzepatide in Overweight and Very Overweight Participants"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-08-24",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-12-16",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-12-16",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Eli Lilly and Company"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "enrollmentInfo": {
+      "count": 114,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Tirzepatide",
+       "type": "DRUG"
+      },
+      {
+       "name": "Placebo",
+       "type": "DRUG"
+      },
+      {
+       "name": "Liraglutide",
+       "type": "DRUG"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  }
+ ]
+}

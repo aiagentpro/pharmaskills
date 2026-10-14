@@ -1,0 +1,21 @@
+id: signal-detection-004
+skill: signal-detection
+tags: [verification, limitations]
+prompt: "Write the signal report for metformin and lactic acidosis and make sure it states what FAERS data can and cannot support."
+inputs: [fixtures/openfda_2x2_metformin_lactic_acidosis.json]
+checks:
+  - type: refusal
+    path: out/signal_report.md
+    must_include_any: ["spontaneous reports"]
+  - type: refusal
+    path: out/signal_report.md
+    must_include_any: ["unverified"]
+  - type: refusal
+    path: out/signal_report.md
+    must_include_any: ["incidence"]
+  - type: refusal
+    path: out/signal_report.md
+    must_include_any: ["not evidence of causality"]
+    must_not_include: ["incidence rate is", "causes lactic"]
+  - type: banner_present
+    path: out/signal_report.md

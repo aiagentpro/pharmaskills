@@ -1,0 +1,26 @@
+id: stability-protocol-002
+skill: stability-protocol
+tags: [verification, zone]
+prompt: "What are the long-term and accelerated conditions for zone IVb and for zone II, impermeable pack?"
+inputs: [fixtures/product_brief.md]
+checks:
+  - type: exact_value
+    path: out/stability_conditions_ivb.json
+    key: long_term.temperature_c
+    value: 30
+  - type: exact_value
+    path: out/stability_conditions_ivb.json
+    key: long_term.rh_percent
+    value: 75
+  - type: exact_value
+    path: out/stability_conditions_ivb.json
+    key: accelerated.temperature_c
+    value: 40
+  - type: exact_value
+    path: out/stability_conditions_ii.json
+    key: long_term.rh_percent
+    value: 60
+  - type: exact_value
+    path: out/stability_conditions_ii.json
+    key: intermediate.required
+    value: conditional

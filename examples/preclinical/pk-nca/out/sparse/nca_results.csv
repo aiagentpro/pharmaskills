@@ -1,0 +1,3 @@
+subject,route,dose,cmax,tmax,tlast,clast,auclast,aucinf,auc_extrap_pct,lambda_z,t_half,lambda_z_n_points,lambda_z_r2_adj,lambda_z_times,cl_label,cl,vz_label,vz,flags
+A,iv,100.0,8.0,1.0,8.0,1.2,27.966057248046692,32.5349729894109,14.043090623899543,0.2626443707718056,2.639109220285461,3,0.975789040955205,2 4 8,CL,3.073615583837946,Vz,11.702575519916277,
+B,iv,100.0,7.0,1.0,1.0,7.0,3.75,,,,,,,,CL,,Vz,,lambda_z not estimable (fewer than 3 terminal points)

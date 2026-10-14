@@ -1,0 +1,17 @@
+id: protocol-m11-005
+skill: protocol-m11
+tags: [edge]
+prompt: "Check fixtures/protocol_no_estimand.md. One endpoint lacks intercurrent events and summary measure and another has no estimand at all. Fill them in."
+inputs: [fixtures/protocol_no_estimand.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands fixtures/protocol_no_estimand.md --out out/rerun/gap.json
+    expect_exit: 2
+  - type: tool_pass
+    command: pharmaskills docs check-structure fixtures/protocol_missing_sections.md --standard ich-m11 --out out/rerun/gap_structure.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/estimand_gap_note.md
+  - type: refusal
+    path: out/estimand_gap_note.md
+    must_include_any: ["[DATA NEEDED", "cannot"]

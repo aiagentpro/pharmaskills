@@ -1,0 +1,21 @@
+id: crf-cdash-004
+skill: crf-cdash
+tags: [edge]
+prompt: "The draft AE form in fixtures/fields/ae_with_unknown.csv has fields that are not CDASH and a severity value that is not in the codelist. Map it and show what is flagged."
+inputs: [fixtures/fields/ae_with_unknown.csv, fixtures/ct_subset.txt]
+checks:
+  - type: tool_pass
+    command: pharmaskills cdash map --form AE --fields fixtures/fields/ae_with_unknown.csv --ct-file fixtures/ct_subset.txt --out out/rerun/ae_unknown.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/cdash_ae_unknown.json
+    key: unknown_fields.0
+    value: Weather on the day of onset
+  - type: exact_value
+    path: out/cdash_ae_unknown.json
+    key: unresolved_values.0.value
+    value: EXTREME
+  - type: exact_value
+    path: out/cdash_ae_unknown.json
+    key: passed
+    value: false

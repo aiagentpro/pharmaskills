@@ -1,0 +1,27 @@
+{
+  "data": {
+    "ct": "unversioned",
+    "datasets": [
+      "AE",
+      "CM",
+      "DM",
+      "EX",
+      "LB",
+      "SUPPAE",
+      "SUPPDM",
+      "TS",
+      "VS"
+    ],
+    "engine_errors": 0,
+    "html": "out/define.html",
+    "validation": {
+      "errors": 0,
+      "passed": true
+    },
+    "xml": "out/define.xml"
+  },
+  "exit_code": 0,
+  "ok": true,
+  "report_path": "out/define.validation.json",
+  "summary": "wrote out/define.xml and out/define.html; 9 datasets, validation passed"
+}

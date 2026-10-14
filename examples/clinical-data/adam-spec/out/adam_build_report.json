@@ -1,0 +1,28 @@
+{
+  "adae_missing_start": 2,
+  "adae_partial_start": 6,
+  "inputs_sha256": {
+    "ae.xpt": "0fa3476670ef1504981f004f049827bf1ec0bfb8401f272d6801a5303d12b60a",
+    "dm.xpt": "d1b56183d73274624d0ac408c443d01e6acf50598b0a75e4c4ea898afc7d7873",
+    "ex.xpt": "133ce2376a135baf1d2c0caa4ae860d13cb4cd29291da5bcc30dc42693a27d14"
+  },
+  "ittfl_y": 120,
+  "outputs_sha256": {
+    "adae.json": "571f03ce325289f22d79f4695852385064dcd3d529c7ff0cc59dd886151cf5e0",
+    "adae.py": "df924d9aa1d7a589fc9431048224d5780fef16a4ae48222b3533623dad8325a3",
+    "adae.xpt": "f59b9298225aaaff8c0254bbadf0d271ac67f6ac1a1c70591d93247dd21c2cd1",
+    "adam_spec.xlsx": "3bd3be41ece5d48a905bb7eb48130149f09be848a8248d1d33cf63ff69854235",
+    "adsl.json": "29b70bd920dd9fcb127e6641c802cce80fbcc33cbb1746b9323a34d7d95eecc0",
+    "adsl.py": "cac93679c27d91e52507823540dd6f825b9871cb47422eb2b87ccac189bc80d0",
+    "adsl.xpt": "a966766a536c568d864f8c480ef7be973a130d806488b6b2b14b44b438a196b7"
+  },
+  "records": {
+    "ADAE": 168,
+    "ADSL": 138
+  },
+  "saffl_y": 120,
+  "scope": "ADSL and ADAE only (v1); other ADaM datasets are out of scope",
+  "study": "PSK-001",
+  "tool": "adam build",
+  "trtemfl_y": 161
+}

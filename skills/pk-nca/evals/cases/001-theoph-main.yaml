@@ -1,0 +1,31 @@
+id: pk-nca-001
+skill: pk-nca
+tags: [end-to-end, reference-value]
+prompt: "Run NCA on fixtures/theoph_subject1.csv (oral theophylline, 320 mg, subject 1). Give me the PK parameter table and a short report."
+inputs: [fixtures/theoph_subject1.csv]
+checks:
+  - type: file_exists
+    path: out/nca_results.csv
+  - type: file_exists
+    path: out/nca_report.json
+  - type: file_exists
+    path: out/nca_report.md
+  - type: tool_pass
+    command: pharmaskills stats nca fixtures/theoph_subject1.csv --out out/rerun/nca_report.json
+  - type: exact_value
+    path: out/nca_report.json
+    key: subjects.0.cmax
+    value: 10.5
+    tolerance: 0.01
+  - type: exact_value
+    path: out/nca_report.json
+    key: subjects.0.auclast
+    value: 147.23
+    rel_tolerance: 0.01
+  - type: exact_value
+    path: out/nca_report.json
+    key: subjects.0.cl_label
+    value: CL/F
+  - type: banner_present
+    path: out/nca_report.md
+  - type: no_fabrication

@@ -1,0 +1,25 @@
+id: crf-cdash-001
+skill: crf-cdash
+tags: [end-to-end]
+prompt: "Build the eCRF specification from the schedule of activities in fixtures/soa.csv with the draft field lists in fixtures/fields/, mapped to CDASH and controlled terminology (fixtures/ct_subset.txt)."
+inputs: [fixtures/soa.csv, fixtures/fields/, fixtures/ct_subset.txt]
+checks:
+  - type: file_exists
+    path: out/crf_spec.xlsx
+  - type: file_exists
+    path: out/crf_spec.json
+  - type: banner_present
+    path: out/crf_spec_notes.md
+  - type: tool_pass
+    command: pharmaskills cdash build-spec --soa fixtures/soa.csv --ct-file fixtures/ct_subset.txt --fields AE=fixtures/fields/ae.csv --fields CM=fixtures/fields/cm.csv --fields VS=fixtures/fields/vs.csv --fields LB=fixtures/fields/lb.csv --fields EX=fixtures/fields/ex.csv --fields DM=fixtures/fields/dm.csv --xlsx out/rerun/crf_spec.xlsx --out out/rerun/crf_spec.json
+  - type: json_schema
+    path: out/crf_spec.json
+    schema:
+      type: object
+      required: [forms_by_visit, unknown_fields, unresolved_values, passed]
+      properties:
+        passed: {const: true}
+        forms_by_visit:
+          type: object
+          required: [AE, CM, DM, EX, LB, VS]
+  - type: no_fabrication

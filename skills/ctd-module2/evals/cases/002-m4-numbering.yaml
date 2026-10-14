@@ -1,0 +1,24 @@
+id: ctd-module2-002
+skill: ctd-module2
+tags: [verification]
+prompt: "Check that the numbering of the combined Module 2 draft matches ICH M4 and report present, missing and out-of-order sections."
+inputs: [fixtures/summaries/]
+checks:
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/module2/module2_combined.docx --standard ich-m4 --out out/structure_rerun.json
+  - type: exact_value
+    path: out/structure_report.json
+    key: passed
+    value: true
+  - type: exact_value
+    path: out/structure_report.json
+    key: out_of_order
+    value: []
+  - type: contains_section
+    path: out/module2/module2_combined.docx
+    standard: ich-m4
+    section: "2.6.6"
+  - type: contains_section
+    path: out/module2/module2_combined.docx
+    standard: ich-m4
+    section: "2.7.4"

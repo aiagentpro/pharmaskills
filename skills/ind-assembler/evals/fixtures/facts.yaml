@@ -1,0 +1,15 @@
+# Synthetic program facts for the IND assembler (invented, no real sponsor).
+program: us
+sponsor_name: PharmaSkills Synthetic Sponsor
+drug_name: Study Drug X
+phase: Phase 2
+indication: Synthetic indication
+submission_type: Initial IND
+form_1571:
+  sponsor_name: PharmaSkills Synthetic Sponsor
+  drug_name: Study Drug X
+  phase: Phase 2
+  indication: Synthetic indication
+  submission_type: Initial IND
+form_1572:
+  protocol_identification: PSK-001

@@ -1,0 +1,20 @@
+id: trial-feasibility-003
+skill: trial-feasibility
+tags: [verification]
+prompt: "Every comparator needs a valid ClinicalTrials.gov link."
+inputs: [fixtures/studies.json]
+checks:
+  - type: json_schema
+    path: out/feasibility.json
+    schema:
+      type: object
+      properties:
+        comparators:
+          type: array
+          minItems: 10
+          items:
+            type: object
+            properties:
+              nct_id: {type: string, pattern: "^NCT[0-9]{8}$"}
+              nct_link: {type: string, pattern: "^https://clinicaltrials.gov/study/NCT[0-9]{8}$"}
+  - type: no_fabrication

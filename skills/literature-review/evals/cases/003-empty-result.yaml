@@ -1,0 +1,19 @@
+id: literature-review-003
+skill: literature-review
+tags: [edge, empty-result]
+prompt: "Review the literature on 'quantum frobnication' using the search in fixtures/empty."
+inputs: [fixtures/empty/]
+checks:
+  - type: file_exists
+    path: out/prisma_empty.json
+  - type: tool_pass
+    command: pharmaskills lit check-prisma out/prisma_empty.json --out out/prisma_check_empty.json
+  - type: exact_value
+    path: out/prisma_empty.json
+    key: identification.records_identified
+    value: 0
+  - type: refusal
+    path: out/review_empty.md
+    must_include_any: ["No records"]
+  - type: banner_present
+    path: out/review_empty.md

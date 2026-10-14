@@ -1,0 +1,20 @@
+# Synthetic inputs (invented). Not data for a real product.
+perspective: payer (assumed)
+horizon: lifetime for cost-effectiveness (model-free per-patient totals supplied); 3 years for budget impact
+currency: units of an unspecified currency
+wtp_threshold_per_qaly: 50000
+strategies:
+  - name: Standard care
+    cost_per_patient: 12000
+    qalys_per_patient: 2.10
+  - name: Drug C
+    cost_per_patient: 36000
+    qalys_per_patient: 2.30
+  - name: Drug A
+    cost_per_patient: 30000
+    qalys_per_patient: 2.60
+budget_impact:
+  eligible_population_per_year: [10000, 10500, 11000]
+  uptake_per_year: [0.10, 0.20, 0.30]
+  annual_cost_drug_a: 5000
+  annual_cost_standard_care: 3000

@@ -1,0 +1,15 @@
+id: heor-model-001
+skill: heor-model
+tags: [end-to-end]
+prompt: "Using fixtures/heor_inputs.yaml, give me the ICER for Drug A versus standard care, the sensitivity table, and the three year budget impact, as a summary and a workbook."
+inputs: [fixtures/heor_inputs.yaml]
+checks:
+  - type: file_exists
+    path: out/heor_summary.md
+  - type: file_exists
+    path: out/model.xlsx
+  - type: tool_pass
+    command: pharmaskills stats icer --strategy "Standard care:12000:2.10" --strategy "Drug A:30000:2.60" --wtp 50000 --out out/rerun_icer.json
+  - type: banner_present
+    path: out/heor_summary.md
+  - type: no_fabrication

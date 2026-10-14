@@ -1,0 +1,174 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "result": {
+    "achieved_power": 0.9032299799904953,
+    "assumptions": [
+      "Equal variances in both groups, common SD as supplied.",
+      "Normally distributed outcome; pooled-variance t test.",
+      "2-sided test at alpha = 0.05; allocation ratio n2/n1 = 1.0.",
+      "Normal-approximation starting value 84.06 per group 1.",
+      "Dropout 15.0% applied per group: n_enrolled = ceil(n / (1 - dropout))."
+    ],
+    "design": "two-means",
+    "events": null,
+    "formula": "Smallest n1 such that power of the pooled two-sample t test (noncentral t, df = n1 + n2 - 2, ncp = delta / (sd * sqrt(1/n1 + 1/n2))) >= target; starting value n1 = (z_{1-alpha/sides} + z_{power})^2 sd^2 (1 + 1/k) / delta^2",
+    "inputs": {
+      "alpha": 0.05,
+      "delta": 0.5,
+      "dropout": 0.15,
+      "power": 0.9,
+      "ratio": 1.0,
+      "sd": 1.0,
+      "sides": 2
+    },
+    "n_group1": 86,
+    "n_group1_enrolled": 102,
+    "n_group2": 86,
+    "n_group2_enrolled": 102,
+    "n_total": 172,
+    "n_total_enrolled": 204
+  },
+  "sensitivity": [
+    {
+      "effect_scale": 0.8,
+      "events": null,
+      "n_group1": 100,
+      "n_total": 200,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 0.8,
+      "events": null,
+      "n_group1": 114,
+      "n_total": 228,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 0.8,
+      "events": null,
+      "n_group1": 133,
+      "n_total": 266,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 0.8,
+      "events": null,
+      "n_group1": 164,
+      "n_total": 328,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 0.9,
+      "events": null,
+      "n_group1": 79,
+      "n_total": 158,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 0.9,
+      "events": null,
+      "n_group1": 90,
+      "n_total": 180,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 0.9,
+      "events": null,
+      "n_group1": 105,
+      "n_total": 210,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 0.9,
+      "events": null,
+      "n_group1": 130,
+      "n_total": 260,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.0,
+      "events": null,
+      "n_group1": 64,
+      "n_total": 128,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.0,
+      "events": null,
+      "n_group1": 73,
+      "n_total": 146,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.0,
+      "events": null,
+      "n_group1": 86,
+      "n_total": 172,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.0,
+      "events": null,
+      "n_group1": 105,
+      "n_total": 210,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.1,
+      "events": null,
+      "n_group1": 53,
+      "n_total": 106,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.1,
+      "events": null,
+      "n_group1": 61,
+      "n_total": 122,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.1,
+      "events": null,
+      "n_group1": 71,
+      "n_total": 142,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.1,
+      "events": null,
+      "n_group1": 87,
+      "n_total": 174,
+      "power": 0.95
+    },
+    {
+      "effect_scale": 1.2,
+      "events": null,
+      "n_group1": 45,
+      "n_total": 90,
+      "power": 0.8
+    },
+    {
+      "effect_scale": 1.2,
+      "events": null,
+      "n_group1": 51,
+      "n_total": 102,
+      "power": 0.85
+    },
+    {
+      "effect_scale": 1.2,
+      "events": null,
+      "n_group1": 60,
+      "n_total": 120,
+      "power": 0.9
+    },
+    {
+      "effect_scale": 1.2,
+      "events": null,
+      "n_group1": 74,
+      "n_total": 148,
+      "power": 0.95
+    }
+  ],
+  "tool": "stats sample-size"
+}

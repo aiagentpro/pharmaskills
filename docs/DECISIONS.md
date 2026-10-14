@@ -39,3 +39,7 @@ Format: date, decision, alternatives, reason. Newest at the bottom.
 | D32 | 2026-10-14 | The chem hazard screen refuses chemical-weapon-agent scaffolds (no descriptors printed) and only warns on nitrogen-mustard oncology drugs | Refuse all mustards | Legitimate oncology drugs |
 | D33 | 2026-10-14 | `scipy` (BSD-3-Clause) added as a runtime dependency for noncentral t and regression quantiles | Pure-Python approximations | Accuracy and licence |
 | D34 | 2026-10-14 | Official ICH E2B(R3) XSD and Define-XML XSD are not vendored; both validators are structural with optional `--xsd` | Vendor | Redistribution terms unconfirmed |
+| D35 | 2026-10-14 | `pk-nca` uses stage `preclinical` although the PRD says "preclinical and clinical"; lint allows one stage value | Add a combined stage | Registry simplicity |
+| D36 | 2026-10-14 | Heading matching is number first, then exact title, then title suffix, and each heading satisfies at most one section | Suffix match only | Prevented false out-of-order findings (us-pi, E3, M11) |
+| D37 | 2026-10-14 | `docs build` converts Markdown to DOCX and never overwrites the source Markdown | Always write the bannered copy | Source files are the user's |
+| D38 | 2026-10-14 | The ClinicalTrials.gov connector exposes `site_count` (None when unknown), `countries` and `eligibility` | Raw API only | Needed by `trials feasibility` |

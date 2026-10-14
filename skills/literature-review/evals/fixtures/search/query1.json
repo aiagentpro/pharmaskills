@@ -1,0 +1,105 @@
+{
+ "connector": "pubmed",
+ "count": 8,
+ "pmids": [
+  "39062145",
+  "39408026",
+  "36427372",
+  "38510180",
+  "39002088",
+  "36999981",
+  "38932825",
+  "37415229"
+ ],
+ "query_translation": "\"SGLT2 inhibitor\"[Title/Abstract] AND \"heart failure\"[Title/Abstract] AND \"randomized controlled trial\"[Title/Abstract] AND 2023/01/01:2024/12/31[Date - Publication]",
+ "records": [
+  {
+   "abstract": "Heart failure (HF) is a complex clinical syndrome caused by structural or functional dysfunction of the ventricular filling or blood supply. Diabetes mellitus (DM) is an independent predictor of mortality for HF. The increase in prevalence, co-morbidity and hospitalization rates of both DM and HF ha",
+   "journal": "Biomedicines",
+   "pmid": "39062145",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "title": "Diabetes and Heart Failure: A Literature Review, Reflection and Outlook.",
+   "year": "2024"
+  },
+  {
+   "abstract": "Background: Patients with transthyretin amyloid cardiomyopathy (ATTR-CM) represent a high-risk heart failure population with continued unmet therapeutic needs. Sodium-glucose co-transporter 2 inhibitors (SGLT2i) improve cardiovascular outcomes in patients with heart failure across the whole spectrum",
+   "journal": "Journal of clinical medicine",
+   "pmid": "39408026",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "title": "Impact of SGLT2-Inhibitor Therapy on Survival in Patients with Transthyretin Amyloid Cardiomyopathy: Analysis of a Prospective Registry Study.",
+   "year": "2024"
+  },
+  {
+   "abstract": "INTRODUCTION: Sodium-Glucose Co-Transporter 2 (SGLT2) inhibitors have demonstrated kidney, cardiovascular and mortality benefits in the general population; however, the evidence is limited in solid organ transplant recipients. The aim of this systematic review was to evaluate the current efficacy an",
+   "journal": "Transplantation reviews (Orlando, Fla.)",
+   "pmid": "36427372",
+   "publication_types": [
+    "Systematic Review",
+    "Journal Article"
+   ],
+   "title": "Use of sodium-glucose co-transporter 2 inhibitors in solid organ transplant recipients with pre-existing type 2 or post-transplantation diabetes mellitus: A systematic review.",
+   "year": "2023"
+  },
+  {
+   "abstract": "STUDY OBJECTIVE: The objective was to assess the effect of ongoing angiotensin receptor-neprilysin inhibitor(ARNI) on the effect of the sodium glucose cotransporter 2 (SGLT2) inhibitor empagliflozin on left ventricular (LV) size and function in patients with heart failure and reduced ejection fracti",
+   "journal": "American heart journal plus : cardiology research and practice",
+   "pmid": "38510180",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "title": "Influence of angiotensin receptor-neprilysin inhibition on the efficacy of Empagliflozin on cardiac structure and function in patients with chronic heart failure and a reduced ejection fraction: The Empire HF trial.",
+   "year": "2023"
+  },
+  {
+   "abstract": "Sodium-glucose transporter 2 (SGLT2) inhibitors such as empagliflozin are one of the main treatments for type 2 diabetes mellitus (DM2) and heart failure (HF). They have also demonstrated anti-arrhythmic effects in some preclinical and clinical studies. The purpose of this study was to assess the ef",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "pmid": "39002088",
+   "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "title": "The effects of empagliflozin on ventricular arrhythmias in heart failure patients with an implantable cardioverter-defibrillator: a double-blind randomized controlled trial.",
+   "year": "2024"
+  },
+  {
+   "abstract": "BACKGROUND: In the Canagliflozin and Renal Events in Diabetes with Established Nephropathy Clinical Evaluation (CREDENCE) trial, the sodium-glucose cotransporter-2 (SGLT2) inhibitor canagliflozin improved kidney and cardiovascular outcomes and reduced the rate of estimated glomerular filtration decl",
+   "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+   "pmid": "36999981",
+   "publication_types": [
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "title": "Glycemic Control and Effects of Canagliflozin in Reducing Albuminuria and eGFR: A Post Hoc Analysis of the CREDENCE Trial.",
+   "year": "2023"
+  },
+  {
+   "abstract": "BACKGROUND: Sodium glucose co-transporter2 (SGLT2) inhibitors have exhibited cardioprotective properties in diabetes patients. The aim of this study was to investigate the effect of Empagliflozin on changes in echocardiographic parameters. METHODS: This was a post hoc analysis of the EMPA-CARD trial",
+   "journal": "Journal of diabetes and metabolic disorders",
+   "pmid": "38932825",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "title": "Empagliflozin improves left ventricular ejection fraction and end systolic volume in patients with type 2 diabetes mellitus and coronary artery disease: a post-hoc analysis of EMPA-CARD trial.",
+   "year": "2024"
+  },
+  {
+   "abstract": "BACKGROUNDS/AIM: Recent studies have shown that the addition of sodium-glucose co-transporter 2 (SGLT2) inhibitors gradually reduces the estimated fluid volume parameters in a broad range of patient populations, suggesting that this mediates the clinical benefits of SGLT2 inhibitors in preventing he",
+   "journal": "Diabetology & metabolic syndrome",
+   "pmid": "37415229",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "title": "Long-term observation of estimated fluid volume reduction after the initiation of ipragliflozin in patients with type 2 diabetes mellitus: a sub-analysis from a randomized controlled trial (PROTECT).",
+   "year": "2023"
+  }
+ ],
+ "retrieved_at": "2026-10-14T15:09:50+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=%22SGLT2+inhibitor%22%5BTitle%2FAbstract%5D+AND+%22heart+failure%22%5BTitle%2FAbstract%5D+AND+%22randomized+controlled+trial%22%5BTitle%2FAbstract%5D+AND+%28%222023%2F01%2F01%22%5BDate+-+Publication%5D+%3A+%222024%2F12%2F31%22%5BDate+-+Publication%5D%29&retmax=8&retmode=json&sort=relevance"
+}

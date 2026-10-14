@@ -1,0 +1,7 @@
+label,values
+Date of measurement,
+Time of measurement,
+Test name,Systolic Blood Pressure;Diastolic Blood Pressure;Pulse Rate
+Result,
+Units,mmHg;beats/min
+Position,SITTING;SUPINE

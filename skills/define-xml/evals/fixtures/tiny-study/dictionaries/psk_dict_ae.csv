@@ -1,0 +1,38 @@
+# PSK-DICT v1 synthetic adverse event dictionary - not MedDRA, invented terms
+VERBATIM,PT,PTCODE,SOC
+headache,Headache,PSK-AE-0001,PSK Neurological
+Head ache,Headache,PSK-AE-0001,PSK Neurological
+HEADACHE,Headache,PSK-AE-0001,PSK Neurological
+dizzy,Dizziness,PSK-AE-0002,PSK Neurological
+Dizziness,Dizziness,PSK-AE-0002,PSK Neurological
+lightheaded,Dizziness,PSK-AE-0002,PSK Neurological
+nausea,Nausea,PSK-AE-0003,PSK Gastrointestinal
+Nauseous,Nausea,PSK-AE-0003,PSK Gastrointestinal
+feeling sick,Nausea,PSK-AE-0003,PSK Gastrointestinal
+vomiting,Vomiting,PSK-AE-0004,PSK Gastrointestinal
+Emesis,Vomiting,PSK-AE-0004,PSK Gastrointestinal
+threw up,Vomiting,PSK-AE-0004,PSK Gastrointestinal
+diarrhea,Diarrhea,PSK-AE-0005,PSK Gastrointestinal
+Loose stools,Diarrhea,PSK-AE-0005,PSK Gastrointestinal
+DIARRHOEA,Diarrhea,PSK-AE-0005,PSK Gastrointestinal
+fatigue,Fatigue,PSK-AE-0006,PSK General
+Tiredness,Fatigue,PSK-AE-0006,PSK General
+Feeling tired,Fatigue,PSK-AE-0006,PSK General
+fever,Fever,PSK-AE-0007,PSK General
+Pyrexia,Fever,PSK-AE-0007,PSK General
+high temperature,Fever,PSK-AE-0007,PSK General
+cough,Cough,PSK-AE-0008,PSK Respiratory
+Dry cough,Cough,PSK-AE-0008,PSK Respiratory
+COUGH,Cough,PSK-AE-0008,PSK Respiratory
+shortness of breath,Dyspnea,PSK-AE-0009,PSK Respiratory
+Dyspnoea,Dyspnea,PSK-AE-0009,PSK Respiratory
+SOB,Dyspnea,PSK-AE-0009,PSK Respiratory
+rash,Rash,PSK-AE-0010,PSK Skin
+Skin rash,Rash,PSK-AE-0010,PSK Skin
+Rash on arms,Rash,PSK-AE-0010,PSK Skin
+back pain,Back pain,PSK-AE-0011,PSK Musculoskeletal
+Backache,Back pain,PSK-AE-0011,PSK Musculoskeletal
+lower back pain,Back pain,PSK-AE-0011,PSK Musculoskeletal
+joint pain,Arthralgia,PSK-AE-0012,PSK Musculoskeletal
+Arthralgia,Arthralgia,PSK-AE-0012,PSK Musculoskeletal
+aching joints,Arthralgia,PSK-AE-0012,PSK Musculoskeletal

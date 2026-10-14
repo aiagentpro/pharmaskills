@@ -1,0 +1,45 @@
+SITE,SUBJ,EX_START,EX_END,DOSE,DOSE_UNIT,PRODUCT
+101,001,17-APR-2025,30-APR-2025,0,mg,Placebo tablet
+101,001,01-MAY-2025,14-MAY-2025,0,mg,Placebo tablet
+101,001,15-MAY-2025,11-JUN-2025,0,mg,Placebo tablet
+101,001,12-JUN-2025,09-JUL-2025,0,mg,Placebo tablet
+101,002,01-MAY-2025,14-MAY-2025,10,mg,Study Drug X tablet
+101,002,15-MAY-2025,28-MAY-2025,10,mg,Study Drug X tablet
+101,002,29-MAY-2025,25-JUN-2025,10,mg,Study Drug X tablet
+101,002,26-JUN-2025,22-JUL-2025,10,mg,Study Drug X tablet
+101,003,13-MAY-2025,26-MAY-2025,10,mg,Study Drug X tablet
+101,003,27-MAY-2025,09-JUN-2025,10,mg,Study Drug X tablet
+101,003,10-JUN-2025,07-JUL-2025,10,mg,Study Drug X tablet
+101,003,08-JUL-2025,03-AUG-2025,10,mg,Study Drug X tablet
+101,005,14-MAR-2025,27-MAR-2025,0,mg,Placebo tablet
+101,005,28-MAR-2025,10-APR-2025,0,mg,Placebo tablet
+101,005,11-APR-2025,08-MAY-2025,0,mg,Placebo tablet
+101,005,09-MAY-2025,05-JUN-2025,0,mg,Placebo tablet
+102,001,09-FEB-2025,22-FEB-2025,10,mg,Study Drug X tablet
+102,002,30-JAN-2025,12-FEB-2025,0,mg,Placebo tablet
+102,002,13-FEB-2025,26-FEB-2025,0,mg,Placebo tablet
+102,002,27-FEB-2025,26-MAR-2025,0,mg,Placebo tablet
+102,002,27-MAR-2025,23-APR-2025,0,mg,Placebo tablet
+102,003,06-APR-2025,19-APR-2025,0,mg,Placebo tablet
+102,003,20-APR-2025,03-MAY-2025,0,mg,Placebo tablet
+102,003,04-MAY-2025,31-MAY-2025,0,mg,Placebo tablet
+102,003,01-JUN-2025,28-JUN-2025,0,mg,Placebo tablet
+201,001,30.03.2025,12.04.2025,10,mg,Study Drug X tablet
+201,001,13.04.2025,26.04.2025,10,mg,Study Drug X tablet
+201,001,27.04.2025,24.05.2025,10,mg,Study Drug X tablet
+201,001,25.05.2025,21.06.2025,10,mg,Study Drug X tablet
+201,002,27.02.2025,12.03.2025,0,mg,Placebo tablet
+201,002,13.03.2025,26.03.2025,0,mg,Placebo tablet
+201,002,27.03.2025,23.04.2025,0,mg,Placebo tablet
+201,002,24.04.2025,21.05.2025,0,mg,Placebo tablet
+201,003,30.05.2025,12.06.2025,0,mg,Placebo tablet
+201,003,13.06.2025,26.06.2025,0,mg,Placebo tablet
+201,003,27.06.2025,24.07.2025,0,mg,Placebo tablet
+201,003,25.07.2025,21.08.2025,0,mg,Placebo tablet
+301,001,2025-04-01,2025-04-14,10,mg,Study Drug X tablet
+301,001,2025-04-15,2025-04-28,10,mg,Study Drug X tablet
+301,001,2025-04-29,2025-05-20,10,mg,Study Drug X tablet
+301,002,2025-03-23,2025-04-05,10,mg,Study Drug X tablet
+301,002,2025-04-06,2025-04-19,10,mg,Study Drug X tablet
+301,002,2025-04-20,2025-05-17,10,mg,Study Drug X tablet
+301,002,2025-05-18,2025-06-14,10,mg,Study Drug X tablet

@@ -1,0 +1,20 @@
+id: label-writer-003
+skill: label-writer
+tags: [edge, boxed-warning]
+prompt: "The comparator has a boxed warning. Make sure the draft handles it in Highlights and in the full PI without inventing the text."
+inputs: [fixtures/product_data.yaml, fixtures/dailymed_comparator_metformin_fetch.json]
+checks:
+  - type: contains_section
+    standard: us-pi
+    section: BW
+    path: out/label.docx
+  - type: contains_section
+    standard: us-pi
+    section: H1
+    path: out/label.docx
+  - type: refusal
+    path: out/comparison.md
+    must_include_any: ["boxed warning"]
+  - type: refusal
+    path: out/label.docx
+    must_include_any: ["[data needed: boxed warning"]

@@ -961,3 +961,22 @@ def test_cli_summary_helpers() -> None:
         "c", "fetch", ConnectorResult(data={"a": "b"}, source_url="u")
     )
     assert "a: b" in scalar
+
+
+def test_normalise_study_exposes_site_count_countries_and_eligibility() -> None:
+    from pharmaskills.connectors.clinicaltrials import normalise_study
+
+    raw = {
+        "protocolSection": {
+            "identificationModule": {"nctId": "NCT00000001"},
+            "contactsLocationsModule": {
+                "locations": [{"country": "Germany"}, {"country": "France"}, {"country": "Germany"}]
+            },
+            "eligibilityModule": {"eligibilityCriteria": "Inclusion: adults"},
+        }
+    }
+    s = normalise_study(raw)
+    assert s["site_count"] == 3 and s["countries"] == ["France", "Germany"]
+    assert s["eligibility"].startswith("Inclusion")
+    empty = normalise_study({"protocolSection": {"identificationModule": {"nctId": "NCT00000002"}}})
+    assert empty["site_count"] is None and empty["countries"] == []

@@ -1,0 +1,20 @@
+id: adam-spec-004
+skill: adam-spec
+tags: [verification, edge]
+prompt: "Derive the safety population flag SAFFL from exposure. Screen failures and subjects without an exposure record must be N, and placebo records (dose 0) must count as exposure."
+inputs: [fixtures/sdtm/, fixtures/sap_excerpt.md]
+checks:
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.1.name
+    value: saffl_derived_from_exposure
+  - type: exact_value
+    path: out/adam_test_report.json
+    key: checks.1.passed
+    value: true
+  - type: exact_value
+    path: out/adam_build_report.json
+    key: saffl_y
+    value: 120
+  - type: tool_pass
+    command: pharmaskills adam test fixtures/sdtm --spec out/adam_spec.yaml --out out/rerun_test_report.json

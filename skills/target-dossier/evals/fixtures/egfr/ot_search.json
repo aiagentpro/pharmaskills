@@ -1,0 +1,36 @@
+{
+ "connector": "opentargets",
+ "data": {
+  "hits": [
+   {
+    "description": "epidermal growth factor receptor",
+    "entity": "target",
+    "id": "ENSG00000146648",
+    "name": "EGFR"
+   },
+   {
+    "description": "EGFR antisense RNA 1",
+    "entity": "target",
+    "id": "ENSG00000224057",
+    "name": "EGFR-AS1"
+   },
+   {
+    "description": "EGFR pathway substrate 8, signaling adaptor",
+    "entity": "target",
+    "id": "ENSG00000151491",
+    "name": "EPS8"
+   }
+  ],
+  "total": 13
+ },
+ "meta": {
+  "citations": [
+   "ENSG00000146648",
+   "ENSG00000224057",
+   "ENSG00000151491"
+  ],
+  "platform_release": "26.09 (API 26.9.0)"
+ },
+ "retrieved_at": "2026-10-14T15:01:39+00:00",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

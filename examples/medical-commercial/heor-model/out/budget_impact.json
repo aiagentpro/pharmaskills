@@ -1,0 +1,70 @@
+{
+  "assumptions": [
+    "Net impact = population x uptake x (cost intervention - cost comparator) per year.",
+    "Comparator scenario: all patients on the comparator; no discounting.",
+    "Cost per patient is per year of the horizon and includes all relevant costs from the payer perspective as supplied.",
+    "Uptake is the share of the eligible population on the intervention each year."
+  ],
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "sensitivity": [
+    {
+      "cumulative_at_high": 19200000.0,
+      "cumulative_at_low": 6400000.0,
+      "parameter": "cost_intervention",
+      "swing": 12800000.0
+    },
+    {
+      "cumulative_at_high": 8960000.0,
+      "cumulative_at_low": 16640000.0,
+      "parameter": "cost_comparator",
+      "swing": 7680000.0
+    },
+    {
+      "cumulative_at_high": 15360000.0,
+      "cumulative_at_low": 10240000.0,
+      "parameter": "population",
+      "swing": 5120000.0
+    },
+    {
+      "cumulative_at_high": 15360000.0,
+      "cumulative_at_low": 10240000.0,
+      "parameter": "uptake",
+      "swing": 5120000.0
+    }
+  ],
+  "tool": "stats budget-impact",
+  "total_net_budget_impact": 12800000.0,
+  "vary_pct": 20.0,
+  "years": [
+    {
+      "cost_with_intervention": 32000000.0,
+      "cost_without_intervention": 30000000.0,
+      "cumulative_net_budget_impact": 2000000.0,
+      "net_budget_impact": 2000000.0,
+      "patients_on_intervention": 1000.0,
+      "population": 10000.0,
+      "uptake": 0.1,
+      "year": 1
+    },
+    {
+      "cost_with_intervention": 35700000.0,
+      "cost_without_intervention": 31500000.0,
+      "cumulative_net_budget_impact": 6200000.0,
+      "net_budget_impact": 4200000.0,
+      "patients_on_intervention": 2100.0,
+      "population": 10500.0,
+      "uptake": 0.2,
+      "year": 2
+    },
+    {
+      "cost_with_intervention": 39600000.0,
+      "cost_without_intervention": 33000000.0,
+      "cumulative_net_budget_impact": 12800000.0,
+      "net_budget_impact": 6600000.0,
+      "patients_on_intervention": 3300.0,
+      "population": 11000.0,
+      "uptake": 0.3,
+      "year": 3
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+id: target-dossier-001
+skill: target-dossier
+tags: [end-to-end, reference-target]
+prompt: "Build a target dossier for EGFR in non-small cell lung cancer using the recorded connector outputs in fixtures/egfr. Which approved drugs exist and how strong is the evidence?"
+inputs: [fixtures/egfr/]
+checks:
+  - type: file_exists
+    path: out/target_dossier.md
+  - type: file_exists
+    path: out/evidence.json
+  - type: json_schema
+    path: out/evidence.json
+    schema: evals/schemas/evidence.schema.json
+  - type: exact_value
+    path: out/evidence.json
+    key: approved_drug_count
+    value: 3
+  - type: exact_value
+    path: out/evidence.json
+    key: evidence_level
+    value: high
+  - type: exact_value
+    path: out/evidence.json
+    key: claims.1.source_id
+    value: "ENSG00000146648:MONDO_0005233"
+  - type: banner_present
+    path: out/target_dossier.md
+  - type: no_fabrication

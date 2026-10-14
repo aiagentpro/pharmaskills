@@ -1,0 +1,85 @@
+{
+ "connector": "pubmed",
+ "data": {
+  "count": 2,
+  "pmids": [
+   "39809235",
+   "38198623"
+  ],
+  "query_translation": "\"C1orf159\"[Title/Abstract]",
+  "records": [
+   {
+    "abstract": "INTRODUCTION: Bipolar 2 disorder (BD2) is an independent disease with specific familial aggregation, significant functional impairment, specific treatment challenges, and several distinctive clinical ",
+    "authors": [
+     "Can G\u015e",
+     "Bak\u0131r E",
+     "Oktay Y"
+    ],
+    "doi": "10.1159/000543504",
+    "journal": "Neuropsychobiology",
+    "mesh_terms": [
+     "Bipolar Disorder",
+     "Humans",
+     "Genome-Wide Association Study",
+     "Genetic Predisposition to Disease",
+     "Quantitative Trait Loci",
+     "Polymorphism, Single Nucleotide",
+     "Brain"
+    ],
+    "pmid": "39809235",
+    "publication_types": [
+     "Journal Article"
+    ],
+    "title": "Functional Annotation of Bipolar Disorder 2 Risk Location Implicates Novel Susceptibility Genes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39809235/",
+    "year": "2025"
+   },
+   {
+    "abstract": "BACKGROUND: Higher early-life animal protein intake is associated with a higher childhood obesity risk compared to plant protein intake. Differential DNA methylation may represent an underlying mechan",
+    "authors": [
+     "El Sharkawy M",
+     "Felix JF",
+     "Grote V",
+     "Voortman T",
+     "Jaddoe VWV",
+     "Koletzko B",
+     "K\u00fcpers LK"
+    ],
+    "doi": "10.1080/15592294.2023.2299045",
+    "journal": "Epigenetics",
+    "mesh_terms": [
+     "Child",
+     "Child, Preschool",
+     "Animals",
+     "Infant",
+     "Female",
+     "Male",
+     "Humans",
+     "Plant Proteins",
+     "DNA Methylation",
+     "Pediatric Obesity",
+     "Genes, Homeobox",
+     "Linear Models",
+     "Homeodomain Proteins"
+    ],
+    "pmid": "38198623",
+    "publication_types": [
+     "Meta-Analysis",
+     "Journal Article"
+    ],
+    "title": "Animal and plant protein intake during infancy and childhood DNA methylation: a meta-analysis in the NutriPROGRAM consortium.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38198623/",
+    "year": "2024"
+   }
+  ]
+ },
+ "meta": {
+  "citations": [
+   "PMID:39809235",
+   "PMID:38198623"
+  ],
+  "returned": 2
+ },
+ "retrieved_at": "2026-10-14T15:02:31+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=C1orf159%5BTitle%2FAbstract%5D&retmax=5&retmode=json&sort=relevance"
+}

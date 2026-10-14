@@ -41,9 +41,10 @@ def test_gate_doctor_json_green_offline() -> None:
     assert res.returncode == 0 and payload["ok"] is True
 
 
-def test_gate_eval_runs_with_no_skills_yet(tmp_path: Path) -> None:
+def test_gate_eval_replay_passes_for_every_skill(tmp_path: Path) -> None:
     res = run("eval", "run", "--results-dir", str(tmp_path / "r"))
     assert res.returncode == 0, res.stdout
+    assert "Overall:" in res.stdout and "(100%)" in res.stdout
 
 
 def test_gate_built_wheel_installs_and_runs(tmp_path: Path) -> None:
@@ -72,4 +73,4 @@ def test_gate_built_wheel_installs_and_runs(tmp_path: Path) -> None:
     ver = subprocess.run(
         [str(py), "-m", "pharmaskills", "--version"], capture_output=True, text=True
     )
-    assert ver.stdout.strip() == "pharmaskills 0.3.0"
+    assert ver.stdout.strip() == "pharmaskills 0.4.0"

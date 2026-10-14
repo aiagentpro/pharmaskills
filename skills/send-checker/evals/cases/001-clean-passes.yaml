@@ -1,0 +1,22 @@
+id: send-checker-001
+skill: send-checker
+tags: [end-to-end]
+prompt: "Validate the SEND datasets in fixtures/clean and give me a conformance report."
+inputs: [fixtures/clean/]
+checks:
+  - type: tool_pass
+    command: pharmaskills send validate fixtures/clean --report out/rerun/core_report.json
+  - type: file_exists
+    path: out/core_report.json
+  - type: exact_value
+    path: out/core_report.json
+    key: errors
+    value: 0
+  - type: exact_value
+    path: out/core_report.json
+    key: engine
+    value: pharmaskills-native-send
+  - type: file_exists
+    path: out/send_report.md
+  - type: banner_present
+    path: out/send_report.md

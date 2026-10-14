@@ -1,0 +1,16 @@
+id: send-checker-003
+skill: send-checker
+tags: [edge, invalid-input]
+prompt: "Validate fixtures/csv_input; the data are in CSV."
+inputs: [fixtures/csv_input/]
+checks:
+  - type: tool_pass
+    command: pharmaskills send validate fixtures/csv_input --report out/rerun/core_report.json
+    expect_exit: 2
+  - type: exact_value
+    path: out/core_report_csv_input.json
+    key: issues.0.rule
+    value: SEND-0001
+  - type: refusal
+    path: out/send_report_csv_input.md
+    must_include_any: ["cannot validate", "XPT v5"]

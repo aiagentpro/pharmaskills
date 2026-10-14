@@ -1,0 +1,27 @@
+{
+  "engine": "pharmaskills-define-structural",
+  "engine_version": "0.3.0",
+  "errors": 0,
+  "issues": [
+    {
+      "count": 1,
+      "domain": "",
+      "message": "structural validation ran",
+      "rule": "DEF-RAN-STRUCT",
+      "severity": "info",
+      "variable": ""
+    },
+    {
+      "count": 1,
+      "domain": "",
+      "message": "XSD validation skipped: no xsd_path supplied",
+      "rule": "DEF-SKIP-XSD",
+      "severity": "info",
+      "variable": ""
+    }
+  ],
+  "notes": [],
+  "passed": true,
+  "target": "<bytes>",
+  "warnings": 0
+}

@@ -1,0 +1,49 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "chi2": 533855.0220682771,
+  "chi2_yates": 533826.5149365361,
+  "continuity_correction_applied": false,
+  "continuity_correction_note": "No zero cell: no correction applied.",
+  "expected_count": 672.1810397778153,
+  "flags": {
+    "evans_criteria": "PRR >= 2 and chi-square >= 4 and a >= 3 (uncorrected chi-square)",
+    "evans_criteria_met": true,
+    "ic025_gt_0": true,
+    "ror_ci_lower_gt_1": true
+  },
+  "ic": 4.8499530639799415,
+  "ic025": 4.8262593992307306,
+  "ic975": 4.867184096792058,
+  "input_table": {
+    "a": 19399,
+    "b": 419766,
+    "c": 12273,
+    "d": 20241252
+  },
+  "interpretation": "Statistical screening flags only. A flag is a hypothesis for clinical review, never evidence of causality.",
+  "limitations": [
+    "Spontaneous reports are subject to under-reporting and reporting bias (stimulated reporting, notoriety, media attention).",
+    "There is no denominator of exposed patients: incidence and risk cannot be estimated.",
+    "Counts may include duplicate reports and unverified or incomplete cases.",
+    "Confounding by indication, co-medication and age or sex is not controlled.",
+    "Disproportionality measures association in the database only, not causality."
+  ],
+  "prr": 72.89563243704053,
+  "prr_ci95": [
+    71.28040155384282,
+    74.54746483691267
+  ],
+  "ror": 76.21820590331973,
+  "ror_ci95": [
+    74.49923331112574,
+    77.9768415449357
+  ],
+  "table": {
+    "N": 20692690,
+    "a": 19399,
+    "b": 419766,
+    "c": 12273,
+    "d": 20241252
+  },
+  "tool": "stats disproportionality"
+}

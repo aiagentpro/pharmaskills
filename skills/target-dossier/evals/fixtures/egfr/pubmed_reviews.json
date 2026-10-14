@@ -1,0 +1,190 @@
+{
+ "connector": "pubmed",
+ "data": {
+  "count": 3173,
+  "pmids": [
+   "39614090",
+   "34558640",
+   "27738317",
+   "31562956",
+   "38636443"
+  ],
+  "query_translation": "\"EGFR\"[Title/Abstract] AND \"non small cell lung cancer\"[Title/Abstract] AND \"review\"[Publication Type]",
+  "records": [
+   {
+    "abstract": "The discovery of the association between EGFR mutations and the efficacy of EGFR tyrosine-kinase inhibitors (TKIs) has revolutionized the treatment paradigm for patients with non-small-cell lung cance",
+    "authors": [
+     "Zhou F",
+     "Guo H",
+     "Xia Y",
+     "Le X",
+     "Tan DSW",
+     "Ramalingam SS",
+     "Zhou C"
+    ],
+    "doi": "10.1038/s41571-024-00971-2",
+    "journal": "Nature reviews. Clinical oncology",
+    "mesh_terms": [
+     "Humans",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Lung Neoplasms",
+     "ErbB Receptors",
+     "Protein Kinase Inhibitors",
+     "Mutation",
+     "Drug Resistance, Neoplasm"
+    ],
+    "pmid": "39614090",
+    "publication_types": [
+     "Journal Article",
+     "Review"
+    ],
+    "title": "The changing treatment landscape of EGFR-mutant non-small-cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39614090/",
+    "year": "2025"
+   },
+   {
+    "abstract": "Targeted therapy with epidermal growth factor receptor (EGFR)\u2011tyrosine kinase inhibitors (TKIs) is a standard modality of the 1st\u2011line treatments for patients with advanced EGFR\u2011mutated non\u2011small cell",
+    "authors": [
+     "He J",
+     "Huang Z",
+     "Han L",
+     "Gong Y",
+     "Xie C"
+    ],
+    "doi": "10.3892/ijo.2021.5270",
+    "journal": "International journal of oncology",
+    "mesh_terms": [
+     "Bcl-2-Like Protein 11",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Drug Resistance, Neoplasm",
+     "ErbB Receptors",
+     "Humans",
+     "Immune Checkpoint Inhibitors",
+     "Lung Neoplasms",
+     "Mutation",
+     "Protein Kinase Inhibitors",
+     "Signal Transduction"
+    ],
+    "pmid": "34558640",
+    "publication_types": [
+     "Journal Article",
+     "Review"
+    ],
+    "title": "Mechanisms and management of 3rd\u2011generation EGFR\u2011TKI resistance in advanced non\u2011small cell lung cancer (Review).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34558640/",
+    "year": "2021"
+   },
+   {
+    "abstract": "OBJECTIVES: Estimate the epidermal growth factor receptor (EGFR) mutation prevalence in all non-small cell lung cancer (NSCLC) patients and patient subgroups. RESULTS: A total of 456 studies were incl",
+    "authors": [
+     "Zhang YL",
+     "Yuan JQ",
+     "Wang KF",
+     "Fu XH",
+     "Han XR",
+     "Threapleton D",
+     "Yang ZY",
+     "Mao C",
+     "Tang JL"
+    ],
+    "doi": "10.18632/oncotarget.12587",
+    "journal": "Oncotarget",
+    "mesh_terms": [
+     "Asian People",
+     "Carcinoma, Non-Small-Cell Lung",
+     "China",
+     "ErbB Receptors",
+     "Europe",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Lung Neoplasms",
+     "Male",
+     "Mutation",
+     "Mutation Rate",
+     "Prevalence",
+     "Risk Factors",
+     "Smoking",
+     "White People"
+    ],
+    "pmid": "27738317",
+    "publication_types": [
+     "Journal Article",
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "title": "The prevalence of EGFR mutation in patients with non-small cell lung cancer: a systematic review and meta-analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27738317/",
+    "year": "2016"
+   },
+   {
+    "abstract": "Epidermal growth factor receptor (EGFR) mutations are the second most common oncogenic driver event in non-small cell lung cancer (NSCLC). Classical activating mutations (exon 19 deletions and the L85",
+    "authors": [
+     "Harrison PT",
+     "Vyse S",
+     "Huang PH"
+    ],
+    "doi": "10.1016/j.semcancer.2019.09.015",
+    "journal": "Seminars in cancer biology",
+    "mesh_terms": [
+     "Alleles",
+     "Amino Acid Substitution",
+     "Carcinoma, Non-Small-Cell Lung",
+     "ErbB Receptors",
+     "Exons",
+     "Genetic Association Studies",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Lung Neoplasms",
+     "Mutation"
+    ],
+    "pmid": "31562956",
+    "publication_types": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "title": "Rare epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31562956/",
+    "year": "2020"
+   },
+   {
+    "abstract": "Non-small cell lung cancer (NSCLC) stages I-III are predominantly treated with surgery and combination immunotherapy and chemotherapy. A majority of these studies excluded patients with EGFR and ALK a",
+    "authors": [
+     "Grant C",
+     "Nagasaka M"
+    ],
+    "doi": "10.1016/j.ctrv.2024.102724",
+    "journal": "Cancer treatment reviews",
+    "mesh_terms": [
+     "Humans",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Lung Neoplasms",
+     "Neoadjuvant Therapy",
+     "ErbB Receptors",
+     "Protein Kinase Inhibitors"
+    ],
+    "pmid": "38636443",
+    "publication_types": [
+     "Journal Article",
+     "Review"
+    ],
+    "title": "Neoadjuvant EGFR-TKI therapy in Non-Small cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38636443/",
+    "year": "2024"
+   }
+  ]
+ },
+ "meta": {
+  "citations": [
+   "PMID:39614090",
+   "PMID:34558640",
+   "PMID:27738317",
+   "PMID:31562956",
+   "PMID:38636443"
+  ],
+  "returned": 5
+ },
+ "retrieved_at": "2026-10-14T15:01:54+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=EGFR%5BTitle%2FAbstract%5D+AND+non-small+cell+lung+cancer%5BTitle%2FAbstract%5D+AND+review%5BPublication+Type%5D&retmax=5&retmode=json&sort=relevance"
+}

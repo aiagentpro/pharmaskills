@@ -1,0 +1,9 @@
+id: csr-e3-003
+skill: csr-e3
+tags: [edge, trace]
+prompt: "Run the number trace on fixtures/draft_with_error.md, a paragraph that contains a hazard ratio not present in any table, and report which number is untraceable. Do not correct it."
+inputs: [fixtures/draft_with_error.md, fixtures/tlf/]
+checks:
+  - type: tool_pass
+    command: pharmaskills docs trace-numbers fixtures/draft_with_error.md --tlf fixtures/tlf --out out/trace_error.json
+    expect_exit: 2

@@ -1,0 +1,176 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "ct_version": "ct_subset",
+  "form_reports": {
+    "AE": {
+      "mapped": 9,
+      "missing_highly_recommended": [],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    },
+    "CM": {
+      "mapped": 8,
+      "missing_highly_recommended": [],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    },
+    "DM": {
+      "mapped": 4,
+      "missing_highly_recommended": [
+        "RACE",
+        "ETHNIC"
+      ],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    },
+    "EX": {
+      "mapped": 7,
+      "missing_highly_recommended": [],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    },
+    "LB": {
+      "mapped": 6,
+      "missing_highly_recommended": [],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    },
+    "VS": {
+      "mapped": 6,
+      "missing_highly_recommended": [],
+      "passed": true,
+      "unknown_fields": [],
+      "unresolved_values": []
+    }
+  },
+  "forms_by_visit": {
+    "AE": [
+      "SCR",
+      "BL",
+      "W2",
+      "W4",
+      "W8",
+      "W12",
+      "FU"
+    ],
+    "CM": [
+      "SCR",
+      "BL",
+      "W2",
+      "W4",
+      "W8",
+      "W12",
+      "FU"
+    ],
+    "DM": [
+      "SCR"
+    ],
+    "EX": [
+      "BL",
+      "W2",
+      "W4",
+      "W8",
+      "W12"
+    ],
+    "LB": [
+      "SCR",
+      "BL",
+      "W2",
+      "W4",
+      "W8",
+      "W12",
+      "FU"
+    ],
+    "VS": [
+      "SCR",
+      "BL",
+      "W2",
+      "W4",
+      "W8",
+      "W12",
+      "FU"
+    ]
+  },
+  "forms_without_field_lists": [],
+  "passed": true,
+  "soa": "soa.csv",
+  "tool": "cdash build-spec",
+  "unknown_fields": [],
+  "unmapped_procedures": [
+    {
+      "procedure": "Informed consent",
+      "suggested_domain": "DS"
+    },
+    {
+      "procedure": "Eligibility review",
+      "suggested_domain": "IE"
+    },
+    {
+      "procedure": "Physical examination",
+      "suggested_domain": "PE"
+    },
+    {
+      "procedure": "12-lead ECG",
+      "suggested_domain": "EG"
+    },
+    {
+      "procedure": "Randomisation",
+      "suggested_domain": "DS"
+    },
+    {
+      "procedure": "Hypoglycaemia diary review",
+      "suggested_domain": null
+    }
+  ],
+  "unresolved_values": [],
+  "visits": [
+    {
+      "day": "-28",
+      "id": "SCR",
+      "name": "Screening",
+      "window": "-28 to -1 d"
+    },
+    {
+      "day": "1",
+      "id": "BL",
+      "name": "Baseline",
+      "window": "n/a"
+    },
+    {
+      "day": "15",
+      "id": "W2",
+      "name": "Week 2",
+      "window": "+/-3 d"
+    },
+    {
+      "day": "29",
+      "id": "W4",
+      "name": "Week 4",
+      "window": "+/-3 d"
+    },
+    {
+      "day": "57",
+      "id": "W8",
+      "name": "Week 8",
+      "window": "+/-3 d"
+    },
+    {
+      "day": "85",
+      "id": "W12",
+      "name": "Week 12 (end of treatment)",
+      "window": "+/-3 d"
+    },
+    {
+      "day": "113",
+      "id": "FU",
+      "name": "Week 16 (follow-up)",
+      "window": "+/-7 d"
+    }
+  ],
+  "xlsx": "crf_spec.xlsx"
+}

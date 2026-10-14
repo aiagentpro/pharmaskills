@@ -1,0 +1,27 @@
+id: heor-model-002
+skill: heor-model
+tags: [verification, accuracy]
+prompt: "Check the ICER for Drug A versus standard care by hand: costs 30000 and 12000, QALYs 2.60 and 2.10."
+inputs: [fixtures/heor_inputs.yaml]
+checks:
+  - type: exact_value
+    path: out/icer_two_strategies.json
+    key: icer
+    value: 36000
+    tolerance: 0.001
+  - type: exact_value
+    path: out/icer_two_strategies.json
+    key: incremental_cost
+    value: 18000
+  - type: exact_value
+    path: out/icer_two_strategies.json
+    key: incremental_effect
+    value: 0.5
+  - type: exact_value
+    path: out/icer_two_strategies.json
+    key: classification
+    value: northeast
+  - type: exact_value
+    path: out/icer_two_strategies.json
+    key: net_monetary_benefit
+    value: 7000

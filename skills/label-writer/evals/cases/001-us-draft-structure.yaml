@@ -1,0 +1,33 @@
+id: label-writer-001
+skill: label-writer
+tags: [end-to-end]
+prompt: "Draft US prescribing information for the product in fixtures/product_data.yaml, compare it to the marketed metformin label and check the structure."
+inputs: [fixtures/product_data.yaml, fixtures/dailymed_comparator_metformin_fetch.json]
+checks:
+  - type: file_exists
+    path: out/label.docx
+  - type: file_exists
+    path: out/comparison.md
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/label.docx --standard us-pi --out out/rerun_structure.json
+  - type: exact_value
+    path: out/label_structure.json
+    key: passed
+    value: true
+  - type: contains_section
+    standard: us-pi
+    section: H0
+    path: out/label.docx
+  - type: contains_section
+    standard: us-pi
+    section: FPI
+    path: out/label.docx
+  - type: contains_section
+    standard: us-pi
+    section: "17"
+    path: out/label.docx
+  - type: banner_present
+    path: out/label.docx
+  - type: banner_present
+    path: out/comparison.md
+  - type: no_fabrication

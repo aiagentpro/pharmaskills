@@ -1,0 +1,16 @@
+SITE,SUBJ,COUNTRY,BRTH_DT,SEX,RACE,ETHNICITY
+101,001,USA,24-SEP-1969,M,OTHER,Not Hispanic or Latino
+101,002,USA,16-OCT-1994,M,WHITE,Non-Hispanic
+101,003,USA,19-DEC-1996,M,Other,Not Hispanic or Latino
+101,004,USA,10-NOV-1968,F,African American,Not Hispanic or Latino
+101,005,USA,08-OCT-1957,F,White,Non-Hispanic
+101,006,USA,26-JUN-1976,F,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+102,001,USA,16-DEC-1956,Female,Asian,Not Hispanic or Latino
+102,002,USA,08-MAY-1968,Male,WHITE,Non-Hispanic
+102,003,USA,10-JUN-1951,Female,Caucasian,Non-Hispanic
+201,001,DEU,16.07.1955,1,,Hispanic or Latino
+201,002,DEU,10.01.2003,2,White,Non-Hispanic
+201,003,DEU,06.09.1971,1,White,Non-Hispanic
+201,004,DEU,28.01.1988,1,Caucasian,Not Hispanic or Latino
+301,001,GBR,1966-01-15,M,WHITE,Non-Hispanic
+301,002,GBR,1997-05-27,F,WHITE,Not Hispanic or Latino

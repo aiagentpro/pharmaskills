@@ -1,0 +1,132 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.3.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "method": {
+    "auc": "linear-up log-down trapezoidal",
+    "aucinf": "AUClast + Clast_observed / lambda_z",
+    "blq_rule": "default",
+    "blq_rule_text": "default: BLQ before first quantifiable = 0, BLQ after first quantifiable dropped; zero: all 0; drop: all dropped; half-lloq: LLOQ/2",
+    "lambda_z": "best adjusted R-squared over last n >= 3 post-Tmax points; Cmax point excluded; larger set preferred within 1e-4",
+    "lloq": null
+  },
+  "results_csv": "examples/preclinical/pk-nca/out/sparse/nca_results.csv",
+  "subjects": [
+    {
+      "auc_extrap_pct": 14.043090623899543,
+      "aucinf": 32.5349729894109,
+      "auclast": 27.966057248046692,
+      "cl": 3.073615583837946,
+      "cl_label": "CL",
+      "clast": 1.2,
+      "cmax": 8.0,
+      "dose": 100.0,
+      "flags": [],
+      "lambda_z": 0.2626443707718056,
+      "lambda_z_n_points": 3,
+      "lambda_z_r2_adj": 0.975789040955205,
+      "lambda_z_times": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "n_obs": 6,
+      "route": "iv",
+      "subject": "A",
+      "t_half": 2.639109220285461,
+      "tlast": 8.0,
+      "tmax": 1.0,
+      "vz": 11.702575519916277,
+      "vz_label": "Vz"
+    },
+    {
+      "aucinf": null,
+      "auclast": 3.75,
+      "cl": null,
+      "cl_label": "CL",
+      "clast": 7.0,
+      "cmax": 7.0,
+      "dose": 100.0,
+      "flags": [
+        "lambda_z not estimable (fewer than 3 terminal points)"
+      ],
+      "lambda_z": null,
+      "lambda_z_n_points": null,
+      "lambda_z_r2_adj": null,
+      "lambda_z_times": [],
+      "n_obs": 3,
+      "route": "iv",
+      "subject": "B",
+      "t_half": null,
+      "tlast": 1.0,
+      "tmax": 1.0,
+      "vz": null,
+      "vz_label": "Vz"
+    }
+  ],
+  "summary": {
+    "aucinf": {
+      "geo_cv_pct": null,
+      "geo_mean": 32.53497298941091,
+      "mean": 32.5349729894109,
+      "median": 32.5349729894109,
+      "n": 1,
+      "sd": null
+    },
+    "auclast": {
+      "geo_cv_pct": 255.48251556153198,
+      "geo_mean": 10.240737994899348,
+      "mean": 15.858028624023346,
+      "median": 15.858028624023346,
+      "n": 2,
+      "sd": 17.12333829369546
+    },
+    "cl": {
+      "geo_cv_pct": null,
+      "geo_mean": 3.073615583837946,
+      "mean": 3.073615583837946,
+      "median": 3.073615583837946,
+      "n": 1,
+      "sd": null
+    },
+    "cmax": {
+      "geo_cv_pct": 9.463179279520809,
+      "geo_mean": 7.483314773547881,
+      "mean": 7.5,
+      "median": 7.5,
+      "n": 2,
+      "sd": 0.7071067811865476
+    },
+    "lambda_z": {
+      "geo_cv_pct": null,
+      "geo_mean": 0.2626443707718056,
+      "mean": 0.2626443707718056,
+      "median": 0.2626443707718056,
+      "n": 1,
+      "sd": null
+    },
+    "t_half": {
+      "geo_cv_pct": null,
+      "geo_mean": 2.639109220285461,
+      "mean": 2.639109220285461,
+      "median": 2.639109220285461,
+      "n": 1,
+      "sd": null
+    },
+    "tmax": {
+      "geo_cv_pct": 0.0,
+      "geo_mean": 1.0,
+      "mean": 1.0,
+      "median": 1.0,
+      "n": 2,
+      "sd": 0.0
+    },
+    "vz": {
+      "geo_cv_pct": null,
+      "geo_mean": 11.702575519916278,
+      "mean": 11.702575519916277,
+      "median": 11.702575519916277,
+      "n": 1,
+      "sd": null
+    }
+  },
+  "tool": "stats nca"
+}
