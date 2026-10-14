@@ -27,6 +27,12 @@ runner = CliRunner()
 
 
 # ------------------------------------------------------------------ standards YAML
+@pytest.fixture(autouse=True)
+def _run_in_tmp(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Commands default their report to the working directory; keep it out of the repo."""
+    monkeypatch.chdir(tmp_path)
+
+
 @pytest.mark.parametrize("sid", ["ib", "icf", "pbrer", "dsur", "us-pi", "smpc"])
 def test_new_standards_load_cited_and_ascii(sid: str) -> None:
     std = load_standard(sid)
