@@ -1,0 +1,55 @@
+# Structure of US prescribing information in the Physician Labeling Rule format, written for this
+# project from the public section lists of 21 CFR 201.56, 201.57 and 201.80. No regulatory text
+# is reproduced. Highlights ids start with H; the full prescribing information uses numbers 1 to 17.
+# UNSURE: optional subsection lists under 8 and 12 vary by product; only the common ones are
+# modelled and others are marked optional.
+id: us-pi
+title: US prescribing information (PLR format)
+version: "21 CFR 201.56, 201.57"
+citation_prefix: 21 CFR 201.57
+source_url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-B
+sections:
+  - {id: "H0", title: "Highlights of prescribing information", citation: "21 CFR 201.57(a)"}
+  - {id: "H1", title: "Highlights: Boxed warning", required: false, parent: "H0", citation: "21 CFR 201.57(a)(4)"}
+  - {id: "H2", title: "Highlights: Recent major changes", required: false, parent: "H0", citation: "21 CFR 201.57(a)(5)"}
+  - {id: "H3", title: "Highlights: Indications and usage", parent: "H0", citation: "21 CFR 201.57(a)(6)"}
+  - {id: "H4", title: "Highlights: Dosage and administration", parent: "H0", citation: "21 CFR 201.57(a)(7)"}
+  - {id: "H5", title: "Highlights: Dosage forms and strengths", parent: "H0", citation: "21 CFR 201.57(a)(8)"}
+  - {id: "H6", title: "Highlights: Contraindications", parent: "H0", citation: "21 CFR 201.57(a)(9)"}
+  - {id: "H7", title: "Highlights: Warnings and precautions", parent: "H0", citation: "21 CFR 201.57(a)(10)"}
+  - {id: "H8", title: "Highlights: Adverse reactions", parent: "H0", citation: "21 CFR 201.57(a)(11)"}
+  - {id: "H9", title: "Highlights: Drug interactions", required: false, parent: "H0", citation: "21 CFR 201.57(a)(12)"}
+  - {id: "H10", title: "Highlights: Use in specific populations", required: false, parent: "H0", citation: "21 CFR 201.57(a)(13)"}
+  - {id: "FPI", title: "Full prescribing information: contents", citation: "21 CFR 201.57(b)"}
+  - {id: "BW", title: "Boxed warning", required: false, citation: "21 CFR 201.57(c)(1)"}
+  - {id: "1", title: "Indications and usage"}
+  - {id: "2", title: "Dosage and administration"}
+  - {id: "3", title: "Dosage forms and strengths"}
+  - {id: "4", title: "Contraindications"}
+  - {id: "5", title: "Warnings and precautions"}
+  - {id: "6", title: "Adverse reactions"}
+  - {id: "6.1", title: "Clinical trials experience", parent: "6"}
+  - {id: "6.2", title: "Postmarketing experience", parent: "6", required: false}
+  - {id: "7", title: "Drug interactions", required: false}
+  - {id: "8", title: "Use in specific populations"}
+  - {id: "8.1", title: "Pregnancy", parent: "8"}
+  - {id: "8.2", title: "Lactation", parent: "8"}
+  - {id: "8.3", title: "Females and males of reproductive potential", parent: "8", required: false}
+  - {id: "8.4", title: "Pediatric use", parent: "8"}
+  - {id: "8.5", title: "Geriatric use", parent: "8"}
+  - {id: "9", title: "Drug abuse and dependence", required: false}
+  - {id: "10", title: "Overdosage"}
+  - {id: "11", title: "Description"}
+  - {id: "12", title: "Clinical pharmacology"}
+  - {id: "12.1", title: "Mechanism of action", parent: "12"}
+  - {id: "12.2", title: "Pharmacodynamics", parent: "12"}
+  - {id: "12.3", title: "Pharmacokinetics", parent: "12"}
+  - {id: "12.4", title: "Microbiology", parent: "12", required: false}
+  - {id: "12.5", title: "Pharmacogenomics", parent: "12", required: false}
+  - {id: "13", title: "Nonclinical toxicology"}
+  - {id: "13.1", title: "Carcinogenesis, mutagenesis, impairment of fertility", parent: "13"}
+  - {id: "13.2", title: "Animal toxicology and/or pharmacology", parent: "13", required: false}
+  - {id: "14", title: "Clinical studies"}
+  - {id: "15", title: "References", required: false}
+  - {id: "16", title: "How supplied, storage and handling"}
+  - {id: "17", title: "Patient counseling information"}

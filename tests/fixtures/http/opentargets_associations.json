@@ -1,0 +1,40 @@
+{
+ "data": {
+  "meta": {
+   "apiVersion": {
+    "x": "26",
+    "y": "9",
+    "z": "0"
+   },
+   "dataVersion": {
+    "iteration": null,
+    "month": "09",
+    "year": "26"
+   }
+  },
+  "target": {
+   "approvedName": "epidermal growth factor receptor",
+   "approvedSymbol": "EGFR",
+   "associatedDiseases": {
+    "count": 5860,
+    "rows": [
+     {
+      "disease": {
+       "id": "MONDO_0005233",
+       "name": "non-small cell lung carcinoma"
+      },
+      "score": 0.8503239816603523
+     },
+     {
+      "disease": {
+       "id": "MONDO_0005061",
+       "name": "lung adenocarcinoma"
+      },
+      "score": 0.7744562914488016
+     }
+    ]
+   },
+   "id": "ENSG00000146648"
+  }
+ }
+}

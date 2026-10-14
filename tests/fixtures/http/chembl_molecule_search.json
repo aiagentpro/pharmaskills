@@ -1,0 +1,41 @@
+{
+ "molecules": [
+  {
+   "first_approval": 1950,
+   "max_phase": "4.0",
+   "molecule_chembl_id": "CHEMBL25",
+   "molecule_properties": {
+    "alogp": "1.31",
+    "full_mwt": "180.16"
+   },
+   "molecule_structures": {
+    "canonical_smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "standard_inchi_key": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N"
+   },
+   "molecule_type": "Small molecule",
+   "pref_name": "ASPIRIN"
+  },
+  {
+   "first_approval": null,
+   "max_phase": "2.0",
+   "molecule_chembl_id": "CHEMBL5314595",
+   "molecule_properties": {
+    "alogp": "2.11",
+    "full_mwt": "279.34"
+   },
+   "molecule_structures": {
+    "canonical_smiles": "CCN(CC)CCOC(=O)c1ccccc1OC(C)=O",
+    "standard_inchi_key": "GHIVDTCFLFLOBV-UHFFFAOYSA-N"
+   },
+   "molecule_type": "Small molecule",
+   "pref_name": "ASPIRIN TRELAMINE"
+  }
+ ],
+ "page_meta": {
+  "limit": 2,
+  "next": "/chembl/api/data/molecule/search.json?limit=2&offset=2&q=aspirin",
+  "offset": 0,
+  "previous": null,
+  "total_count": 52
+ }
+}

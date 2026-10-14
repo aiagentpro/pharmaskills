@@ -1,0 +1,24 @@
+# Elements of informed consent, written for this project from the public list of elements in
+# 21 CFR 50.25. Sections are the basic elements (a)(1) to (a)(8) and the additional elements
+# (b)(1) to (b)(6). The 2018 revision added (b)(7) to (b)(9) and (c); those are not modelled here
+# (UNSURE: confirm against the current eCFR text, including the key-information requirement).
+id: icf
+title: Informed consent form elements (21 CFR 50.25)
+version: "21 CFR 50.25(a) and (b)"
+citation_prefix: 21 CFR 50.25
+source_url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50/subpart-B/section-50.25
+sections:
+  - {id: "a1", title: "Statement that the study involves research, purposes, duration, procedures and experimental procedures", citation: "21 CFR 50.25(a)(1)"}
+  - {id: "a2", title: "Description of reasonably foreseeable risks or discomforts", citation: "21 CFR 50.25(a)(2)"}
+  - {id: "a3", title: "Description of reasonably expected benefits", citation: "21 CFR 50.25(a)(3)"}
+  - {id: "a4", title: "Disclosure of alternative procedures or courses of treatment", citation: "21 CFR 50.25(a)(4)"}
+  - {id: "a5", title: "Confidentiality of records and FDA access", citation: "21 CFR 50.25(a)(5)"}
+  - {id: "a6", title: "Compensation and medical treatment for injury, for more than minimal risk", citation: "21 CFR 50.25(a)(6)"}
+  - {id: "a7", title: "Contacts for questions about the research, research subjects' rights and injury", citation: "21 CFR 50.25(a)(7)"}
+  - {id: "a8", title: "Voluntary participation, refusal and withdrawal without penalty", citation: "21 CFR 50.25(a)(8)"}
+  - {id: "b1", title: "Unforeseeable risks to the subject, embryo or fetus", required: false, citation: "21 CFR 50.25(b)(1)"}
+  - {id: "b2", title: "Circumstances for termination by the investigator without consent", required: false, citation: "21 CFR 50.25(b)(2)"}
+  - {id: "b3", title: "Additional costs to the subject", required: false, citation: "21 CFR 50.25(b)(3)"}
+  - {id: "b4", title: "Consequences of withdrawal and orderly termination", required: false, citation: "21 CFR 50.25(b)(4)"}
+  - {id: "b5", title: "Significant new findings will be provided to the subject", required: false, citation: "21 CFR 50.25(b)(5)"}
+  - {id: "b6", title: "Approximate number of subjects in the study", required: false, citation: "21 CFR 50.25(b)(6)"}

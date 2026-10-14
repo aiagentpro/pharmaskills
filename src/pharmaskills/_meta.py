@@ -6,6 +6,6 @@ A rename is one package-directory move plus ``[project] name`` in
 
 NAME = "pharmaskills"
 DISPLAY_NAME = "PharmaSkills"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 TAGLINE = "Pharma skills for AI agents."
-USER_AGENT = f"{NAME}/{VERSION} (+https://github.com/<org>/{NAME})"
+USER_AGENT = f"{NAME}/{VERSION} (+https://github.com/aiagentpro/{NAME})"

@@ -33,3 +33,9 @@ Format: date, decision, alternatives, reason. Newest at the bottom.
 | D26 | 2026-10-14 | Review queue treats `concat` as non-derivation for the Required rule (low confidence still queues it) | Treat as derivation | Subagent finding, matches PRD s11.3 step 5 wording |
 | D27 | 2026-10-14 | Publish to PyPI (source of truth) and to npm as a zero-dependency launcher plus skills bundle that executes the pinned PyPI package through `uvx`, `pipx` or Python; no reimplementation in JavaScript, no postinstall scripts | JS port; bundle Python with pyodide or wasm; npm only | Determinism and one tested implementation; RDKit, polars and CORE cannot run in a JS or wasm bundle reasonably |
 | D28 | 2026-10-14 | `skills/` is also shipped inside the wheel and installed by `pharmaskills skills install --agent <name>` | npm-only skill install | Works for users without Node |
+| D29 | 2026-10-14 | `mcp>=2.0` is required (SDK 2.x API); typer 0.27 vendors click, so command introspection uses duck typing | mcp 1.x | Installed SDK and tests |
+| D30 | 2026-10-14 | `pharmaskills pubmed build-query` is a top-level alias of `connectors pubmed build-query` | One spelling | D4 |
+| D31 | 2026-10-14 | `safety build-e2b` writes the XML and exits 2 when minimum criteria are unmet, so the draft is inspectable but the exit code signals invalidity | Refuse to write | Review workflow |
+| D32 | 2026-10-14 | The chem hazard screen refuses chemical-weapon-agent scaffolds (no descriptors printed) and only warns on nitrogen-mustard oncology drugs | Refuse all mustards | Legitimate oncology drugs |
+| D33 | 2026-10-14 | `scipy` (BSD-3-Clause) added as a runtime dependency for noncentral t and regression quantiles | Pure-Python approximations | Accuracy and licence |
+| D34 | 2026-10-14 | Official ICH E2B(R3) XSD and Define-XML XSD are not vendored; both validators are structural with optional `--xsd` | Vendor | Redistribution terms unconfirmed |

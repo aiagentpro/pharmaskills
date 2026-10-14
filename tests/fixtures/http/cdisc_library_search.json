@@ -1,0 +1,13 @@
+{
+ "_note": "SYNTHETIC: shape assumed, see README",
+ "items": [
+  {
+   "href": "/mdr/sdtmig/3-4/datasets/AE",
+   "title": "Adverse Events"
+  },
+  {
+   "href": "/mdr/sdtmig/3-4/datasets/CM",
+   "title": "Concomitant Medications"
+  }
+ ]
+}

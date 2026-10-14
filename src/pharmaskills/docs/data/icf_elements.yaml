@@ -1,0 +1,116 @@
+# Evidence rules for the elements of informed consent in 21 CFR 50.25(a) and (b), written for this
+# project. Each element is detected when EVERY group in `groups` has at least one hit. A hit is a
+# case-insensitive substring of the document text, or a regular expression when the entry starts
+# with "re:". `headings` are heading phrases that count as evidence on their own. Edit or extend
+# these lists (or pass --elements-file) to tune detection for your templates.
+# Detection is evidence of wording only; a person must judge adequacy.
+elements:
+  - id: a1
+    kind: basic
+    citation: "21 CFR 50.25(a)(1)"
+    label: "Research statement, purposes, duration, procedures, experimental procedures"
+    headings: ["purpose of the study", "purpose of this study", "study procedures", "what will happen"]
+    groups:
+      - ["involves research", "research study", "clinical trial", "clinical study", "this study", "experimental", "investigational"]
+      - ["purpose of", "duration", "how long", "procedures", "you will be asked", "you will receive", "visits"]
+  - id: a2
+    kind: basic
+    citation: "21 CFR 50.25(a)(2)"
+    label: "Foreseeable risks or discomforts"
+    headings: ["risks", "possible risks", "risks and discomforts", "side effects"]
+    groups:
+      - ["risk", "side effect", "discomfort", "possible harm", "you may experience", "adverse"]
+  - id: a3
+    kind: basic
+    citation: "21 CFR 50.25(a)(3)"
+    label: "Reasonably expected benefits"
+    headings: ["benefits", "possible benefits", "potential benefits"]
+    groups:
+      - ["benefit", "may help you", "no direct benefit", "may not help"]
+  - id: a4
+    kind: basic
+    citation: "21 CFR 50.25(a)(4)"
+    label: "Alternative procedures or treatments"
+    headings: ["alternatives", "alternatives to participation", "other options"]
+    groups:
+      - ["alternative", "other options", "other treatments", "standard treatment", "instead of being in this study", "instead of taking part"]
+  - id: a5
+    kind: basic
+    citation: "21 CFR 50.25(a)(5)"
+    label: "Confidentiality of records and possible FDA access"
+    headings: ["confidentiality", "privacy", "who will see my information"]
+    groups:
+      - ["confidential", "privacy", "your records", "your information", "identity"]
+      - ["fda", "food and drug administration", "regulatory authorit", "inspect", "sponsor may"]
+  - id: a6
+    kind: basic
+    citation: "21 CFR 50.25(a)(6)"
+    label: "Compensation and medical treatment for injury (more than minimal risk)"
+    headings: ["injury", "research-related injury", "compensation", "if you are injured"]
+    groups:
+      - ["injur", "compensation", "medical treatment", "medical care", "who will pay", "free of charge"]
+  - id: a7
+    kind: basic
+    citation: "21 CFR 50.25(a)(7)"
+    label: "Contacts for questions, subjects' rights and research-related injury"
+    headings: ["contacts", "who to contact", "questions", "contact information"]
+    groups:
+      - ["contact", "call ", "telephone", "phone", "e-mail", "email", "questions"]
+      - ["your rights", "rights as", "research-related injury", "injury", "study doctor", "principal investigator", "irb", "ethics committee"]
+  - id: a8
+    kind: basic
+    citation: "21 CFR 50.25(a)(8)"
+    label: "Voluntary participation, refusal and withdrawal without penalty"
+    headings: ["voluntary participation", "voluntary", "right to withdraw", "withdrawal"]
+    groups:
+      - ["voluntary", "you may refuse", "you can refuse", "you do not have to", "your choice", "free to"]
+      - ["withdraw", "stop at any time", "leave the study", "without penalty", "loss of benefits"]
+  - id: b1
+    kind: additional
+    citation: "21 CFR 50.25(b)(1)"
+    label: "Unforeseeable risks to the subject, embryo or fetus"
+    headings: ["unforeseeable risks", "unknown risks", "pregnancy"]
+    groups:
+      - ["unforeseeable", "unforeseen", "unknown risk", "risks that are not known", "embryo", "fetus", "unborn", "pregnan"]
+  - id: b2
+    kind: additional
+    citation: "21 CFR 50.25(b)(2)"
+    label: "Termination by the investigator without the subject's consent"
+    headings: ["removal from the study", "early termination"]
+    groups:
+      - ["without your consent", "without your agreement", "may remove you", "removed from the study", "end your participation", "may stop your participation", "terminate"]
+  - id: b3
+    kind: additional
+    citation: "21 CFR 50.25(b)(3)"
+    label: "Additional costs to the subject"
+    headings: ["costs", "cost to you", "payment"]
+    groups:
+      - ["additional cost", "extra cost", "cost to you", "no cost", "you will not be charged", "you will have to pay", "expenses"]
+  - id: b4
+    kind: additional
+    citation: "21 CFR 50.25(b)(4)"
+    label: "Consequences of withdrawal and orderly termination"
+    headings: ["stopping the study", "withdrawal procedures"]
+    groups:
+      - ["consequences of", "if you decide to withdraw", "orderly", "safely stop", "if you leave the study", "if you stop"]
+  - id: b5
+    kind: additional
+    citation: "21 CFR 50.25(b)(5)"
+    label: "Significant new findings will be provided to the subject"
+    headings: ["new information", "new findings"]
+    groups:
+      - ["new information", "significant new", "new findings", "we will tell you", "you will be told", "be informed of any", "if we learn"]
+  - id: b6
+    kind: additional
+    citation: "21 CFR 50.25(b)(6)"
+    label: "Approximate number of subjects"
+    headings: ["number of participants", "how many people"]
+    groups:
+      - ["number of participants", "number of subjects", "re:\\babout \\d+ (?:participants|subjects|people|patients)", "re:\\bapproximately \\d+", "people will take part", "participants will be enrolled"]
+placebo:
+  citation: "21 CFR 50.25(a)(1) and (a)(2)"
+  trigger: ["placebo"]
+  randomisation_groups:
+    - ["randomi", "randomly", "by chance", "flip of a coin", "like flipping a coin", "assigned by chance"]
+  chance_groups:
+    - ["chance of", "probability", "1 in ", "equal chance", "50%", "one in", "a chance"]

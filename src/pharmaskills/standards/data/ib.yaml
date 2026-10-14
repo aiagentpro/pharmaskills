@@ -1,0 +1,28 @@
+# Content of an investigator's brochure, written for this project from the public description of
+# IB content in ICH E6 (GCP; the IB content list is part of E6(R2) section 7 and the E6(R3)
+# annex). No guideline text is reproduced. Section numbers here are PROJECT numbers that
+# follow the order of the content list; the guideline itself does not number them this way.
+# UNSURE: the exact E6(R3) annex numbering of the IB content list; verify before citing.
+id: ib
+title: Investigator's brochure content
+version: "ICH E6 IB content list (project numbering)"
+citation_prefix: ICH E6 investigator's brochure content
+source_url: https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf
+sections:
+  - {id: "1", title: "Title page"}
+  - {id: "2", title: "Confidentiality statement", required: false}
+  - {id: "3", title: "Table of contents"}
+  - {id: "4", title: "Summary"}
+  - {id: "5", title: "Introduction"}
+  - {id: "6", title: "Physical, chemical and pharmaceutical properties and formulation"}
+  - {id: "7", title: "Nonclinical studies"}
+  - {id: "7.1", title: "Nonclinical pharmacology", parent: "7"}
+  - {id: "7.2", title: "Pharmacokinetics and product metabolism in animals", parent: "7"}
+  - {id: "7.3", title: "Toxicology", parent: "7"}
+  - {id: "8", title: "Effects in humans"}
+  - {id: "8.1", title: "Pharmacokinetics and product metabolism in humans", parent: "8"}
+  - {id: "8.2", title: "Safety and efficacy", parent: "8"}
+  - {id: "8.3", title: "Marketing experience", parent: "8", required: false}
+  - {id: "9", title: "Summary of data and guidance for the investigator"}
+  - {id: "10", title: "Reference safety information"}
+  - {id: "11", title: "References"}

@@ -1,1 +1,1 @@
-"""send package."""
+"""SEND dataset validation."""

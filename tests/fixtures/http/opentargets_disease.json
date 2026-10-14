@@ -1,0 +1,39 @@
+{
+ "data": {
+  "disease": {
+   "associatedTargets": {
+    "count": 7772,
+    "rows": [
+     {
+      "score": 0.7491090795778099,
+      "target": {
+       "approvedSymbol": "FLG",
+       "id": "ENSG00000143631"
+      }
+     },
+     {
+      "score": 0.746773466615787,
+      "target": {
+       "approvedSymbol": "IL4R",
+       "id": "ENSG00000077238"
+      }
+     }
+    ]
+   },
+   "id": "MONDO_0004979",
+   "name": "asthma"
+  },
+  "meta": {
+   "apiVersion": {
+    "x": "26",
+    "y": "9",
+    "z": "0"
+   },
+   "dataVersion": {
+    "iteration": null,
+    "month": "09",
+    "year": "26"
+   }
+  }
+ }
+}
