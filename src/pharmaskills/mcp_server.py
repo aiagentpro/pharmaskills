@@ -35,8 +35,9 @@ LOOPBACK_HOSTS = frozenset({"127.0.0.1", "localhost", "::1"})
 #: Command groups never exposed over MCP (they manage the server itself).
 EXCLUDED_GROUPS = frozenset({"mcp"})
 #: Individual tool names not safe or not meaningful over MCP. ``eval_run`` can launch headless
-#: model agents and spend money; the rest of the CLI is deterministic.
-EXCLUDED_TOOLS = frozenset({"eval_run"})
+#: model agents and spend money; ``setup`` installs software and rewrites agent config files.
+#: The rest of the CLI is deterministic.
+EXCLUDED_TOOLS = frozenset({"eval_run", "setup"})
 
 _PATH_NAME_RE = re.compile(r"path|file|dir|folder|spec|out|report|study", re.IGNORECASE)
 

@@ -6,6 +6,7 @@ skills and tools share the version number.
 ## [Unreleased]
 
 ### Added
+- `pharmaskills setup`: one command that installs the tool on PATH, the skills and the MCP server for each agent found, then runs doctor. [E6]
 - Distribution: skills bundled in the wheel, `skills install|uninstall|check-version`, npm launcher package (staged by `scripts/build_npm_package.py`), Dockerfile, release workflow, version-sync tests; docs site, three READMEs, launch kit; sidecar manifests for every report, `bench evals|compare|safety`, committed baselines. [E6]
 - 12 Tier 2 skills (planning, regulatory writing, safety documents, quality), rubrics, `contains_text` eval check, adversarial safety and honesty suite with `docs/GUARDRAILS.md`; tools `reg required-studies`, `protocol check-risk-register`, `protocol check-tlf-shells`, `skills route`, `docs check-citations`, `docs official-host`, `quality check-capa`, `quality part11-checklist`. [E5]
 - 23 Tier 1 skills (discovery, preclinical, clinical, clinical data, regulatory, safety, CMC, medical and access) with evals, fixtures and worked examples; tools `lit`, `trials`, `protocol`, `cdash`, `adam`; `docs build`; one-heading-one-section structure matching. [E4]

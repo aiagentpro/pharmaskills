@@ -33,8 +33,20 @@ yet; render it with `vhs docs/demo.tape` (writes `docs/assets/demo.gif`).
 
 ## Install
 
-The package is **not yet published**. The commands below are the planned install channels for
-v1.0.0; until then use [from source](docs/install.md#from-source-works-today).
+The tools package is on PyPI (`pharmaskills` 0.6.0). npm, GHCR and the plugin marketplace are not
+published yet; the channels below that use them are planned for v1.0.0. Or use
+[from source](docs/install.md#from-source-works-today).
+
+**One command** (needs [uv](https://docs.astral.sh/uv/); it installs the tool, the skills and the
+MCP server for every agent it finds, then runs `doctor`):
+
+```bash
+uvx pharmaskills setup                       # every agent found on this machine
+uvx pharmaskills setup --agent claude-code   # or name one (repeatable)
+uvx pharmaskills setup --dry-run             # show what would change
+```
+
+Run it again after an upgrade to refresh the skills. Piece by piece:
 
 ```bash
 # tools package (CLI, checkers, MCP server)

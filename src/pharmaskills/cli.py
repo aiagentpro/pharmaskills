@@ -133,6 +133,79 @@ def doctor(
     )
 
 
+# ---------------------------------------------------------------- setup
+
+
+@app.command()
+def setup(
+    agent: Annotated[
+        list[str] | None,
+        typer.Option(
+            "--agent",
+            help="claude-code, codex, cursor, gemini-cli or opencode (repeatable). "
+            "Default: every agent found on this machine.",
+        ),
+    ] = None,
+    scope: Annotated[
+        str, typer.Option("--scope", help="user (default, all projects) or project.")
+    ] = "user",
+    no_tool: Annotated[
+        bool, typer.Option("--no-tool", help="Do not install the CLI as a persistent tool.")
+    ] = False,
+    no_mcp: Annotated[
+        bool, typer.Option("--no-mcp", help="Do not register the MCP server.")
+    ] = False,
+    dry_run: Annotated[bool, typer.Option("--dry-run", help="Show what would change.")] = False,
+    json_out: JsonOpt = False,
+) -> None:
+    """One command: install the tool, the skills and the MCP server, then run doctor."""
+    from pharmaskills import setup_cmd
+    from pharmaskills.cli_mcp import CLIENTS
+
+    if scope not in ("user", "project"):
+        emit(
+            Result(ok=False, summary="scope must be user or project", exit_code=Exit.VALIDATION),
+            json_out,
+        )
+        return
+    unknown = [a for a in agent or [] if a not in CLIENTS]
+    if unknown:
+        emit(
+            Result(
+                ok=False,
+                summary=f"unknown agent {', '.join(unknown)}; choose from {', '.join(CLIENTS)}",
+                exit_code=Exit.VALIDATION,
+            ),
+            json_out,
+        )
+        return
+    chosen = list(dict.fromkeys(agent or setup_cmd.detect_agents()))
+    if not chosen:
+        emit(
+            Result(
+                ok=False,
+                summary="no supported agent found on this machine; "
+                f"pass --agent <{'|'.join(CLIENTS)}>",
+                exit_code=Exit.VALIDATION,
+            ),
+            json_out,
+        )
+        return
+    steps = setup_cmd.run_setup(
+        chosen, scope, dry_run=dry_run, with_tool=not no_tool, with_mcp=not no_mcp
+    )
+    failed = any(s.status == "fail" for s in steps)
+    emit(
+        Result(
+            ok=not failed,
+            summary=setup_cmd.render(steps, dry_run),
+            data={"agents": chosen, "scope": scope, "steps": setup_cmd.as_dicts(steps)},
+            exit_code=Exit.VALIDATION if failed else Exit.OK,
+        ),
+        json_out,
+    )
+
+
 # ---------------------------------------------------------------- skills
 
 skills_app = typer.Typer(help="Skill registry and lint.", no_args_is_help=True)

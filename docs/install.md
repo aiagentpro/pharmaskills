@@ -1,10 +1,31 @@
 # Install
 
-!!! warning "Status: pre-release, not yet published"
-    PharmaSkills has not been published to PyPI, npm, GHCR or any plugin marketplace. The
-    commands in the channel table below are the **planned** install commands and will work only
-    after the owner publishes v1.0.0. Until then, install from a clone of the repository (see
-    [From source](#from-source-works-today)). This page is updated when publishing happens.
+!!! warning "Status: pre-release"
+    The tools package `pharmaskills` 0.6.0 is on PyPI. npm, GHCR and the plugin marketplace are
+    not published yet; channels that use them in the table below are planned for v1.0.0. You can
+    also install [from source](#from-source-works-today).
+
+## One command
+
+You need [uv](https://docs.astral.sh/uv/) (`curl -LsSf https://astral.sh/uv/install.sh | sh`).
+Then:
+
+```bash
+uvx pharmaskills setup
+```
+
+`setup` does four things and prints one line for each:
+
+1. Installs the pinned `pharmaskills` version as a persistent tool, so the bare `pharmaskills`
+   command that skills and the MCP server call is on your `PATH` (uses `uv tool install`, or
+   `pipx` when `uv` is missing).
+2. Copies the 36 skills into each agent's skills folder.
+3. Registers the MCP server with each agent.
+4. Runs `doctor` (without the network probe).
+
+Options: `--agent <name>` (repeatable; default is every agent found on this machine),
+`--scope user|project` (default `user`), `--dry-run`, `--no-tool`, `--no-mcp`, `--json`.
+It is idempotent: run it again after an upgrade. Restart your agent afterwards.
 
 There are two parts. They are versioned together.
 
