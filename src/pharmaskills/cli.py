@@ -44,6 +44,11 @@ GROUPS: dict[str, tuple[str, str, str]] = {
     "reg": ("pharmaskills.cli_reg", "Regulatory: IND checklist, CTD map", "E3"),
     "connectors": ("pharmaskills.cli_connectors", "Public data connectors", "E3"),
     "mcp": ("pharmaskills.cli_mcp", "MCP server: serve and install", "E3"),
+    "quality": (
+        "pharmaskills.cli_quality",
+        "Quality checks: CAPA fields, Part 11 and Annex 11 checklist",
+        "E5",
+    ),
     "lit": ("pharmaskills.cli_lit", "Literature review checks: PRISMA counts, screening log", "E4"),
     "trials": (
         "pharmaskills.cli_trials",
