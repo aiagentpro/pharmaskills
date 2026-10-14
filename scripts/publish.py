@@ -379,7 +379,9 @@ def publish_npm() -> int:
     rc.write_text("//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}\n", encoding="utf-8")
     rc.chmod(0o600)
     env = {**os.environ, "NODE_AUTH_TOKEN": token, "NPM_CONFIG_USERCONFIG": str(rc)}
-    r = run(["npm", "publish", "--access", "public"], cwd=NPM_DIR, env=env)
+    # provenance needs a supported CI provider; the package.json default asks for it, so a local
+    # publish must switch it off explicitly (the CI release workflow keeps it on)
+    r = run(["npm", "publish", "--access", "public", "--provenance=false"], cwd=NPM_DIR, env=env)
     shutil.rmtree(rc.parent, ignore_errors=True)
     print((r.stdout + r.stderr).replace(token, "***").strip()[-1500:])
     return r.returncode
