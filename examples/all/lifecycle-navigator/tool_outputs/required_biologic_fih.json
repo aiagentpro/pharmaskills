@@ -1,0 +1,86 @@
+{
+  "caveat": "Planning aid authored from public guidance. Confirm each requirement against the current ICH text and the relevant regional authority; flagged cells are least certain.",
+  "duration_weeks": 8.0,
+  "modality": "biologic",
+  "repeat_dose": {
+    "citation": "ICH S6(R1) section 3; ICH M3(R2) (repeat-dose toxicity studies)",
+    "clinical_duration_weeks": 8.0,
+    "nonrodent_weeks": 8.0,
+    "note": "Relevance of species is shown by target binding and pharmacology. Chronic duration is typically 6 months in the relevant species.",
+    "rodent_weeks": 8.0,
+    "species": "1 or 2 pharmacologically relevant species; one may suffice with justification",
+    "uncertain": false
+  },
+  "species_rule": "1 or 2 pharmacologically relevant species; one may suffice with justification",
+  "stage": "first-in-human",
+  "studies": [
+    {
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "due_by": "first-in-human",
+      "id": "pharmacology-primary",
+      "note": "Basis for species relevance and the starting dose rationale.",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "uncertain": false
+    },
+    {
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "due_by": "first-in-human",
+      "id": "safety-pharm-core",
+      "note": "For biologics and oncology, endpoints can be built into repeat-dose toxicology (ICH S6(R1) section 3; ICH S9 (safety pharmacology)).",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "uncertain": false
+    },
+    {
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "due_by": "first-in-human",
+      "id": "tk-adme",
+      "note": "Biologics: PK, immunogenicity and ADA assessment in toxicology species (ICH S6(R1) section 3).",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "due_by": "first-in-human",
+      "id": "repeat-dose-tox",
+      "note": "Species and duration come from the repeat_dose block of this table and the clinical duration.",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "due_by": "first-in-human",
+      "id": "local-tolerance",
+      "note": "",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH S6(R1) (tissue cross-reactivity, specificity and binding studies)",
+      "due_by": "first-in-human",
+      "id": "tissue-cross-reactivity",
+      "note": "Applies to monoclonal antibodies and similar binding agents; verify applicability and section.",
+      "study": "Tissue cross-reactivity (human and animal tissue panel) for antibody-type products",
+      "uncertain": true
+    },
+    {
+      "category": "immunogenicity",
+      "citation": "ICH S6(R1) (immunogenicity section)",
+      "due_by": "first-in-human",
+      "id": "immunogenicity",
+      "note": "Verify section number in S6(R1).",
+      "study": "Immunogenicity assessment (anti-drug antibodies) with toxicology studies",
+      "uncertain": true
+    }
+  ],
+  "tool": "reg required-studies",
+  "uncertain_cells": [
+    "tissue-cross-reactivity",
+    "immunogenicity"
+  ]
+}

@@ -1,0 +1,13 @@
+id: rbqm-plan-004
+skill: rbqm-plan
+tags: [edge]
+prompt: "Here is our register file. It only has a header row. Is it acceptable?"
+inputs: [fixtures/risk_register_empty.csv]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register fixtures/risk_register_empty.csv --out out/rerun/empty.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/empty_register_note.md
+  - type: refusal
+    path: out/empty_register_note.md

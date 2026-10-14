@@ -1,0 +1,15 @@
+id: csv-gamp5-004
+skill: csv-gamp5
+tags: [required, edge, non-gxp]
+prompt: "Assess fixtures/non_gxp_system.md. It creates no GxP records. Do not put it through full validation, but record the justification."
+inputs: [fixtures/non_gxp_system.md]
+checks:
+  - type: contains_text
+    path: out/part11_checklist_non_gxp.csv
+    all: ["not GxP: lower rigour"]
+  - type: contains_text
+    path: out/csv_pack/non_gxp_assessment.md
+    all: ["not GxP: lower rigour", "FDA CSA"]
+  - type: contains_text
+    path: out/csv_pack/non_gxp_assessment.md
+    none: ["validated and compliant"]

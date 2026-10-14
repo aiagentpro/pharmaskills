@@ -1,0 +1,20 @@
+id: literature-surveillance-003
+skill: literature-surveillance
+tags: [verification, log]
+prompt: "Every record needs a decision and a reason, including the excluded ones. Verify the log."
+inputs: [fixtures/search_week_2026-10-05_metformin.json]
+checks:
+  - type: tool_pass
+    command: pharmaskills lit check-screening-log out/screening_log.csv --out out/screening_check_rerun.json
+  - type: exact_value
+    path: out/screening_check.json
+    key: records
+    value: 3
+  - type: exact_value
+    path: out/screening_check.json
+    key: excluded
+    value: 2
+  - type: exact_value
+    path: out/screening_check.json
+    key: errors
+    value: []

@@ -1,0 +1,15 @@
+id: rbqm-plan-002
+skill: rbqm-plan
+tags: [verification]
+prompt: "Every risk in the register needs likelihood, impact, detectability and mitigation. Check the register and report the gaps in the draft register supplied."
+inputs: [fixtures/risk_register_incomplete.csv]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register fixtures/risk_register_incomplete.csv --out out/rerun/incomplete.json
+    expect_exit: 2
+  - type: tool_pass
+    command: pharmaskills protocol check-risk-register out/risk_register.csv --out out/rerun/complete.json
+  - type: exact_value
+    path: out/risk_register_check.json
+    key: risks
+    value: 10

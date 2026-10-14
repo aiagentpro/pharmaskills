@@ -1,0 +1,175 @@
+{
+  "modality": "small-molecule",
+  "modality_assumed": false,
+  "indication": "type 2 diabetes mellitus",
+  "regions": [
+    "US"
+  ],
+  "region_assumed": false,
+  "lifecycle_stage": {
+    "number": 2,
+    "name": "Preclinical"
+  },
+  "milestones": [
+    {
+      "id": "pre-ind",
+      "name": "Pre-IND meeting request",
+      "region": "US",
+      "citation": "FDA formal meeting guidance (verify identifier)"
+    },
+    {
+      "id": "ind",
+      "name": "IND submission",
+      "region": "US",
+      "citation": "21 CFR 312.23"
+    },
+    {
+      "id": "ind-wait",
+      "name": "30 day wait before first dosing",
+      "region": "US",
+      "citation": "21 CFR 312.40"
+    }
+  ],
+  "required_studies": [
+    {
+      "id": "pharmacology-primary",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "uncertain": false
+    },
+    {
+      "id": "safety-pharm-core",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "uncertain": false
+    },
+    {
+      "id": "herg-qt",
+      "study": "hERG (in vitro IKr) and in vivo QT assessment",
+      "category": "safety-pharmacology",
+      "citation": "ICH S7B (in vitro IKr and in vivo QT studies)",
+      "uncertain": false
+    },
+    {
+      "id": "tk-adme",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "uncertain": false
+    },
+    {
+      "id": "repeat-dose-tox",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "uncertain": false
+    },
+    {
+      "id": "genotox-gene-mutation",
+      "study": "Genotoxicity: in vitro gene mutation assay (Ames)",
+      "category": "genotoxicity",
+      "citation": "ICH S2(R1) (standard test battery); ICH M3(R2) (genotoxicity)",
+      "uncertain": false
+    },
+    {
+      "id": "local-tolerance",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "uncertain": false
+    }
+  ],
+  "documents": [
+    {
+      "id": "cmc-specs",
+      "document": "Drug substance and drug product specifications and stability",
+      "category": "cmc",
+      "citation": "21 CFR 312.23(a)(7)",
+      "skill": "specification-builder"
+    },
+    {
+      "id": "stability",
+      "document": "Stability protocol",
+      "category": "cmc",
+      "citation": "ICH Q1A(R2)",
+      "skill": "stability-protocol"
+    },
+    {
+      "id": "protocol",
+      "document": "Phase 1 protocol",
+      "category": "clinical",
+      "citation": "21 CFR 312.23(a)(6); ICH M11",
+      "skill": "protocol-m11"
+    },
+    {
+      "id": "icf",
+      "document": "Informed consent form",
+      "category": "clinical",
+      "citation": "21 CFR 50.25",
+      "skill": "icf-writer"
+    },
+    {
+      "id": "ind",
+      "document": "IND submission",
+      "category": "regulatory",
+      "citation": "21 CFR 312.23",
+      "skill": "ind-assembler"
+    }
+  ],
+  "guidance": [
+    "ICH M3(R2)",
+    "ICH S7A",
+    "ICH S7B",
+    "ICH S2(R1)",
+    "ICH S5(R3)",
+    "ICH Q1A(R2)",
+    "ICH Q6A",
+    "ICH M11"
+  ],
+  "citations": [
+    "21 CFR 312.23",
+    "21 CFR 312.40",
+    "21 CFR 50.25",
+    "ICH M3(R2)"
+  ],
+  "routing": [
+    {
+      "step": "Plan IND-enabling studies",
+      "skill": "nonclinical-study-plan"
+    },
+    {
+      "step": "Starting dose",
+      "skill": "fih-dose"
+    },
+    {
+      "step": "SEND check of toxicology datasets",
+      "skill": "send-checker"
+    },
+    {
+      "step": "Draft phase 1 protocol",
+      "skill": "protocol-m11"
+    },
+    {
+      "step": "Sample size",
+      "skill": "sample-size"
+    },
+    {
+      "step": "Consent form",
+      "skill": "icf-writer"
+    },
+    {
+      "step": "CMC specifications and stability",
+      "skill": "specification-builder"
+    },
+    {
+      "step": "IND assembly and gap list",
+      "skill": "ind-assembler"
+    }
+  ],
+  "open_questions": [
+    "Status of discovery dossiers and any existing toxicology",
+    "Manufacturer and GMP evidence for clinical supplies"
+  ]
+}

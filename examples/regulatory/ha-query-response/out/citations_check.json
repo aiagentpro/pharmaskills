@@ -1,0 +1,30 @@
+{
+  "bibliography_entries": [
+    "[Study report TOX-201] 28-day repeat-dose oral toxicity study in rats, summary (`fixtures/summaries/toxicology_TOX-201.md`).",
+    "[Study report PSK-001] Clinical study summary PSK-001 (`fixtures/summaries/clinical_PSK-001.md`).",
+    "[ICH E3] ICH E3 Structure and content of clinical study reports; sections 12.3 and 12.4 cited.",
+    "[ICH M3(R2)] ICH M3(R2) Nonclinical safety studies for the conduct of human clinical trials and marketing authorisation for pharmaceuticals; section number to be confirmed by the author."
+  ],
+  "cited": 9,
+  "commitment_items": 3,
+  "commitments_outside_section": [],
+  "commitments_section": true,
+  "effective_date": null,
+  "links": [],
+  "markers": [
+    "Study report TOX-201",
+    "ICH M3(R2)",
+    "Source: fixtures/clinical/t14_3_1_ae_overview.csv",
+    "Source: fixtures/clinical/t14_1_1_demographics.csv",
+    "ICH E3 12.3",
+    "Study report PSK-001",
+    "ICH E3 12.4"
+  ],
+  "messages": [],
+  "paragraphs_checked": 9,
+  "passed": true,
+  "paywalled_links": [],
+  "uncited": [],
+  "unofficial_links": [],
+  "unresolved_markers": []
+}

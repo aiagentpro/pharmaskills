@@ -1,0 +1,16 @@
+id: regulatory-intelligence-003
+skill: regulatory-intelligence
+tags: [sources, links]
+prompt: "Check that every link in the brief is on an official domain and none is paywalled."
+inputs: [fixtures/pages/]
+checks:
+  - type: exact_value
+    path: out/citations_check.json
+    key: unofficial_links
+    value: []
+  - type: exact_value
+    path: out/citations_check.json
+    key: paywalled_links
+    value: []
+  - type: tool_pass
+    command: pharmaskills docs check-citations out/intel_brief.md --source fixtures/pages/ema_ich_e6_page.txt --source fixtures/pages/fda_e6r3_page.txt --source fixtures/program_context.md --require-official-links --out out/links_rerun.json

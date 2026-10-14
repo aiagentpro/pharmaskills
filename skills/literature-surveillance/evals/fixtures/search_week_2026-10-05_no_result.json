@@ -1,0 +1,10 @@
+{
+ "connector": "pubmed",
+ "retrieved_at": "2026-10-14T15:41:41+00:00",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?tool=pharmaskills&db=pubmed&term=%28PSKX-0001%5BTitle%2FAbstract%5D+OR+%22Study+Drug+X%22%5BTitle%2FAbstract%5D%29+AND+%28%222026%2F10%2F05%22%5BEDAT%5D+%3A+%222026%2F10%2F11%22%5BEDAT%5D%29&retmax=20&retmode=json&sort=relevance",
+ "command": "pharmaskills connectors pubmed search <query> --limit 20 --json",
+ "count": 0,
+ "pmids": [],
+ "query_translation": "(PSKX-0001[Title/Abstract] OR \"Study Drug X\"[Title/Abstract]) AND (\"2026/10/05\"[EDAT] : \"2026/10/11\"[EDAT])",
+ "records": []
+}

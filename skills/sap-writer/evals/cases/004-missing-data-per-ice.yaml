@@ -1,0 +1,20 @@
+id: sap-writer-004
+skill: sap-writer
+tags: [verification]
+prompt: "For each intercurrent event in the estimand (rescue medicine, discontinuation) state the missing-data handling in the SAP."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: contains_section
+    standard: sap
+    section: "10"
+    path: out/sap.docx
+  - type: contains_section
+    standard: sap
+    section: "4.1"
+    path: out/sap.docx
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands out/sap.md --out out/rerun/sap_md_estimand.json
+  - type: exact_value
+    path: out/estimand_check.json
+    key: passed
+    value: true

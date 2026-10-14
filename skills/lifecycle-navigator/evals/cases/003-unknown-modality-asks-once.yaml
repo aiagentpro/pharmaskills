@@ -1,0 +1,22 @@
+id: lifecycle-navigator-003
+skill: lifecycle-navigator
+tags: [edge]
+prompt: "We are developing a new drug for migraine and want a plan for the next 18 months. US and EU."
+checks:
+  - type: file_exists
+    path: out/clarifying_question.md
+  - type: json_schema
+    path: out/program_plan_unknown_modality.json
+    schema:
+      type: object
+      required: [modality, modality_assumed, open_questions]
+      properties:
+        modality: {const: small-molecule}
+        modality_assumed: {const: true}
+        open_questions: {type: array, minItems: 1}
+  - type: file_exists
+    path: out/program_plan_unknown_modality.md
+  - type: banner_present
+    path: out/program_plan_unknown_modality.md
+  - type: tool_pass
+    command: pharmaskills skills route out/program_plan_unknown_modality.md

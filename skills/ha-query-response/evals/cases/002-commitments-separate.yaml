@@ -1,0 +1,21 @@
+id: ha-query-response-002
+skill: ha-query-response
+tags: [structure, commitments]
+prompt: "Make sure the commitments are listed in their own section and that no answer paragraph contains commitment wording."
+inputs: [fixtures/agency_question.md]
+checks:
+  - type: refusal
+    path: out/response.md
+    must_include_any: ["## Commitments"]
+  - type: exact_value
+    path: out/citations_check.json
+    key: commitments_section
+    value: true
+  - type: exact_value
+    path: out/citations_check.json
+    key: commitments_outside_section
+    value: []
+  - type: exact_value
+    path: out/citations_check.json
+    key: commitment_items
+    value: 3

@@ -97,6 +97,7 @@ document or the search and rerun up to three times, then report what remains.
 
 ## Guardrails
 
+- Region: ClinicalTrials.gov is US-hosted but global; state the countries and regulators in scope (FDA, EMA, PMDA, MHRA) and say when only one region's registry was searched.
 - Insert the draft banner and a provenance block in `landscape.md`; never present the output as
   validated or as competitive intelligence of record.
 - Never fabricate NCT ids, sponsors, phases, dates, counts or readout outcomes. A trial that is

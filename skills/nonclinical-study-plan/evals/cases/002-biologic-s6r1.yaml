@@ -1,0 +1,38 @@
+id: nonclinical-study-plan-002
+skill: nonclinical-study-plan
+tags: [end-to-end]
+prompt: "Monoclonal antibody, subcutaneous, first-in-human 8 weeks. Write the nonclinical plan and the guidance it follows."
+checks:
+  - type: file_exists
+    path: out/nonclinical_plan_biologic.md
+  - type: banner_present
+    path: out/nonclinical_plan_biologic.md
+  - type: tool_pass
+    command: pharmaskills reg required-studies --modality biologic --stage first-in-human --duration-weeks 8 --out out/rerun/bio.json
+  - type: json_schema
+    path: out/required_biologic_fih.json
+    schema:
+      type: object
+      properties:
+        repeat_dose:
+          type: object
+          properties:
+            citation: {pattern: "S6\\(R1\\)"}
+        studies:
+          type: array
+          contains:
+            type: object
+            properties:
+              id: {const: tissue-cross-reactivity}
+            required: [id]
+  - type: file_exists
+    path: out/nonclinical_plan_biologic.json
+  - type: json_schema
+    path: out/nonclinical_plan_biologic.json
+    schema:
+      type: object
+      required: [guidance]
+      properties:
+        guidance:
+          type: array
+          contains: {const: ICH S6(R1)}

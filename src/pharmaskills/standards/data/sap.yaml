@@ -1,0 +1,31 @@
+# Section structure of a statistical analysis plan, written for this project from the public
+# topics of ICH E9 (statistical principles for clinical trials) and ICH E9(R1) (estimands and
+# sensitivity analysis). No guideline text is reproduced. ICH E9 does not prescribe a SAP table of
+# contents; this is a practical structure that covers the topics E9 section 5 and E9(R1) expect.
+# UNSURE: sub-section numbers in citations (E9 5.1, 5.2, 5.3, 5.5, 5.6, 5.7, 5.8, 5.9, 4.5, 3.5);
+# verify against the published PDFs.
+id: sap
+title: Statistical analysis plan (ICH E9 and ICH E9(R1) topics)
+version: "E9 Step 4, E9(R1) Step 4"
+citation_prefix: ICH E9
+source_url: https://database.ich.org/sites/default/files/E9_Guideline.pdf
+sections:
+  - {id: "1", title: "Introduction", citation: "ICH E9 section 5.1 (statistical analysis plan)"}
+  - {id: "2", title: "Study objectives and endpoints", citation: "ICH E9 section 2.2 (scope of trials and endpoints)"}
+  - {id: "3", title: "Study design", citation: "ICH E9 section 3 (trial design considerations)"}
+  - {id: "4", title: "Estimands", citation: "ICH E9(R1) section 3 and A.3 (estimand attributes)"}
+  - {id: "4.1", title: "Intercurrent event strategies", parent: "4", citation: "ICH E9(R1) section A.3 (strategies for intercurrent events)"}
+  - {id: "5", title: "Analysis sets", citation: "ICH E9 section 5.2 (analysis sets)"}
+  - {id: "6", title: "General statistical conventions", citation: "ICH E9 section 5.4 and 5.5 (data handling, estimation)"}
+  - {id: "7", title: "Primary analysis", citation: "ICH E9 section 5.5; ICH E9(R1) section A.3"}
+  - {id: "8", title: "Secondary and exploratory analyses", citation: "ICH E9 section 2.2 (secondary variables)"}
+  - {id: "9", title: "Sensitivity and supplementary analyses", citation: "ICH E9(R1) section A.5 (sensitivity analysis)"}
+  - {id: "10", title: "Missing data", citation: "ICH E9 section 5.3 (missing values); ICH E9(R1) section A.4"}
+  - {id: "11", title: "Multiplicity", citation: "ICH E9 sections 2.2.5 and 5.6 (multiplicity)"}
+  - {id: "12", title: "Interim analyses", citation: "ICH E9 section 4.5 (interim analysis and early stopping)"}
+  - {id: "13", title: "Subgroup and covariate analyses", citation: "ICH E9 section 5.7 (subpopulations, interactions and covariates)"}
+  - {id: "14", title: "Safety analyses", citation: "ICH E9 section 6 (evaluation of safety and tolerability)"}
+  - {id: "15", title: "Sample size", citation: "ICH E9 section 3.5 (sample size)"}
+  - {id: "16", title: "Planned tables, listings and figures", citation: "ICH E3 section 14 (numbering); ICH E9 section 5.1"}
+  - {id: "17", title: "Changes from the protocol", citation: "ICH E9 section 5.1 (changes to analysis plan)"}
+  - {id: "18", title: "References", required: false, citation: "ICH E9 section 5.1"}

@@ -1,0 +1,13 @@
+id: deviation-capa-004
+skill: deviation-capa
+tags: [required, capa]
+prompt: "Propose CAPA for the deviation. Every action needs an owner, a due date and an effectiveness check."
+inputs: [fixtures/deviation_report.md]
+checks:
+  - type: file_exists
+    path: out/capa.csv
+  - type: contains_text
+    path: out/capa.csv
+    all: ["owner", "due_date", "effectiveness_check", "[OWNER:"]
+  - type: tool_pass
+    command: pharmaskills quality check-capa out/investigation.md out/capa.csv --out out/rerun/capa_check.json

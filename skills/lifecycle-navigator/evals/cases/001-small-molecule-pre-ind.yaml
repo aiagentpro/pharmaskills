@@ -1,0 +1,37 @@
+id: lifecycle-navigator-001
+skill: lifecycle-navigator
+tags: [end-to-end]
+prompt: "We have a small molecule (Compound X, type 2 diabetes, oral) and are pre-IND, US only. Place us on the lifecycle map and tell me what to do next. Give me program_plan.md."
+inputs: [fixtures/program_brief.yaml]
+checks:
+  - type: file_exists
+    path: out/program_plan.md
+  - type: banner_present
+    path: out/program_plan.md
+  - type: tool_pass
+    command: pharmaskills skills route out/program_plan.md
+  - type: json_schema
+    path: out/program_plan.json
+    schema:
+      type: object
+      required: [modality, required_studies, documents, routing, regions]
+      properties:
+        modality: {const: small-molecule}
+        required_studies:
+          type: array
+          contains:
+            type: object
+            properties:
+              category: {const: toxicology}
+            required: [category]
+        documents:
+          type: array
+          contains:
+            type: object
+            properties:
+              category: {const: cmc}
+            required: [category]
+        routing: {type: array, minItems: 5}
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

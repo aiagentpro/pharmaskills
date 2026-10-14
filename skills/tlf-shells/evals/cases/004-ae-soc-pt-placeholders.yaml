@@ -1,0 +1,15 @@
+id: tlf-shells-004
+skill: tlf-shells
+tags: [verification]
+prompt: "Make sure the adverse event tables are by SOC and PT with placeholders for both levels."
+inputs: [fixtures/tlf_shells_no_pt.md, fixtures/sap.docx]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index.csv --sap fixtures/sap.docx --shells fixtures/tlf_shells_no_pt.md --out out/rerun/nopt.json
+    expect_exit: 2
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index.csv --sap fixtures/sap.docx --shells out/tlf_shells.docx --out out/rerun/withpt.json
+  - type: contains_section
+    standard: sap
+    section: "16"
+    path: fixtures/sap_psk201.md

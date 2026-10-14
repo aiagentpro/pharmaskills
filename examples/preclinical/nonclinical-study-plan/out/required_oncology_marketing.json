@@ -1,0 +1,123 @@
+{
+  "caveat": "Planning aid authored from public guidance. Confirm each requirement against the current ICH text and the relevant regional authority; flagged cells are least certain.",
+  "duration_weeks": 12.0,
+  "modality": "oncology",
+  "repeat_dose": {
+    "citation": "ICH S9 (repeat-dose toxicology, duration tied to the clinical schedule)",
+    "clinical_duration_weeks": 12.0,
+    "nonrodent_weeks": 12.0,
+    "note": "ICH S9 ties duration to the clinical dosing schedule (cycles); about 3 months is cited as sufficient to support marketing for advanced disease. Verify the section number in the S9 text.",
+    "rodent_weeks": 12.0,
+    "species": "rodent and non-rodent for small molecules; 1 relevant species for biologics",
+    "uncertain": true
+  },
+  "species_rule": "rodent and non-rodent for small molecules; 1 relevant species for biologics",
+  "stage": "marketing",
+  "studies": [
+    {
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "due_by": "first-in-human",
+      "id": "pharmacology-primary",
+      "note": "Basis for species relevance and the starting dose rationale.",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "uncertain": false
+    },
+    {
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "due_by": "first-in-human",
+      "id": "safety-pharm-core",
+      "note": "For biologics and oncology, endpoints can be built into repeat-dose toxicology (ICH S6(R1) section 3; ICH S9 (safety pharmacology)).",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "uncertain": false
+    },
+    {
+      "category": "safety-pharmacology",
+      "citation": "ICH S7B (in vitro IKr and in vivo QT studies)",
+      "due_by": "first-in-human",
+      "id": "herg-qt",
+      "note": "Not generally needed for monoclonal antibodies.",
+      "study": "hERG (in vitro IKr) and in vivo QT assessment",
+      "uncertain": false
+    },
+    {
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "due_by": "first-in-human",
+      "id": "tk-adme",
+      "note": "Biologics: PK, immunogenicity and ADA assessment in toxicology species (ICH S6(R1) section 3).",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "due_by": "first-in-human",
+      "id": "repeat-dose-tox",
+      "note": "Species and duration come from the repeat_dose block of this table and the clinical duration.",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "uncertain": false
+    },
+    {
+      "category": "genotoxicity",
+      "citation": "ICH S9 (genotoxicity)",
+      "due_by": "marketing",
+      "id": "genotox-oncology-mkt",
+      "note": "S9 relaxation: not needed to start trials in advanced cancer; expected to support marketing. Verify against S9 text.",
+      "study": "Genotoxicity assessment (battery)",
+      "uncertain": true
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "due_by": "first-in-human",
+      "id": "local-tolerance",
+      "note": "",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "uncertain": false
+    },
+    {
+      "category": "reproductive-toxicity",
+      "citation": "ICH S9 (reproductive toxicity); ICH S5(R3)",
+      "due_by": "marketing",
+      "id": "repro-efd-oncology",
+      "note": "S9 relaxation: not needed to support trials in patients with advanced cancer; expected for marketing.",
+      "study": "Embryo-fetal development study",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH S10; ICH M3(R2) (photosafety)",
+      "due_by": "phase3",
+      "id": "phototox",
+      "note": "Conditional on absorption and tissue distribution; verify timing.",
+      "study": "Photosafety evaluation (if the compound absorbs light 290 to 700 nm and distributes to skin or eye)",
+      "uncertain": true
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (nonclinical characterisation of human metabolites); FDA safety testing of drug metabolites guidance",
+      "due_by": "phase3",
+      "id": "metabolites",
+      "note": "Metabolites above about 10 percent of total drug-related exposure at steady state, not adequately covered by animals.",
+      "study": "Nonclinical characterisation of disproportionate human metabolites",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH S11; ICH M3(R2) (juvenile animal studies)",
+      "due_by": "phase3",
+      "id": "juvenile",
+      "note": "Conditional; timing follows the pediatric investigation plan.",
+      "study": "Juvenile animal toxicology (if pediatric use is planned and existing data are insufficient)",
+      "uncertain": true
+    }
+  ],
+  "tool": "reg required-studies",
+  "uncertain_cells": [
+    "genotox-oncology-mkt",
+    "phototox",
+    "juvenile"
+  ]
+}

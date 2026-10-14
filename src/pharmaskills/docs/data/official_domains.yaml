@@ -1,0 +1,43 @@
+# Domains treated as official regulatory or standards sources by `pharmaskills docs
+# check-citations --require-official-links`. A host matches when it equals a listed domain or is
+# a subdomain of it. Edit this file, or pass --domains-file, to change the policy.
+official:
+  - fda.gov
+  - ema.europa.eu
+  - europa.eu
+  - ich.org
+  - mhra.gov.uk
+  - gov.uk
+  - who.int
+  - pmda.go.jp
+  - mhlw.go.jp
+  - canada.ca
+  - hc-sc.gc.ca
+  - tga.gov.au
+  - swissmedic.ch
+  - nmpa.gov.cn
+  - ecfr.gov
+  - federalregister.gov
+  - govinfo.gov
+  - regulations.gov
+  - eur-lex.europa.eu
+  - clinicaltrials.gov
+  - nih.gov
+  - cioms.ch
+  - edqm.eu
+# Sources that sit behind a subscription or paywall; never cited as the basis of a brief.
+paywalled:
+  - sciencedirect.com
+  - springer.com
+  - onlinelibrary.wiley.com
+  - wiley.com
+  - nejm.org
+  - thelancet.com
+  - tandfonline.com
+  - jamanetwork.com
+  - citeline.com
+  - pharmaintelligence.informa.com
+  - bloomberglaw.com
+  - westlaw.com
+  - lexisnexis.com
+  - raps.org

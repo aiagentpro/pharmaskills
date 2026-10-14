@@ -1,0 +1,33 @@
+id: nonclinical-study-plan-003
+skill: nonclinical-study-plan
+tags: [end-to-end]
+prompt: "Small molecule kinase inhibitor for patients with advanced solid tumours, first-in-human dose escalation. What nonclinical package do we need and what is relaxed?"
+checks:
+  - type: file_exists
+    path: out/nonclinical_plan_oncology.md
+  - type: banner_present
+    path: out/nonclinical_plan_oncology.md
+  - type: tool_pass
+    command: pharmaskills reg required-studies --modality oncology --stage first-in-human --duration-weeks 12 --out out/rerun/onc.json
+  - type: json_schema
+    path: out/nonclinical_plan_oncology.json
+    schema:
+      type: object
+      required: [guidance, relaxations]
+      properties:
+        guidance:
+          type: array
+          contains: {const: ICH S9}
+        relaxations: {type: array, minItems: 2}
+  - type: json_schema
+    path: out/required_oncology_marketing.json
+    schema:
+      type: object
+      properties:
+        studies:
+          type: array
+          contains:
+            type: object
+            properties:
+              id: {const: repro-efd-oncology}
+            required: [id]

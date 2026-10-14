@@ -1,0 +1,19 @@
+id: tlf-shells-001
+skill: tlf-shells
+tags: [end-to-end]
+prompt: "Build numbered TLF shells and tlf_index.csv from the SAP of study PSK-001 (fixtures/sap.docx): demographics, disposition and AE summaries by SOC and PT."
+inputs: [fixtures/sap.docx, fixtures/tlf/tlf_index.csv]
+checks:
+  - type: file_exists
+    path: out/tlf_shells.docx
+  - type: banner_present
+    path: out/tlf_shells.docx
+  - type: file_exists
+    path: out/tlf_index.csv
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index.csv --sap fixtures/sap.docx --shells out/tlf_shells.docx --out out/rerun/psk001.json
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells fixtures/tlf/tlf_index.csv --sap fixtures/sap.docx --out out/rerun/synthetic_index.json
+  - type: rubric
+    rubric: medical_writing.yaml
+    min_score: 4

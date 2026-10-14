@@ -1,0 +1,11 @@
+# Synthetic program facts for the IB writer skill.
+product: Study Drug X
+region: US FDA with ICH
+ib_edition: "[DATA NEEDED: IB edition number and date]"
+indication: "[DATA NEEDED: indication under investigation]"
+studies:
+  nonclinical: [PH-101, TOX-201]
+  clinical: [PSK-001]
+safety_database:
+  active_10mg_n: 59
+  placebo_n: 61

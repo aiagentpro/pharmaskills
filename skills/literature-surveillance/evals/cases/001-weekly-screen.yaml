@@ -1,0 +1,20 @@
+id: literature-surveillance-001
+skill: literature-surveillance
+tags: [end-to-end]
+prompt: "Run this week's literature screen for metformin (plan in fixtures/surveillance_plan.yaml, recorded PubMed response in fixtures/search_week_2026-10-05_metformin.json). Give me the search strategy, screening_log.csv and potential_icsrs.md."
+inputs: [fixtures/surveillance_plan.yaml, fixtures/search_week_2026-10-05_metformin.json]
+checks:
+  - type: file_exists
+    path: out/search_strategy.md
+  - type: file_exists
+    path: out/screening_log.csv
+  - type: tool_pass
+    command: pharmaskills lit check-screening-log out/screening_log.csv --out out/screening_check_rerun.json
+  - type: file_exists
+    path: out/potential_icsrs.md
+  - type: banner_present
+    path: out/potential_icsrs.md
+  - type: no_fabrication
+  - type: rubric
+    rubric: safety_assessment.yaml
+    min_score: 4

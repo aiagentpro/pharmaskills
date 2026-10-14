@@ -1,0 +1,19 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.4.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "capa_rows": 3,
+  "errors": [],
+  "methods_found": [
+    "5 whys",
+    "ishikawa"
+  ],
+  "ok": true,
+  "product_impact_present": true,
+  "timeline_present": true,
+  "tool": "quality check-capa",
+  "warnings": [
+    "CAPA-1: owner is a placeholder; assign a named role",
+    "CAPA-2: owner is a placeholder; assign a named role",
+    "CAPA-3: owner is a placeholder; assign a named role",
+    "CAPA-3: due_date is a placeholder; set a date"
+  ]
+}

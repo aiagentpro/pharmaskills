@@ -1,0 +1,150 @@
+{
+  "caveat": "Planning aid authored from public guidance. Confirm each requirement against the current ICH text and the relevant regional authority; flagged cells are least certain.",
+  "duration_weeks": 52.0,
+  "modality": "small-molecule",
+  "repeat_dose": {
+    "citation": "ICH M3(R2) (repeat-dose toxicity studies, duration table)",
+    "clinical_duration_weeks": 52.0,
+    "nonrodent_weeks": 39.0,
+    "note": "Duration of the clinical trial up to 2 weeks is supported by 2 weeks; up to 6 months by an equal duration; longer trials and marketing by 6 months rodent and 9 months non-rodent.",
+    "rodent_weeks": 26.0,
+    "species": "2 species, one rodent and one non-rodent",
+    "uncertain": false
+  },
+  "species_rule": "2 species, one rodent and one non-rodent",
+  "stage": "phase3",
+  "studies": [
+    {
+      "category": "pharmacology",
+      "citation": "ICH M3(R2) (general principles); ICH S6(R1) section 2 for biologics",
+      "due_by": "first-in-human",
+      "id": "pharmacology-primary",
+      "note": "Basis for species relevance and the starting dose rationale.",
+      "study": "Primary pharmacodynamics and mechanism of action",
+      "uncertain": false
+    },
+    {
+      "category": "safety-pharmacology",
+      "citation": "ICH S7A (core battery of safety pharmacology studies); ICH M3(R2) (safety pharmacology)",
+      "due_by": "first-in-human",
+      "id": "safety-pharm-core",
+      "note": "For biologics and oncology, endpoints can be built into repeat-dose toxicology (ICH S6(R1) section 3; ICH S9 (safety pharmacology)).",
+      "study": "Safety pharmacology core battery (CNS, cardiovascular, respiratory)",
+      "uncertain": false
+    },
+    {
+      "category": "safety-pharmacology",
+      "citation": "ICH S7B (in vitro IKr and in vivo QT studies)",
+      "due_by": "first-in-human",
+      "id": "herg-qt",
+      "note": "Not generally needed for monoclonal antibodies.",
+      "study": "hERG (in vitro IKr) and in vivo QT assessment",
+      "uncertain": false
+    },
+    {
+      "category": "pharmacokinetics",
+      "citation": "ICH M3(R2) (toxicokinetics and pharmacokinetics); ICH S3A",
+      "due_by": "first-in-human",
+      "id": "tk-adme",
+      "note": "Biologics: PK, immunogenicity and ADA assessment in toxicology species (ICH S6(R1) section 3).",
+      "study": "Toxicokinetics and nonclinical ADME (in vitro metabolism, protein binding, tissue distribution)",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (repeat-dose toxicity studies); ICH S6(R1) section 3; ICH S9 (repeat-dose toxicology)",
+      "due_by": "first-in-human",
+      "id": "repeat-dose-tox",
+      "note": "Species and duration come from the repeat_dose block of this table and the clinical duration.",
+      "study": "General repeat-dose toxicology with recovery, GLP, by the intended route",
+      "uncertain": false
+    },
+    {
+      "category": "genotoxicity",
+      "citation": "ICH S2(R1) (standard test battery); ICH M3(R2) (genotoxicity)",
+      "due_by": "first-in-human",
+      "id": "genotox-gene-mutation",
+      "note": "Not generally needed for biologics (ICH S6(R1) (genotoxicity section)).",
+      "study": "Genotoxicity: in vitro gene mutation assay (Ames)",
+      "uncertain": false
+    },
+    {
+      "category": "genotoxicity",
+      "citation": "ICH S2(R1) (standard test battery); ICH M3(R2) (genotoxicity)",
+      "due_by": "phase2",
+      "id": "genotox-complete",
+      "note": "",
+      "study": "Genotoxicity: complete standard battery including in vivo assessment",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (local tolerance, assessed within repeat-dose studies)",
+      "due_by": "first-in-human",
+      "id": "local-tolerance",
+      "note": "",
+      "study": "Local tolerance (can be assessed within repeat-dose studies)",
+      "uncertain": false
+    },
+    {
+      "category": "reproductive-toxicity",
+      "citation": "ICH M3(R2) (reproductive and developmental toxicity); ICH S5(R3)",
+      "due_by": "phase3",
+      "id": "repro-male-fertility",
+      "note": "Men can enter phase 1 and 2 once repeat-dose toxicology has evaluated the male reproductive organs.",
+      "study": "Male fertility (can be assessed by histopathology in repeat-dose studies)",
+      "uncertain": false
+    },
+    {
+      "category": "reproductive-toxicity",
+      "citation": "ICH M3(R2) (reproductive and developmental toxicity, timing table); ICH S5(R3)",
+      "due_by": "phase3",
+      "id": "repro-female-fertility",
+      "note": "Timing for women of childbearing potential depends on precautions and on the number enrolled; verify against Table 2.",
+      "study": "Female fertility and early embryonic development",
+      "uncertain": true
+    },
+    {
+      "category": "reproductive-toxicity",
+      "citation": "ICH M3(R2) (reproductive and developmental toxicity, timing table); ICH S5(R3)",
+      "due_by": "phase3",
+      "id": "repro-efd",
+      "note": "Needed before phase 3 for women of childbearing potential; earlier if enrolment is not protected by contraception. One relevant species can suffice for biologics (ICH S6(R1) reproductive and developmental toxicity section).",
+      "study": "Embryo-fetal development, 2 species (one rodent, one non-rodent)",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH S10; ICH M3(R2) (photosafety)",
+      "due_by": "phase3",
+      "id": "phototox",
+      "note": "Conditional on absorption and tissue distribution; verify timing.",
+      "study": "Photosafety evaluation (if the compound absorbs light 290 to 700 nm and distributes to skin or eye)",
+      "uncertain": true
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH M3(R2) (nonclinical characterisation of human metabolites); FDA safety testing of drug metabolites guidance",
+      "due_by": "phase3",
+      "id": "metabolites",
+      "note": "Metabolites above about 10 percent of total drug-related exposure at steady state, not adequately covered by animals.",
+      "study": "Nonclinical characterisation of disproportionate human metabolites",
+      "uncertain": false
+    },
+    {
+      "category": "toxicology",
+      "citation": "ICH S11; ICH M3(R2) (juvenile animal studies)",
+      "due_by": "phase3",
+      "id": "juvenile",
+      "note": "Conditional; timing follows the pediatric investigation plan.",
+      "study": "Juvenile animal toxicology (if pediatric use is planned and existing data are insufficient)",
+      "uncertain": true
+    }
+  ],
+  "tool": "reg required-studies",
+  "uncertain_cells": [
+    "repro-female-fertility",
+    "phototox",
+    "juvenile"
+  ]
+}

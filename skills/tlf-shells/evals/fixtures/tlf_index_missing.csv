@@ -1,0 +1,4 @@
+table_id,type,title,population,source_dataset,sap_section,file
+14.1.1,Table,Demographic characteristics,Safety,ADSL,2,a
+14.1.2,Table,Subject disposition,All screened,ADSL,2,b
+14.3.1,Table,Overview of adverse events,Safety,ADAE,4,c

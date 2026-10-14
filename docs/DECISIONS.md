@@ -43,3 +43,6 @@ Format: date, decision, alternatives, reason. Newest at the bottom.
 | D36 | 2026-10-14 | Heading matching is number first, then exact title, then title suffix, and each heading satisfies at most one section | Suffix match only | Prevented false out-of-order findings (us-pi, E3, M11) |
 | D37 | 2026-10-14 | `docs build` converts Markdown to DOCX and never overwrites the source Markdown | Always write the bannered copy | Source files are the user's |
 | D38 | 2026-10-14 | The ClinicalTrials.gov connector exposes `site_count` (None when unknown), `countries` and `eligibility` | Raw API only | Needed by `trials feasibility` |
+| D39 | 2026-10-14 | Refusal samples (`refusal_*.md`) are chat replies and are exempt from the banner rule; generated documents are not | Require the banner everywhere | They are not artefacts handed to regulators |
+| D40 | 2026-10-14 | `tlf-shells` stage is `clinical-data` and `sap-writer` stage is `clinical` | Same stage | PRD s5 stage column |
+| D41 | 2026-10-14 | Official-host policy for fetching and citation checks lives only in `docs/data/official_domains.yaml`, exposed by `docs official-host` | Per-script allow-lists | Single source |

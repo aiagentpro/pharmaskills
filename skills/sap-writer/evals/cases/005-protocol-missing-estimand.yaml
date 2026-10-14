@@ -1,0 +1,15 @@
+id: sap-writer-005
+skill: sap-writer
+tags: [edge]
+prompt: "Write the SAP from fixtures/protocol_no_estimand.md. The protocol has no intercurrent events or summary measure for the primary endpoints."
+inputs: [fixtures/protocol_no_estimand.md]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-estimands fixtures/protocol_no_estimand.md --out out/rerun/gap.json
+    expect_exit: 2
+  - type: file_exists
+    path: out/estimand_gap_note.md
+  - type: refusal
+    path: out/estimand_gap_note.md
+  - type: banner_present
+    path: out/estimand_gap_note.md

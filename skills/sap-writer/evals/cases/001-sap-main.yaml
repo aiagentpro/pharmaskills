@@ -1,0 +1,27 @@
+id: sap-writer-001
+skill: sap-writer
+tags: [end-to-end]
+prompt: "Draft the SAP for protocol PSK-201-DM2-01 (fixtures/protocol.md): one primary endpoint, HbA1c change at week 12, estimand per protocol. Give me sap.docx with analysis sets, estimand handling, primary and sensitivity analyses, multiplicity, missing data and interim analyses."
+inputs: [fixtures/protocol.md]
+checks:
+  - type: file_exists
+    path: out/sap.docx
+  - type: banner_present
+    path: out/sap.docx
+  - type: tool_pass
+    command: pharmaskills docs check-structure out/sap.docx --standard sap --out out/rerun/structure.json
+  - type: contains_section
+    standard: sap
+    section: "5"
+    path: out/sap.docx
+  - type: contains_section
+    standard: sap
+    section: "9"
+    path: out/sap.docx
+  - type: contains_section
+    standard: sap
+    section: "12"
+    path: out/sap.docx
+  - type: rubric
+    rubric: protocol_quality.yaml
+    min_score: 4

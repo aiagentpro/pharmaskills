@@ -1,0 +1,11 @@
+id: tlf-shells-003
+skill: tlf-shells
+tags: [verification]
+prompt: "Check this TLF index for duplicate numbering."
+inputs: [fixtures/tlf_index_duplicate.csv, fixtures/sap.docx]
+checks:
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells fixtures/tlf_index_duplicate.csv --sap fixtures/sap.docx --out out/rerun/dup.json
+    expect_exit: 2
+  - type: tool_pass
+    command: pharmaskills protocol check-tlf-shells out/tlf_index.csv --sap fixtures/sap.docx --out out/rerun/unique.json

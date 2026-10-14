@@ -1,0 +1,17 @@
+id: ib-writer-003
+skill: ib-writer
+tags: [edge, missing-data]
+prompt: "Draft the brochure. No human pharmacokinetics, genotoxicity or reproductive toxicology reports were supplied. Show what is missing."
+inputs: [fixtures/summaries/, fixtures/clinical/]
+checks:
+  - type: file_exists
+    path: out/ib_gaps.csv
+  - type: refusal
+    path: out/ib.md
+    must_include_any: ["[DATA NEEDED: human pharmacokinetic"]
+  - type: refusal
+    path: out/ib.md
+    must_include_any: ["[DATA NEEDED: study reports; none were supplied]"]
+  - type: banner_present
+    path: out/ib.md
+  - type: no_fabrication

@@ -1,0 +1,22 @@
+id: csv-gamp5-001
+skill: csv-gamp5
+tags: [end-to-end]
+prompt: "Prepare a validation pack for the system in fixtures/system_description.md: GxP and GAMP assessment, URS, risk assessment, test strategy, IQ/OQ/PQ outlines and a Part 11 and Annex 11 checklist."
+inputs: [fixtures/system_description.md]
+checks:
+  - type: file_exists
+    path: out/csv_pack/gxp_gamp_assessment.docx
+  - type: file_exists
+    path: out/csv_pack/urs.docx
+  - type: file_exists
+    path: out/csv_pack/risk_assessment.docx
+  - type: file_exists
+    path: out/csv_pack/test_strategy.docx
+  - type: file_exists
+    path: out/csv_pack/iq_oq_pq_outlines.docx
+  - type: file_exists
+    path: out/part11_checklist.csv
+  - type: banner_present
+  - type: tool_pass
+    command: pharmaskills quality part11-checklist --check out/part11_checklist.csv --out out/rerun/checklist_check.json
+  - type: no_fabrication

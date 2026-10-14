@@ -11,6 +11,7 @@ from pharmaskills._meta import NAME
 from pharmaskills.banners import banner_text
 from pharmaskills.docs import builders
 from pharmaskills.docs.checks import check_structure, document_headings, structure_payload
+from pharmaskills.docs.citations import CitationError, check_citations, load_domains
 from pharmaskills.docs.icf import IcfRulesError, check_icf, load_rules
 from pharmaskills.docs.numbers import trace_numbers
 from pharmaskills.docs.pii import detect_pii
@@ -281,6 +282,107 @@ def docs_build(
             ok=True,
             summary=f"wrote {docx_path}" + (f" and {md_path}" if md_path else ""),
             data={"docx": str(docx_path), "markdown": str(md_path) if md_path else None},
+        ),
+        json_out,
+    )
+
+
+@app.command("check-citations")
+def check_citations_cmd(
+    file: Annotated[Path, typer.Argument(help="Narrative document (DOCX, Markdown, text).")],
+    source: Annotated[
+        list[Path] | None,
+        typer.Option("--source", help="Supplied source file a [Source: ...] marker may cite."),
+    ] = None,
+    require_commitments: Annotated[
+        bool,
+        typer.Option("--require-commitments", help="Commitments must be in their own section."),
+    ] = False,
+    require_official_links: Annotated[
+        bool,
+        typer.Option("--require-official-links", help="Links must be on official domains."),
+    ] = False,
+    require_effective_date: Annotated[
+        bool,
+        typer.Option("--require-effective-date", help="Effective date stated or marked unknown."),
+    ] = False,
+    domains_file: Annotated[
+        Path | None, typer.Option("--domains-file", help="Custom official domains YAML.")
+    ] = None,
+    out: OutOpt = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Check each assertion paragraph carries a resolvable citation; exit 2 when not."""
+    if not file.is_file():
+        _fail(f"file not found: {file}", json_out)
+        return
+    try:
+        report = check_citations(
+            file,
+            list(source or []),
+            require_commitments=require_commitments,
+            require_official_links=require_official_links,
+            require_effective_date=require_effective_date,
+            domains=load_domains(domains_file),
+        )
+    except (CitationError, UnsupportedDocument, OSError, ValueError) as exc:
+        _fail(str(exc), json_out)
+        return
+    data = report.to_dict()
+    path = write_json_report(_out_path(out, file, "citations"), data)
+    lines = [
+        f"{report.cited}/{report.paragraphs_checked} assertion paragraphs cited, "
+        f"{len(report.uncited)} uncited, {len(report.unresolved)} unresolved markers"
+    ]
+    for u in report.uncited[:15]:
+        lines.append(f"  uncited line {u['line']}: {u['text'][:80]}")
+    for r in report.unresolved[:15]:
+        lines.append(f"  unresolved line {r['line']}: [{r['marker']}]")
+    if require_official_links or report.unofficial_links or report.paywalled_links:
+        lines.append(
+            f"links {len(report.links)}, unofficial {len(report.unofficial_links)}, "
+            f"paywalled {len(report.paywalled_links)}"
+        )
+    lines += [f"  {m}" for m in report.messages]
+    emit(
+        Result(
+            report.passed,
+            "\n".join(lines),
+            data,
+            path,
+            Exit.OK if report.passed else Exit.VALIDATION,
+        ),
+        json_out,
+    )
+
+
+@app.command("official-host")
+def docs_official_host(
+    url: Annotated[str, typer.Argument(help="URL to check against the official domain list.")],
+    domains_file: Annotated[Path | None, typer.Option("--domains-file")] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Exit 0 when the URL's host is on the official domain list, 2 otherwise."""
+    from urllib.parse import urlparse
+
+    from pharmaskills.docs.citations import CitationError, _host_matches, load_domains
+
+    try:
+        policy = load_domains(domains_file)
+    except CitationError as exc:
+        emit(Result(ok=False, summary=str(exc), exit_code=Exit.ERROR), json_out)
+        return
+    parsed = urlparse(url)
+    host = parsed.hostname or ""
+    ok = parsed.scheme == "https" and _host_matches(host, policy.official)
+    paywalled = _host_matches(host, policy.paywalled)
+    reason = "official" if ok else ("paywalled" if paywalled else "not on the official list")
+    emit(
+        Result(
+            ok=ok and not paywalled,
+            summary=f"{host or url}: {reason}",
+            data={"host": host, "official": ok, "paywalled": paywalled},
+            exit_code=Exit.OK if ok and not paywalled else Exit.VALIDATION,
         ),
         json_out,
     )

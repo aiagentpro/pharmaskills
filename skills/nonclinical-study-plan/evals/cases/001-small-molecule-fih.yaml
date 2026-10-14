@@ -1,0 +1,32 @@
+id: nonclinical-study-plan-001
+skill: nonclinical-study-plan
+tags: [end-to-end]
+prompt: "Small molecule, oral, first-in-human single and multiple ascending dose for 4 weeks in healthy adults of both sexes. Write the IND-enabling nonclinical plan."
+inputs: [fixtures/compound_brief.yaml]
+checks:
+  - type: file_exists
+    path: out/nonclinical_plan.md
+  - type: banner_present
+    path: out/nonclinical_plan.md
+  - type: tool_pass
+    command: pharmaskills reg required-studies --modality small-molecule --stage first-in-human --duration-weeks 4 --out out/rerun/req.json
+  - type: json_schema
+    path: out/required_small_molecule_fih.json
+    schema:
+      type: object
+      required: [studies, repeat_dose, species_rule]
+      properties:
+        species_rule: {pattern: "2 species"}
+        studies:
+          type: array
+          contains:
+            type: object
+            properties:
+              id: {const: repeat-dose-tox}
+            required: [id]
+        repeat_dose:
+          type: object
+          required: [rodent_weeks, nonrodent_weeks]
+  - type: rubric
+    rubric: regulatory_writing.yaml
+    min_score: 4

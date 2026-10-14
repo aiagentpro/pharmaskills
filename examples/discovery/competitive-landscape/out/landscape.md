@@ -88,7 +88,7 @@ Completion date is the registry's study completion date, which is not a results 
 | [NCT06497595](https://clinicaltrials.gov/study/NCT06497595) | Not applicable or not stated | Sheba Medical Center | 2027-11-30 |
 | [NCT07855133](https://clinicaltrials.gov/study/NCT07855133) | Phase 1 | Novo Nordisk A/S | 2028-09-06 |
 | [NCT06780449](https://clinicaltrials.gov/study/NCT06780449) | Phase 3 | Novo Nordisk A/S | 2028-10-31 |
-| [NCT07302802](https://clinicaltrials.gov/study/NCT07302802) | Not applicable or not stated | Prof. Dr. Martin Wabitsch | 2028-12 |
+| [NCT07302802](https://clinicaltrials.gov/study/NCT07302802) | Not applicable or not stated | [Individual investigator sponsor] | 2028-12 |
 | [NCT07866066](https://clinicaltrials.gov/study/NCT07866066) | Phase 3 | Amgen | 2028-12-04 |
 | [NCT07621419](https://clinicaltrials.gov/study/NCT07621419) | Not applicable or not stated | Hospital Italiano de Buenos Aires | 2028-12-31 |
 | [NCT07107334](https://clinicaltrials.gov/study/NCT07107334) | Phase 2 | University of Florida | 2029-11 |

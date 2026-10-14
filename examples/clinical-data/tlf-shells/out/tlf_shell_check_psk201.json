@@ -1,0 +1,22 @@
+{
+  "banner": "DRAFT - generated with PharmaSkills 0.4.0 on 2026-10-14. For review by qualified personnel only.\nNot validated GxP software output. Not medical, legal or regulatory advice. Verify all content against source data and current guidance before use.",
+  "citation": "ICH E3 section 14 (tables, listings and figures numbering)",
+  "errors": [],
+  "index": "tlf_index_psk201.csv",
+  "missing_from_index": [],
+  "not_in_sap": [],
+  "passed": true,
+  "sap": "sap_psk201.md",
+  "sap_analyses": 13,
+  "shell_document": {
+    "ae_soc_pt_shells": [
+      "14.3.2",
+      "14.3.3"
+    ],
+    "document": "tlf_shells_psk201.docx",
+    "ids_absent": []
+  },
+  "shells": 13,
+  "tool": "protocol check-tlf-shells",
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+id: csv-gamp5-002
+skill: csv-gamp5
+tags: [required, part11]
+prompt: "Produce the Part 11 and Annex 11 checklist with gaps for the system. It must cover audit trail and electronic signature items."
+inputs: [fixtures/system_description.md]
+checks:
+  - type: contains_text
+    path: out/part11_checklist.csv
+    all: ["audit_trail", "electronic_signature", "11.10(e)", "11.50", "Annex 11 clause 9"]
+  - type: exact_value
+    path: out/checklist_check.json
+    key: ok
+    value: true
+  - type: tool_pass
+    command: pharmaskills quality part11-checklist --system-type ai-agent --gxp-impact medium --out out/rerun/generated.csv

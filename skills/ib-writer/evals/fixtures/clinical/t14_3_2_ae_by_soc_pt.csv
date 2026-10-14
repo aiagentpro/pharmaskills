@@ -1,0 +1,13 @@
+SOC,PT,Placebo n,Active 10 mg n
+PSK Gastrointestinal,Diarrhea,6,7
+PSK Gastrointestinal,Nausea,2,8
+PSK Gastrointestinal,Vomiting,5,14
+PSK General,Fatigue,5,5
+PSK General,Fever,4,6
+PSK Musculoskeletal,Arthralgia,4,7
+PSK Musculoskeletal,Back pain,3,10
+PSK Neurological,Dizziness,8,6
+PSK Neurological,Headache,4,5
+PSK Respiratory,Cough,6,7
+PSK Respiratory,Dyspnea,12,6
+PSK Skin,Rash,3,8

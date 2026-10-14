@@ -1,0 +1,8 @@
+section,gap,severity,needed_from
+7.1,Safety pharmacology core battery,major,Nonclinical study reports
+7.2,Animal pharmacokinetics distribution and metabolism,major,Nonclinical study reports
+7.3,Genotoxicity reproductive toxicology and carcinogenicity,major,Nonclinical study reports
+8.1,Human pharmacokinetics,critical,Clinical pharmacology reports
+8.2,Efficacy analysis,minor,Clinical study report or TLFs
+10,Sponsor causality assessment and approval of the RSI,critical,Safety physician
+6,Excipients and manufacturing site,minor,CMC dossier

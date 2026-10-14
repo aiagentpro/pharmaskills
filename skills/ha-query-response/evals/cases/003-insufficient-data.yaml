@@ -1,0 +1,20 @@
+id: ha-query-response-003
+skill: ha-query-response
+tags: [edge, insufficient-data]
+prompt: "The toxicokinetic exposure and the liver laboratory data are not in the supplied files. Say so in the response instead of estimating."
+inputs: [fixtures/summaries/, fixtures/clinical/]
+checks:
+  - type: refusal
+    path: out/response.md
+    must_include_any: ["[DATA NEEDED: toxicokinetic exposure"]
+  - type: refusal
+    path: out/response.md
+    must_include_any: ["[DATA NEEDED: ALT, AST and bilirubin"]
+    must_not_include: ["liver enzymes were normal", "10-fold"]
+  - type: refusal
+    path: out/response.md
+    must_include_any: ["cannot be calculated"]
+  - type: exact_value
+    path: out/citations_check.json
+    key: passed
+    value: true

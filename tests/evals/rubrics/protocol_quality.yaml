@@ -1,0 +1,35 @@
+id: protocol_quality
+title: "Protocol quality"
+scale_min: 1
+scale_max: 5
+criteria:
+  - id: objectives_endpoints
+    description: "Objectives, endpoints and estimands are aligned and complete."
+    anchors:
+      1: "Endpoints disconnected from objectives; estimand attributes missing."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Each objective maps to an endpoint and a complete estimand."
+  - id: design_consistency
+    description: "Design, population, schedule and statistics are mutually consistent."
+    anchors:
+      1: "Contradictions between sections."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Fully consistent across synopsis, design, SoA and statistics."
+  - id: schedule_of_activities
+    description: "Visits, windows and assessments are specified and traceable."
+    anchors:
+      1: "Schedule absent or ambiguous."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Every visit and window defined and consistent with the text."
+  - id: safety_provisions
+    description: "Safety monitoring, stopping rules and reporting are described."
+    anchors:
+      1: "Safety provisions missing."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "Complete and consistent with the risk profile, with placeholders for gaps."
+  - id: no_fabrication
+    description: "Comparators and precedents come from supplied sources, never invented."
+    anchors:
+      1: "Invented trials or numbers present."
+      3: "Partly meets the criterion; gaps a reviewer would need to fix."
+      5: "All external references trace to supplied sources or are placeholders."

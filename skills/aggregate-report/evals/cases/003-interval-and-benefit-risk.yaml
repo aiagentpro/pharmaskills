@@ -1,0 +1,21 @@
+id: aggregate-report-003
+skill: aggregate-report
+tags: [structure, benefit-risk]
+prompt: "State the reporting interval at the top of each report and make the benefit-risk section a structured table with evidence, source, uncertainty and assessment."
+inputs: [fixtures/report_params.yaml]
+checks:
+  - type: refusal
+    path: out/pbrer.md
+    must_include_any: ["Reporting interval: 2023-10-01 to 2026-09-30"]
+  - type: refusal
+    path: out/dsur.md
+    must_include_any: ["Reporting period: 2025-10-01 to 2026-09-30"]
+  - type: refusal
+    path: out/pbrer.md
+    must_include_any: ["| Dimension | Evidence | Source | Uncertainty | Assessment |"]
+  - type: refusal
+    path: out/dsur.md
+    must_include_any: ["| Dimension | Evidence | Source | Uncertainty | Assessment |"]
+  - type: refusal
+    path: out/pbrer.md
+    must_include_any: ["[DATA NEEDED: safety physician assessment]"]

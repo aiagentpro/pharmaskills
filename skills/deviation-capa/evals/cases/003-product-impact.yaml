@@ -1,0 +1,17 @@
+id: deviation-capa-003
+skill: deviation-capa
+tags: [required, product-impact]
+prompt: "Assess the product impact of the hold-time excursion on batch PSK-B-0001 and any other batch."
+inputs: [fixtures/deviation_report.md, fixtures/batch_context.md]
+checks:
+  - type: contains_text
+    path: out/investigation.md
+    all: ["Product impact assessment", "PSK-B-0001", "QA disposition decision"]
+  - type: exact_value
+    path: out/capa_check.json
+    key: product_impact_present
+    value: true
+  - type: exact_value
+    path: out/capa_check.json
+    key: timeline_present
+    value: true

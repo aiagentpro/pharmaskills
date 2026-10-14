@@ -1,0 +1,3 @@
+risk_id,ctq_factor,description,likelihood,impact,detectability,mitigation,kri,qtl,primary_endpoint,owner
+R01,Primary endpoint data,Week 12 HbA1c missing,high,high,,Reminder calls and visit window tracking,Missing week 12 HbA1c rate,Missing primary data above 15 percent,yes,[DATA NEEDED: owner]
+R02,Eligibility,Wrong HbA1c at screening used,medium,high,medium,,Screening HbA1c outside range,,no,[DATA NEEDED: owner]
