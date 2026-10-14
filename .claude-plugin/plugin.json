@@ -1,6 +1,6 @@
 {
   "name": "pharmaskills",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Pharma skills for AI agents: protocols, CDISC, CSRs, safety, CMC and regulatory, with every output checked against the standard it claims.",
   "license": "Apache-2.0",
   "keywords": ["pharma", "cdisc", "sdtm", "regulatory", "pharmacovigilance", "clinical"],
