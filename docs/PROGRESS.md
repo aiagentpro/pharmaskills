@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | E1 Foundations and quality framework | done | passed: 110+ tests, 96% coverage, wheel install test | v0.1.0 |
 | E2 SDTM flagship | done | passed: 270+ tests, 94% coverage; PSK-001 and PSK-002: 0 errors, 100% record match with gold spec, byte-identical rebuild, under 2 s | v0.2.0 |
-| E3 Tools, connectors, MCP | done | passed: 700+ tests, 95% coverage; tool accuracy 100% of 7 reference calculations; 89 MCP tools; every command has --json and --help | v0.3.0 |
+| E3 Tools, connectors, MCP | done | passed: 671 tests, 95% coverage; tool accuracy 100% of 7 reference calculations; 89 MCP tools; every command has --json and --help | v0.3.0 |
 | E4 Tier 1 skills | not started | | |
 | E5 Tier 2 skills and safety suite | not started | | |
 | E6 Hardening, distribution, docs, launch | not started | | |
