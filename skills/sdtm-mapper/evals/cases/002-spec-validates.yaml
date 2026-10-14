@@ -1,0 +1,10 @@
+id: sdtm-mapper-002
+skill: sdtm-mapper
+tags: [verification]
+prompt: "Propose the mapping spec for fixtures/tiny-study and show that it validates against SDTMIG 3.4 and the controlled terminology."
+inputs: [fixtures/tiny-study/, fixtures/ct_subset.txt]
+checks:
+  - type: file_exists
+    path: out/spec.yaml
+  - type: tool_pass
+    command: pharmaskills sdtm validate-spec fixtures/tiny-study --spec out/spec.yaml --ct-file fixtures/ct_subset.txt

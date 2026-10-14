@@ -1,0 +1,166 @@
+{
+  "command": "sdtm run",
+  "inputs": [
+    {
+      "path": "/private/tmp/tiny-run/raw/ae.csv",
+      "sha256": "00d0ab9c7dc1914daa1088449d81e94b1d2e9aca4166f15d02928634dbf3bbf0"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/cm.csv",
+      "sha256": "30664e7326d05a62833265f7ec2558cae44518861e98af6c857438b8d4cd6a67"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/consent.csv",
+      "sha256": "ec3b2a1cba1100487a0b5a7aa22236bd72d0d17e8037be2be3216f3aca651b75"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/demog.csv",
+      "sha256": "4f532c8d61de66b807ac5acee10b2a93fa5eaa8bbb220c4f4fdfa972191ecfc4"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/ex.csv",
+      "sha256": "59f1a83a2d3aee0442bd7e1a5f9300e73a522ed58c47da0f5fdb0d01ce170311"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/lb.csv",
+      "sha256": "3ca8022020c3558cfb3d2904ffee5246f90b6adbca09376a353c8a9e84a63964"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/rand.csv",
+      "sha256": "62d6b3cfbbd972331f8cbc96683a29b47b31f61ff1d2c98977aa62bbc863cb04"
+    },
+    {
+      "path": "/private/tmp/tiny-run/raw/vs.csv",
+      "sha256": "61d79e84e7923226a13bdaa04d94babbf2dd0ba5763cb414c2f046b21605b682"
+    }
+  ],
+  "model": "",
+  "notes": [],
+  "outputs": [
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/ae.xpt",
+      "sha256": "57a192eddf47805da0dc1f797d940f5d08d603342fc6206b622f09d2439431b3"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/cm.xpt",
+      "sha256": "f341bb7807b502a4694104b90246acbec897d9189ad857f80c223a9e879f29f7"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/dm.xpt",
+      "sha256": "5410f089d5a395c4137e479d011300fac33b77b15d217693143a9ac80356c8d1"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/ex.xpt",
+      "sha256": "af17aa8c1145b43a59cb33a56522f464ef704def8d6fbd5636c9d5376c7b8518"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/lb.xpt",
+      "sha256": "66b7581adf8fd5d8b4aa2054dd7f0cdae71b9d289a5bbad938b26841e4aef2c5"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/suppae.xpt",
+      "sha256": "afa984b039e754d7ee1bb5d5c654ac4beaa96ca18fe2e4c135b4d0c27ef1b17e"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/suppdm.xpt",
+      "sha256": "94c24f469bfe4afb277ade1c7f56bbdc4198711272ed04c145155dcdd5bb3743"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/ts.xpt",
+      "sha256": "7705af7f53b1f2445189cee59b9344684a8c80f856136e658151edc068937542"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/xpt/vs.xpt",
+      "sha256": "6ee4fbadc2101d628187b59dc365389a1bfc22cbc9c8c0c3437ce674bb8a0c64"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/ae.json",
+      "sha256": "2588031cc9dae1154056f6a2ae72284d6dd29be362da2334689a82c5d30ea706"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/cm.json",
+      "sha256": "84d4e0e127cd5eff2e5d772d8d30dba90d8c280f5cf9836d167c4bead5a98b47"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/dm.json",
+      "sha256": "34d37f67f76e3d8b04635b92bf786e8cb2a84f9908613193f96adf06de17b100"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/ex.json",
+      "sha256": "c9713e17d39f7231605e213ae7e21c1c97be4fe2e3d6bcd2435995a76841ea9d"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/lb.json",
+      "sha256": "1d5214aeee948f5374faca0a4a642f843791d1da9a3dec10447a58b6a08f211c"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/suppae.json",
+      "sha256": "1a99b2b6aeca314d1c681190d509c42e7560c43dda4bac34cf005a1b5b312f42"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/suppdm.json",
+      "sha256": "3080efe32d4e2e9e4ee0a1cb9c3f95a62b04accfdcc5e99ea095d912c8823857"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/ts.json",
+      "sha256": "c940048f7d3e34271ce7e69b63927f651b8f6ff631f0f6a54a619a02d543dd9b"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/sdtm/json/vs.json",
+      "sha256": "d23f3b5914d9c571e4ac53e74455df74ca28ed126fc5064144e4dd1984e38798"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/define/define.xml",
+      "sha256": "132e143fe1c4156397f79488e7e6bfaeb2132a83ec734eed04dfcaa81de02b6c"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/validation_report.json",
+      "sha256": "2e7369174b772b73c226d0f12a40746c97b506ee8bb19f408370cdcf3ff334b4"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/traceability.csv",
+      "sha256": "1044c7a28673211592f632190b7a8ab672181dc4d8d295bf803e186bff50b1b4"
+    },
+    {
+      "path": "/private/tmp/tiny-run/out/csdrg.md",
+      "sha256": "5f315a04c13e529823763bfad803494ed0df7e5487da37d5183ad4ea5fcffa39"
+    }
+  ],
+  "python": "3.12.13",
+  "started_at": "2026-10-14T14:33:24+00:00",
+  "tool": "pharmaskills",
+  "tool_version": "0.1.0",
+  "verification": [
+    {
+      "check": "spec validation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "build without errors",
+      "detail": "0 error issue(s)",
+      "passed": true
+    },
+    {
+      "check": "conformance",
+      "detail": "0 errors, 2 warnings",
+      "passed": true
+    },
+    {
+      "check": "define-xml structural",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "traceability",
+      "detail": "",
+      "passed": true
+    }
+  ],
+  "versions": {
+    "ct": "ct_subset",
+    "ct_sha256": "306bb47afcf5db9f0689ebf163f9b30e8a4a8dee94077f3fd9dff960cd4ad4e8",
+    "sdtmig": "3.4",
+    "validation_engine": "pharmaskills-native 0.1.0"
+  }
+}

@@ -51,6 +51,16 @@ class SdtmSettings(BaseModel):
     sdtmig_version: str = "3.4"
 
 
+class CoreSettings(BaseModel):
+    """CDISC CORE conformance engine. The PyPI library ships no rules or cache, so a CORE
+    executable (release binary or `python core.py`) is configured here."""
+
+    executable: str = ""
+    standard: str = "sdtmig"
+    version: str = "3-4"
+    timeout_s: float = 1800.0
+
+
 class EvalSettings(BaseModel):
     cost_cap_usd: float = 25.0
     reference_model: str = ""
@@ -63,6 +73,7 @@ class Settings(BaseModel):
     network: NetworkSettings = NetworkSettings()
     dictionaries: DictionarySettings = DictionarySettings()
     sdtm: SdtmSettings = SdtmSettings()
+    core: CoreSettings = CoreSettings()
     eval: EvalSettings = EvalSettings()
 
     def resolved_cache_dir(self) -> Path:
@@ -86,6 +97,7 @@ _ENV_MAP: list[tuple[str, str, type]] = [
     ("PHARMASKILLS_CT_VERSION", "sdtm.ct_version", str),
     ("PHARMASKILLS_REVIEW_THRESHOLD", "sdtm.review_threshold", float),
     ("PHARMASKILLS_REPAIR_MAX_ITER", "sdtm.repair_max_iter", int),
+    ("PHARMASKILLS_CORE_PATH", "core.executable", str),
     ("PHARMASKILLS_EVAL_COST_CAP_USD", "eval.cost_cap_usd", float),
 ]
 

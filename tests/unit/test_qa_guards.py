@@ -111,3 +111,9 @@ def test_build_only_gpl_tools_are_never_imported_at_runtime(repo_root: Path) -> 
             elif isinstance(node, ast.ImportFrom) and node.module:
                 names = [node.module]
             assert not any(n.split(".")[0].lower().startswith("pyinstaller") for n in names)
+
+
+def test_yaml_and_markdown_mentioning_dictionaries_are_not_flagged(tmp_path: Path) -> None:
+    (tmp_path / "004-meddra-refusal.yaml").write_text("id: x\n")
+    (tmp_path / "meddra_notes.md").write_text("notes\n")
+    assert licenseguard.scan_dictionaries(tmp_path) == []

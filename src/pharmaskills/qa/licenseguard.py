@@ -11,7 +11,8 @@ from pathlib import Path
 from pharmaskills.qa.dashcheck import EXCLUDED_DIRS
 
 PSK_DICT_MARKER = "PSK-DICT"
-DATA_SUFFIXES = {".csv", ".tsv", ".asc", ".txt", ".json", ".yaml", ".yml", ".xml", ".dat"}
+# YAML is configuration and documentation, not a dictionary export format
+DATA_SUFFIXES = {".csv", ".tsv", ".asc", ".txt", ".json", ".xml", ".dat"}
 NAME_PATTERN = re.compile(r"meddra|whodrug|who[-_ ]?dd|snomed|umls|mdhier|llt\.asc|pt\.asc", re.I)
 HEADER_TOKENS = (
     "llt_code",

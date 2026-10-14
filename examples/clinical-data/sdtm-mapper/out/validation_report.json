@@ -1,0 +1,70 @@
+{
+  "engine": "pharmaskills-native",
+  "engine_version": "0.1.0",
+  "errors": 0,
+  "issues": [
+    {
+      "count": 2,
+      "domain": "TS",
+      "message": "Value is not in the extensible codelist (sponsor extension, review): C67152 Trial Summary Parameter Test Name",
+      "rule": "PSK-0021",
+      "severity": "warning",
+      "variable": "TSPARM"
+    },
+    {
+      "count": 1,
+      "domain": "DM",
+      "message": "Expected variable not collected; justification recorded in the spec: no deaths recorded in this study",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "DTHDTC"
+    },
+    {
+      "count": 1,
+      "domain": "DM",
+      "message": "Expected variable not collected; justification recorded in the spec: no deaths recorded in this study",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "DTHFL"
+    },
+    {
+      "count": 1,
+      "domain": "DM",
+      "message": "Expected variable not collected; justification recorded in the spec: end of participation is not collected on a disposition form in this study",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "RFPENDTC"
+    },
+    {
+      "count": 1,
+      "domain": "TS",
+      "message": "Expected variable not collected; justification recorded in the spec: no coded values supplied for these parameters",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "TSVALCD"
+    },
+    {
+      "count": 1,
+      "domain": "TS",
+      "message": "Expected variable not collected; justification recorded in the spec: no coded values supplied for these parameters",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "TSVCDREF"
+    },
+    {
+      "count": 1,
+      "domain": "TS",
+      "message": "Expected variable not collected; justification recorded in the spec: no coded values supplied for these parameters",
+      "rule": "PSK-0022",
+      "severity": "info",
+      "variable": "TSVCDVER"
+    }
+  ],
+  "notes": [
+    "Produced by the PharmaSkills native conformance checks, not by CDISC CORE. Run CDISC CORE for submission-grade validation.",
+    "The cdisc-rules-engine library is installed but ships no rules or cache; configure PHARMASKILLS_CORE_PATH to run CORE."
+  ],
+  "passed": true,
+  "target": "datasets",
+  "warnings": 2
+}

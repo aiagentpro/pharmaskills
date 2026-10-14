@@ -1,0 +1,109 @@
+SITE_NO,PATIENT,CTRY,DOB,GENDER,RACE_TXT,ETHNIC_TXT
+11,0001,USA,10/30/1987,2,Other,Non-Hispanic
+11,0002,USA,09/24/1969,2,WHITE,Not Hispanic or Latino
+11,0003,USA,11/13/1996,2,WHITE,Not Hispanic or Latino
+11,0004,USA,09/21/1997,2,Caucasian,Non-Hispanic
+11,0005,USA,09/30/1999,2,Black,Hispanic or Latino
+11,0006,USA,01/02/1997,2,WHITE,Not Hispanic or Latino
+11,0007,USA,12/03/2000,2,Caucasian,Not Hispanic or Latino
+11,0008,USA,01/27/1997,1,WHITE,Not Hispanic or Latino
+11,0009,USA,01/20/1959,1,White,Hispanic or Latino
+11,0010,USA,03/20/1991,1,ASIAN,Hispanic
+11,0011,USA,06/20/1952,1,ASIAN,Not Hispanic or Latino
+11,0012,USA,02/03/1986,2,White,Not Hispanic or Latino
+11,0013,USA,12/24/1959,2,WHITE,Non-Hispanic
+11,0014,USA,01/24/1978,2,Caucasian,Not Hispanic or Latino
+11,0015,USA,03/28/1978,2,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+11,0016,USA,08/09/1999,2,Caucasian,Not Hispanic or Latino
+11,0017,USA,03/25/1972,1,White,Not Hispanic or Latino
+11,0018,USA,12/02/1986,1,White,Hispanic
+11,0019,USA,11/24/1987,1,WHITE,Not Hispanic or Latino
+11,0020,USA,10/07/1982,2,White,Hispanic or Latino
+11,0021,USA,09/23/1983,1,Caucasian,Not Hispanic or Latino
+11,0022,USA,01/08/1967,2,WHITE,Not Hispanic or Latino
+11,0023,USA,06/21/1991,1,African American,Hispanic
+11,0024,USA,11/23/1995,1,WHITE,Not Hispanic or Latino
+11,0025,USA,02/22/1952,2,White,Non-Hispanic
+11,0026,USA,12/13/2000,1,Asian,Hispanic or Latino
+11,0027,USA,05/15/1981,2,WHITE,Non-Hispanic
+11,0028,USA,10/18/1986,1,African American,Hispanic
+11,0029,USA,07/28/1972,1,African American,Not Hispanic or Latino
+11,0030,USA,06/05/2002,2,Black,Hispanic or Latino
+11,0031,USA,03/03/1966,1,Asian,Not Hispanic or Latino
+11,0032,USA,07/27/1962,2,Caucasian,Not Hispanic or Latino
+11,0033,USA,08/14/1951,2,Asian,Not Hispanic or Latino
+11,0034,USA,08/13/1972,2,White,Not Hispanic or Latino
+11,0035,USA,09/13/1953,1,White,Not Hispanic or Latino
+11,0036,USA,08/23/2002,2,WHITE,Not Hispanic or Latino
+11,0037,USA,11/12/1968,1,White,Not Hispanic or Latino
+11,0038,USA,02/18/1968,2,White,Not Hispanic or Latino
+11,0039,USA,06/26/1973,2,White,Not Hispanic or Latino
+11,0040,USA,12/27/1997,2,Caucasian,Non-Hispanic
+11,0041,USA,09/17/1978,2,Black,Not Hispanic or Latino
+11,0042,USA,03/24/1981,1,Caucasian,Not Hispanic or Latino
+12,0001,USA,11/17/1971,1,African American,Hispanic
+12,0002,USA,03/10/1979,2,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+12,0003,USA,08/06/1963,2,Caucasian,Not Hispanic or Latino
+12,0004,USA,05/21/1988,1,WHITE,Hispanic or Latino
+12,0005,USA,12/02/1962,1,White,Non-Hispanic
+12,0006,USA,09/03/1986,1,Caucasian,Not Hispanic or Latino
+12,0007,USA,06/03/1973,1,WHITE,Not Hispanic or Latino
+12,0008,USA,09/18/1992,2,Caucasian,Not Hispanic or Latino
+12,0009,USA,11/23/1951,2,Other,Hispanic
+12,0010,USA,12/01/1994,2,Asian,Not Hispanic or Latino
+12,0011,USA,05/13/1960,1,Caucasian,Non-Hispanic
+12,0012,USA,01/21/1964,2,Caucasian,Not Hispanic or Latino
+12,0013,USA,03/09/1958,2,African American,Not Hispanic or Latino
+12,0014,USA,02/15/1998,2,,Non-Hispanic
+12,0015,USA,03/13/2001,2,Black,Hispanic
+12,0016,USA,08/10/1955,1,Other,Hispanic or Latino
+12,0017,USA,09/23/1950,1,OTHER,Not Hispanic or Latino
+12,0018,USA,10/23/1988,1,WHITE,Not Hispanic or Latino
+12,0019,USA,01/15/1967,2,White,Hispanic
+12,0020,USA,02/15/1961,1,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+12,0021,USA,03/26/1973,1,WHITE,Non-Hispanic
+12,0022,USA,09/19/1980,2,OTHER,Not Hispanic or Latino
+12,0023,USA,10/07/1950,2,White,Hispanic or Latino
+12,0024,USA,02/25/1968,1,African American,Non-Hispanic
+12,0025,USA,11/08/1952,1,WHITE,Hispanic or Latino
+21,0001,FRA,09JUN1985,F,WHITE,Not Hispanic or Latino
+21,0002,FRA,07APR1989,M,Caucasian,Not Hispanic or Latino
+21,0003,FRA,21MAR1971,F,White,Not Hispanic or Latino
+21,0004,FRA,09JUL1973,F,WHITE,Not Hispanic or Latino
+21,0005,FRA,21APR1990,M,WHITE,Not Hispanic or Latino
+21,0006,FRA,11JUL2000,M,Black,Not Hispanic or Latino
+21,0007,FRA,03NOV1962,M,WHITE,Non-Hispanic
+21,0008,FRA,18MAR1955,M,White,Hispanic
+21,0009,FRA,16OCT1979,F,WHITE,Hispanic or Latino
+21,0010,FRA,30OCT1978,M,African American,Not Hispanic or Latino
+21,0011,FRA,09DEC2000,M,Caucasian,Not Hispanic or Latino
+21,0012,FRA,12JAN2002,M,,Hispanic
+21,0013,FRA,18FEB1951,F,Caucasian,Non-Hispanic
+21,0014,FRA,17DEC1960,M,Black,Non-Hispanic
+21,0015,FRA,02APR1961,F,Black,Non-Hispanic
+21,0016,FRA,06AUG1988,F,ASIAN,Not Hispanic or Latino
+21,0017,FRA,18SEP2002,M,ASIAN,Not Hispanic or Latino
+21,0018,FRA,03JUL1956,M,ASIAN,Hispanic or Latino
+21,0019,FRA,02JAN1973,F,BLACK OR AFRICAN AMERICAN,Non-Hispanic
+21,0020,FRA,24FEB1966,F,WHITE,Non-Hispanic
+21,0021,FRA,17DEC1966,F,Asian,Not Hispanic or Latino
+21,0022,FRA,18DEC1970,M,Black,Non-Hispanic
+21,0023,FRA,01OCT1975,M,Black,Non-Hispanic
+21,0024,FRA,25MAY1967,M,BLACK OR AFRICAN AMERICAN,Not Hispanic or Latino
+21,0025,FRA,17OCT1983,F,WHITE,Not Hispanic or Latino
+31,0001,JPN,1977-12-01,2,Black,Hispanic or Latino
+31,0002,JPN,1996-03-22,2,WHITE,Not Hispanic or Latino
+31,0003,JPN,1998-01-14,1,ASIAN,Not Hispanic or Latino
+31,0004,JPN,1959-11-27,2,White,Non-Hispanic
+31,0005,JPN,1987-04-20,2,Caucasian,Not Hispanic or Latino
+31,0006,JPN,1965-10-03,1,White,Not Hispanic or Latino
+31,0007,JPN,1952-11-05,2,Black,Hispanic or Latino
+31,0008,JPN,1957-09-15,1,White,Non-Hispanic
+31,0009,JPN,1977-11-24,2,WHITE,Non-Hispanic
+31,0010,JPN,1956-01-27,2,Caucasian,Hispanic or Latino
+31,0011,JPN,1969-05-22,1,White,Non-Hispanic
+31,0012,JPN,1967-03-29,1,ASIAN,Non-Hispanic
+31,0013,JPN,1954-11-30,2,ASIAN,Not Hispanic or Latino
+31,0014,JPN,2003-09-18,2,WHITE,Hispanic
+31,0015,JPN,1967-10-29,1,WHITE,Hispanic
+31,0016,JPN,1985-12-02,2,BLACK OR AFRICAN AMERICAN,Hispanic

@@ -1,0 +1,17 @@
+studyid: STUDY-001            # confirm
+sponsor: ""
+title: ""
+raw_dir: raw
+dictionaries: {}              # name: path, for example psk_dict_ae: dictionaries/ae.csv
+arms:
+  - {armcd: PBO, arm: Placebo}
+  - {armcd: ACT, arm: Active}
+visits:
+  - {name: SCREENING, visitnum: 1}
+epochs:
+  - {name: SCREENING, end_day: -1}
+  - {name: TREATMENT, start_day: 1, end_day: 84}
+  - {name: FOLLOW-UP, start_day: 85}
+trial_summary:
+  - {tsparmcd: TITLE, tsparm: Trial Title, tsval: "[DATA NEEDED: protocol title]"}
+reference_start_rule: First study treatment start date (earliest exposure record)

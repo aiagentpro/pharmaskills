@@ -67,11 +67,17 @@ include = ["src", "skills", "README.md", "LICENSE", "NOTICE", "DISCLAIMER.md"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-src = ["src", "tests"]
+src = ["src", "tests", "synthetic/generator"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
 ignore = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pharmaskills", "psk_generator"]
+
+[tool.ruff.lint.per-file-ignores]
+"synthetic/**" = ["E501", "B007", "SIM"]
 
 [tool.mypy]
 python_version = "3.11"
@@ -86,6 +92,7 @@ follow_imports = "skip"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["synthetic/generator"]
 addopts = "-q"
 markers = [
   "integration: needs more than one module wired together",

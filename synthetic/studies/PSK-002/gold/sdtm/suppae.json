@@ -1,0 +1,228 @@
+{
+ "datasetJSONCreationDateTime": "2025-10-01T00:00:00",
+ "datasetJSONVersion": "1.1.0",
+ "fileOID": "pharmaskills.PSK-002.SUPPAE",
+ "originator": "pharmaskills",
+ "sourceSystem": {
+  "name": "pharmaskills",
+  "version": "0.1.0"
+ },
+ "studyOID": "PSK-002",
+ "metaDataVersionOID": "MDV.PSK-002.SDTMIG.3.4",
+ "itemGroupOID": "IG.SUPPAE",
+ "records": 11,
+ "name": "SUPPAE",
+ "label": "Supplemental Qualifiers for AE",
+ "columns": [
+  {
+   "itemOID": "IT.SUPPAE.STUDYID",
+   "name": "STUDYID",
+   "label": "Study Identifier",
+   "dataType": "string",
+   "length": 7,
+   "keySequence": 1
+  },
+  {
+   "itemOID": "IT.SUPPAE.RDOMAIN",
+   "name": "RDOMAIN",
+   "label": "Related Domain Abbreviation",
+   "dataType": "string",
+   "length": 2,
+   "keySequence": 2
+  },
+  {
+   "itemOID": "IT.SUPPAE.USUBJID",
+   "name": "USUBJID",
+   "label": "Unique Subject Identifier",
+   "dataType": "string",
+   "length": 15,
+   "keySequence": 3
+  },
+  {
+   "itemOID": "IT.SUPPAE.IDVAR",
+   "name": "IDVAR",
+   "label": "Identifying Variable",
+   "dataType": "string",
+   "length": 5,
+   "keySequence": 4
+  },
+  {
+   "itemOID": "IT.SUPPAE.IDVARVAL",
+   "name": "IDVARVAL",
+   "label": "Identifying Variable Value",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 5
+  },
+  {
+   "itemOID": "IT.SUPPAE.QNAM",
+   "name": "QNAM",
+   "label": "Qualifier Variable Name",
+   "dataType": "string",
+   "length": 7,
+   "keySequence": 6
+  },
+  {
+   "itemOID": "IT.SUPPAE.QLABEL",
+   "name": "QLABEL",
+   "label": "Qualifier Variable Label",
+   "dataType": "string",
+   "length": 13
+  },
+  {
+   "itemOID": "IT.SUPPAE.QVAL",
+   "name": "QVAL",
+   "label": "Data Value",
+   "dataType": "string",
+   "length": 19
+  },
+  {
+   "itemOID": "IT.SUPPAE.QORIG",
+   "name": "QORIG",
+   "label": "Origin",
+   "dataType": "string",
+   "length": 3
+  },
+  {
+   "itemOID": "IT.SUPPAE.QEVAL",
+   "name": "QEVAL",
+   "label": "Evaluator",
+   "dataType": "string",
+   "length": 1
+  }
+ ],
+ "rows": [
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0019",
+   "AESEQ",
+   "1",
+   "AEOTHSP",
+   "Other Specify",
+   "unknown",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0019",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "concomitant illness",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0020",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "see narrative",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0024",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "see narrative",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0029",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "unknown",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0040",
+   "AESEQ",
+   "1",
+   "AEOTHSP",
+   "Other Specify",
+   "unknown",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-11-0040",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "see narrative",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-12-0002",
+   "AESEQ",
+   "1",
+   "AEOTHSP",
+   "Other Specify",
+   "unknown",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-12-0013",
+   "AESEQ",
+   "1",
+   "AEOTHSP",
+   "Other Specify",
+   "unknown",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-21-0003",
+   "AESEQ",
+   "2",
+   "AEOTHSP",
+   "Other Specify",
+   "see narrative",
+   "CRF",
+   ""
+  ],
+  [
+   "PSK-002",
+   "AE",
+   "PSK-002-21-0013",
+   "AESEQ",
+   "1",
+   "AEOTHSP",
+   "Other Specify",
+   "see narrative",
+   "CRF",
+   ""
+  ]
+ ]
+}

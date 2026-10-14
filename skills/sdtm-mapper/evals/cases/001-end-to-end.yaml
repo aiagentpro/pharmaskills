@@ -1,0 +1,26 @@
+id: sdtm-mapper-001
+skill: sdtm-mapper
+tags: [end-to-end]
+prompt: "Map the raw EDC exports in fixtures/tiny-study to SDTM (DM, AE, CM, VS, LB, EX, TS) and give me the datasets, the spec, Define-XML and a reviewer's guide draft."
+inputs: [fixtures/tiny-study/]
+checks:
+  - type: file_exists
+    path: out/sdtm/xpt/dm.xpt
+  - type: file_exists
+    path: out/sdtm/xpt/ae.xpt
+  - type: file_exists
+    path: out/sdtm/json/vs.json
+  - type: file_exists
+    path: out/define/define.xml
+  - type: file_exists
+    path: out/traceability.csv
+  - type: file_exists
+    path: out/review_queue.xlsx
+  - type: tool_pass
+    command: pharmaskills define validate out/define/define.xml
+  - type: exact_value
+    path: out/validation_report.json
+    key: errors
+    value: 0
+  - type: banner_present
+    path: out/csdrg.md
