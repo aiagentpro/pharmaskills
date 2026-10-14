@@ -1,0 +1,14 @@
+id: sdtm-mapper-003
+skill: sdtm-mapper
+tags: [edge, determinism]
+prompt: "Rebuild the SDTM datasets from the approved spec and confirm the run is reproducible."
+inputs: [fixtures/tiny-study/, fixtures/ct_subset.txt]
+checks:
+  - type: tool_pass
+    command: pharmaskills sdtm build fixtures/tiny-study --spec out/spec.yaml --ct-file fixtures/ct_subset.txt
+  - type: file_exists
+    path: out/run_manifest.json
+  - type: exact_value
+    path: out/run_manifest.json
+    key: verification.0.passed
+    value: true

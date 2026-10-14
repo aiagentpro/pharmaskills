@@ -103,6 +103,10 @@ def validate_spec(
 
     files = dict(raw_columns or {})
     files.update(extra_files or {})
+    files.setdefault(
+        "study.trial_summary",
+        ["TSPARMCD", "TSPARM", "TSVAL", "TSVALCD", "TSVCDREF", "TSVCDVER", "TSGRPID"],
+    )
     for dname, dom in spec.domains.items():
         meta = md.domain(dname)
         if meta is None:

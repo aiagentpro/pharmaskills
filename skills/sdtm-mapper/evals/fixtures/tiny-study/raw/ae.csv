@@ -1,0 +1,6 @@
+SITE,SUBJ,AE_ID,AE_VERBATIM,START_DATE,END_DATE,SEV,SERIOUS,REL,OUTCOME,ACTION,OTHER_SPEC
+101,003,AE01,Feeling tired,22-JUN-2025,03-JUL-2025,Mild,N,Related,Recovering,None,
+102,001,AE01,diarrhea,UN-FEB-2025,02-MAR-2025,Mild,N,Related,Recovered,None,
+102,003,AE01,Dry cough,22-JUN-2025,,Mod,N,Possibly related,Not recovered,None,
+201,002,AE01,Dry cough,19.04.2025,,Mild,N,Not related,Not recovered,None,
+201,003,AE01,Backache,01.08.2025,12.08.2025,Mod,N,Not related,Recovered,Dose reduced,

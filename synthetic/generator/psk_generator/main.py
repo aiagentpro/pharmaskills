@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import csv
 import shutil
-from datetime import date, datetime
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -13,6 +13,7 @@ import yaml
 from docx import Document
 
 from pharmaskills.banners import banner_text
+from pharmaskills.docs.docx_util import save_docx_deterministic
 from pharmaskills.sdtm.datasetjson import dataset_json, write_dataset_json
 from pharmaskills.sdtm.metadata import load_metadata
 from pharmaskills.sdtm.spec import save_spec
@@ -29,15 +30,6 @@ from psk_generator.core import (
 )
 
 GOLD_BANNER_DATE = date(2025, 10, 1)
-FIXED_TIME = datetime(2025, 10, 1, 0, 0, 0)
-
-
-def _fix_props(doc: Any) -> None:
-    """Fixed document properties so regenerated DOCX files are byte-identical."""
-    cp = doc.core_properties
-    cp.created = cp.modified = cp.last_printed = FIXED_TIME
-    cp.author = cp.last_modified_by = "PharmaSkills synthetic generator"
-    cp.revision = 1
 
 
 def _frame(rows: list[dict[str, Any]], domain: str) -> pl.DataFrame:
@@ -151,8 +143,7 @@ def _protocol(study: Study, out: Path) -> None:
     for t in specs.trial_summary(p):
         r = ts.add_row().cells
         r[0].text, r[1].text, r[2].text = t["tsparmcd"], t["tsparm"], t["tsval"]
-    _fix_props(doc)
-    doc.save(str(out / "protocol.docx"))
+    save_docx_deterministic(doc, out / "protocol.docx", author="PharmaSkills synthetic generator")
 
 
 def _sap(study: Study, out: Path) -> None:
@@ -176,8 +167,7 @@ def _sap(study: Study, out: Path) -> None:
     ]:
         doc.add_heading(h, level=1)
         doc.add_paragraph(body)
-    _fix_props(doc)
-    doc.save(str(out / "sap.docx"))
+    save_docx_deterministic(doc, out / "sap.docx", author="PharmaSkills synthetic generator")
 
 
 def _tlfs(study: Study, gold: dict[str, list[dict[str, Any]]], out: Path) -> None:
@@ -247,9 +237,10 @@ def _tlfs(study: Study, gold: dict[str, list[dict[str, Any]]], out: Path) -> Non
     pairs = sorted({(r["AEBODSYS"] or "UNCODED", r["AEDECOD"] or "UNCODED") for r in aes})
     rows = []
     for soc, pt in pairs:
-        pred = lambda r, s=soc, t=pt: (
-            (r["AEBODSYS"] or "UNCODED") == s and (r["AEDECOD"] or "UNCODED") == t
-        )  # noqa: E731
+
+        def pred(r: dict[str, Any], s: str = soc, t: str = pt) -> bool:
+            return (r["AEBODSYS"] or "UNCODED") == s and (r["AEDECOD"] or "UNCODED") == t
+
         rows.append([soc, pt, subj(pred, "PBO"), subj(pred, "ACT")])
     write("t14_3_2_ae_by_soc_pt.csv", ["SOC", "PT", "Placebo n", "Active 10 mg n"], rows)
     write(

@@ -24,6 +24,7 @@ class ValidationReport:
     engine_version: str = ""
     target: str = ""
     issues: list[ValidationIssue] = field(default_factory=list)
+    notes: list[str] = field(default_factory=list)
 
     @property
     def errors(self) -> int:
@@ -45,6 +46,7 @@ class ValidationReport:
             "passed": self.passed,
             "errors": self.errors,
             "warnings": self.warnings,
+            "notes": self.notes,
             "issues": [i.__dict__ for i in self.issues],
         }
 

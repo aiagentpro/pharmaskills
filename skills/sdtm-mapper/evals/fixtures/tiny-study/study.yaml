@@ -1,0 +1,107 @@
+studyid: PSK-T01
+sponsor: PharmaSkills Synthetic Sponsor
+title: A synthetic randomised, double-blind, placebo-controlled study
+phase: PHASE II TRIAL
+raw_dir: raw
+dictionaries:
+  psk_dict_ae: dictionaries/psk_dict_ae.csv
+  psk_dict_cm: dictionaries/psk_dict_cm.csv
+arms:
+- armcd: PBO
+  arm: Placebo
+- armcd: ACT
+  arm: Active 10 mg
+visits:
+- name: SCREENING
+  visitnum: 1.0
+  day: -10
+  window_low: -3
+  window_high: 3
+- name: BASELINE
+  visitnum: 2.0
+  day: 1
+  window_low: -3
+  window_high: 3
+- name: WEEK 2
+  visitnum: 3.0
+  day: 15
+  window_low: -3
+  window_high: 3
+- name: WEEK 4
+  visitnum: 4.0
+  day: 29
+  window_low: -3
+  window_high: 3
+- name: WEEK 8
+  visitnum: 5.0
+  day: 57
+  window_low: -3
+  window_high: 3
+- name: WEEK 12
+  visitnum: 6.0
+  day: 85
+  window_low: -3
+  window_high: 3
+- name: UNSCHEDULED
+  visitnum: 99.0
+epochs:
+- name: SCREENING
+  start_day: null
+  end_day: -1
+- name: TREATMENT
+  start_day: 1
+  end_day: 84
+- name: FOLLOW-UP
+  start_day: 85
+  end_day: null
+trial_summary:
+- tsparmcd: TITLE
+  tsparm: Trial Title
+  tsval: A synthetic randomised, double-blind, placebo-controlled study
+- tsparmcd: SSTDTC
+  tsparm: Study Start Date
+  tsval: '2025-01-06'
+- tsparmcd: STYPE
+  tsparm: Study Type
+  tsval: INTERVENTIONAL
+- tsparmcd: TPHASE
+  tsparm: Trial Phase Classification
+  tsval: PHASE II TRIAL
+- tsparmcd: TBLIND
+  tsparm: Trial Blinding Schema
+  tsval: DOUBLE BLIND
+- tsparmcd: RANDOM
+  tsparm: Trial is Randomized
+  tsval: Y
+- tsparmcd: NARMS
+  tsparm: Planned Number of Arms
+  tsval: '2'
+- tsparmcd: AGEMIN
+  tsparm: Planned Minimum Age of Subjects
+  tsval: P18Y
+- tsparmcd: AGEMAX
+  tsparm: Planned Maximum Age of Subjects
+  tsval: P75Y
+- tsparmcd: SEXPOP
+  tsparm: Sex of Participants
+  tsval: BOTH
+- tsparmcd: PLANSUB
+  tsparm: Planned Number of Subjects
+  tsval: '12'
+- tsparmcd: INDIC
+  tsparm: Trial Disease/Condition Indication
+  tsval: Synthetic indication
+- tsparmcd: TRT
+  tsparm: Investigational Therapy or Treatment
+  tsval: STUDY DRUG X
+- tsparmcd: SPONSOR
+  tsparm: Clinical Study Sponsor
+  tsval: PharmaSkills Synthetic Sponsor
+- tsparmcd: ADDON
+  tsparm: Added on to Existing Treatments
+  tsval: N
+- tsparmcd: LENGTH
+  tsparm: Trial Length
+  tsval: P12W
+reference_start_rule: First study treatment start date (earliest exposure record)
+timestamp: '2025-10-01T00:00:00'

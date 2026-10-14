@@ -1,0 +1,95 @@
+{
+ "datasetJSONCreationDateTime": "2025-10-01T00:00:00",
+ "datasetJSONVersion": "1.1.0",
+ "fileOID": "pharmaskills.PSK-T01.SUPPAE",
+ "originator": "pharmaskills",
+ "sourceSystem": {
+  "name": "pharmaskills",
+  "version": "0.1.0"
+ },
+ "studyOID": "PSK-T01",
+ "metaDataVersionOID": "MDV.PSK-T01.SDTMIG.3.4.CT.ct_subset",
+ "itemGroupOID": "IG.SUPPAE",
+ "records": 0,
+ "name": "SUPPAE",
+ "label": "Supplemental Qualifiers for AE",
+ "columns": [
+  {
+   "itemOID": "IT.SUPPAE.STUDYID",
+   "name": "STUDYID",
+   "label": "Study Identifier",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 1
+  },
+  {
+   "itemOID": "IT.SUPPAE.RDOMAIN",
+   "name": "RDOMAIN",
+   "label": "Related Domain Abbreviation",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 2
+  },
+  {
+   "itemOID": "IT.SUPPAE.USUBJID",
+   "name": "USUBJID",
+   "label": "Unique Subject Identifier",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 3
+  },
+  {
+   "itemOID": "IT.SUPPAE.IDVAR",
+   "name": "IDVAR",
+   "label": "Identifying Variable",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 4
+  },
+  {
+   "itemOID": "IT.SUPPAE.IDVARVAL",
+   "name": "IDVARVAL",
+   "label": "Identifying Variable Value",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 5
+  },
+  {
+   "itemOID": "IT.SUPPAE.QNAM",
+   "name": "QNAM",
+   "label": "Qualifier Variable Name",
+   "dataType": "string",
+   "length": 1,
+   "keySequence": 6
+  },
+  {
+   "itemOID": "IT.SUPPAE.QLABEL",
+   "name": "QLABEL",
+   "label": "Qualifier Variable Label",
+   "dataType": "string",
+   "length": 1
+  },
+  {
+   "itemOID": "IT.SUPPAE.QVAL",
+   "name": "QVAL",
+   "label": "Data Value",
+   "dataType": "string",
+   "length": 1
+  },
+  {
+   "itemOID": "IT.SUPPAE.QORIG",
+   "name": "QORIG",
+   "label": "Origin",
+   "dataType": "string",
+   "length": 1
+  },
+  {
+   "itemOID": "IT.SUPPAE.QEVAL",
+   "name": "QEVAL",
+   "label": "Evaluator",
+   "dataType": "string",
+   "length": 1
+  }
+ ],
+ "rows": []
+}

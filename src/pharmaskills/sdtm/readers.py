@@ -41,7 +41,10 @@ def read_raw_file(path: Path | str) -> pl.DataFrame:
                 return pl.DataFrame()
             header = [str(h) if h is not None else f"col{i}" for i, h in enumerate(rows[0])]
             body = [[None if v is None else str(v) for v in r] for r in rows[1:]]
-            df = pl.DataFrame(body, schema=header, orient="row", infer_schema_length=0)
+            df = pl.DataFrame(
+                {h: [r[i] if i < len(r) else None for r in body] for i, h in enumerate(header)},
+                schema=dict.fromkeys(header, pl.Utf8),
+            )
         elif suffix in (".sas7bdat", ".xpt"):
             import pyreadstat
 

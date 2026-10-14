@@ -60,7 +60,7 @@ def test_sk006_bad_stage_and_tier(make_skill: Maker) -> None:
 
 
 def test_sk007_missing_and_out_of_order_sections(make_skill: Maker) -> None:
-    from conftest import SKILL_BODY
+    from tests.conftest import SKILL_BODY
 
     folder = make_skill(body=SKILL_BODY.replace("## Guardrails", "## Safety rules"))
     msgs = [i.message for i in lint_skill(folder, folder.parents[1]) if i.code == "SK007"]
@@ -76,21 +76,21 @@ def test_sk007_missing_and_out_of_order_sections(make_skill: Maker) -> None:
 
 
 def test_sk008_body_too_long(make_skill: Maker) -> None:
-    from conftest import SKILL_BODY
+    from tests.conftest import SKILL_BODY
 
     folder = make_skill(body=SKILL_BODY + "\nline\n" * 400)
     assert "SK008" in codes(folder)
 
 
 def test_sk009_banner_instruction_required(make_skill: Maker) -> None:
-    from conftest import SKILL_BODY
+    from tests.conftest import SKILL_BODY
 
     folder = make_skill(body=SKILL_BODY.replace("draft banner", "notice"))
     assert "SK009" in codes(folder)
 
 
 def test_sk010_dangling_reference(make_skill: Maker) -> None:
-    from conftest import SKILL_BODY
+    from tests.conftest import SKILL_BODY
 
     folder = make_skill(body=SKILL_BODY + "\nSee `references/ghost.md`.\n")
     assert "SK010" in codes(folder)
