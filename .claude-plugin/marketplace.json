@@ -1,0 +1,11 @@
+{
+  "name": "pharmaskills",
+  "owner": { "name": "The PharmaSkills Authors" },
+  "plugins": [
+    {
+      "name": "pharmaskills",
+      "source": "./",
+      "description": "Pharma skills for AI agents. Drafts for qualified review, not validated GxP software."
+    }
+  ]
+}

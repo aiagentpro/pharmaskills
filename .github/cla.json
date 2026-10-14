@@ -1,0 +1,6 @@
+{
+  "name": "CLA Assistant configuration",
+  "document": "CLA.md",
+  "allowlist": ["dependabot[bot]", "github-actions[bot]"],
+  "note": "Pull requests merge only after the contributor has signed CLA.md."
+}

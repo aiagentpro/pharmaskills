@@ -1,0 +1,309 @@
+"""The ``pharmaskills`` command line (Typer). Exit codes: 0 ok, 1 runtime error, 2 validation."""
+
+from __future__ import annotations
+
+import importlib
+import json
+from pathlib import Path
+from typing import Annotated
+
+import typer
+
+from pharmaskills import _meta
+from pharmaskills.util.output import Exit, Result, emit, write_json_report
+
+JsonOpt = Annotated[bool, typer.Option("--json", help="Emit machine-readable JSON.")]
+
+app = typer.Typer(
+    name=_meta.NAME,
+    help=f"{_meta.DISPLAY_NAME}: {_meta.TAGLINE}",
+    no_args_is_help=True,
+    add_completion=False,
+)
+
+# group name -> (module that provides ``app``, one-line help, epic that delivers it)
+GROUPS: dict[str, tuple[str, str, str]] = {
+    "sdtm": (
+        "pharmaskills.cli_sdtm",
+        "SDTM mapper: profile, propose, build, validate, repair",
+        "E2",
+    ),
+    "ct": ("pharmaskills.cli_ct", "CDISC controlled terminology: sync, lookup, codelist", "E2"),
+    "define": ("pharmaskills.cli_define", "Define-XML 2.1: build, validate, render", "E2"),
+    "send": ("pharmaskills.cli_send", "SEND conformance validation via CDISC CORE", "E3"),
+    "adam": ("pharmaskills.cli_adam", "ADaM derivation build and test", "E4"),
+    "docs": ("pharmaskills.cli_docs", "Document checks: structure, numbers, ICF, PII", "E3"),
+    "stats": (
+        "pharmaskills.cli_stats",
+        "Calculators: sample size, NCA, HED, PRR, shelf life",
+        "E3",
+    ),
+    "chem": ("pharmaskills.cli_chem", "Chemistry profile and structural alerts (RDKit)", "E3"),
+    "cmc": ("pharmaskills.cli_cmc", "CMC: impurity thresholds, solvent limits, stability", "E3"),
+    "safety": ("pharmaskills.cli_safety", "Safety: E2B(R3) build and validate, criteria", "E3"),
+    "reg": ("pharmaskills.cli_reg", "Regulatory: IND checklist, CTD map", "E3"),
+    "connectors": ("pharmaskills.cli_connectors", "Public data connectors", "E3"),
+    "mcp": ("pharmaskills.cli_mcp", "MCP server: serve and install", "E3"),
+    "bench": ("pharmaskills.cli_bench", "Benchmarks and tool accuracy suite", "E6"),
+}
+
+
+def _version(value: bool) -> None:
+    if value:
+        typer.echo(f"{_meta.NAME} {_meta.VERSION}")
+        raise typer.Exit()
+
+
+@app.callback()
+def _root(
+    version: Annotated[
+        bool, typer.Option("--version", callback=_version, is_eager=True, help="Show version.")
+    ] = False,
+) -> None:
+    """PharmaSkills command line."""
+
+
+def _stub(name: str, help_text: str, epic: str) -> typer.Typer:
+    sub = typer.Typer(name=name, help=f"{help_text} (planned in {epic}).", no_args_is_help=True)
+
+    @sub.callback()
+    def _group() -> None:
+        """Group placeholder."""
+
+    @sub.command("status")
+    def status() -> None:
+        """Report that this group is not delivered yet."""
+        typer.echo(f"{name}: not available in this build (delivered in {epic})")
+        raise typer.Exit(code=int(Exit.ERROR))
+
+    return sub
+
+
+def _register_groups() -> None:
+    for name, (module, help_text, epic) in GROUPS.items():
+        try:
+            mod = importlib.import_module(module)
+            sub = mod.app
+        except ModuleNotFoundError as exc:
+            if exc.name != module:
+                raise
+            sub = _stub(name, help_text, epic)
+        app.add_typer(sub, name=name, help=help_text)
+
+
+# ---------------------------------------------------------------- doctor
+
+
+@app.command()
+def doctor(
+    json_out: JsonOpt = False,
+    no_network: Annotated[bool, typer.Option("--no-network", help="Skip network probe.")] = False,
+) -> None:
+    """Check Python, CORE, CT cache, network and installed agents."""
+    from pharmaskills import doctor as dr
+
+    checks = dr.run_doctor(network=not no_network)
+    failed = any(c.status == "fail" for c in checks)
+    emit(
+        Result(
+            ok=not failed,
+            summary=dr.summarize(checks),
+            data={"checks": dr.as_dicts(checks)},
+            exit_code=Exit.VALIDATION if failed else Exit.OK,
+        ),
+        json_out,
+    )
+
+
+# ---------------------------------------------------------------- skills
+
+skills_app = typer.Typer(help="Skill registry and lint.", no_args_is_help=True)
+app.add_typer(skills_app, name="skills")
+
+
+@skills_app.command("list")
+def skills_list(json_out: JsonOpt = False) -> None:
+    """List skills from SKILL.md frontmatter."""
+    from pharmaskills.skilltools.registry import load_registry
+
+    reg = load_registry()
+    lines = [f"{s.id:28s} {s.stage:20s} tier {s.tier}  {s.min_version}" for s in reg] or [
+        "no skills found"
+    ]
+    emit(
+        Result(
+            ok=True,
+            summary=f"{len(reg)} skills\n" + "\n".join(lines),
+            data={"skills": [s.model_dump() for s in reg]},
+        ),
+        json_out,
+    )
+
+
+@skills_app.command("lint")
+def skills_lint(
+    skill: Annotated[str | None, typer.Option("--skill", help="Lint one skill id.")] = None,
+    json_out: JsonOpt = False,
+    report: Annotated[Path | None, typer.Option("--report", help="Write JSON report.")] = None,
+) -> None:
+    """Lint skills against the authoring contract (PRD s8)."""
+    from pharmaskills.skilltools.lint import lint_all
+    from pharmaskills.skilltools.registry import find_repo_root
+
+    root = find_repo_root()
+    issues = lint_all(root, only=skill)
+    payload = {"issues": [i.__dict__ for i in issues], "count": len(issues)}
+    path = write_json_report(report, payload) if report else None
+    ok = not issues
+    summary = "skill lint: ok" if ok else "skill lint failed:\n" + "\n".join(str(i) for i in issues)
+    emit(
+        Result(
+            ok=ok,
+            summary=summary,
+            data=payload,
+            report_path=path,
+            exit_code=Exit.OK if ok else Exit.VALIDATION,
+        ),
+        json_out,
+    )
+
+
+# ---------------------------------------------------------------- qa
+
+qa_app = typer.Typer(help="Repository quality guards.", no_args_is_help=True)
+app.add_typer(qa_app, name="qa")
+
+
+@qa_app.command("dash-check")
+def qa_dash_check(
+    path: Annotated[Path, typer.Argument(help="Directory to scan.")] = Path("."),
+    json_out: JsonOpt = False,
+) -> None:
+    """Fail if any em dash or en dash appears in repository text."""
+    from pharmaskills.qa.dashcheck import scan
+
+    root = path.resolve()
+    hits = scan(root)
+    data = {"hits": [{"path": str(h.path.relative_to(root)), "line": h.line} for h in hits]}
+    ok = not hits
+    summary = (
+        "dash check: ok"
+        if ok
+        else "dash check failed:\n"
+        + "\n".join(f"{h['path']}:{h['line']}" for h in data["hits"][:50])
+    )
+    emit(
+        Result(ok=ok, summary=summary, data=data, exit_code=Exit.OK if ok else Exit.VALIDATION),
+        json_out,
+    )
+
+
+@qa_app.command("license-guard")
+def qa_license_guard(
+    path: Annotated[Path, typer.Argument(help="Directory to scan.")] = Path("."),
+    deps: Annotated[bool, typer.Option("--deps", help="Also check dependency licences.")] = False,
+    json_out: JsonOpt = False,
+) -> None:
+    """Fail on dictionary-like files without the PSK-DICT header (and optionally bad licences)."""
+    from pharmaskills.qa import licenseguard as lg
+
+    root = path.resolve()
+    issues = lg.scan_dictionaries(root)
+    if deps:
+        issues += lg.check_dependency_licenses(
+            [
+                "typer",
+                "pydantic",
+                "pyyaml",
+                "polars",
+                "pyreadstat",
+                "python-docx",
+                "openpyxl",
+                "lxml",
+                "httpx",
+                "mcp",
+                "jsonschema",
+                "rdkit",
+                "cdisc-rules-engine",
+            ]
+        )
+    ok = not issues
+    summary = (
+        "licence guard: ok" if ok else "licence guard failed:\n" + "\n".join(str(i) for i in issues)
+    )
+    emit(
+        Result(
+            ok=ok,
+            summary=summary,
+            data={"issues": [i.__dict__ for i in issues]},
+            exit_code=Exit.OK if ok else Exit.VALIDATION,
+        ),
+        json_out,
+    )
+
+
+# ---------------------------------------------------------------- eval
+
+eval_app = typer.Typer(help="Run skill evaluations (PRD s14).", no_args_is_help=True)
+app.add_typer(eval_app, name="eval")
+
+
+@eval_app.command("run")
+def eval_run(
+    skill: Annotated[str | None, typer.Option("--skill", help="Only this skill id.")] = None,
+    mode: Annotated[
+        str, typer.Option("--mode", help="deterministic (replay) or model (headless agent).")
+    ] = "deterministic",
+    model: Annotated[str, typer.Option("--model", help="Model name recorded and passed.")] = "",
+    results_dir: Annotated[Path | None, typer.Option("--results-dir")] = None,
+    json_out: JsonOpt = False,
+) -> None:
+    """Run eval cases and write results under bench/results/<date>/."""
+    from pharmaskills.config import load_settings
+    from pharmaskills.evalharness import runner
+    from pharmaskills.evalharness.rubric import ClaudeCodeJudge
+    from pharmaskills.skilltools.registry import find_repo_root
+
+    if mode not in ("deterministic", "model"):
+        emit(Result(ok=False, summary=f"unknown mode {mode!r}", exit_code=Exit.ERROR), json_out)
+    settings = load_settings()
+    root = find_repo_root()
+    agent = (
+        runner.ClaudeCodeRunner(model or settings.eval.reference_model) if mode == "model" else None
+    )
+    judge = ClaudeCodeJudge(settings.eval.judge_model) if mode == "model" else None
+    results, spent = runner.run_all(
+        root,
+        only=skill,
+        mode=mode,
+        agent=agent,
+        judge=judge,
+        cost_cap_usd=settings.eval.cost_cap_usd if mode == "model" else None,
+    )
+    out_root = results_dir or (root / "bench" / "results")
+    jpath, mpath = runner.write_results(results, out_root, mode, model, spent)
+    failing = [r for r in results if not r.meets_threshold]
+    summary = runner.to_markdown(results, mode, model, spent)
+    if not results:
+        summary += "\nno skills found\n"
+    emit(
+        Result(
+            ok=not failing,
+            summary=summary,
+            data=json.loads(jpath.read_text()),
+            report_path=str(jpath),
+            exit_code=Exit.VALIDATION if failing else Exit.OK,
+        ),
+        json_out,
+    )
+
+
+_register_groups()
+
+
+def main() -> None:
+    app()
+
+
+if __name__ == "__main__":
+    main()

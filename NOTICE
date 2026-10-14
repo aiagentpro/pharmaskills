@@ -1,0 +1,20 @@
+PharmaSkills
+Copyright 2026 The PharmaSkills Authors (owner: @vikas)
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+Examples (examples/) and synthetic data (synthetic/) are licensed CC BY 4.0.
+
+Third-party software (runtime dependencies, permissive licences only):
+  - CDISC Rules Engine (CORE), MIT, used unmodified as a dependency
+  - polars (MIT), pyreadstat (Apache-2.0), python-docx (MIT), openpyxl (MIT)
+  - lxml (BSD-3-Clause), httpx (BSD-3-Clause), Typer (MIT), Pydantic (MIT)
+  - RDKit (BSD-3-Clause), mcp Python SDK (MIT), PyYAML (MIT), jsonschema (MIT)
+
+Standards attributions (referenced, not redistributed):
+  - ICH guidelines (E2A, E2B(R3), E3, E6(R3), E8(R1), E9, E9(R1), M3(R2), M4, M11, Q-series, S-series)
+  - CDISC standards: SDTM, SDTMIG 3.4, SEND, ADaM, CDASH, Define-XML 2.1, Dataset-JSON, Controlled Terminology
+  - US FDA guidance and 21 CFR; EMA guidelines and EU GVP
+  Structure files in src/pharmaskills/standards/data are written for this project from public
+  tables of contents and carry citations. They do not reproduce guideline text.
+
+Not included and never bundled: MedDRA, WHODrug, SNOMED CT, UMLS.

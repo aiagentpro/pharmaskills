@@ -1,0 +1,20 @@
+name: nightly-evals
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+jobs:
+  model-evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev --python 3.12
+      - name: Model-backed evals (cost-capped by [eval] cost_cap_usd)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: uv run pharmaskills eval run --mode model --model "${{ vars.PSK_REFERENCE_MODEL }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bench-results
+          path: bench/results/

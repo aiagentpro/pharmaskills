@@ -1,0 +1,117 @@
+"""E1.S2: standards schema, loader and the ICH E3, M11 and M4 structure files."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import pytest
+
+from pharmaskills.docs.structure import check_headings, heading_number, section_present
+from pharmaskills.standards import (
+    StandardError,
+    list_standards,
+    load_standard,
+    load_standard_file,
+)
+
+
+@pytest.mark.parametrize("sid", ["ich-e3", "ich-m11", "ich-m4"])
+def test_shipped_standards_load_and_are_cited(sid: str) -> None:
+    std = load_standard(sid)
+    assert std.sections
+    assert all(std.effective_citation(s) for s in std.sections)
+    assert sid in list_standards()
+
+
+def test_e3_has_all_sixteen_top_level_sections() -> None:
+    std = load_standard("ich-e3")
+    assert [s.id for s in std.top_level()] == [str(i) for i in range(1, 17)]
+    assert {"9.1", "12.2", "14.3.1", "16.1"} <= set(std.by_id())
+
+
+def test_m11_and_m4_key_sections() -> None:
+    m11 = load_standard("ich-m11")
+    assert {"1", "3", "3.1", "9"} <= set(m11.by_id())
+    m4 = load_standard("ich-m4")
+    assert {"2.4", "2.6", "2.7", "3.2.P", "4.2.3", "5.3.5"} <= set(m4.by_id())
+
+
+def test_unknown_standard_lists_available() -> None:
+    with pytest.raises(StandardError, match="available"):
+        load_standard("ich-zzz")
+
+
+def _write(tmp_path: Path, body: str) -> Path:
+    p = tmp_path / "s.yaml"
+    p.write_text(body)
+    return p
+
+
+def test_uncited_section_is_rejected(tmp_path: Path) -> None:
+    p = _write(tmp_path, 'id: x\ntitle: X\nsections:\n  - {id: "1", title: One}\n')
+    with pytest.raises(StandardError, match="no citation"):
+        load_standard_file(p)
+
+
+def test_section_level_citation_is_accepted(tmp_path: Path) -> None:
+    p = _write(
+        tmp_path, 'id: x\ntitle: X\nsections:\n  - {id: "1", title: One, citation: "X s1"}\n'
+    )
+    assert load_standard_file(p).sections[0].citation == "X s1"
+
+
+def test_duplicate_and_orphan_sections_rejected(tmp_path: Path) -> None:
+    dup = _write(
+        tmp_path,
+        "id: x\ntitle: X\ncitation_prefix: X\nsections:\n"
+        '  - {id: "1", title: A}\n  - {id: "1", title: B}\n',
+    )
+    with pytest.raises(StandardError, match="duplicate"):
+        load_standard_file(dup)
+    orphan = _write(
+        tmp_path,
+        'id: x\ntitle: X\ncitation_prefix: X\nsections:\n  - {id: "1.1", title: A, parent: "1"}\n',
+    )
+    with pytest.raises(StandardError, match="unknown parent"):
+        load_standard_file(orphan)
+
+
+def test_malformed_file_is_a_standard_error(tmp_path: Path) -> None:
+    with pytest.raises(StandardError):
+        load_standard_file(_write(tmp_path, "- just\n- a list\n"))
+
+
+def test_heading_number_parsing() -> None:
+    assert heading_number("12.2 Adverse events") == "12.2"
+    assert heading_number("Section 9.4.6: Blinding") == "9.4.6"
+    assert heading_number("Module 3.2.P Drug product") == "3.2.P"
+    assert heading_number("Synopsis") is None
+
+
+def test_structure_check_reports_missing_required_section() -> None:
+    std = load_standard("ich-e3")
+    full = [f"{s.id} {s.title}" for s in std.sections]
+    assert check_headings(full, std).passed
+    broken = [h for h in full if not h.startswith("12.1 ")]
+    rep = check_headings(broken, std)
+    assert not rep.passed and "12.1" in rep.missing_required
+
+
+def test_optional_section_missing_does_not_fail() -> None:
+    std = load_standard("ich-e3")
+    heads = [f"{s.id} {s.title}" for s in std.sections if s.required]
+    rep = check_headings(heads, std)
+    assert rep.passed and rep.missing_optional
+
+
+def test_out_of_order_detected() -> None:
+    std = load_standard("ich-e3")
+    heads = [f"{s.id} {s.title}" for s in std.sections]
+    i, j = heads.index("10 Study patients"), heads.index("11 Efficacy evaluation")
+    heads[i], heads[j] = heads[j], heads[i]
+    assert check_headings(heads, std).out_of_order
+
+
+def test_section_present_by_title_without_number() -> None:
+    std = load_standard("ich-e3")
+    assert section_present(["Safety evaluation"], std.by_id()["12"])

@@ -1,0 +1,57 @@
+# Numbering of the Common Technical Document (ICH M4 and its M4Q, M4S, M4E parts), written for
+# this project from the public organisation of the CTD. No guideline text is reproduced.
+id: ich-m4
+title: ICH M4 Common Technical Document
+version: "M4(R4) organisation of the CTD"
+citation_prefix: ICH M4
+source_url: https://www.ich.org/page/ctd
+sections:
+  - {id: "1", title: "Module 1: Administrative information and prescribing information (regional)", required: false}
+  - {id: "2", title: "Module 2: Common Technical Document summaries"}
+  - {id: "2.1", title: "Common Technical Document table of contents", parent: "2"}
+  - {id: "2.2", title: "Introduction", parent: "2"}
+  - {id: "2.3", title: "Quality overall summary", parent: "2"}
+  - {id: "2.4", title: "Nonclinical overview", parent: "2"}
+  - {id: "2.5", title: "Clinical overview", parent: "2"}
+  - {id: "2.6", title: "Nonclinical written and tabulated summaries", parent: "2"}
+  - {id: "2.6.1", title: "Introduction", parent: "2.6"}
+  - {id: "2.6.2", title: "Pharmacology written summary", parent: "2.6"}
+  - {id: "2.6.3", title: "Pharmacology tabulated summary", parent: "2.6"}
+  - {id: "2.6.4", title: "Pharmacokinetics written summary", parent: "2.6"}
+  - {id: "2.6.5", title: "Pharmacokinetics tabulated summary", parent: "2.6"}
+  - {id: "2.6.6", title: "Toxicology written summary", parent: "2.6"}
+  - {id: "2.6.7", title: "Toxicology tabulated summary", parent: "2.6"}
+  - {id: "2.7", title: "Clinical summary", parent: "2"}
+  - {id: "2.7.1", title: "Summary of biopharmaceutic studies and associated analytical methods", parent: "2.7"}
+  - {id: "2.7.2", title: "Summary of clinical pharmacology studies", parent: "2.7"}
+  - {id: "2.7.3", title: "Summary of clinical efficacy", parent: "2.7"}
+  - {id: "2.7.4", title: "Summary of clinical safety", parent: "2.7"}
+  - {id: "2.7.5", title: "Literature references", parent: "2.7"}
+  - {id: "2.7.6", title: "Synopses of individual studies", parent: "2.7"}
+  - {id: "3", title: "Module 3: Quality"}
+  - {id: "3.1", title: "Table of contents of Module 3", parent: "3"}
+  - {id: "3.2", title: "Body of data", parent: "3"}
+  - {id: "3.2.S", title: "Drug substance", parent: "3.2"}
+  - {id: "3.2.P", title: "Drug product", parent: "3.2"}
+  - {id: "3.2.A", title: "Appendices", parent: "3.2", required: false}
+  - {id: "3.2.R", title: "Regional information", parent: "3.2", required: false}
+  - {id: "3.3", title: "Literature references", parent: "3", required: false}
+  - {id: "4", title: "Module 4: Nonclinical study reports"}
+  - {id: "4.1", title: "Table of contents of Module 4", parent: "4"}
+  - {id: "4.2", title: "Study reports", parent: "4"}
+  - {id: "4.2.1", title: "Pharmacology", parent: "4.2"}
+  - {id: "4.2.2", title: "Pharmacokinetics", parent: "4.2"}
+  - {id: "4.2.3", title: "Toxicology", parent: "4.2"}
+  - {id: "4.3", title: "Literature references", parent: "4", required: false}
+  - {id: "5", title: "Module 5: Clinical study reports"}
+  - {id: "5.1", title: "Table of contents of Module 5", parent: "5"}
+  - {id: "5.2", title: "Tabular listing of all clinical studies", parent: "5"}
+  - {id: "5.3", title: "Clinical study reports and related information", parent: "5"}
+  - {id: "5.3.1", title: "Reports of biopharmaceutic studies", parent: "5.3"}
+  - {id: "5.3.2", title: "Reports of studies pertinent to pharmacokinetics using human biomaterials", parent: "5.3"}
+  - {id: "5.3.3", title: "Reports of human pharmacokinetic studies", parent: "5.3"}
+  - {id: "5.3.4", title: "Reports of human pharmacodynamic studies", parent: "5.3"}
+  - {id: "5.3.5", title: "Reports of efficacy and safety studies", parent: "5.3"}
+  - {id: "5.3.6", title: "Reports of post-marketing experience", parent: "5.3", required: false}
+  - {id: "5.3.7", title: "Case report forms and individual patient listings", parent: "5.3", required: false}
+  - {id: "5.4", title: "Literature references", parent: "5", required: false}

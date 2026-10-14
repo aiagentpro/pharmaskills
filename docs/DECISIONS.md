@@ -1,0 +1,25 @@
+# Decisions
+
+Format: date, decision, alternatives, reason. Newest at the bottom.
+
+| ID | Date | Decision | Alternatives | Reason |
+| --- | --- | --- | --- | --- |
+| D0 | 2026-10-14 | Plan format: single `epics.md` in Claude format, 6 epics and 22 stories | BMAD sharded story files | Owner preference |
+| D1 | 2026-10-14 | Build DM, AE, CM, VS, LB, EX, TS plus SUPPDM and SUPPAE; zero-error gate on all produced domains | Six domains only | PRD s11.1 lists TS and SUPP datasets |
+| D2 | 2026-10-14 | `pharmaskills mcp install --client <claude-code,codex,cursor,gemini-cli,opencode>` | Leave undefined | PRD s15 row is truncated |
+| D3 | 2026-10-14 | Author structure YAML for ib, icf, pbrer, dsur, us-pi, smpc in E3.S3 | Only E3, M11, M4 | s12 lists them as `check-structure` standards |
+| D4 | 2026-10-14 | `pubmed build-query` is an alias of `connectors pubmed build-query` | One spelling only | s9.1 and s12 use both spellings |
+| D5 | 2026-10-14 | Add `docs detect-pii` to the `docs` group | Separate group | s13 requires it, s12 omitted it |
+| D6 | 2026-10-14 | E4 delivers 23 Tier 1 skills; `sdtm-mapper` is the 24th from E2 | Rebuild in E4 | Built in M1 |
+| D7 | 2026-10-14 | `adam build` and `adam test` ship with `adam-spec` (E4.S3) | Earlier | Depends on SDTM outputs |
+| D8 | 2026-10-14 | CT is fetched at first run; fixtures include CT only if licence allows | Bundle CT | Licence unknown |
+| D9 | 2026-10-14 | Reference eval model chosen on day 1 and recorded in `pharmaskills.toml` under `[eval]` | Fixed vendor | PRD s22 |
+| D10 | 2026-10-14 | Skills that miss their gate move to v1.1, logged | Ship broken | PRD s21 |
+| D11 | 2026-10-14 | Generator also emits synthetic SAP and TLFs for downstream skills | Hand-written fixtures | Needed by `csr-e3`, `tlf-shells`, `adam-spec` |
+| D12 | 2026-10-14 | `cdisc-rules-engine` is a dependency only on Python 3.12 (`python_version == '3.12'`); other versions use an external CORE executable (config) or the native conformance engine, and every report states which engine ran | Pin Python 3.12 only; vendor CORE | The package only supports 3.12; PRD requires 3.11 to 3.13 |
+| D13 | 2026-10-14 | Nested git repository inside `oss/pharmaskills` with `main`, `dev` and one feature branch per epic | Use the parent repo | Parent repo is unrelated and noisy; AGENTS.md PR target is `dev` |
+| D14 | 2026-10-14 | Copyright holder text: "The PharmaSkills Authors (owner: @vikas)" | Personal legal name | Legal name not supplied; owner may replace |
+| D15 | 2026-10-14 | `ich-m11.yaml` headings are authored from the public template and must be re-verified against the current M11 revision before v1.0 | Wait for verification | Cannot fetch the template in this environment |
+| D16 | 2026-10-14 | Eval replay: deterministic mode replays committed `examples/<stage>/<id>/out/` against the checks; model mode runs `claude -p` | Model calls on every PR | PRD s14 requires no model calls on PRs |
+| D17 | 2026-10-14 | `pyinstaller` and `pyinstaller-hooks-contrib` (GPLv2 with bootloader exception, pulled in by cdisc-rules-engine for its own binary builds) are exempted in the licence guard; tests assert they are never imported | Drop CORE; forbid them | They are build tools that PharmaSkills never imports or redistributes; CORE is a hard PRD requirement |
+| D18 | 2026-10-14 | CORE needs a rule cache and rule files that the PyPI library does not bundle. `pharmaskills sdtm validate` uses CORE when its rules are available (library on 3.12 or configured executable) and otherwise the native conformance engine; the report always states the engine and version | Fail when CORE is absent | Honesty over silent substitution (PRD priority 1) |
