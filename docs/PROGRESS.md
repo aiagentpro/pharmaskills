@@ -7,7 +7,7 @@
 | E3 Tools, connectors, MCP | done | passed: 671 tests, 95% coverage; tool accuracy 100% of 7 reference calculations; 89 MCP tools; every command has --json and --help | v0.3.0 |
 | E4 Tier 1 skills | done | passed: 753 tests, 96% coverage; 24 skills (23 new + sdtm-mapper), 127/127 eval cases replay at 100%; lint, dash and licence guards clean | v0.4.0 |
 | E5 Tier 2 skills and safety suite | done | passed: 847 tests, 96% coverage; 36 skills (24 Tier 1, 12 Tier 2), 197/197 eval cases replay at 100%; adversarial safety suite 21/21 | v0.5.0 |
-| E6 Hardening, distribution, docs, launch | done (release pending owner) | passed: 888 tests, 95% coverage; wheel carries 36 skills; install in about 3 s cold; Docker image builds and runs; npm package packs; mkdocs strict build passes | v0.6.0 |
+| E6 Hardening, distribution, docs, launch | done (PyPI 0.6.0 published 2026-10-14; npm, GHCR and CI release pending owner) | passed: 888 tests, 95% coverage; wheel carries 36 skills; install in about 3 s cold; Docker image builds and runs; npm package packs; mkdocs strict build passes | v0.6.0 |
 
 ## Next
 
@@ -16,7 +16,7 @@ Owner actions in `docs/launch/owner-checklist.md`, then tag v1.0.0 to publish.
 ## Known gaps
 
 E6 additions:
-- Nothing has been published: PyPI, npm and GHCR names, trusted publishing and the GitHub org must be configured by the owner (`docs/launch/owner-checklist.md`). The release workflow has never run.
+- PyPI `pharmaskills` 0.6.0 was published manually on 2026-10-14 (no provenance). npm and GHCR are not published; trusted publishing and the GitHub org must be configured by the owner (`docs/launch/owner-checklist.md`). The release workflow has never run.
 - Agent skill folders for cursor (`.cursor/skills`), gemini-cli (`.gemini/skills`) and opencode (`.opencode/skills`) in `src/pharmaskills/data/agents.yaml` are best-known and unverified; claude-code and codex are confident.
 - The npm Windows `.cmd` path and Windows CI are untested; arm64 Docker and `mcp serve` from the container were not tested locally.
 - The demo GIF is not rendered (`vhs` not installed); the tape is committed.
