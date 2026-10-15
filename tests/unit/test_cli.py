@@ -99,7 +99,7 @@ def test_skills_lint_writes_report_and_passes(
 def test_qa_dash_check_exit_codes(tmp_path: Path) -> None:
     (tmp_path / "a.md").write_text("fine - text\n")
     assert runner.invoke(app, ["qa", "dash-check", str(tmp_path)]).exit_code == 0
-    (tmp_path / "b.md").write_text("bad \u2014 text\n")
+    (tmp_path / "b.md").write_text("bad \u2014 text\n", encoding="utf-8")
     res = runner.invoke(app, ["qa", "dash-check", str(tmp_path), "--json"])
     assert res.exit_code == 2 and json.loads(res.stdout)["data"]["hits"][0]["path"] == "b.md"
 

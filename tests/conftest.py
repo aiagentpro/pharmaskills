@@ -2,11 +2,18 @@
 
 from __future__ import annotations
 
+import os
 from collections.abc import Callable
 from pathlib import Path
 
 import pytest
 import yaml
+
+# Typer forces a colour terminal when GITHUB_ACTIONS, FORCE_COLOR or PY_COLORS is set, which splits
+# option names like ``--json`` with ANSI codes. Tests assert on plain help text, so unset them
+# before any test module imports Typer.
+for _var in ("GITHUB_ACTIONS", "FORCE_COLOR", "PY_COLORS"):
+    os.environ.pop(_var, None)
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 

@@ -59,7 +59,7 @@ def test_gate_built_wheel_installs_and_runs(tmp_path: Path) -> None:
     wheel = next(dist.glob("pharmaskills-*.whl"))
     venv = tmp_path / "venv"
     subprocess.run([uv, "venv", "--python", "3.12", str(venv)], check=True, capture_output=True)
-    py = venv / "bin" / "python"
+    py = venv / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
     inst = subprocess.run(
         [uv, "pip", "install", "--python", str(py), str(wheel)], capture_output=True, text=True
     )

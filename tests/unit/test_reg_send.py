@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import json
 import stat
+import sys
 from pathlib import Path
 
 import polars as pl
@@ -369,6 +370,7 @@ def test_empty_folder_and_bad_xpt_and_missing_dir(tmp_path: Path) -> None:
     assert res.exit_code == 1
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="fake executable is a POSIX shell script")
 def test_core_used_when_configured(tmp_path: Path) -> None:
     folder = make_send(tmp_path / "s")
     exe = tmp_path / "fake_core.sh"
@@ -387,6 +389,7 @@ def test_core_used_when_configured(tmp_path: Path) -> None:
     assert any("sendig 3-1" in n for n in rep.notes)
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="fake executable is a POSIX shell script")
 def test_core_failure_falls_back_with_note(tmp_path: Path) -> None:
     folder = make_send(tmp_path / "s")
     exe = tmp_path / "bad_core.sh"

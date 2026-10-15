@@ -128,6 +128,8 @@ class TestLauncherDryRun:
             "PHARMASKILLS_LAUNCHER_DRY_RUN": "1",
             "HOME": str(tmp_path),
         }
+        if os.environ.get("SYSTEMROOT"):  # Node cannot start on Windows without it
+            env["SYSTEMROOT"] = os.environ["SYSTEMROOT"]
         node = shutil.which("node")
         assert node
         return subprocess.run(

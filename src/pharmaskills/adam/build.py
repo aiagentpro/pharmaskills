@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import re
 import zipfile
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -23,6 +24,9 @@ from pharmaskills.sdtm.xpt import write_xpt
 REQUIRED_SDTM = ("DM", "EX", "AE")
 SUPPORTED = ("ADSL", "ADAE")
 _FIXED = datetime(2025, 10, 1)
+# openpyxl stamps dcterms:modified with the current time on every save, overriding the workbook
+# properties, so the value is pinned again in the saved package.
+_MODIFIED_RE = re.compile(rb"(<dcterms:modified[^>]*>)[^<]*(</dcterms:modified>)")
 XPT_SUBDIRS = ("out/sdtm/xpt", "gold/sdtm", "sdtm/xpt", "sdtm")
 
 
@@ -105,7 +109,11 @@ def spec_workbook_bytes(spec: AdamSpec) -> bytes:
         for info in sorted(src.infolist(), key=lambda i: i.filename):
             zi = zipfile.ZipInfo(info.filename, date_time=stamp)
             zi.compress_type = zipfile.ZIP_DEFLATED
-            dst.writestr(zi, src.read(info.filename))
+            data = src.read(info.filename)
+            if info.filename == "docProps/core.xml":
+                fixed = _FIXED.strftime("%Y-%m-%dT%H:%M:%SZ").encode()
+                data = _MODIFIED_RE.sub(rb"\g<1>" + fixed + rb"\g<2>", data)
+            dst.writestr(zi, data)
     return out.getvalue()
 
 

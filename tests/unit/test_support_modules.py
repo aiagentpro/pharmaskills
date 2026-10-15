@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import stat
+import sys
 from pathlib import Path
 
 import httpx
@@ -152,6 +153,7 @@ def test_reader_rejects_binary(tmp_path: Path) -> None:
         read_text(p)
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="fake executable is a POSIX shell script")
 def test_judge_parses_and_reports_failures(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     rubric = Rubric.model_validate(
         {
@@ -173,6 +175,7 @@ def test_judge_parses_and_reports_failures(tmp_path: Path, monkeypatch: pytest.M
         ClaudeCodeJudge(binary="definitely-not-a-binary-xyz").score(rubric, "t")
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="fake executable is a POSIX shell script")
 def test_claude_code_runner_parses_json_and_installs_skill(tmp_path: Path) -> None:
     skill = tmp_path / "skill-x"
     (skill / "evals").mkdir(parents=True)

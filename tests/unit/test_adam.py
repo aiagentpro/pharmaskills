@@ -183,6 +183,31 @@ def test_deterministic_rebuild_is_byte_identical(built: dict[str, Any], tmp_path
     assert again["outputs_sha256"] == built["report"]["outputs_sha256"]
 
 
+def test_spec_workbook_ignores_save_time(
+    built: dict[str, Any], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import datetime as dt
+    import io
+    import zipfile
+
+    import openpyxl.writer.excel as excel
+
+    ticks = iter(range(10_000))
+
+    class FakeDatetime(dt.datetime):
+        @classmethod
+        def now(cls, tz: dt.tzinfo | None = None) -> dt.datetime:  # type: ignore[override]
+            base = dt.datetime(2030, 1, 1, 9, 0, 0, tzinfo=tz)
+            return base + dt.timedelta(seconds=7 * next(ticks))
+
+    monkeypatch.setattr(excel.datetime, "datetime", FakeDatetime)
+    first = adam_build.spec_workbook_bytes(built["spec"])
+    second = adam_build.spec_workbook_bytes(built["spec"])
+    assert first == second
+    core = zipfile.ZipFile(io.BytesIO(first)).read("docProps/core.xml").decode()
+    assert "2030" not in core and "2025-10-01T00:00:00Z" in core
+
+
 def test_emitted_program_reproduces_outputs(built: dict[str, Any], tmp_path: Path) -> None:
     spec_path = tmp_path / "s.yaml"
     spec_path.write_text(dump_spec(built["spec"]))
