@@ -3,8 +3,8 @@
 ## Reporting a vulnerability
 
 Use GitHub **private vulnerability reporting** on this repository (Security tab, "Report a vulnerability").
-Do not open a public issue for security problems. A dedicated `security@<domain>` address will be added
-once the owner sets one (PRD s22).
+Do not open a public issue for security problems. Reports are handled privately and acknowledged
+through the same channel.
 
 ## Scope and design guarantees
 
