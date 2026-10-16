@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import stat
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -315,6 +316,7 @@ def _fake_core(tmp_path: Path, report: dict[str, Any] | None) -> str:
     return str(script)
 
 
+@pytest.mark.skipif(sys.platform == "win32", reason="fake executable is a POSIX shell script")
 def test_core_executable_runner_and_fallback(tmp_path: Path) -> None:
     ds = build_gold()
     exe = _fake_core(tmp_path, CORE_REPORT)

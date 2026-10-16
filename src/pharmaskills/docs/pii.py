@@ -160,7 +160,7 @@ def detect_pii(path: Path | str) -> PiiReport:
         raise FileNotFoundError(f"path not found: {root}")
     report = PiiReport(target=str(root))
     for f in _iter_files(root):
-        rel = f.name if root.is_file() else str(f.relative_to(root))
+        rel = f.name if root.is_file() else f.relative_to(root).as_posix()
         if f.suffix.lower() not in SCANNED_SUFFIXES:
             report.files_skipped.append(rel)
             continue

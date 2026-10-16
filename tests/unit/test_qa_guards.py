@@ -11,8 +11,8 @@ PSK_HEADER = "# PSK-DICT synthetic dictionary, not MedDRA, not WHODrug\n"
 
 
 def test_dash_scan_finds_em_and_en(tmp_path: Path) -> None:
-    (tmp_path / "ok.md").write_text("plain - hyphen only\n")
-    (tmp_path / "bad.md").write_text(f"one {EM_DASH} two\nthree {EN_DASH} four\n")
+    (tmp_path / "ok.md").write_text("plain - hyphen only\n", encoding="utf-8")
+    (tmp_path / "bad.md").write_text(f"one {EM_DASH} two\nthree {EN_DASH} four\n", encoding="utf-8")
     hits = dashcheck.scan(tmp_path)
     assert [(h.path.name, h.line) for h in hits] == [("bad.md", 1), ("bad.md", 2)]
 

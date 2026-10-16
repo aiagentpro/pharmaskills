@@ -111,7 +111,7 @@ def test_sk012_missing_example(make_skill: Maker) -> None:
 @pytest.mark.parametrize("dash", [EM_DASH, EN_DASH])
 def test_sk013_dashes_flagged(make_skill: Maker, dash: str) -> None:
     folder = make_skill()
-    (folder / "references" / "note.md").write_text(f"a {dash} b\n")
+    (folder / "references" / "note.md").write_text(f"a {dash} b\n", encoding="utf-8")
     assert "SK013" in codes(folder)
 
 
