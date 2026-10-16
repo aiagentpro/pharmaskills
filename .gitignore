@@ -23,3 +23,5 @@ site/
 /.agents/
 /.claude/
 /pharma-agent-skills PRD.md
+/docs/launch/
+/docs/OWNER_ACTIONS.md

@@ -1,0 +1,193 @@
+"""Repository metadata guards: agent manifests, citation, community files and docs site (E7.S1)."""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import struct
+import subprocess
+import tomllib
+from pathlib import Path
+
+import pytest
+import yaml
+
+from pharmaskills import _meta
+
+ROOT = Path(__file__).resolve().parents[2]
+REPO_URL = "https://github.com/aiagentpro/pharmaskills"
+DOCS_URL = "https://aiagentpro.github.io/pharmaskills/"
+MANIFESTS = (".codex-plugin/plugin.json", ".cursor-plugin/plugin.json", "gemini-extension.json")
+
+
+def _json(rel: str) -> dict:
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("rel", MANIFESTS)
+def test_agent_manifest_matches_identity(rel: str) -> None:
+    data = _json(rel)
+    assert data["name"] == _meta.NAME
+    assert data["version"] == _meta.VERSION, f"{rel} version drifted from _meta.VERSION"
+    assert "not validated GxP software" in data["description"]
+
+
+@pytest.mark.parametrize("rel", (".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"))
+def test_plugin_skills_dir_exists(rel: str) -> None:
+    skills = ROOT / _json(rel)["skills"]
+    assert len(list(skills.glob("*/SKILL.md"))) == 36
+
+
+def test_gemini_extension_pins_the_release_and_context_file_exists() -> None:
+    data = _json("gemini-extension.json")
+    server = data["mcpServers"]["pharmaskills"]
+    assert server["command"] == "uvx"
+    assert server["args"] == [f"pharmaskills@{_meta.VERSION}", "mcp", "serve"]
+    context = ROOT / data["contextFileName"]
+    imports = re.findall(r"^@(\S+)", context.read_text(encoding="utf-8"), re.MULTILINE)
+    assert imports and all((ROOT / p).is_file() for p in imports)
+
+
+def test_citation_version_and_links() -> None:
+    cff = yaml.safe_load((ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+    assert cff["cff-version"] == "1.2.0"
+    assert cff["version"] == _meta.VERSION, "CITATION.cff version drifted from _meta.VERSION"
+    assert cff["license"] == "Apache-2.0"
+    assert cff["repository-code"] == REPO_URL
+    assert cff["url"] == DOCS_URL
+
+
+def test_pyproject_urls_and_docs_site_agree() -> None:
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    urls = project["urls"]
+    assert urls["Documentation"] == DOCS_URL
+    assert urls["Issues"] == f"{REPO_URL}/issues"
+    assert urls["Changelog"].startswith(REPO_URL)
+    mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    assert f"site_url: {DOCS_URL}" in mkdocs
+    assert "Development Status :: 3 - Alpha" in project["classifiers"]
+
+
+def test_codeowners_names_the_repository_owner() -> None:
+    owners = (ROOT / ".github" / "CODEOWNERS").read_text(encoding="utf-8").split()
+    assert owners == ["*", "@aiagentpro"]
+
+
+FORMS = sorted((ROOT / ".github" / "ISSUE_TEMPLATE").glob("*.yml"))
+
+
+def test_issue_chooser_routes_questions_and_security() -> None:
+    config = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/config.yml").read_text())
+    assert config["blank_issues_enabled"] is False
+    urls = [link["url"] for link in config["contact_links"]]
+    assert f"{REPO_URL}/discussions" in urls
+    assert f"{REPO_URL}/security/advisories/new" in urls
+
+
+@pytest.mark.parametrize("form", [f for f in FORMS if f.name != "config.yml"], ids=lambda p: p.name)
+def test_issue_form_is_well_formed(form: Path) -> None:
+    data = yaml.safe_load(form.read_text(encoding="utf-8"))
+    assert {"name", "description", "labels", "body"} <= set(data)
+    ids = [item["id"] for item in data["body"] if item["type"] != "markdown"]
+    assert len(ids) == len(set(ids)), "duplicate field ids break GitHub issue forms"
+    assert any(item.get("validations", {}).get("required") for item in data["body"])
+
+
+def test_no_markdown_issue_templates_left() -> None:
+    assert not list((ROOT / ".github" / "ISSUE_TEMPLATE").glob("*.md"))
+
+
+def test_internal_launch_material_is_not_published() -> None:
+    mkdocs = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    nav = json.dumps(mkdocs["nav"])
+    assert "launch/" not in nav and "OWNER_ACTIONS" not in nav
+    assert {"launch/", "OWNER_ACTIONS.md"} <= set(mkdocs["exclude_docs"].split())
+    ignored = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    assert {"/docs/launch/", "/docs/OWNER_ACTIONS.md"} <= set(ignored)
+
+
+@pytest.mark.skipif(shutil.which("git") is None, reason="git not installed")
+def test_internal_launch_material_is_not_tracked() -> None:
+    out = subprocess.run(
+        ["git", "ls-files", "docs/launch", "docs/OWNER_ACTIONS.md"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if out.returncode != 0:
+        pytest.skip("not a git checkout")
+    assert out.stdout.strip() == ""
+
+
+def test_readme_brand_assets_exist_and_preview_is_github_size() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    for rel in re.findall(r'src(?:set)?="(docs/assets/[^"]+)"', readme):
+        assert (ROOT / rel).is_file(), rel
+    png = (ROOT / "docs/assets/social-preview.png").read_bytes()
+    assert png[:8] == b"\x89PNG\r\n\x1a\n"
+    assert struct.unpack(">II", png[16:24]) == (1280, 640)
+    assert "logo: assets/logo.svg" in (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+
+
+READMES = (
+    "README.md",
+    "README.zh-CN.md",
+    "README.ja.md",
+    "README.ko.md",
+    "README.es.md",
+    "README.pt-BR.md",
+    "README.de.md",
+    "README.fr.md",
+)
+
+
+def _measured_counts() -> tuple[int, int, int]:
+    import typer.main
+
+    from pharmaskills.cli import app
+    from pharmaskills.mcp_server import build_tool_specs
+
+    def leaves(cmd: object) -> int:
+        subs = getattr(cmd, "commands", None)
+        return sum(leaves(s) for s in subs.values()) if isinstance(subs, dict) else 1
+
+    skills = len(list((ROOT / "skills").glob("*/SKILL.md")))
+    return skills, leaves(typer.main.get_command(app)), len(build_tool_specs())
+
+
+@pytest.mark.parametrize("name", READMES)
+def test_every_readme_has_the_language_bar_brand_and_measured_counts(name: str) -> None:
+    text = (ROOT / name).read_text(encoding="utf-8")
+    for other in READMES:
+        assert f'href="{other}"' in text, f"{name} does not link {other}"
+    assert "docs/assets/wordmark-light.svg" in text and "docs/assets/ecosystem-light.svg" in text
+    skills, commands, tools = _measured_counts()
+    strip = next(line for line in text.splitlines() if line.startswith("| ") and "MCP" in line)
+    assert re.findall(r"\d+", strip)[:3] == [str(skills), str(commands), str(tools)], strip
+    if name != "README.md":
+        assert "README.md" in text.split("##", 1)[0], "translations must link the English source"
+
+
+def test_readme_icons_exist() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    icons = re.findall(r'src="(docs/assets/icons/[^"]+\.svg)"', readme)
+    assert len(icons) >= 9
+    for rel in icons:
+        svg = (ROOT / rel).read_text(encoding="utf-8")
+        assert 'role="img"' in svg and "<title>" in svg, rel
+
+
+def test_prompt_only_contrast_is_made_once_in_why_section() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    sections = re.split(r"^## ", readme, flags=re.MULTILINE)
+    hits = [s.splitlines()[0] for s in sections if re.search(r"prompt[ -](pack|only)", s, re.I)]
+    assert hits == ["Why PharmaSkills"], hits
+    for rel in ("docs/index.md", "mkdocs.yml", "docs/assets/social-preview.html"):
+        assert "prompt pack" not in (ROOT / rel).read_text(encoding="utf-8").lower(), rel
+
+
+def test_readme_carries_the_mcp_registry_marker() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme

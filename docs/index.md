@@ -1,25 +1,35 @@
 # PharmaSkills
 
-**Pharma skills for AI agents.**
+**Skills, tested tools and live data for AI agents, across the drug development lifecycle.**
 
-The skills pack that teaches your AI agent the drug development lifecycle: protocols, CDISC, CSRs, safety, CMC and regulatory, with every output checked against the standard it claims.
+Pharma skills for AI agents, from target to label. PharmaSkills teaches your agent the drug
+development lifecycle and gives it deterministic tools for anything that must be exact: SDTM,
+Define-XML, ADaM, E2B(R3), doses, sample sizes and document checks against the standard each
+output claims. The agent drafts. The tools compute and check. You review.
 
-!!! warning "Status: pre-release"
-    PharmaSkills is under construction toward v1.0.0 and has **not been published** to PyPI, npm
-    or GHCR yet. Install from a clone of the repository until the owner publishes it. Everything
-    it produces is a **draft** for qualified review. It is not validated GxP software. See the
+```bash
+uvx pharmaskills setup     # installs the tools, 36 skills and the MCP server into every agent it finds
+```
+
+!!! warning "Status: pre-1.0"
+    The tools package is on [PyPI](https://pypi.org/project/pharmaskills/); npm, GHCR and the
+    plugin marketplaces are coming. Everything PharmaSkills produces is a **draft** for qualified
+    review. It is not validated GxP software. See the
     [disclaimer](https://github.com/aiagentpro/pharmaskills/blob/main/DISCLAIMER.md) and
     [Guardrails and validation](guardrails-validation.md).
 
 ## What it is
 
+![PharmaSkills ecosystem: agent, skills, MCP server and CLI, deterministic engine, live data connectors, checkers, then qualified human review](assets/ecosystem-light.svg#only-light)
+![PharmaSkills ecosystem: agent, skills, MCP server and CLI, deterministic engine, live data connectors, checkers, then qualified human review](assets/ecosystem-dark.svg#only-dark)
+
 - **36 skills** across nine lifecycle stages. Each is a self-contained `SKILL.md` with
   references, templates and evaluation cases. See the [catalogue](skills/index.md).
-- **Deterministic tools** (the `pharmaskills` Python package, 102 CLI commands) that skills call
+- **Deterministic tools** (the `pharmaskills` Python package, 104 CLI commands) that skills call
   for anything that must be exact: controlled terminology, dataset validation, document
   structure checks, PK calculations, sample size, disproportionality statistics.
   See the [CLI reference](reference/cli.md).
-- **An MCP server** exposing 114 of those tools to any MCP client.
+- **An MCP server** exposing 115 of those tools to any MCP client.
   See [MCP tools](reference/mcp-tools.md).
 - **A flagship SDTM mapper** that turns raw EDC exports into SDTM datasets, a mapping
   specification, Define-XML 2.1 and a reviewer's guide draft, then validates and repairs them

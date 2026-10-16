@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Deterministic engine">
+  <title>Deterministic engine</title>
+  <rect width="48" height="48" rx="12" fill="#0E7490"/>
+  <rect x="10" y="13" width="28" height="22" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 21l4 3-4 3M23 28h8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use PharmaSkills in your work, please cite it as below."
+type: software
+title: "PharmaSkills: pharma skills for AI agents"
+abstract: >-
+  Open source drug development lifecycle skills for AI agents, backed by deterministic, tested
+  tools: SDTM, Define-XML 2.1, ADaM, E2B(R3), noncompartmental PK, sample size, first-in-human
+  dose and document checks against ICH and CDISC standards, served through a CLI and an MCP
+  server. Outputs are drafts for qualified review, not validated GxP software.
+authors:
+  - name: "The PharmaSkills Authors"
+version: "0.6.2"
+date-released: "2026-10-16"
+license: Apache-2.0
+repository-code: "https://github.com/aiagentpro/pharmaskills"
+url: "https://aiagentpro.github.io/pharmaskills/"
+keywords:
+  - drug development
+  - clinical trials
+  - CDISC
+  - SDTM
+  - Define-XML
+  - ADaM
+  - pharmacovigilance
+  - regulatory affairs
+  - AI agents
+  - agent skills
+  - Model Context Protocol

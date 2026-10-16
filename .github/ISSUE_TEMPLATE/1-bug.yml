@@ -1,0 +1,49 @@
+name: Bug report
+description: A command, tool or skill produced a wrong, non-conformant or failed output
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Use synthetic data only.** Never paste real patient data,
+        confidential documents or licensed dictionary content (MedDRA, WHODrug, SNOMED CT, UMLS).
+  - type: input
+    id: what
+    attributes:
+      label: Command, MCP tool or skill
+      placeholder: "pharmaskills sdtm validate, or the sdtm-mapper skill"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected versus actual
+      description: What you expected, what happened, and the standard or reference that says so.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands and synthetic inputs. The committed studies in `synthetic/` are ideal.
+      render: shell
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Environment
+      description: Output of `pharmaskills doctor --json`.
+      render: json
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options: ["None (CLI only)", "Claude Code", "Codex", "Cursor", "Gemini CLI", "OpenCode", "Other MCP client"]
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data
+      options:
+        - label: This report contains only synthetic or public data.
+          required: true

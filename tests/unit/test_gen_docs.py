@@ -102,6 +102,23 @@ def test_lifecycle_svg_has_all_skills(generated: tuple[ModuleType, Path, dict]) 
         assert p.parent.name in svg
 
 
+@pytest.mark.parametrize("theme", ["light", "dark"])
+def test_ecosystem_svg_carries_measured_counts(
+    generated: tuple[ModuleType, Path, dict], theme: str
+) -> None:
+    _, out, info = generated
+    svg = (out / "assets" / f"ecosystem-{theme}.svg").read_text()
+    assert "<title" in svg and 'role="img"' in svg
+    assert f"{info['skills']} skills" in svg
+    assert f"{len(info['leaves'])} commands" in svg
+    assert f"{info['tools']} tools" in svg
+    for part in ("PubMed", "ClinicalTrials.gov", "Define-XML 2.1", "E2B(R3)", "human review"):
+        assert part in svg, part
+    background = re.search(r'<rect width="\d+" height="\d+" fill="(#[0-9a-f]{6})"', svg)
+    assert background is not None
+    assert background.group(1) == ("#ffffff" if theme == "light" else "#0d1117")
+
+
 def test_no_dashes_and_deterministic(
     generated: tuple[ModuleType, Path, dict], tmp_path: Path
 ) -> None:
