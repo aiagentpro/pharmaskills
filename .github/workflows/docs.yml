@@ -30,7 +30,7 @@ jobs:
       - run: uv sync --extra dev --extra docs --python 3.12
       - name: Build the site
         run: make docs
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
