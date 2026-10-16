@@ -1,0 +1,26 @@
+{
+  "name": "pharmaskills",
+  "displayName": "PharmaSkills",
+  "description": "Pharma skills for AI agents: 36 drug development skills with deterministic tools for SDTM, Define-XML, ADaM, E2B(R3), PK and document checks. Drafts for qualified review, not validated GxP software.",
+  "version": "0.6.2",
+  "author": {
+    "name": "The PharmaSkills Authors",
+    "url": "https://github.com/aiagentpro"
+  },
+  "homepage": "https://aiagentpro.github.io/pharmaskills/",
+  "repository": "https://github.com/aiagentpro/pharmaskills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pharma",
+    "drug-development",
+    "clinical-trials",
+    "cdisc",
+    "sdtm",
+    "define-xml",
+    "pharmacovigilance",
+    "regulatory",
+    "agent-skills",
+    "mcp"
+  ],
+  "skills": "./skills/"
+}
