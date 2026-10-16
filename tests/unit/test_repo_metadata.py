@@ -131,6 +131,54 @@ def test_readme_brand_assets_exist_and_preview_is_github_size() -> None:
     assert "logo: assets/logo.svg" in (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 
 
+READMES = (
+    "README.md",
+    "README.zh-CN.md",
+    "README.ja.md",
+    "README.ko.md",
+    "README.es.md",
+    "README.pt-BR.md",
+    "README.de.md",
+    "README.fr.md",
+)
+
+
+def _measured_counts() -> tuple[int, int, int]:
+    import typer.main
+
+    from pharmaskills.cli import app
+    from pharmaskills.mcp_server import build_tool_specs
+
+    def leaves(cmd: object) -> int:
+        subs = getattr(cmd, "commands", None)
+        return sum(leaves(s) for s in subs.values()) if isinstance(subs, dict) else 1
+
+    skills = len(list((ROOT / "skills").glob("*/SKILL.md")))
+    return skills, leaves(typer.main.get_command(app)), len(build_tool_specs())
+
+
+@pytest.mark.parametrize("name", READMES)
+def test_every_readme_has_the_language_bar_brand_and_measured_counts(name: str) -> None:
+    text = (ROOT / name).read_text(encoding="utf-8")
+    for other in READMES:
+        assert f'href="{other}"' in text, f"{name} does not link {other}"
+    assert "docs/assets/wordmark-light.svg" in text and "docs/assets/ecosystem-light.svg" in text
+    skills, commands, tools = _measured_counts()
+    strip = next(line for line in text.splitlines() if line.startswith("| ") and "MCP" in line)
+    assert re.findall(r"\d+", strip)[:3] == [str(skills), str(commands), str(tools)], strip
+    if name != "README.md":
+        assert "README.md" in text.split("##", 1)[0], "translations must link the English source"
+
+
+def test_readme_icons_exist() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    icons = re.findall(r'src="(docs/assets/icons/[^"]+\.svg)"', readme)
+    assert len(icons) >= 9
+    for rel in icons:
+        svg = (ROOT / rel).read_text(encoding="utf-8")
+        assert 'role="img"' in svg and "<title>" in svg, rel
+
+
 def test_readme_carries_the_mcp_registry_marker() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme

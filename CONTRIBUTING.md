@@ -27,6 +27,10 @@ make cov         # tests with coverage (gate 90 percent)
 4. Commit one synthetic worked example under `examples/<stage>/<skill-id>/`.
 5. Run `make lint-skills` and `make eval SKILL=<skill-id>`.
 
+## Translations
+
+The README is available in eight languages. See `docs/translations.md` before changing one.
+
 ## Extension points
 
 See `docs/EXTENSION_POINTS.md` for the connector interface and validator plugin interface.
