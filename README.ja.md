@@ -1,44 +1,36 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.svg">
+    <img alt="PharmaSkills" src="docs/assets/wordmark-light.svg" width="420">
+  </picture>
+</p>
+
 # PharmaSkills
 
-**AI エージェントのための医薬品開発スキル集。**
+**プロンプト集ではありません。AI エージェントが呼び出せる、検証済みの医薬品開発ツールキットです。**
 
-プロトコル、CDISC、CSR、安全性、CMC、薬事まで、医薬品開発ライフサイクル全体を AI エージェントに教え、すべての出力を主張する標準に照らして検証するスキルパックです。
+標的探索から添付文書まで、医薬品開発ライフサイクル全体を AI エージェントに教え、決定論的なツールで作業を正しく行わせます。SDTM の作成、Define-XML、ADaM、E2B(R3) 症例ファイル、用量と症例数の計算、そしてすべての文書を主張する標準に照らしてチェックします。エージェントが起草し、ツールが計算とチェックを行い、あなたがレビューします。
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | [ドキュメント](https://aiagentpro.github.io/pharmaskills/)
 
-> **ステータス: プレリリース。** PharmaSkills はまだ PyPI、npm、GHCR、プラグインマーケットプレイスのいずれにも公開されていません。オーナーが v1.0.0 を公開するまでは、リポジトリのクローンからインストールしてください。すべての出力は資格のある担当者がレビューするための**ドラフト**であり、**GxP のバリデーション済みソフトウェアではありません**。[DISCLAIMER.md](DISCLAIMER.md) を参照してください。
+> **ステータス: v1.0 前。** ツールパッケージは [PyPI](https://pypi.org/project/pharmaskills/) で公開済みです。npm、GHCR、プラグインマーケットプレイスは準備中です。すべての出力は資格のある担当者がレビューするための**ドラフト**であり、**GxP のバリデーション済みソフトウェアではありません**。[DISCLAIMER.md](DISCLAIMER.md) を参照してください。
 
 ## インストール
 
-パッケージは**まだ公開されていません**。以下は v1.0.0 で予定しているインストール方法です。それまでは [docs/install.md](docs/install.md) の「From source」を参照してください。
+コマンド 1 つで完了します ([uv](https://docs.astral.sh/uv/) が必要)。ツール、36 のスキル、MCP サーバーを検出したすべてのエージェントにインストールし、最後に `doctor` を実行します。
 
 ```bash
-# ツールパッケージ (CLI、チェッカー、MCP サーバー)
-uv tool install pharmaskills
-pipx install pharmaskills
-npx pharmaskills doctor
-
-# エージェント向けスキル (Codex、Claude Code、Cursor、Gemini CLI、OpenCode)
-npx skills add aiagentpro/pharmaskills
-
-# Claude Code プラグインマーケットプレイス
-/plugin marketplace add aiagentpro/pharmaskills
-/plugin install pharmaskills
-
-# エージェントへの MCP サーバー設定
-pharmaskills mcp install --client claude-code
-
-# Docker (CLI と MCP サーバー)
-docker run ghcr.io/aiagentpro/pharmaskills
+uvx pharmaskills setup                       # このマシンで見つかったすべてのエージェント
+uvx pharmaskills setup --agent claude-code   # エージェントを指定 (複数指定可)
+uvx pharmaskills setup --dry-run             # 変更内容の表示のみ
 ```
 
-現時点で利用できる方法 (クローンからのインストール):
+個別にインストールする場合:
 
 ```bash
-git clone https://github.com/aiagentpro/pharmaskills && cd pharmaskills
-uv sync --extra dev
-uv run pharmaskills doctor
-uv run pharmaskills skills install --agent claude-code
+uv tool install pharmaskills                       # または: pipx install pharmaskills
+pharmaskills skills install --agent claude-code
+pharmaskills mcp install --client claude-code
 ```
 
 対応エージェント: Claude Code、Codex、Cursor、Gemini CLI、OpenCode。単一スキルのみ: `pharmaskills skills install --agent claude-code --skill sdtm-mapper`。

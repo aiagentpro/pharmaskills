@@ -1,44 +1,36 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.svg">
+    <img alt="PharmaSkills" src="docs/assets/wordmark-light.svg" width="420">
+  </picture>
+</p>
+
 # PharmaSkills
 
-**面向 AI 智能体的制药技能包。**
+**不是提示词包，而是 AI 智能体可以调用的、经过验证的制药工具包。**
 
-让你的 AI 智能体掌握药物研发全生命周期的技能包：方案、CDISC、CSR、安全性、CMC 与注册，并且每一份输出都按其所声称的标准进行校验。
+从靶点到说明书，PharmaSkills 让 AI 智能体掌握药物研发全生命周期，并提供确定性工具把工作做对：构建 SDTM、生成 Define-XML、推导 ADaM、构建 E2B(R3) 病例文件、计算剂量和样本量，并按每份文档所声称的标准进行检查。智能体起草，工具计算和检查，你来审核。
 
-[English](README.md) | [日本語](README.ja.md)
+[English](README.md) | [日本語](README.ja.md) | [文档](https://aiagentpro.github.io/pharmaskills/)
 
-> **状态：预发布。** PharmaSkills 尚未发布到 PyPI、npm、GHCR 或任何插件市场。在所有者正式发布 v1.0.0 之前，请从仓库克隆安装。所有输出均为**草稿**，须由合格人员审核，且**不是经过验证的 GxP 软件**。参见 [DISCLAIMER.md](DISCLAIMER.md)。
+> **状态：v1.0 之前。** 工具包已发布到 [PyPI](https://pypi.org/project/pharmaskills/)。npm、GHCR 和插件市场即将推出。所有输出均为**草稿**，须由合格人员审核，且**不是经过验证的 GxP 软件**。参见 [DISCLAIMER.md](DISCLAIMER.md)。
 
 ## 安装
 
-软件包**尚未发布**。下面是 v1.0.0 计划提供的安装渠道；在此之前请参见 [docs/install.md](docs/install.md) 中的“从源码安装”。
+一条命令即可（需要 [uv](https://docs.astral.sh/uv/)）。它会为找到的每个智能体安装工具、36 个技能和 MCP 服务器，然后运行 `doctor`：
 
 ```bash
-# 工具包（CLI、检查器、MCP 服务器）
-uv tool install pharmaskills
-pipx install pharmaskills
-npx pharmaskills doctor
-
-# 为你的智能体安装技能（Codex、Claude Code、Cursor、Gemini CLI、OpenCode）
-npx skills add aiagentpro/pharmaskills
-
-# Claude Code 插件市场
-/plugin marketplace add aiagentpro/pharmaskills
-/plugin install pharmaskills
-
-# 为智能体写入 MCP 服务器配置
-pharmaskills mcp install --client claude-code
-
-# Docker（CLI 与 MCP 服务器）
-docker run ghcr.io/aiagentpro/pharmaskills
+uvx pharmaskills setup                       # 本机找到的所有智能体
+uvx pharmaskills setup --agent claude-code   # 或指定智能体（可重复）
+uvx pharmaskills setup --dry-run             # 只显示将要进行的更改
 ```
 
-目前可用的方式（从克隆安装）：
+逐项安装：
 
 ```bash
-git clone https://github.com/aiagentpro/pharmaskills && cd pharmaskills
-uv sync --extra dev
-uv run pharmaskills doctor
-uv run pharmaskills skills install --agent claude-code
+uv tool install pharmaskills                       # 或：pipx install pharmaskills
+pharmaskills skills install --agent claude-code
+pharmaskills mcp install --client claude-code
 ```
 
 支持的智能体：Claude Code、Codex、Cursor、Gemini CLI、OpenCode。只安装单个技能：`pharmaskills skills install --agent claude-code --skill sdtm-mapper`。

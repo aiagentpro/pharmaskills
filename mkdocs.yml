@@ -1,12 +1,18 @@
 site_name: PharmaSkills
-site_description: Pharma skills for AI agents. Drug development lifecycle skills, deterministic tools and an MCP server.
+site_description: Pharma skills for AI agents. Not a prompt pack, a verified pharma toolkit your AI agent can call.
 site_url: https://aiagentpro.github.io/pharmaskills/
 repo_url: https://github.com/aiagentpro/pharmaskills
 repo_name: aiagentpro/pharmaskills
 edit_uri: ""
 strict: true
+# Internal launch and owner material stays local and is never built into the public site.
+exclude_docs: |
+  launch/
+  OWNER_ACTIONS.md
 theme:
   name: material
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
   features:
     - navigation.sections
     - navigation.top
@@ -93,11 +99,3 @@ nav:
       - Guardrail enforcement map: GUARDRAILS.md
       - Progress: PROGRESS.md
       - Decisions: DECISIONS.md
-      - Owner actions: OWNER_ACTIONS.md
-      - Launch kit:
-          - X and LinkedIn posts: launch/x-linkedin-posts.md
-          - Show HN: launch/show-hn.md
-          - Community posts: launch/community-posts.md
-          - Release notes v1.0.0: launch/release-notes-v1.0.0.md
-          - Weekly cadence: launch/weekly-cadence.md
-          - Owner checklist: launch/owner-checklist.md

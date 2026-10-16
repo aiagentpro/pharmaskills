@@ -53,7 +53,10 @@ def package_json(meta: dict[str, str]) -> dict[str, Any]:
         "repository": {"type": "git", "url": f"git+{REPO_URL}.git"},
         "homepage": REPO_URL,
         "bugs": {"url": f"{REPO_URL}/issues"},
-        "keywords": ["pharma", "cdisc", "sdtm", "agent-skills", "mcp", "claude-code"],
+        "keywords": [
+            "pharma", "drug-development", "clinical-trials", "cdisc", "sdtm", "define-xml",
+            "pharmacovigilance", "regulatory", "agent-skills", "mcp", "claude-code", "ai-agents",
+        ],
         "publishConfig": {"access": "public", "provenance": True},
     }
 
