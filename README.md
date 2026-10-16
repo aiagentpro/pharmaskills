@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Not a prompt pack. A verified pharma toolkit your AI agent can call.</h3>
+<h3 align="center">Skills, tested tools and live data for AI agents, across the drug development lifecycle.</h3>
 
 <p align="center">
   36 skills that know the drug development lifecycle, on top of a tested engine, an MCP server,<br>
@@ -71,7 +71,7 @@ checks it, and the same request can give a different answer tomorrow.
 
 <!-- END HEADLINE -->
 
-## One ecosystem, not a prompt pack
+## One ecosystem
 
 <p align="center">
   <picture>
@@ -356,7 +356,7 @@ references and a scored rubric). One page per skill is on the
 
 ## How it compares
 
-| | PharmaSkills | Prompt-only skill packs | General chat assistants |
+| | PharmaSkills | Other skill packs | General chat assistants |
 | --- | --- | --- | --- |
 | Lifecycle structure, templates and refusal rules | Yes | Yes | No |
 | Numbers computed by tested code, byte-identical on rerun | Yes | No | No |

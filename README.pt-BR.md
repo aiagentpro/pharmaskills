@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Não é um pacote de prompts. É um kit farmacêutico verificado que o seu agente de IA pode chamar.**
+**Skills, ferramentas testadas e dados ao vivo para agentes de IA, em todo o ciclo de desenvolvimento de medicamentos.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -34,7 +34,7 @@ uvx pharmaskills setup     # instala as ferramentas, as 36 skills e o servidor M
 
 A maioria das skills de IA para a indústria farmacêutica são prompts. O modelo lê uma instrução, mapeia as variáveis SDTM, escolhe os termos controlados, calcula o tamanho amostral e avalia o próprio trabalho. Nada confere, e o mesmo pedido pode dar outra resposta amanhã. O PharmaSkills entrega esse trabalho a código testado: em dois estudos sintéticos, de EDC bruto a SDTM com 0 erros de validação, 100% de correspondência de registros com os datasets de referência e resultados idênticos byte a byte a cada reconstrução.
 
-## Um ecossistema, não um pacote de prompts
+## Um ecossistema completo
 
 <p align="center">
   <picture>

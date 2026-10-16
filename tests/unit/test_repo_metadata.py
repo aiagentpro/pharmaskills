@@ -179,6 +179,15 @@ def test_readme_icons_exist() -> None:
         assert 'role="img"' in svg and "<title>" in svg, rel
 
 
+def test_prompt_only_contrast_is_made_once_in_why_section() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    sections = re.split(r"^## ", readme, flags=re.MULTILINE)
+    hits = [s.splitlines()[0] for s in sections if re.search(r"prompt[ -](pack|only)", s, re.I)]
+    assert hits == ["Why PharmaSkills"], hits
+    for rel in ("docs/index.md", "mkdocs.yml", "docs/assets/social-preview.html"):
+        assert "prompt pack" not in (ROOT / rel).read_text(encoding="utf-8").lower(), rel
+
+
 def test_readme_carries_the_mcp_registry_marker() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme

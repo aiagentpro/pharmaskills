@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Kein Prompt-Paket. Ein geprüftes Pharma-Toolkit, das Ihr KI-Agent aufrufen kann.**
+**Skills, getestete Werkzeuge und Live-Daten für KI-Agenten über den gesamten Lebenszyklus der Arzneimittelentwicklung.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -34,7 +34,7 @@ uvx pharmaskills setup     # installiert Werkzeuge, 36 Skills und den MCP-Server
 
 Die meisten KI-Skills für Pharma sind Prompts. Das Modell liest eine Anweisung, mappt die SDTM-Variablen, wählt die kontrollierten Begriffe, berechnet die Fallzahl und bewertet seine Arbeit selbst. Nichts prüft das, und dieselbe Anfrage kann morgen eine andere Antwort liefern. PharmaSkills überlässt diese Arbeit getestetem Code: In zwei synthetischen Studien führt der Weg von Roh-EDC zu SDTM zu 0 Validierungsfehlern, 100 % Übereinstimmung der Datensätze mit den Referenzdaten und bytegleichen Ergebnissen bei jedem Neuaufbau.
 
-## Ein Ökosystem, kein Prompt-Paket
+## Ein vollständiges Ökosystem
 
 <p align="center">
   <picture>

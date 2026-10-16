@@ -1,6 +1,6 @@
 # PharmaSkills
 
-**Not a prompt pack. A verified pharma toolkit your AI agent can call.**
+**Skills, tested tools and live data for AI agents, across the drug development lifecycle.**
 
 Pharma skills for AI agents, from target to label. PharmaSkills teaches your agent the drug
 development lifecycle and gives it deterministic tools for anything that must be exact: SDTM,
