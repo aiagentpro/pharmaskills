@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Evals and benchmarks">
+  <title>Evals and benchmarks</title>
+  <rect width="48" height="48" rx="12" fill="#B45309"/>
+  <path d="M12 36h24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 36V26M24 36V16M32 36V22" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

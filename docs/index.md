@@ -20,6 +20,9 @@ uvx pharmaskills setup     # installs the tools, 36 skills and the MCP server in
 
 ## What it is
 
+![PharmaSkills ecosystem: agent, skills, MCP server and CLI, deterministic engine, live data connectors, checkers, then qualified human review](assets/ecosystem-light.svg#only-light)
+![PharmaSkills ecosystem: agent, skills, MCP server and CLI, deterministic engine, live data connectors, checkers, then qualified human review](assets/ecosystem-dark.svg#only-dark)
+
 - **36 skills** across nine lifecycle stages. Each is a self-contained `SKILL.md` with
   references, templates and evaluation cases. See the [catalogue](skills/index.md).
 - **Deterministic tools** (the `pharmaskills` Python package, 104 CLI commands) that skills call
