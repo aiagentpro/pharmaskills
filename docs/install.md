@@ -1,7 +1,7 @@
 # Install
 
 !!! warning "Status: pre-release"
-    The tools package `pharmaskills` 0.6.0 is on PyPI. npm, GHCR and the plugin marketplace are
+    The tools package `pharmaskills` is on PyPI. npm, GHCR and the plugin marketplace are
     not published yet; channels that use them in the table below are planned for v1.0.0. You can
     also install [from source](#from-source-works-today).
 

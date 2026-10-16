@@ -5,6 +5,17 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-10-16
+
+### Fixed
+- Declare `pandas` as a dependency. `pyreadstat` needs it to read XPT, and it was only installed on Python 3.12 (through `cdisc-rules-engine`), so 0.6.0 and 0.6.1 could not read SAS datasets on Python 3.11 and 3.13. [E6]
+- `adam build`: `adam_spec.xlsx` is byte-identical across rebuilds (openpyxl reset its modified time on every save). [E6]
+- `docs detect-pii`: report paths use `/` on every operating system. [E6]
+- The source distribution no longer bundles internal planning and build tooling folders. [E6]
+
+### Changed
+- CI runs green on Linux, macOS and Windows with Python 3.11, 3.12 and 3.13. [E6]
+
 ## [0.6.1] - 2026-10-15
 
 ### Added

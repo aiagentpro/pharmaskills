@@ -16,7 +16,7 @@ Owner actions in `docs/launch/owner-checklist.md`, then tag v1.0.0 to publish.
 ## Known gaps
 
 E6 additions:
-- PyPI `pharmaskills` 0.6.0 was published manually on 2026-10-14 (no provenance). npm and GHCR are not published; trusted publishing and the GitHub org must be configured by the owner (`docs/launch/owner-checklist.md`). The release workflow has never run.
+- PyPI `pharmaskills` 0.6.0 (2026-10-14), 0.6.1 (2026-10-15) and 0.6.2 (2026-10-16) were published manually (no provenance). 0.6.0 and 0.6.1 cannot read XPT on Python 3.11 and 3.13 (pandas was undeclared); fixed in 0.6.2. npm and GHCR are not published; trusted publishing and the GitHub org must be configured by the owner (`docs/launch/owner-checklist.md`). The release workflow has never run.
 - Agent skill folders for cursor (`.cursor/skills`), gemini-cli (`.gemini/skills`) and opencode (`.opencode/skills`) in `src/pharmaskills/data/agents.yaml` are best-known and unverified; claude-code and codex are confident.
 - The npm Windows `.cmd` path and Windows CI are untested; arm64 Docker and `mcp serve` from the container were not tested locally.
 - The demo GIF is not rendered (`vhs` not installed); the tape is committed.

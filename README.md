@@ -33,7 +33,7 @@ yet; render it with `vhs docs/demo.tape` (writes `docs/assets/demo.gif`).
 
 ## Install
 
-The tools package is on PyPI (`pharmaskills` 0.6.0). npm, GHCR and the plugin marketplace are not
+The tools package is on PyPI (`pharmaskills`). npm, GHCR and the plugin marketplace are not
 published yet; the channels below that use them are planned for v1.0.0. Or use
 [from source](docs/install.md#from-source-works-today).
 
