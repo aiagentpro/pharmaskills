@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills adam``: build ADSL and ADAE from SDTM and test the derivations (v1 scope)."""
 
 from __future__ import annotations

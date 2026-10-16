@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Declarative ADaM spec (YAML) for the v1 derivations (ADSL and ADAE only)."""
 
 from __future__ import annotations

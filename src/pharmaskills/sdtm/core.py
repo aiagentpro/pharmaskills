@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """CDISC CORE integration.
 
 CORE (the CDISC Open Rules Engine) is used unmodified. The PyPI library ``cdisc-rules-engine``

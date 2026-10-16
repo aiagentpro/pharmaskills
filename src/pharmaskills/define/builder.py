@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Define-XML 2.1 generation from engine datasets, the mapping spec and SDTMIG metadata.
 
 The output is deterministic: the same inputs give byte-identical bytes. The only timestamp is

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """SDTM mapper benchmark: CORE or native errors, spec accuracy, record match, run time."""
 
 from __future__ import annotations

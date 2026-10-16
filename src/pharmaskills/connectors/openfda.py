@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """openFDA connector: FAERS adverse event counts, drug labels, enforcement reports.
 
 FAERS data are spontaneous reports. They are unverified, may be duplicated or incomplete, and

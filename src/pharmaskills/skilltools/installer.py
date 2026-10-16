@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Install skills into an agent's skills folder (copy, idempotent, never deletes others)."""
 
 from __future__ import annotations

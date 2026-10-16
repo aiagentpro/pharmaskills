@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Logging that is safe on confidential data: paths and counts, never record values."""
 
 from __future__ import annotations

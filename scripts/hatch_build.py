@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Hatch build hook: ship skills (SKILL.md, references, templates, scripts) in the wheel.
 
 The dev layout ``skills/`` is unchanged; files appear under ``pharmaskills/_skills/<id>/``.

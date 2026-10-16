@@ -13,6 +13,19 @@ Direct link: <https://github.com/aiagentpro/pharmaskills/security/advisories/new
 Security fixes are made on the latest release on PyPI. Upgrade with `uv tool upgrade pharmaskills`
 or `pipx upgrade pharmaskills`.
 
+## Official channels
+
+PharmaSkills is published only from these places. A package, fork or site that uses the name
+anywhere else is not the official project and is not reviewed by its maintainers.
+
+- Source: <https://github.com/aiagentpro/pharmaskills>
+- Python package: <https://pypi.org/project/pharmaskills/>
+- Documentation: <https://aiagentpro.github.io/pharmaskills/>
+
+The npm package `pharmaskills` is not published yet; anything under that name before an
+announced release here is not ours. Report a lookalike package or impersonating fork through the
+private reporting channel above.
+
 ## Maintainers
 
 - [@aiagentpro](https://github.com/aiagentpro)

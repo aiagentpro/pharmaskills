@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills cdash``: map eCRF fields to CDASH variables and controlled terminology."""
 
 from __future__ import annotations

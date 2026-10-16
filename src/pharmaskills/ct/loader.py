@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """CDISC controlled terminology: parse the NCI EVS tab-delimited package, cache and look up.
 
 Source: NCI EVS CDISC terminology distribution. File format (tab delimited, header row)::

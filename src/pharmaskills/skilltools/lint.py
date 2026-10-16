@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Skill lint: enforces the authoring contract of PRD s8 and the s17 skill-lint layer."""
 
 from __future__ import annotations

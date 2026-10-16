@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Configuration loading: defaults < pharmaskills.toml < environment < explicit overrides."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Dual-use guard: refuse inputs that match chemical-weapon-agent classes.
 
 The screen is small, conservative and deterministic. It is substructure matching only and

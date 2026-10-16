@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """CDISC Dataset-JSON v1.1 writer (deterministic: fixed creation time, stable key order)."""
 
 from __future__ import annotations

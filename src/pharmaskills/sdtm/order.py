@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Dependency ordering of the variables of a domain (spec authors need not order them).
 
 Reference semantics (also used by the engine):

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """IND content checklist (21 CFR 312.23(a)) from the documents available.
 
 Document availability is detected from file names and headings with the rule table ``ITEMS``.

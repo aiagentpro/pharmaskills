@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Self-contained, accessible HTML rendering of a Define-XML 2.1 document.
 
 No external assets and no JavaScript. All text from the document is escaped.

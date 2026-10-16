@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Generate the reference part of the docs site and the README catalogue and benchmark blocks.
 
 Deterministic: the output depends only on the repository contents (skills, CLI tree, MCP tool

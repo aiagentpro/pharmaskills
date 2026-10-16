@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Loader and validator for structure definitions (id, title, required, parent, citation)."""
 
 from __future__ import annotations

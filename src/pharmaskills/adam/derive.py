@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic ADSL and ADAE derivations (polars) with variable metadata.
 
 Supported in v1 (everything else is out of scope):

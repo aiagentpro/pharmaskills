@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Truth model, raw EDC rendering (two layouts) and gold SDTM for the synthetic studies.
 
 Everything here is invented. No real patient data and no licensed dictionary content is used;

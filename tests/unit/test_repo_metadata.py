@@ -188,6 +188,46 @@ def test_prompt_only_contrast_is_made_once_in_why_section() -> None:
         assert "prompt pack" not in (ROOT / rel).read_text(encoding="utf-8").lower(), rel
 
 
+HEADER = (
+    f"# SPDX-FileCopyrightText: {_meta.COPYRIGHT}",
+    "# SPDX-License-Identifier: Apache-2.0",
+)
+
+
+def _shipped_python() -> list[Path]:
+    dirs = (ROOT / "src", ROOT / "scripts", ROOT / "synthetic" / "generator")
+    return sorted(p for d in dirs for p in d.rglob("*.py") if "__pycache__" not in p.parts)
+
+
+def test_every_shipped_python_file_carries_copyright_and_licence_header() -> None:
+    missing = []
+    for path in _shipped_python():
+        lines = path.read_text(encoding="utf-8").splitlines()
+        if lines and lines[0].startswith("#!"):
+            lines = lines[1:]
+        if tuple(lines[:2]) != HEADER:
+            missing.append(str(path.relative_to(ROOT)))
+    assert not missing, f"{len(missing)} files lack the SPDX header, e.g. {missing[:5]}"
+
+
+def test_notice_and_authors_name_the_copyright_holder_and_owner() -> None:
+    notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
+    assert f"Copyright {_meta.COPYRIGHT}" in notice
+    assert "@aiagentpro" in notice and "@vikas" not in notice
+    authors = (ROOT / "AUTHORS").read_text(encoding="utf-8")
+    assert "aiagentpro" in authors
+
+
+def test_official_channels_are_listed_in_readme_and_security_policy() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    for text in (readme, security):
+        assert "Official channels" in text
+        for url in (REPO_URL, DOCS_URL, f"https://pypi.org/project/{_meta.NAME}/"):
+            assert url in text, url
+    assert "PharmaSkills™" in readme
+
+
 def test_readme_carries_the_mcp_registry_marker() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme

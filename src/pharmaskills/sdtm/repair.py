@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Bounded repair loop (pipeline step 9): spec changes only, never data edits.
 
 Each iteration: build, validate, collect errors, ask a proposer for a spec patch, validate the

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Skill registry built from SKILL.md frontmatter. Reused by lifecycle-navigator and MCP."""
 
 from __future__ import annotations

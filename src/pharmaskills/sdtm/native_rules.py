@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """PharmaSkills native conformance checks for SDTM datasets (offline, deterministic).
 
 These are NOT CDISC CORE rules. They cover the structural and terminology checks that can be

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Shelf-life estimation following ICH Q1E (stability data evaluation).
 
 Steps: per-batch regression, ANCOVA poolability tests at the 0.25 level (equality of slopes

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Pharmacovigilance helpers: case model, ICH E2D criteria, E2A seriousness, expectedness,
 MedDRA hook and ICH E2B(R3) ICSR build and validation.
 

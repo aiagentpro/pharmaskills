@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Pre-publish checks and guarded publishing for PyPI, TestPyPI and npm.
 
     uv run python scripts/publish.py check                 # read-only checks, no uploads

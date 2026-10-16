@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Read text and headings from markdown, text, JSON, CSV and DOCX files."""
 
 from __future__ import annotations

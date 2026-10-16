@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """The ``pharmaskills`` command line (Typer). Exit codes: 0 ok, 1 runtime error, 2 validation."""
 
 from __future__ import annotations

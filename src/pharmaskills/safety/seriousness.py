@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH E2A seriousness assessment from structured flags and narrative keyword evidence.
 
 Narrative evidence is keyword based and conservative; it must be confirmed by a reviewer.

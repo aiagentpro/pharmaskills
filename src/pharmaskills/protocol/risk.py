@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Risk register completeness check for risk-based quality management (ICH E6(R3), E8(R1)).
 
 Register columns (CSV, header row required): ``risk_id``, ``ctq_factor``, ``description``,

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic detection of personal identifiers in documents and data files.
 
 Only the TYPE, the file and the line of each finding are reported, never the matched value.

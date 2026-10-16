@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Mapping specification model (YAML) and the study configuration (``study.yaml``)."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Public data connectors (PRD s22 extension point)."""
 
 from pharmaskills.connectors.base import Connector, ConnectorResult

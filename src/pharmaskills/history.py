@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Never silently overwrite generated files: previous versions move to ``.history/``."""
 
 from __future__ import annotations

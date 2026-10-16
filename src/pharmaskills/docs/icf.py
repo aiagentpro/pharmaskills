@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Detect the elements of informed consent (21 CFR 50.25(a) and (b)) by phrase evidence."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Build an eCRF specification (forms per visit, CDASH variables, CT) as an XLSX workbook."""
 
 from __future__ import annotations

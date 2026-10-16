@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Spec proposal: a deterministic skeleton plus optional model refinement (pipeline step 3)."""
 
 from __future__ import annotations

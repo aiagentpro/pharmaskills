@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """SAS XPORT v5 (transport) writer, deterministic and dependency free.
 
 pyreadstat's writer embeds the current time and cannot be made byte-identical, so the format is

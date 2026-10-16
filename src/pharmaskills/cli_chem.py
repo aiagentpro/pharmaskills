@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills chem``: small-molecule profile and structural alerts (RDKit)."""
 
 from __future__ import annotations

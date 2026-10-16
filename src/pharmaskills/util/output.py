@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Command output and exit-code conventions (PRD s12).
 
 Exit codes: 0 success, 1 runtime error, 2 validation failure (report written).

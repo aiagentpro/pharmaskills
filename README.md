@@ -433,7 +433,19 @@ it ([CITATION.cff](CITATION.cff)).
 [Guardrails](docs/guardrails-validation.md) · [Extension points](docs/EXTENSION_POINTS.md) ·
 [FAQ](docs/faq.md) · [Decisions](docs/DECISIONS.md) · [Changelog](CHANGELOG.md)
 
+## Official channels
+
+PharmaSkills is published only from these places. A package, fork or site that uses the name
+anywhere else is not the official project and is not reviewed by its maintainers.
+
+- Source: <https://github.com/aiagentpro/pharmaskills>
+- Python package: <https://pypi.org/project/pharmaskills/>
+- Documentation: <https://aiagentpro.github.io/pharmaskills/>
+- The npm package `pharmaskills` is not published yet; anything under that name before an
+  announced release here is not ours.
+
 ## Licence
 
 Code: Apache-2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). Examples and synthetic data: CC BY 4.0.
-The PharmaSkills name and logo are not licensed under Apache-2.0 ([TRADEMARKS.md](TRADEMARKS.md)).
+PharmaSkills™ and the PharmaSkills logo are trademarks of the project owner and are not
+licensed under Apache-2.0 ([TRADEMARKS.md](TRADEMARKS.md)).

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills connectors``: public data connectors (search, fetch, list, build-query).
 
 Layout: ``connectors <name> search QUERY`` and ``connectors <name> fetch ID`` for every registered

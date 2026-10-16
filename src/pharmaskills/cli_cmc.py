@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills cmc``: impurity thresholds, residual solvents, elemental impurities, stability."""
 
 from __future__ import annotations

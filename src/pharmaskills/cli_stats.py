@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills stats``: sample size, NCA, HED, disproportionality, shelf life, HEOR."""
 
 from __future__ import annotations

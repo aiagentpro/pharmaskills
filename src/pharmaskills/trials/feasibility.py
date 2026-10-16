@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Feasibility: enrolment per site-month (only where inputs exist), countries, exclusions."""
 
 from __future__ import annotations

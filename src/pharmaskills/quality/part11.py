@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Part 11 and Annex 11 checklist generator and completeness check.
 
 The requirement table is authored in ``data/part11_annex11.yaml``. Rigour scales with GxP impact;

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH Q3C(R8) residual solvent limits.
 
 Class 1 (avoid): concentration limits in ppm, Table 1. Class 2: PDE mg/day, Table 2. Class 3:

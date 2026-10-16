@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Write a complete synthetic study folder: raw, dictionaries, protocol, SAP, TLFs, gold, spec."""
 
 from __future__ import annotations

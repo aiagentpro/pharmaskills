@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH E2D / EU GVP Module VI.B minimum criteria for a valid individual case."""
 
 from __future__ import annotations

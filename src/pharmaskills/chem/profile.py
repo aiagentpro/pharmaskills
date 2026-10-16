@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic small-molecule profile: descriptors, rule filters and structural alerts.
 
 Outputs are screening flags for human review. They are not claims of safety or efficacy.

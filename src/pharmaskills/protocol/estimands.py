@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Check that every primary endpoint has an estimand with the five ICH E9(R1) attributes."""
 
 from __future__ import annotations

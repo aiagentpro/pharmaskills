@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Read raw EDC exports (CSV, XLSX, SAS7BDAT, XPT) into all-string polars frames."""
 
 from __future__ import annotations

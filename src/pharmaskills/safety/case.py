@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Pydantic model of an individual case safety report (``case.json``).
 
 Missing information is represented explicitly as ``None`` or an empty list and is never

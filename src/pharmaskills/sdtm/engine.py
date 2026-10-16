@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic execution of an approved mapping spec over raw data (no model, no codegen).
 
 Every operation of the mapping DSL is implemented here and nowhere else. The only code that

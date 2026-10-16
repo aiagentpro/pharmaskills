@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH Q1A(R2) stability storage conditions and minimum time-point schedule.
 
 Climatic zones: I temperate, II subtropical/Mediterranean, III hot dry, IVa hot humid,

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH Q3D(R2) permitted daily exposures (PDE) for elemental impurities.
 
 PDEs in micrograms per day by route (Table A.2.1 of Q3D(R2)): oral, parenteral, inhalation.

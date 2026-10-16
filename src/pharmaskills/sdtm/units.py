@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Laboratory unit conversion to standard (SI) units for the 30 most common analytes.
 
 Each conversion is ``std = value * factor + offset``. Factors come from standard public

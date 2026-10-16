@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Heuristic classification of raw files to target SDTM domains (pipeline step 2, fallback).
 
 The agent (or the configured model) refines this; the heuristic is deterministic and offline.

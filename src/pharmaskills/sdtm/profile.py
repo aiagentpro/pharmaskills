@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic profiling of raw EDC files (pipeline step 1)."""
 
 from __future__ import annotations

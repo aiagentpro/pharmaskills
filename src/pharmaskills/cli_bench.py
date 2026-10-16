@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills bench``: SDTM benchmark on the synthetic studies."""
 
 from __future__ import annotations

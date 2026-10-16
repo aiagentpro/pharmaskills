@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Validation orchestration: read built XPT files and run CORE or the native checks."""
 
 from __future__ import annotations

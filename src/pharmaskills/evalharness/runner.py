@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Eval runner: deterministic replay of committed example outputs, or headless agent runs."""
 
 from __future__ import annotations
