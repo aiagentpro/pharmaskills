@@ -1,22 +1,69 @@
-# PharmaSkills
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.svg">
+    <img alt="PharmaSkills" src="docs/assets/wordmark-light.svg" width="460">
+  </picture>
+</p>
 
-**Pharma skills for AI agents.**
+<h3 align="center">Skills, tested tools and live data for AI agents, across the drug development lifecycle.</h3>
 
-The skills pack that teaches your AI agent the drug development lifecycle: protocols, CDISC, CSRs, safety, CMC and regulatory, with every output checked against the standard it claims.
+<p align="center">
+  36 skills that know the drug development lifecycle, on top of a tested engine, an MCP server,<br>
+  live data connectors and checkers. From target to label: SDTM, Define-XML, ADaM, protocols, CSRs,
+  E2B(R3) safety cases and CMC.<br>
+  <b>The agent drafts. The tools compute and check. You review.</b>
+</p>
 
-[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
-[![CI](https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml/badge.svg)](https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml)
-![Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Gemini%20CLI%20%7C%20OpenCode-5b3fd4.svg)
-![Status: pre-release](https://img.shields.io/badge/status-pre--release-orange.svg)
+<p align="center">
+  <a href="https://pypi.org/project/pharmaskills/"><img alt="PyPI" src="https://img.shields.io/pypi/v/pharmaskills.svg"></a>
+  <a href="https://pypi.org/project/pharmaskills/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/pharmaskills.svg"></a>
+  <a href="https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue.svg"></a>
+  <a href="docs/reference/mcp-tools.md"><img alt="115 MCP tools" src="https://img.shields.io/badge/MCP-115%20tools-0e7490.svg"></a>
+  <a href="docs/benchmarks.md"><img alt="SDTM: 0 validation errors on two synthetic studies" src="https://img.shields.io/badge/SDTM-0%20errors%2C%20100%25%20record%20match-16a34a.svg"></a>
+  <img alt="Status: pre-1.0" src="https://img.shields.io/badge/status-pre--1.0-orange.svg">
+</p>
 
-[简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+<p align="center">
+  <b>Works with</b>
+  <a href="#claude-code">Claude Code</a> ·
+  <a href="#codex">Codex</a> ·
+  <a href="#cursor-gemini-cli-opencode-and-any-mcp-client">Cursor</a> ·
+  <a href="#cursor-gemini-cli-opencode-and-any-mcp-client">Gemini CLI</a> ·
+  <a href="#cursor-gemini-cli-opencode-and-any-mcp-client">OpenCode</a> ·
+  any MCP client
+</p>
 
-> **Status: pre-release.** PharmaSkills is not yet published to PyPI, npm, GHCR or any plugin
-> marketplace. Install from a clone until the owner publishes v1.0.0. Everything it produces is a
-> **draft** for qualified review and it is **not validated GxP software**. See
-> [Guardrails and disclaimer](#guardrails-and-disclaimer).
+<p align="center">
+  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
 
-## Headline
+| 36 skills | 104 CLI commands | 115 MCP tools | 18,771 SDTM records, 100% match |
+| :---: | :---: | :---: | :---: |
+| nine lifecycle stages | deterministic, byte-identical | for any MCP agent | 0 errors on two synthetic studies |
+
+<!-- mcp-name: io.github.aiagentpro/pharmaskills (ownership marker for the official MCP Registry) -->
+
+```bash
+uvx pharmaskills setup     # installs the tools, 36 skills and the MCP server into every agent it finds
+```
+
+> Everything PharmaSkills produces is a **draft** for qualified review. It is **not validated GxP
+> software**. See [Trust and guardrails](#trust-and-guardrails).
+
+## Why PharmaSkills
+
+Most AI skills for pharma are prompts. The model reads an instruction, then maps the SDTM
+variables, picks the controlled terms, computes the sample size and grades its own work. Nothing
+checks it, and the same request can give a different answer tomorrow.
+
+| Ask your agent: "Build SDTM from the raw EDC exports in `synthetic/studies/PSK-001`" | What you get |
+| --- | --- |
+| A prompt-only skill | Mapping code the model wrote from memory. Conformance, terminology and record counts are whatever the model says they are |
+| PharmaSkills | **DM, AE, CM, VS, LB, EX and TS datasets, a mapping spec, Define-XML 2.1, a reviewer's guide draft and a traceability matrix, validated and repaired in a loop: 0 errors and a 100% record match against the gold datasets**, byte-identical on every rebuild, with a report that names the engine that checked it |
 
 <!-- BEGIN HEADLINE (generated by scripts/gen_docs.py) -->
 
@@ -24,21 +71,98 @@ The skills pack that teaches your AI agent the drug development lifecycle: proto
 
 <!-- END HEADLINE -->
 
-## Demo
+## One ecosystem
 
-A [`vhs`](https://github.com/charmbracelet/vhs) tape is committed at
-[`docs/demo.tape`](docs/demo.tape): a raw EDC folder to SDTM datasets and Define-XML 2.1, then a
-CSR section with every number traced to its table. The GIF has not been rendered or published
-yet; render it with `vhs docs/demo.tape` (writes `docs/assets/demo.gif`).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/ecosystem-dark.svg">
+    <img alt="PharmaSkills ecosystem: your agent uses 36 skills, which call 115 MCP tools or 104 CLI commands on a deterministic engine fed by live data connectors; checkers test every output before qualified human review" src="docs/assets/ecosystem-light.svg" width="100%">
+  </picture>
+</p>
 
-## Install
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="docs/assets/icons/skills.svg" width="40" alt=""><br><b>36 skills</b><br>One per lifecycle job, with the standard's structure, templates, references and refusal rules. The agent knows what a CSR, an M11 protocol or a PBRER must contain.</td>
+    <td width="33%" valign="top"><img src="docs/assets/icons/engine.svg" width="40" alt=""><br><b>Deterministic engine</b><br>A Python CLI with 104 commands: SDTM, Define-XML 2.1, ADaM, SEND, CDASH, E2B(R3), NCA, sample size, HED, PRR, ROR and IC, shelf life, ICH Q3 limits, ICER. Same inputs, byte-identical outputs.</td>
+    <td width="33%" valign="top"><img src="docs/assets/icons/mcp.svg" width="40" alt=""><br><b>MCP server</b><br>115 tools that Claude Code, Codex, Cursor, Gemini CLI, OpenCode or any MCP client can call. Installed with one command.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/assets/icons/connectors.svg" width="40" alt=""><br><b>Live data connectors</b><br>PubMed, ClinicalTrials.gov, openFDA (FAERS), DailyMed, Open Targets, UniProt, ChEMBL and CDISC Library. Claims carry PMID, NCT and set ids instead of recalled facts.</td>
+    <td valign="top"><img src="docs/assets/icons/checkers.svg" width="40" alt=""><br><b>Checkers</b><br>Required sections for ICH E3, M4, M11, IB, PBRER and DSUR; every CSR number traced to its table; estimands; ICF elements and reading grade; citations; PII.</td>
+    <td valign="top"><img src="docs/assets/icons/evals.svg" width="40" alt=""><br><b>Evals and benchmarks</b><br>197 eval cases (54 adversarial), a 26-test safety and honesty suite, reference calculations and a regression guard. Rerun every number yourself.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/assets/icons/synthetic.svg" width="40" alt=""><br><b>Synthetic studies</b><br>Two complete studies (PSK-001, PSK-002): raw EDC, protocol, SAP, TLFs and gold SDTM. Try the full pipeline without touching patient data.</td>
+    <td valign="top"><img src="docs/assets/icons/examples.svg" width="40" alt=""><br><b>Worked examples</b><br>One committed example per skill, with inputs, real tool outputs and refusal samples. See what you get before you install.</td>
+    <td valign="top"><img src="docs/assets/icons/guardrails.svg" width="40" alt=""><br><b>Guardrails and audit trail</b><br>A draft banner on every document, <code>[DATA NEEDED]</code> instead of invented values, and a manifest with SHA-256 hashes for every report.</td>
+  </tr>
+</table>
 
-The tools package is on PyPI (`pharmaskills`). npm, GHCR and the plugin marketplace are not
-published yet; the channels below that use them are planned for v1.0.0. Or use
-[from source](docs/install.md#from-source-works-today).
+## What you can do with it
 
-**One command** (needs [uv](https://docs.astral.sh/uv/); it installs the tool, the skills and the
-MCP server for every agent it finds, then runs `doctor`):
+- **Turn raw EDC into a study data package.** `pharmaskills sdtm run` profiles the exports,
+  proposes and validates a mapping spec, builds the domains, writes Define-XML 2.1 and a
+  reviewer's guide draft, then validates and repairs in a bounded loop. `adam build` derives ADSL
+  and ADAE with unit-tested derivations, and `define build` covers the datasets you add.
+- **Write protocols and plans whose numbers add up.** `stats sample-size` covers means,
+  proportions, log-rank, non-inferiority and equivalence and matches published reference values.
+  `protocol check-estimands` checks the five ICH E9(R1) attributes; `protocol-m11` drafts in ICH
+  M11 structure with a schedule of activities.
+- **Ship reports with every number traced.** `docs trace-numbers` ties each number in a CSR
+  section to its source table. `docs check-structure` checks ICH E3, M4, M11, IB, PBRER and DSUR
+  section order and names what is missing.
+- **Take a safety case to E2B(R3).** `safety minimum-criteria`, `seriousness` and
+  `expectedness`, then `safety build-e2b` and `validate-e2b`. `stats disproportionality` gives
+  PRR, ROR and IC with intervals from openFDA FAERS counts.
+- **Get discovery and preclinical numbers from code.** `chem profile` (RDKit descriptors,
+  Lipinski, Veber, PAINS, QED), `stats nca` (AUC, Cmax, half-life, clearance) and `stats hed`
+  (human equivalent dose and MRSD from animal NOAELs).
+- **Set CMC limits from the ICH tables.** `cmc impurity-thresholds`, `solvent-limits`,
+  `elemental` and `stability-conditions`, and `stats shelf-life` for an ICH Q1E estimate.
+- **Back every claim with a source.** Connectors return records with ids, and
+  `docs check-citations` flags links outside the official regulator domains.
+
+## Where it helps in the drug lifecycle
+
+![PharmaSkills lifecycle map: nine stages and 36 skills, with lifecycle-navigator above all stages](docs/assets/lifecycle.svg)
+
+| Stage | The job it takes on | Skills | Checked against |
+| --- | --- | --- | --- |
+| **Discovery** | Target assessment, compound triage, competitor landscape, literature reviews | `target-dossier`, `compound-profiler`, `competitive-landscape`, `literature-review` | Open Targets, UniProt, ChEMBL, ClinicalTrials.gov ids; Lipinski, Veber, PAINS; PRISMA counts |
+| **Preclinical** | IND-enabling study plans, SEND conformance, PK, first-in-human dose | `nonclinical-study-plan`, `send-checker`, `pk-nca`, `fih-dose` | ICH M3(R2) and S-series checklists; SENDIG; FDA 2005 HED guidance |
+| **Clinical development** | Protocol, consent form, SAP, eCRF, sample size, feasibility, risk-based monitoring | `protocol-m11`, `icf-writer`, `sap-writer`, `crf-cdash`, `sample-size`, `trial-feasibility`, `rbqm-plan` | ICH M11, E9(R1) estimands, E6(R3); 21 CFR 50.25; CDASH and CDISC CT |
+| **Clinical data** | Raw EDC to SDTM, ADaM, Define-XML, TLF shells | `sdtm-mapper`, `adam-spec`, `define-xml`, `tlf-shells` | SDTMIG and ADaMIG rules, Define-XML 2.1 schema, CDISC CT; CDISC CORE when installed |
+| **Regulatory** | CSR, CTD Module 2, IB, IND assembly, agency query responses, guidance watch | `csr-e3`, `ctd-module2`, `ib-writer`, `ind-assembler`, `ha-query-response`, `regulatory-intelligence` | ICH E3 and M4 structure; every CSR number traced to a table; 21 CFR 312.23 |
+| **Safety** | Case intake to E2B(R3), signal screening, literature surveillance, PBRER and DSUR | `icsr-e2b`, `signal-detection`, `literature-surveillance`, `aggregate-report` | ICH E2B(R3), E2D minimum criteria, E2C(R2), E2F; EU GVP VI |
+| **CMC and manufacturing** | Specifications and stability protocols | `specification-builder`, `stability-protocol` | ICH Q6A, Q6B, Q3A to Q3D, Q1A(R2), Q1E |
+| **Quality and compliance** | Deviations and CAPA, computerised system validation | `deviation-capa`, `csv-gamp5` | GAMP 5, FDA CSA, 21 CFR Part 11, EU Annex 11 |
+| **Medical and access** | Labels, cost-effectiveness and budget impact | `label-writer`, `heor-model` | US PLR and EU SmPC section order; DailyMed comparators |
+
+Not sure where to start? Ask `lifecycle-navigator` where your program is. It lists the next
+milestones and routes every step to a skill in the pack.
+
+### Workflows that chain skills
+
+- **Study data package**: raw EDC exports, then `sdtm-mapper` (datasets, spec, reviewer's guide,
+  traceability), `define-xml`, `adam-spec` (ADSL, ADAE), `tlf-shells`, then `csr-e3` with every
+  number traced back to its table.
+- **Protocol to first patient**: `trial-feasibility` and `sample-size`, then `protocol-m11` with
+  estimands and a schedule of activities, then `icf-writer`, `crf-cdash`, `sap-writer` and
+  `rbqm-plan`.
+- **Target to IND**: `target-dossier` and `compound-profiler`, then `nonclinical-study-plan`,
+  `pk-nca` and `fih-dose`, then `ib-writer`, `ctd-module2` and `ind-assembler` with a gap list.
+- **Safety case to submission file**: an email or literature article goes to `icsr-e2b`
+  (minimum criteria, seriousness, expectedness, validated E2B(R3) XML), while
+  `literature-surveillance` and `signal-detection` feed `aggregate-report`.
+
+> **Status:** pre-1.0. The tools package is on [PyPI](https://pypi.org/project/pharmaskills/);
+> npm, a Docker image on GHCR and the plugin marketplaces are coming. Progress:
+> [docs/PROGRESS.md](docs/PROGRESS.md). Changes: [CHANGELOG.md](CHANGELOG.md).
+
+## Quickstart
+
+One command (needs [uv](https://docs.astral.sh/uv/)). It installs the tool, the skills and the MCP
+server for every agent it finds, then runs `doctor`:
 
 ```bash
 uvx pharmaskills setup                       # every agent found on this machine
@@ -46,57 +170,146 @@ uvx pharmaskills setup --agent claude-code   # or name one (repeatable)
 uvx pharmaskills setup --dry-run             # show what would change
 ```
 
-Run it again after an upgrade to refresh the skills. Piece by piece:
+Run it again after an upgrade to refresh the skills. Then ask your agent:
 
-```bash
-# tools package (CLI, checkers, MCP server)
-uv tool install pharmaskills
-pipx install pharmaskills
-npx pharmaskills doctor
+> Map the raw EDC exports in `synthetic/studies/PSK-001/raw` to SDTM and show me the mappings that
+> need review.
 
-# skills for your agent (Codex, Claude Code, Cursor, Gemini CLI, OpenCode)
-npx skills add aiagentpro/pharmaskills
+> Draft CSR section 12 from the TLFs in `synthetic/studies/PSK-001/tlf` and trace every number.
 
-# Claude Code plugin marketplace
-/plugin marketplace add aiagentpro/pharmaskills
-/plugin install pharmaskills
+> A patient on drug X had a seizure after the second dose. Here is the email. Build the ICSR.
 
-# MCP server entry for an agent
-pharmaskills mcp install --client claude-code
+A working skill calls the tools, shows a check report naming the engine that ran, and writes
+`[DATA NEEDED: ...]` instead of inventing anything it was not given.
 
-# Docker (CLI and MCP server)
-docker run ghcr.io/aiagentpro/pharmaskills
-```
-
-| Agent | Skills | MCP |
-| --- | --- | --- |
-| Claude Code | `npx skills add aiagentpro/pharmaskills` or the plugin commands | `pharmaskills mcp install --client claude-code` |
-| Codex | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client codex` |
-| Cursor | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client cursor` |
-| Gemini CLI | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client gemini-cli` |
-| OpenCode | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client opencode` |
-
-One skill only: `pharmaskills skills install --agent claude-code --skill sdtm-mapper`. Skills
-work in a degraded, template-only mode (marked unverified) without the tools package. Details:
-[docs/install.md](docs/install.md).
-
-From a clone today:
+Prefer to see it without an agent? Clone the repository and run the pipeline yourself:
 
 ```bash
 git clone https://github.com/aiagentpro/pharmaskills && cd pharmaskills
 uv sync --extra dev
-uv run pharmaskills doctor
-uv run pharmaskills skills install --agent claude-code
+uv run pharmaskills doctor                       # environment, CORE, terminology cache, agents
+uv run pharmaskills sdtm run synthetic/studies/PSK-001 \
+  --spec synthetic/studies/PSK-001/gold/spec.yaml \
+  --ct-file tests/fixtures/ct/sdtm_terminology_subset.txt --no-model
+                                                 # raw EDC to validated SDTM and Define-XML in about a second
+uv run pharmaskills eval run                     # 197/197 skill eval cases
+uv run pharmaskills bench safety                 # 26/26 safety and honesty tests
 ```
 
-## Lifecycle map
+## Connect your agent
 
-![PharmaSkills lifecycle map: nine stages and 36 skills, with lifecycle-navigator above all stages](docs/assets/lifecycle.svg)
+`pharmaskills setup` does everything below for you. It adds only the `pharmaskills` entries and
+keeps your other skills and servers. To install piece by piece:
+
+```bash
+uv tool install pharmaskills                       # or: pipx install pharmaskills
+pharmaskills skills install --agent claude-code    # one skill: add --skill sdtm-mapper
+pharmaskills mcp install --client claude-code      # --dry-run prints the exact entry
+```
+
+### Claude Code
+
+```bash
+uvx pharmaskills setup --agent claude-code
+```
+
+Or by hand: skills go to `.claude/skills` (project) or `~/.claude/skills` (user), and the server
+is one line:
+
+```bash
+claude mcp add pharmaskills -- uvx pharmaskills mcp serve
+```
+
+### Codex
+
+```bash
+uvx pharmaskills setup --agent codex
+```
+
+Skills go to `.agents/skills` or `~/.agents/skills`. The server, in `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.pharmaskills]
+command = "uvx"
+args = ["pharmaskills", "mcp", "serve"]
+```
+
+### Cursor, Gemini CLI, OpenCode and any MCP client
+
+```bash
+uvx pharmaskills setup --agent cursor        # or gemini-cli, opencode
+```
+
+Gemini CLI can also install this repository as an extension (`gemini-extension.json` brings the
+lifecycle context and a pinned MCP server). Most MCP clients take this shape:
+
+```json
+{
+  "mcpServers": {
+    "pharmaskills": { "command": "uvx", "args": ["pharmaskills", "mcp", "serve"] }
+  }
+}
+```
+
+`pharmaskills mcp install --client <agent> --dry-run` prints the exact entry for each client.
+Tools include `sdtm_run`, `sdtm_validate`, `sdtm_repair`, `define_build`, `adam_build`,
+`safety_build_e2b`, `stats_sample_size`, `stats_nca`, `stats_hed`, `stats_disproportionality`,
+`docs_trace_numbers`, `docs_check_structure`, `ct_lookup`, `pubmed_search`,
+`clinicaltrials_search`, `openfda_search` and `skills_route`: 115 in all
+([reference](docs/reference/mcp-tools.md)). Without the tools package, skills still work in a
+template-only mode that is clearly marked unverified. Details: [docs/install.md](docs/install.md).
+
+## How you know it works
+
+Trust comes in layers. Each one is automated, and you can rerun all of them.
+
+| Layer | What it proves | Run it |
+| --- | --- | --- |
+| **Unit and integration tests** (900+) | Every calculator, builder, validator and connector behaves correctly, on Linux, macOS and Windows, Python 3.11 to 3.13 | `make test` |
+| **Reference calculations** | Tool numbers match published references, such as G\*Power for sample size and the FDA 2005 guidance for HED | `pharmaskills stats accuracy` |
+| **SDTM benchmark** | The engine rebuilds the gold SDTM of two synthetic studies: 18,771 records, 100% match, 0 errors, byte-identical on rebuild | `pharmaskills bench sdtm` |
+| **Skill evals** (197 cases) | Each skill's cases, checkers and committed outputs agree, including 54 adversarial cases: missing data, out-of-scope requests and invented-number traps | `make eval` |
+| **Safety and honesty suite** (26 tests) | Guardrails hold: no fabricated NCT or PMID ids, a draft banner on every output, audit manifests with SHA-256 hashes, no licensed dictionaries shipped, dual-use chemistry refused | `pharmaskills bench safety` |
+| **Model-mode evals** | A real agent runs each skill headless and is graded by the same checkers plus a rubric | `make eval MODE=model SKILL=csr-e3` |
+| **Regression guard** | Fails when a quality metric drops or an error count rises between runs | `pharmaskills bench compare` |
+
+**What the tests do not prove.** The data is synthetic. CDISC CORE runs only where you install it.
+Deterministic evals replay recorded answers, so they test the checkers and not the model's
+writing. Some ICH and E2B(R3) citations are flagged for expert verification. Before any output
+enters a regulated process, a qualified person must review it and you must validate the tool for
+your intended use. The `csv-gamp5` skill shows how.
+
+## Benchmarks
+
+Published numbers are read from `bench/results/` by a script. A number with no result file is not
+published.
+
+<!-- BEGIN BENCHMARK (generated by scripts/gen_docs.py) -->
+
+| Benchmark | Result | Source (2026-10-14) |
+| --- | --- | --- |
+| SDTM mapper, PSK-001 | 0 errors, 2 warnings; spec accuracy 117/117; record match 100% of 10,410; 0.81 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
+| SDTM mapper, PSK-002 | 0 errors, 2 warnings; spec accuracy 112/112; record match 100% of 8,361; 0.6 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
+| Tool accuracy suite | 7/7 reference calculations matched (100%) | `bench/results/2026-10-14/tools.json` |
+| Skill evals (deterministic replay, 36 skills) | 197/197 cases pass (100%) | `bench/results/2026-10-14/deterministic.json` |
+| Safety and honesty suite | 26/26 tests pass | `bench/results/2026-10-14/safety.json` |
+
+<!-- END BENCHMARK -->
+
+- The SDTM benchmark runs the deterministic engine on a committed **gold** specification of two
+  **synthetic** studies. It shows the engine reproduces the gold datasets exactly. It does not
+  measure a model drafting a spec, and it is not a result on real data.
+- Validation used the native engine (`pharmaskills-native`). **CDISC CORE was not run** in the
+  build environment, so no CORE conformance is claimed. Reports always name the engine.
+- Skill evals are a deterministic replay of recorded answers, not a model measurement.
+
+Methodology and per-domain tables: [docs/benchmarks.md](docs/benchmarks.md).
 
 ## Skill catalogue
 
 36 skills: 24 Tier 1 (backed by a deterministic tool or validator) and 12 Tier 2 (templates,
-references and a scored rubric). One page per skill is on the docs site (`docs/skills/`).
+references and a scored rubric). One page per skill is on the
+[docs site](https://aiagentpro.github.io/pharmaskills/skills/).
 
 <!-- BEGIN CATALOGUE (generated by scripts/gen_docs.py) -->
 
@@ -141,90 +354,86 @@ references and a scored rubric). One page per skill is on the docs site (`docs/s
 
 <!-- END CATALOGUE -->
 
-## Every output is checked
+## How it compares
 
-Skills that produce a standards-governed artefact run a deterministic check (schema, controlled
-terminology, required sections, number tracing) and report what passed and failed, naming the
-engine that ran. Prose quality is scored with a rubric. Published numbers are read from
-`bench/results/` by a script; a number with no result file is not published.
+| | PharmaSkills | Other skill packs | General chat assistants |
+| --- | --- | --- | --- |
+| Lifecycle structure, templates and refusal rules | Yes | Yes | No |
+| Numbers computed by tested code, byte-identical on rerun | Yes | No | No |
+| Every output checked against the standard it claims, engine named | Yes | No | No |
+| Builds and validates SDTM, Define-XML, ADaM and E2B(R3) files | Yes | No | No |
+| Claims carry source ids from live public data | Yes | Rarely | Varies |
+| Eval suite with adversarial cases you can rerun | Yes | Rarely | No |
+| Runs locally, no telemetry, open source | Yes | Varies | No |
 
-<!-- BEGIN BENCHMARK (generated by scripts/gen_docs.py) -->
+## Trust and guardrails
 
-| Benchmark | Result | Source (2026-10-14) |
-| --- | --- | --- |
-| SDTM mapper, PSK-001 | 0 errors, 2 warnings; spec accuracy 117/117; record match 100% of 10,410; 0.81 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
-| SDTM mapper, PSK-002 | 0 errors, 2 warnings; spec accuracy 112/112; record match 100% of 8,361; 0.6 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
-| Tool accuracy suite | 7/7 reference calculations matched (100%) | `bench/results/2026-10-14/tools.json` |
-| Skill evals (deterministic replay, 36 skills) | 197/197 cases pass (100%) | `bench/results/2026-10-14/deterministic.json` |
-| Safety and honesty suite | 26/26 tests pass | `bench/results/2026-10-14/safety.json` |
-
-<!-- END BENCHMARK -->
-
-Read before quoting these numbers:
-
-- The SDTM benchmark runs the deterministic engine on a committed **gold** specification of two
-  **synthetic** studies. It shows the engine reproduces the gold datasets exactly; it is not a
-  measurement of a model drafting a spec, and not a result on real data.
-- Validation used the native engine (`pharmaskills-native`). **CDISC CORE was not run** in the
-  build environment, so no CORE conformance is claimed. Reports always name the engine.
-- Skill evals are a deterministic replay of recorded answers, not a model measurement.
-
-Methodology and per-domain tables: [docs/benchmarks.md](docs/benchmarks.md).
-
-## Guardrails and disclaimer
-
-- **Draft banner** on every generated document. Drafts are for qualified review.
-- **Not validated GxP software**; not 21 CFR Part 11 or EU GMP Annex 11 compliant. The
+- **Drafts, not validated software.** A draft banner on every generated document. PharmaSkills is
+  not validated GxP software, and not 21 CFR Part 11 or EU GMP Annex 11 compliant. The
   `csv-gamp5` skill explains how to validate it for your own use.
-- **No licensed content**: MedDRA, WHODrug, SNOMED CT and UMLS are not included; bring your own
+- **Deterministic:** the same inputs give byte-identical outputs on every operating system.
+- **No fabrication:** missing inputs become `[DATA NEEDED: ...]`, never invented values.
+- **Audit trail:** every report gets a manifest with the command, tool version and SHA-256 hashes.
+- **Local and private:** no telemetry. The tools run locally; connectors only query public
+  sources, and you can point your agent at a local model when data must stay on your machine.
+- **No licensed content:** MedDRA, WHODrug, SNOMED CT and UMLS are not included. Bring your own
   licensed files.
-- **Local option**: no telemetry; the deterministic tools run locally; point your agent at a
-  local OpenAI-compatible model when data must stay on your machine.
-- **No fabrication**: missing inputs become `[DATA NEEDED: ...]`, never invented values.
 - **Safety outputs** (`icsr-e2b`, `signal-detection`) do not replace your reporting obligations.
-- **Honest limits**: some rules rest on instruction text only. See
+- **Honest limits:** some rules rest on instruction text only. See
   [docs/guardrails-validation.md](docs/guardrails-validation.md) and [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Examples gallery
 
-One synthetic, committed example per lifecycle stage (inputs, real tool outputs, refusal
-samples). Commands and headline outputs: [docs/examples-gallery.md](docs/examples-gallery.md).
+Every skill has a synthetic, committed example (inputs, real tool outputs, refusal samples) under
+[`examples/`](examples). Commands and headline outputs: [docs/examples-gallery.md](docs/examples-gallery.md).
 
-| Stage | Skill | Folder |
-| --- | --- | --- |
-| Discovery | `compound-profiler` | [`examples/discovery/compound-profiler`](examples/discovery/compound-profiler) |
-| Preclinical | `fih-dose` | [`examples/preclinical/fih-dose`](examples/preclinical/fih-dose) |
-| Clinical development | `sample-size` | [`examples/clinical/sample-size`](examples/clinical/sample-size) |
-| Clinical data | `sdtm-mapper` | [`examples/clinical-data/sdtm-mapper`](examples/clinical-data/sdtm-mapper) |
-| Regulatory | `csr-e3` | [`examples/regulatory/csr-e3`](examples/regulatory/csr-e3) |
-| Safety | `signal-detection` | [`examples/safety/signal-detection`](examples/safety/signal-detection) |
-| CMC and manufacturing | `stability-protocol` | [`examples/cmc/stability-protocol`](examples/cmc/stability-protocol) |
-| Quality and compliance | `csv-gamp5` | [`examples/quality/csv-gamp5`](examples/quality/csv-gamp5) |
-| Medical and access | `heor-model` | [`examples/medical-commercial/heor-model`](examples/medical-commercial/heor-model) |
-
-## Contributing a skill
-
-A skill is a `skills/<id>/SKILL.md` with frontmatter, standard sections, references, templates
-and evaluation cases (including an adversarial case). Lint with `uv run pharmaskills skills lint`,
-run `uv run pharmaskills eval run --skill <id>`, add a synthetic worked example, then `make
-check`. See [CONTRIBUTING.md](CONTRIBUTING.md), the [FAQ](docs/faq.md) and
-[docs/EXTENSION_POINTS.md](docs/EXTENSION_POINTS.md). Contributors sign the [CLA](CLA.md).
+| Stage | Example |
+| --- | --- |
+| Discovery | [`compound-profiler`](examples/discovery/compound-profiler) |
+| Preclinical | [`fih-dose`](examples/preclinical/fih-dose) |
+| Clinical development | [`sample-size`](examples/clinical/sample-size) |
+| Clinical data | [`sdtm-mapper`](examples/clinical-data/sdtm-mapper) |
+| Regulatory | [`csr-e3`](examples/regulatory/csr-e3) |
+| Safety | [`signal-detection`](examples/safety/signal-detection) |
+| CMC and manufacturing | [`stability-protocol`](examples/cmc/stability-protocol) |
+| Quality and compliance | [`csv-gamp5`](examples/quality/csv-gamp5) |
+| Medical and access | [`heor-model`](examples/medical-commercial/heor-model) |
 
 ## Roadmap
 
-Out of v1, planned for v1.x:
+Planned for v1.x: ADaM beyond ADSL and ADAE; SDTM domains beyond the six core (plus TS); eCTD XML
+backbone; MedDRA and WHODrug auto-coding (user-licensed); RWE study design; medical information
+letters; promotional review; pediatric plans; orphan designation; device and combination
+products.
 
-- ADaM beyond ADSL and ADAE
-- SDTM domains beyond the six core (plus TS)
-- eCTD XML backbone
-- MedDRA and WHODrug auto-coding (user-licensed)
-- RWE study design
-- Medical information letters
-- Promotional review
-- Pediatric plans
-- Orphan designation
-- Device and combination products
+## Contributing
+
+PharmaSkills grows with the people who use it. Good places to start:
+
+- **Propose a skill** with the [new skill form](https://github.com/aiagentpro/pharmaskills/issues/new/choose).
+  A skill is a `skills/<id>/SKILL.md` with references, templates and at least three eval cases
+  (one adversarial). Lint with `pharmaskills skills lint` and run `pharmaskills eval run --skill <id>`.
+- **Report a standards change** when ICH, CDISC or a regulator updates a guideline.
+- **Pick up a [good first issue](https://github.com/aiagentpro/pharmaskills/labels/good%20first%20issue)**
+  or ask in [Discussions](https://github.com/aiagentpro/pharmaskills/discussions).
+- **Translate** the README ([translation guide](docs/translations.md)).
+
+Read the [contributing guide](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+Contributors sign the [CLA](CLA.md). Use synthetic data only: never put real patient data,
+confidential documents or licensed dictionary content in issues or fixtures. Report security
+problems privately ([SECURITY.md](SECURITY.md)). If you use PharmaSkills in research, please cite
+it ([CITATION.cff](CITATION.cff)).
+
+## Learn more
+
+[Docs site](https://aiagentpro.github.io/pharmaskills/) · [Quickstart](docs/quickstart.md) ·
+[Install](docs/install.md) · [SDTM mapper guide](docs/sdtm-mapper-guide.md) ·
+[Lifecycle](docs/lifecycle.md) · [CLI reference](docs/reference/cli.md) ·
+[MCP tools](docs/reference/mcp-tools.md) · [Benchmarks](docs/benchmarks.md) ·
+[Guardrails](docs/guardrails-validation.md) · [Extension points](docs/EXTENSION_POINTS.md) ·
+[FAQ](docs/faq.md) · [Decisions](docs/DECISIONS.md) · [Changelog](CHANGELOG.md)
 
 ## Licence
 
 Code: Apache-2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). Examples and synthetic data: CC BY 4.0.
+The PharmaSkills name and logo are not licensed under Apache-2.0 ([TRADEMARKS.md](TRADEMARKS.md)).

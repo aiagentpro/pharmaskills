@@ -1,51 +1,82 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.svg">
+    <img alt="PharmaSkills" src="docs/assets/wordmark-light.svg" width="420">
+  </picture>
+</p>
+
 # PharmaSkills
 
-**AI エージェントのための医薬品開発スキル集。**
+**AI エージェントのためのスキル、テスト済みツール、ライブデータ。医薬品開発のライフサイクル全体をカバーします。**
 
-プロトコル、CDISC、CSR、安全性、CMC、薬事まで、医薬品開発ライフサイクル全体を AI エージェントに教え、すべての出力を主張する標準に照らして検証するスキルパックです。
+<p align="center">
+  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+> これは翻訳です。正本は英語の [README.md](README.md) であり、翻訳は遅れている場合があります。
 
-> **ステータス: プレリリース。** PharmaSkills はまだ PyPI、npm、GHCR、プラグインマーケットプレイスのいずれにも公開されていません。オーナーが v1.0.0 を公開するまでは、リポジトリのクローンからインストールしてください。すべての出力は資格のある担当者がレビューするための**ドラフト**であり、**GxP のバリデーション済みソフトウェアではありません**。[DISCLAIMER.md](DISCLAIMER.md) を参照してください。
+PharmaSkills はスキル集ではなく、エコシステム全体です。医薬品開発ライフサイクルを理解する 36 のスキルが、テスト済みの決定論的エンジン、MCP サーバー、ライブデータコネクタ、チェッカーの上で動きます。標的探索から添付文書まで: SDTM、Define-XML、ADaM、プロトコル、CSR、E2B(R3) 安全性症例、CMC。**エージェントが起草し、ツールが計算とチェックを行い、あなたがレビューします。**
 
-## インストール
-
-パッケージは**まだ公開されていません**。以下は v1.0.0 で予定しているインストール方法です。それまでは [docs/install.md](docs/install.md) の「From source」を参照してください。
-
-```bash
-# ツールパッケージ (CLI、チェッカー、MCP サーバー)
-uv tool install pharmaskills
-pipx install pharmaskills
-npx pharmaskills doctor
-
-# エージェント向けスキル (Codex、Claude Code、Cursor、Gemini CLI、OpenCode)
-npx skills add aiagentpro/pharmaskills
-
-# Claude Code プラグインマーケットプレイス
-/plugin marketplace add aiagentpro/pharmaskills
-/plugin install pharmaskills
-
-# エージェントへの MCP サーバー設定
-pharmaskills mcp install --client claude-code
-
-# Docker (CLI と MCP サーバー)
-docker run ghcr.io/aiagentpro/pharmaskills
-```
-
-現時点で利用できる方法 (クローンからのインストール):
+| 36 スキル | 104 CLI コマンド | 115 MCP ツール | 18,771 SDTM レコード、100% 一致 |
+| :---: | :---: | :---: | :---: |
+| 9 つのライフサイクル段階 | 決定論的、バイト単位で同一 | あらゆる MCP エージェント向け | 2 つの合成試験でエラー 0 |
 
 ```bash
-git clone https://github.com/aiagentpro/pharmaskills && cd pharmaskills
-uv sync --extra dev
-uv run pharmaskills doctor
-uv run pharmaskills skills install --agent claude-code
+uvx pharmaskills setup     # 見つかったすべてのエージェントにツール、36 スキル、MCP サーバーをインストール
 ```
+
+> PharmaSkills の出力はすべて、資格のある担当者がレビューするための**ドラフト**であり、**GxP のバリデーション済みソフトウェアではありません**。[DISCLAIMER.md](DISCLAIMER.md) を参照してください。
+
+## なぜ PharmaSkills か
+
+医薬品向けの AI スキルの多くはプロンプトにすぎません。モデルが指示を読み、SDTM 変数のマッピング、統制用語の選択、症例数の計算を自分で行い、自分の仕事を自分で採点します。誰もチェックせず、同じ依頼でも明日は違う答えになり得ます。PharmaSkills はこれらをテスト済みのコードに任せます。2 つの合成試験で、生の EDC から SDTM への変換はバリデーションエラー 0、ゴールドデータセットとのレコード一致 100%、再ビルドごとにバイト単位で同一です。
+
+## 1 つのエコシステム
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/ecosystem-dark.svg">
+    <img alt="PharmaSkills のエコシステム: エージェントが 36 のスキルを使い、スキルが 115 の MCP ツールまたは 104 の CLI コマンドを呼び出し、決定論的エンジン、ライブデータコネクタ、チェッカーを経て、資格のある担当者のレビューに渡る" src="docs/assets/ecosystem-light.svg" width="100%">
+  </picture>
+</p>
+
+- **36 のスキル**: ライフサイクルの業務ごとに 1 つ。標準の構造、テンプレート、参考資料、拒否ルールを備えます。
+- **決定論的エンジン**: 104 の CLI コマンド。SDTM、Define-XML 2.1、ADaM、SEND、CDASH、E2B(R3)、NCA、症例数、HED、PRR/ROR/IC、有効期間、ICH Q3 の限度値、ICER。同じ入力から同じ出力。
+- **MCP サーバー**: Claude Code、Codex、Cursor、Gemini CLI、OpenCode、その他の MCP クライアントから呼べる 115 のツール。
+- **ライブデータコネクタ**: PubMed、ClinicalTrials.gov、openFDA (FAERS)、DailyMed、Open Targets、UniProt、ChEMBL、CDISC Library。主張には PMID や NCT などの出典 ID が付きます。
+- **チェッカー**: ICH E3、M4、M11、IB、PBRER、DSUR の必須セクション、CSR のすべての数値を表まで追跡、estimand、ICF の要素と読みやすさ、引用、個人情報。
+- **評価とベンチマーク**: 197 の評価ケース (うち 54 は敵対的ケース)、26 項目の安全性と誠実性のテスト、参照計算、回帰ガード。
+- **合成試験と作業例**: 2 つの完全な合成試験 (PSK-001、PSK-002) と、スキルごとに 1 つのコミット済みの例。
+- **ガードレールと監査証跡**: すべての文書にドラフトバナー、不足する入力は捏造せず `[DATA NEEDED]`、すべてのレポートに SHA-256 ハッシュ付きのマニフェスト。
+
+## できること
+
+- **生の EDC から試験データパッケージへ**: `pharmaskills sdtm run` が SDTM データセット、マッピング仕様、Define-XML 2.1、レビューアーズガイドの草案を作成し、検証と修復を繰り返します。`adam build` は ADSL と ADAE を導出します。
+- **数値に裏付けのあるプロトコルと計画**: `stats sample-size` は公表された参照値と一致し、`protocol check-estimands` は ICH E9(R1) の 5 つの属性をチェックします。
+- **すべての数値を追跡できる報告書**: `docs trace-numbers` が CSR の各数値を出典の表に結び付け、`docs check-structure` が構成をチェックします。
+- **安全性症例から E2B(R3) へ**: `safety build-e2b` と `validate-e2b`。`stats disproportionality` は openFDA FAERS から PRR、ROR、IC を計算します。
+- **探索、非臨床、CMC の数値をコードで**: `chem profile`、`stats nca`、`stats hed`、`cmc impurity-thresholds`、`stats shelf-life`。
+
+## インストールとエージェントの接続
+
+コマンド 1 つで完了します ([uv](https://docs.astral.sh/uv/) が必要)。見つかったすべてのエージェントにツール、スキル、MCP サーバーをインストールし、最後に `doctor` を実行します。
+
+```bash
+uvx pharmaskills setup                       # このマシンで見つかったすべてのエージェント
+uvx pharmaskills setup --agent claude-code   # または指定: codex、cursor、gemini-cli、opencode
+uvx pharmaskills setup --dry-run             # 変更内容の表示のみ
+```
+
+Claude Code に手動で接続する場合: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`。その他のクライアントでは `pharmaskills mcp install --client <agent> --dry-run` が正確な設定を表示します。その後、エージェントに次のように依頼します。
+
+> `synthetic/studies/PSK-001/raw` の生の EDC エクスポートを SDTM にマッピングし、レビューが必要なマッピングを示してください。
 
 対応エージェント: Claude Code、Codex、Cursor、Gemini CLI、OpenCode。単一スキルのみ: `pharmaskills skills install --agent claude-code --skill sdtm-mapper`。
 
 ## スキル一覧
-
-36 スキル: 24 の Tier 1 (決定論的ツールまたはバリデーターで裏付け) と 12 の Tier 2 (テンプレート、参考資料、採点ルーブリック)。スキル名とコマンドは英語のままです。
 
 <!-- BEGIN CATALOGUE (generated by scripts/gen_docs.py) -->
 
@@ -104,17 +135,22 @@ uv run pharmaskills skills install --agent claude-code
 
 <!-- END BENCHMARK -->
 
-SDTM ベンチマークは、コミット済みのゴールド仕様を用いて決定論的エンジンを 2 つの**合成**試験で実行したものです。実データやモデルが作成した仕様の測定ではありません。検証には組み込みのネイティブエンジン (`pharmaskills-native`) を使用し、**CDISC CORE は実行していない**ため、CDISC CORE への適合は主張しません。詳細は [docs/benchmarks.md](docs/benchmarks.md) を参照してください。
+SDTM ベンチマークは、2 つの**合成**試験のゴールド仕様で決定論的エンジンを実行したもので、実データでの結果ではありません。検証にはネイティブエンジンを使用し、CDISC CORE は実行していません。詳細: [docs/benchmarks.md](docs/benchmarks.md)。
 
-## ガードレールと免責事項
+## 信頼とガードレール
 
-- 生成されるすべての文書にドラフトバナーが付き、資格のある担当者によるレビューが前提です。
-- GxP のバリデーション済みソフトウェアではなく、21 CFR Part 11 や EU GMP Annex 11 に準拠していません。
-- ライセンス対象のコンテンツ (MedDRA、WHODrug、SNOMED CT、UMLS) は含まれません。ライセンス済みのファイルをご自身で用意してください。
-- テレメトリーはありません。決定論的ツールはローカルで動作し、データを外に出せない場合はエージェントをローカルモデルに向けられます。
+- **ドラフトであり、バリデーション済みソフトウェアではありません**: 21 CFR Part 11 や EU GMP Annex 11 には準拠していません。`csv-gamp5` スキルが自社用途でのバリデーション方法を説明します。
+- **決定論的**: 同じ入力は、どの OS でもバイト単位で同じ出力になります。
+- **捏造しない**: 不足する入力は `[DATA NEEDED: ...]` になります。
+- **ローカルでプライベート**: テレメトリなし。コネクタは公開データのみを照会します。
+- **ライセンスコンテンツなし**: MedDRA、WHODrug、SNOMED CT、UMLS は含まれていません。
 
-詳細は [DISCLAIMER.md](DISCLAIMER.md) と [docs/guardrails-validation.md](docs/guardrails-validation.md) を参照してください。
+## さらに詳しく
+
+[ドキュメントサイト](https://aiagentpro.github.io/pharmaskills/) · [クイックスタート](docs/quickstart.md) · [CLI リファレンス](docs/reference/cli.md) · [MCP ツール](docs/reference/mcp-tools.md) · [コントリビューションガイド](CONTRIBUTING.md) · [翻訳ガイド](docs/translations.md) · [変更履歴](CHANGELOG.md)
+
+合成データのみを使用してください。Issue やフィクスチャに実際の患者データ、機密文書、ライセンス辞書の内容を含めないでください。セキュリティ上の問題は非公開で報告してください ([SECURITY.md](SECURITY.md))。
 
 ## ライセンス
 
-コード: Apache-2.0。例と合成データ: CC BY 4.0。
+コード: Apache-2.0 ([LICENSE](LICENSE)、[NOTICE](NOTICE))。例と合成データ: CC BY 4.0。

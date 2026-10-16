@@ -3,6 +3,20 @@
   "version": "0.6.2",
   "description": "Pharma skills for AI agents: protocols, CDISC, CSRs, safety, CMC and regulatory, with every output checked against the standard it claims.",
   "license": "Apache-2.0",
-  "keywords": ["pharma", "cdisc", "sdtm", "regulatory", "pharmacovigilance", "clinical"],
-  "skills": "./skills"
+  "keywords": [
+    "pharma",
+    "drug-development",
+    "clinical-trials",
+    "cdisc",
+    "sdtm",
+    "adam",
+    "define-xml",
+    "pharmacovigilance",
+    "regulatory",
+    "agent-skills",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "homepage": "https://aiagentpro.github.io/pharmaskills/",
+  "repository": "https://github.com/aiagentpro/pharmaskills"
 }

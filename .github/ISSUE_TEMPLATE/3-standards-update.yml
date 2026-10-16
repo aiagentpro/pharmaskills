@@ -1,0 +1,28 @@
+name: Standards or form-layout update
+description: A standard changed, or share a de-identified form layout (structure only)
+labels: ["standards"]
+body:
+  - type: input
+    id: standard
+    attributes:
+      label: Standard and version
+      placeholder: "ICH M11 Step 4, CDISC CT 2026-09-26"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+      description: Cite the public source. Do not paste licensed or copyrighted text.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source link
+      placeholder: "https://database.ich.org/..."
+  - type: textarea
+    id: affected
+    attributes:
+      label: Skills, checkers or files affected
+      placeholder: "protocol-m11, src/pharmaskills/standards/data/ich-m11.yaml"

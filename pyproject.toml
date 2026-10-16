@@ -5,19 +5,29 @@ build-backend = "hatchling.build"
 [project]
 name = "pharmaskills"
 dynamic = ["version"]
-description = "Pharma skills for AI agents: open source skills, deterministic tools and an SDTM mapper."
+description = "Pharma skills for AI agents: 36 drug development skills, deterministic tools (SDTM, Define-XML, ADaM, E2B) and an MCP server, with every output checked against its standard."
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = { text = "Apache-2.0" }
 authors = [{ name = "The PharmaSkills Authors" }]
-keywords = ["pharma", "cdisc", "sdtm", "agent-skills", "mcp", "regulatory", "pharmacovigilance"]
+keywords = [
+  "pharma", "drug-development", "clinical-trials", "cdisc", "sdtm", "adam", "define-xml",
+  "pharmacovigilance", "e2b", "regulatory", "biostatistics", "pharmacokinetics",
+  "agent-skills", "claude-skills", "claude-code", "mcp", "mcp-server", "ai-agents",
+]
 classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
   "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
-  "Intended Audience :: Science/Research",
   "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 dependencies = [
   "typer>=0.12",
@@ -62,6 +72,10 @@ pharmaskills = "pharmaskills.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/aiagentpro/pharmaskills"
+Documentation = "https://aiagentpro.github.io/pharmaskills/"
+Source = "https://github.com/aiagentpro/pharmaskills"
+Issues = "https://github.com/aiagentpro/pharmaskills/issues"
+Changelog = "https://github.com/aiagentpro/pharmaskills/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "src/pharmaskills/_meta.py"

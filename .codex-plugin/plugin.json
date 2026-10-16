@@ -1,0 +1,45 @@
+{
+  "name": "pharmaskills",
+  "version": "0.6.2",
+  "description": "Pharma skills for AI agents: 36 drug development skills with deterministic tools for SDTM, Define-XML, ADaM, E2B(R3), PK and document checks. Drafts for qualified review, not validated GxP software.",
+  "author": {
+    "name": "The PharmaSkills Authors",
+    "url": "https://github.com/aiagentpro"
+  },
+  "homepage": "https://aiagentpro.github.io/pharmaskills/",
+  "repository": "https://github.com/aiagentpro/pharmaskills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pharma",
+    "drug-development",
+    "clinical-trials",
+    "cdisc",
+    "sdtm",
+    "define-xml",
+    "pharmacovigilance",
+    "regulatory",
+    "agent-skills",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "PharmaSkills",
+    "shortDescription": "Drug development skills with tested tools for SDTM, CSRs, safety and CMC",
+    "longDescription": "Use PharmaSkills to draft and check drug development work from target to label: SDTM, Define-XML and ADaM from raw EDC, M11 protocols, CSRs traced to TLFs, E2B(R3) safety cases, sample sizes, first-in-human doses and CMC specifications. Exact work runs in deterministic tools; every output is a draft for qualified review.",
+    "developerName": "The PharmaSkills Authors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Map the raw EDC exports in this folder to SDTM and show me the mappings that need review.",
+      "Where is my drug program in the lifecycle, and what comes next?"
+    ],
+    "websiteURL": "https://aiagentpro.github.io/pharmaskills/",
+    "brandColor": "#0E7490",
+    "composerIcon": "./docs/assets/logo.svg",
+    "screenshots": []
+  }
+}

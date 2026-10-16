@@ -48,7 +48,6 @@ EXPECTED_PATHS = [
     "src/pharmaskills/banners.py",
     "docs/DECISIONS.md",
     "docs/PROGRESS.md",
-    "docs/OWNER_ACTIONS.md",
     "docs/EXTENSION_POINTS.md",
     ".env.example",
     "README.zh-CN.md",

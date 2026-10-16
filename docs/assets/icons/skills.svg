@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Skills">
+  <title>Skills</title>
+  <rect width="48" height="48" rx="12" fill="#1B365D"/>
+  <path d="M12 15h10a4 4 0 0 1 2 1v18a4 4 0 0 0-2-1H12z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 15H26a4 4 0 0 0-2 1v18a4 4 0 0 1 2-1h10z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

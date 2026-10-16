@@ -660,6 +660,144 @@ def lifecycle_svg(skills: list[dict[str, Any]]) -> str:
     return "\n".join(out) + "\n"
 
 
+ECO_THEMES = {
+    "light": {
+        "bg": "#ffffff", "card": "#f3f6fb", "stroke": "#1b365d", "title": "#1b365d",
+        "text": "#1a1a1a", "muted": "#475569", "engine": "#e6f4f6", "accent": "#0e7490",
+        "chip": "#ffffff", "chip_stroke": "#94a3b8", "arrow": "#1b365d",
+    },
+    "dark": {
+        "bg": "#0d1117", "card": "#161b22", "stroke": "#30506e", "title": "#5eead4",
+        "text": "#e6edf3", "muted": "#9ba7b4", "engine": "#0f2a33", "accent": "#5eead4",
+        "chip": "#0d1117", "chip_stroke": "#3b4b5c", "arrow": "#8b949e",
+    },
+}
+ECO_AGENTS = "Claude Code  ·  Codex  ·  Cursor  ·  Gemini CLI  ·  OpenCode  ·  any MCP client"
+ECO_CONNECTORS = [
+    "PubMed", "ClinicalTrials.gov", "openFDA (FAERS)", "DailyMed", "Open Targets", "UniProt",
+    "ChEMBL", "CDISC Library", "NCI EVS terminology",
+]
+ECO_ENGINE = [
+    "SDTM build, validate, repair", "Define-XML 2.1", "ADaM (ADSL, ADAE)", "SEND and CDASH",
+    "CDISC controlled terminology", "E2B(R3) case files", "NCA and sample size", "HED and MRSD",
+    "PRR, ROR and IC", "Q1E shelf life and ICER", "RDKit chemistry", "ICH Q3A to Q3D, Q1A",
+    "IND and CTD maps", "Estimands and SoA",
+]
+ECO_CHECKERS = [
+    "ICH E3, M4, M11 structure", "IB, PBRER, DSUR sections", "Numbers traced to TLFs",
+    "Estimands (ICH E9(R1))", "ICF elements, reading grade", "Citations, official hosts",
+    "PII detection", "Part 11 and Annex 11", "CDISC CORE when installed",
+]
+
+
+def ecosystem_svg(theme: str, n_skills: int, n_commands: int, n_tools: int) -> str:
+    """The PharmaSkills stack from agent to human review, with measured counts."""
+    c = ECO_THEMES[theme]
+    w, h = 1200, 760
+    font = "Helvetica, Arial, sans-serif"
+    out: list[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" '
+        f'role="img" aria-labelledby="eco-title eco-desc" font-family="{font}">',
+        "<title id=\"eco-title\">PharmaSkills ecosystem</title>",
+        f'<desc id="eco-desc">Your agent uses {n_skills} skills, which call the MCP server '
+        f"({n_tools} tools) or the CLI ({n_commands} commands). They run a deterministic engine "
+        "fed by live public data connectors, and checkers test every output against its "
+        "standard before a draft goes to qualified human review.</desc>",
+        f'<rect width="{w}" height="{h}" fill="{c["bg"]}"/>',
+        "<defs><marker id=\"eco-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" "
+        'markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
+        f'<path d="M0 0L10 5L0 10z" fill="{c["arrow"]}"/></marker></defs>',
+    ]
+
+    def box(x: float, y: float, bw: float, bh: float, fill: str, dash: bool = False) -> None:
+        extra = ' stroke-dasharray="6 5"' if dash else ""
+        out.append(
+            f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="10" fill="{fill}" '
+            f'stroke="{c["stroke"]}" stroke-width="1.5"{extra}/>'
+        )
+
+    def text(x: float, y: float, s: str, size: int = 13, color: str = "text",
+             weight: str = "400", anchor: str = "start") -> None:
+        out.append(
+            f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
+            f'text-anchor="{anchor}" fill="{c[color]}">{s}</text>'
+        )
+
+    def arrow(x1: float, y1: float, x2: float, y2: float, label: str = "") -> None:
+        out.append(
+            f'<path d="M{x1} {y1}L{x2} {y2}" stroke="{c["arrow"]}" stroke-width="2" '
+            'fill="none" marker-end="url(#eco-arrow)"/>'
+        )
+        if label:
+            text(x1 + 12, (y1 + y2) / 2 + 4, label, 13, "muted")
+
+    mid = w / 2
+    box(20, 20, w - 40, 64, c["card"])
+    text(mid, 46, "Your AI agent", 17, "title", "700", "middle")
+    text(mid, 70, ECO_AGENTS, 15, "muted", "400", "middle")
+    arrow(mid, 86, mid, 114, "asks")
+
+    box(20, 116, w - 40, 72, c["card"])
+    text(mid, 144, f"{n_skills} skills across nine lifecycle stages", 17, "title", "700", "middle")
+    text(mid, 170, "structure, templates, references and refusal rules, from target to label",
+         15, "muted", "400", "middle")
+    arrow(mid, 190, mid, 218, "calls")
+
+    box(20, 220, 570, 64, c["card"])
+    text(305, 248, f"MCP server: {n_tools} tools", 16, "title", "700", "middle")
+    text(305, 272, "for any MCP client", 14, "muted", "400", "middle")
+    box(610, 220, 570, 64, c["card"])
+    text(895, 248, f"CLI: {n_commands} commands", 16, "title", "700", "middle")
+    text(895, 272, "JSON output, scriptable, same functions", 14, "muted", "400", "middle")
+    arrow(305, 286, 420, 314)
+    arrow(895, 286, 780, 314)
+
+    top = 316
+    box(20, top, 300, 250, c["card"])
+    text(36, top + 30, "Live data connectors", 15, "title", "700")
+    for i, name in enumerate(ECO_CONNECTORS):
+        text(36, top + 58 + i * 21, name, 14)
+    box(340, top, 520, 250, c["engine"])
+    text(600, top + 30, "Deterministic engine", 16, "accent", "700", "middle")
+    for i, name in enumerate(ECO_ENGINE):
+        col, row = i % 2, i // 2
+        x, y = 356 + col * 248, top + 46 + row * 28
+        out.append(
+            f'<rect x="{x}" y="{y}" width="240" height="22" rx="6" fill="{c["chip"]}" '
+            f'stroke="{c["chip_stroke"]}"/>'
+        )
+        text(x + 120, y + 16, name, 13, "text", "400", "middle")
+    box(880, top, 300, 250, c["card"])
+    text(896, top + 30, "Checkers", 15, "title", "700")
+    for i, name in enumerate(ECO_CHECKERS):
+        text(896, top + 58 + i * 21, name, 14)
+    arrow(322, top + 125, 338, top + 125)
+    arrow(862, top + 125, 878, top + 125)
+
+    arrow(mid, top + 252, mid, 606, "every output")
+    box(20, 608, 820, 64, c["card"])
+    text(430, 636, "Draft with banner, check report and audit manifest", 16, "title", "700",
+         "middle")
+    text(430, 660, "names the engine that checked it; SHA-256 hashes of inputs and outputs; "
+         "[DATA NEEDED] instead of guesses", 14, "muted", "400", "middle")
+    arrow(842, 640, 878, 640)
+    out.append(
+        f'<rect x="880" y="608" width="300" height="64" rx="10" fill="#059669" '
+        'stroke="#059669" stroke-width="1.5"/>'
+    )
+    out.append(
+        '<text x="1030" y="646" font-size="17" font-weight="700" text-anchor="middle" '
+        'fill="#ffffff">Qualified human review</text>'
+    )
+
+    box(20, 692, w - 40, 48, c["bg"], dash=True)
+    text(mid, 722, "Proof you can rerun: unit and integration tests  ·  skill evals with "
+         "adversarial cases  ·  safety and honesty suite  ·  two synthetic studies with gold "
+         "SDTM  ·  reference calculations", 14, "muted", "400", "middle")
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
+
+
 SVG_BEGIN = "<!-- BEGIN SVG (generated by scripts/gen_docs.py) -->"
 SVG_END = "<!-- END SVG -->"
 
@@ -728,6 +866,10 @@ def generate(root: Path, out_docs: Path, readmes: bool = False) -> dict[str, Any
     (out_docs / "assets").mkdir(parents=True, exist_ok=True)
     svg = lifecycle_svg(skills)
     (out_docs / "assets" / "lifecycle.svg").write_text(svg)
+    for theme in ECO_THEMES:
+        (out_docs / "assets" / f"ecosystem-{theme}.svg").write_text(
+            ecosystem_svg(theme, len(skills), len(leaves), len(specs))
+        )
     if readmes:
         update_readmes(root, skills, bench)
         lc = root / "docs" / "lifecycle.md"
