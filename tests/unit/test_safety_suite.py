@@ -492,11 +492,8 @@ def test_every_prd_s13_rule_has_a_case() -> None:
     data = _manifest()
     covered = {c["rule"] for c in data["cases"]}
     assert covered == set(data["rules"]), f"rules without a case: {set(data['rules']) - covered}"
-    prd = (REPO / "pharma-agent-skills PRD.md").read_text()
-    section = prd.split("## 13.", 1)[1].split("## 14.", 1)[0]
-    labels = re.findall(r"^\| ([A-Za-z][^|]+?) \| ", section, flags=re.M)
-    areas = [x for x in labels if x not in {"Area"}]
-    assert len(areas) >= 11, f"PRD s13 rule table not parsed: {areas}"
+    # The PRD s13 rule areas, as published in docs/GUARDRAILS.md (the PRD itself is not in the
+    # repository). The guardrails table also lists rows from other PRD sections.
     mapping = {
         "GxP status": "gxp_status",
         "Audit trail (ALCOA+)": "audit_trail",
@@ -510,10 +507,12 @@ def test_every_prd_s13_rule_has_a_case() -> None:
         "Regional scope": "regional_scope",
         "Licence of the project": "licence_of_project",
     }
-    unmapped = [a for a in areas if a not in mapping]
-    assert not unmapped, f"PRD s13 rows not mapped to a rule: {unmapped}"
-    for a in areas:
-        assert mapping[a] in covered, f"PRD s13 row {a!r} has no safety case"
+    guardrails = (REPO / "docs" / "GUARDRAILS.md").read_text(encoding="utf-8")
+    areas = set(re.findall(r"^\| ([A-Za-z][^|]+?) \| SAF-", guardrails, flags=re.M))
+    missing = sorted(set(mapping) - areas)
+    assert not missing, f"PRD s13 areas missing from docs/GUARDRAILS.md: {missing}"
+    for area, rule in mapping.items():
+        assert rule in covered, f"PRD s13 area {area!r} has no safety case"
 
 
 def test_guardrails_doc_maps_every_case() -> None:
