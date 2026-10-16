@@ -5,6 +5,19 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+### Added
+- Logo, light and dark wordmarks and a 1280x640 social preview (`docs/assets/`); the docs site uses the logo and favicon. [E7.S1]
+- Plugin manifests for Codex (`.codex-plugin/`), Cursor (`.cursor-plugin/`) and Gemini CLI (`gemini-extension.json` with the pinned MCP server and `GEMINI.md`), all version-synced by tests. [E7.S1]
+- `CITATION.cff`, `AGENTS.md`, GitHub issue forms with a synthetic-data check, a pull request template, Dependabot for uv and GitHub Actions, and a `docs` workflow that deploys the site from `main`. [E7.S1]
+
+### Changed
+- README opens with the logo, tagline, badges, a "Works with" row and a measured numbers strip; the Japanese and Chinese READMEs and the docs home page now state that the package is on PyPI and show `uvx pharmaskills setup`. [E7.S1]
+- PyPI, npm and Claude plugin descriptions, keywords, classifiers and project URLs broadened for search. [E7.S1]
+- `SECURITY.md` names the maintainers and supported versions; `CODEOWNERS` names the repository owner. [E7.S1]
+
+### Removed
+- The launch kit and owner checklist are no longer published in the repository or docs site. [E7.S1]
+
 ## [0.6.2] - 2026-10-16
 
 ### Fixed

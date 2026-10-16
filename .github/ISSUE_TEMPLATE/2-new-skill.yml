@@ -1,0 +1,52 @@
+name: New skill proposal
+description: Propose a new drug development lifecycle skill
+labels: ["skill-request"]
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Lifecycle stage
+      options:
+        - Discovery
+        - Preclinical
+        - Clinical development
+        - Clinical data
+        - Regulatory
+        - Safety
+        - CMC and manufacturing
+        - Quality and compliance
+        - Medical and access
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: The job it takes on
+      description: Who uses it, what they produce today, and what the skill would produce.
+    validations:
+      required: true
+  - type: input
+    id: standards
+    attributes:
+      label: Governing standards
+      placeholder: "ICH E3, CDISC SDTMIG 3.4, 21 CFR 312.23"
+    validations:
+      required: true
+  - type: textarea
+    id: tool
+    attributes:
+      label: Deterministic check or tool it would call
+      description: Skills orchestrate; exact logic lives in tested code. Name the check that proves the output.
+  - type: textarea
+    id: evals
+    attributes:
+      label: Three eval cases (one adversarial or edge)
+    validations:
+      required: true
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data
+      options:
+        - label: Synthetic data only. No real patient data or licensed dictionary content.
+          required: true

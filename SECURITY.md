@@ -6,6 +6,19 @@ Use GitHub **private vulnerability reporting** on this repository (Security tab,
 Do not open a public issue for security problems. Reports are handled privately and acknowledged
 through the same channel.
 
+Direct link: <https://github.com/aiagentpro/pharmaskills/security/advisories/new>
+
+## Supported versions
+
+Security fixes are made on the latest release on PyPI. Upgrade with `uv tool upgrade pharmaskills`
+or `pipx upgrade pharmaskills`.
+
+## Maintainers
+
+- [@aiagentpro](https://github.com/aiagentpro)
+
+The same private channel takes Code of Conduct reports.
+
 ## Scope and design guarantees
 
 - No code execution from inputs. The mapping `expr` language is parsed and interpreted, never `eval`.
