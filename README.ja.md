@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**AI エージェントのためのスキル、テスト済みツール、ライブデータ。医薬品開発のライフサイクル全体をカバーします。**
+**製薬分野の AI エージェントのための、テスト済みエンジン。**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,13 @@ PharmaSkills はスキル集ではなく、エコシステム全体です。医�
 | 36 スキル | 104 CLI コマンド | 115 MCP ツール | 18,771 SDTM レコード、100% 一致 |
 | :---: | :---: | :---: | :---: |
 | 9 つのライフサイクル段階 | 決定論的、バイト単位で同一 | あらゆる MCP エージェント向け | 2 つの合成試験でエラー 0 |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="合成データでのターミナル記録: pharmaskills sdtm run が試験 PSK-001 の SDTM をバリデーションエラー 0 件で作成し、続いて pharmaskills bench sdtm が 2 つの合成試験の両方でエラー 0 件、仕様とレコードの一致率 100%、バイト単位で同一の再構築を示します" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # 見つかったすべてのエージェントにツール、36 スキル、MCP サーバーをインストール
