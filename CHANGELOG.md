@@ -16,6 +16,7 @@ skills and tools share the version number.
 - `CITATION.cff`, `AGENTS.md`, GitHub issue forms with a synthetic-data check, a pull request template, Dependabot for uv and GitHub Actions, and a `docs` workflow that deploys the site from `main`. [E7.S1]
 
 ### Changed
+- A caption above the README demo, in all eight languages, says what the recording shows; the measured SDTM result below it now reads as the proof behind the SDTM scene. [E7.S1]
 - The README demo is a lifecycle tour: six scenes from SDTM through discovery, preclinical, clinical, safety and CMC, each a real recorded run on synthetic data with a stage strip in the title bar; omitted output lines are marked (D51). [E7.S1]
 - The lifecycle map in the README and docs is an animated swimlane timeline in light and dark: skills as bars over their milestones, lanes that run alongside development, and a marker that lights each skill as the program reaches it, with skill and stage labels sized to stay readable at README width (tested); the single-theme `lifecycle.svg` is removed (D50). [E7.S1]
 - Positioning: "The tested engine for AI agents in pharma." now leads the README in all eight languages, the docs home page, the site description, the social preview and the repository About (D49). [E7.S1]
