@@ -27,7 +27,7 @@ PharmaSkills는 스킬 모음이 아니라 하나의 생태계입니다. 의약�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
-    <img alt="합성 데이터 터미널 기록: pharmaskills sdtm run이 시험 PSK-001의 SDTM을 검증 오류 0건으로 생성하고, 이어서 pharmaskills bench sdtm이 두 합성 시험 모두에서 오류 0건, 사양 및 레코드 100% 일치, 바이트 단위로 동일한 재빌드를 보여 줍니다" src="docs/assets/demo-light.svg" width="100%">
+    <img alt="합성 데이터 터미널 기록, 수명 주기 단계마다 한 장면: pharmaskills sdtm run과 bench sdtm이 검증 오류 0건, 레코드 100% 일치로 SDTM을 생성하고, chem profile이 화합물을 Lipinski와 Veber 기준으로 평가하고, stats hed가 인체 첫 투여 용량을 계산하고, stats sample-size가 군당 64명을 반환하고, stats disproportionality가 자체 주의 사항과 함께 PRR, ROR, IC를 계산하고, cmc impurity-thresholds가 ICH Q3A 기준값을 제시합니다" src="docs/assets/demo-light.svg" width="100%">
   </picture>
 </p>
 

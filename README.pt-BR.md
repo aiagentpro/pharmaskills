@@ -27,7 +27,7 @@ PharmaSkills é um ecossistema completo, não apenas um conjunto de skills: 36 s
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
-    <img alt="Gravação de terminal com dados sintéticos: pharmaskills sdtm run gera o SDTM do estudo PSK-001 com 0 erros de validação e, em seguida, pharmaskills bench sdtm mostra 0 erros, 100% de correspondência de especificação e registros e uma reconstrução idêntica byte a byte nos dois estudos sintéticos" src="docs/assets/demo-light.svg" width="100%">
+    <img alt="Gravação de terminal com dados sintéticos, uma cena por etapa do ciclo de vida: pharmaskills sdtm run e bench sdtm geram SDTM com 0 erros de validação e 100% de correspondência de registros; chem profile avalia um composto pelos critérios de Lipinski e Veber; stats hed calcula a primeira dose em humanos; stats sample-size retorna 64 por braço; stats disproportionality fornece PRR, ROR e IC com as próprias ressalvas; cmc impurity-thresholds fornece os limites da ICH Q3A" src="docs/assets/demo-light.svg" width="100%">
   </picture>
 </p>
 
