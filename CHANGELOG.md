@@ -16,7 +16,7 @@ skills and tools share the version number.
 - `CITATION.cff`, `AGENTS.md`, GitHub issue forms with a synthetic-data check, a pull request template, Dependabot for uv and GitHub Actions, and a `docs` workflow that deploys the site from `main`. [E7.S1]
 
 ### Changed
-- The lifecycle map in the README and docs is an animated swimlane timeline in light and dark: skills as bars over their milestones, lanes that run alongside development, and a marker that lights each skill as the program reaches it; the single-theme `lifecycle.svg` is removed (D50). [E7.S1]
+- The lifecycle map in the README and docs is an animated swimlane timeline in light and dark: skills as bars over their milestones, lanes that run alongside development, and a marker that lights each skill as the program reaches it, with skill and stage labels sized to stay readable at README width (tested); the single-theme `lifecycle.svg` is removed (D50). [E7.S1]
 - Positioning: "The tested engine for AI agents in pharma." now leads the README in all eight languages, the docs home page, the site description, the social preview and the repository About (D49). [E7.S1]
 - README hero: the measured SDTM headline moves above the install command, next to the demo; the Python-version and MCP-count badges are dropped because the numbers strip carries the counts. [E7.S1]
 - README rewritten as an ecosystem overview: logo, tagline, badges, a "Works with" row, a measured numbers strip, a prompt-only versus PharmaSkills comparison, what you can do, per-agent setup, a comparison table and trust and guardrails; the Japanese and Chinese READMEs and the docs home page now state that the package is on PyPI and show `uvx pharmaskills setup`. [E7.S1]

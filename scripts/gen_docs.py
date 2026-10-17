@@ -640,10 +640,10 @@ LC_THEMES = {
         "marker": "#3fb950",
     },
 }
-LC_X0, LC_COL = 186, 112
+LC_X0, LC_COL = 236, 112
 LC_W = LC_X0 + 9 * LC_COL + 24
-LC_TOP, LC_ROW, LC_BAR, LC_LANE_PAD = 132, 21, 16, 6
-LC_CHAR = 6.8  # advance width of an 11.5px monospace glyph
+LC_TOP, LC_ROW, LC_BAR, LC_LANE_PAD = 144, 26, 21, 7
+LC_CHAR = 8.43  # advance width of a 14px monospace glyph
 LC_SWEEP, LC_HOLD = 9.0, 3.5
 
 
@@ -692,7 +692,7 @@ def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
     for bar in bars.values():
         lanes[bar["lane"]] = (bar["lane_y"], bar["lane_h"])
     bottom = max(y + h for y, h in lanes.values())
-    h = bottom + 44
+    h = bottom + 48
     right = milestone_x(len(MILESTONES))
     total = LC_SWEEP + LC_HOLD + 1.0
     nav = next((s["id"] for s in skills if s["stage"] == "all"), "lifecycle-navigator")
@@ -727,16 +727,16 @@ def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
         "to the skills for its next milestones.</desc>",
         "<style>CSS</style>",
         f'<rect width="{LC_W}" height="{h}" fill="{c["bg"]}"/>',
-        f'<rect x="20" y="14" width="{LC_W - 40}" height="50" rx="8" fill="{c["nav"]}"/>',
-        f'<text x="{LC_W / 2}" y="36" text-anchor="middle" font-size="16" font-weight="700" '
+        f'<rect x="20" y="14" width="{LC_W - 40}" height="60" rx="8" fill="{c["nav"]}"/>',
+        f'<text x="{LC_W / 2}" y="39" text-anchor="middle" font-size="19" font-weight="700" '
         f'fill="{c["nav_text"]}">{nav}</text>',
-        f'<text x="{LC_W / 2}" y="55" text-anchor="middle" font-size="13" '
+        f'<text x="{LC_W / 2}" y="63" text-anchor="middle" font-size="15" '
         f'fill="{c["nav_text"]}" opacity="0.85">finds where your program is, lists the next '
         "milestones and routes each step to a skill</text>",
     ]
     # Milestone chevrons along the top, lit as the marker passes.
     for i, m in enumerate(MILESTONES):
-        x, y0, w, hh = milestone_x(i), 80, LC_COL - 2, 34
+        x, y0, w, hh = milestone_x(i), 90, LC_COL - 2, 38
         tip = 10
         pts = (f"{x},{y0} {x + w - tip},{y0} {x + w},{y0 + hh / 2} {x + w - tip},{y0 + hh} "
                f"{x},{y0 + hh}" + ("" if i == 0 else f" {x + tip},{y0 + hh / 2}"))
@@ -746,8 +746,8 @@ def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
             f"@keyframes lc-h{i}{{0%,{pct(t)}{{opacity:.35}}{pct(t + 0.3)},100%{{opacity:1}}}}"
         )
         out.append(f'<g class="lc-h{i}"><polygon points="{pts}" fill="{c["chev"]}"/>'
-                   f'<text x="{x + w / 2 + (0 if i == 0 else 4)}" y="{y0 + 22}" '
-                   f'text-anchor="middle" font-size="12.5" font-weight="700" '
+                   f'<text x="{x + w / 2 + (0 if i == 0 else 4)}" y="{y0 + 25}" '
+                   f'text-anchor="middle" font-size="14" font-weight="700" '
                    f'fill="{c["chev_text"]}">{MILESTONE_LABEL[m]}</text></g>')
     # Lanes with their stage label and a light column grid.
     for key, label in SVG_STAGES:
@@ -757,7 +757,7 @@ def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
         n = sum(1 for s in skills if s["stage"] == key)
         out.append(f'<rect x="20" y="{ly}" width="{LC_W - 40}" height="{lh}" rx="6" '
                    f'fill="{c["lane"]}"/>')
-        out.append(f'<text x="32" y="{ly + lh / 2 + 5}" font-size="13.5" font-weight="700" '
+        out.append(f'<text x="32" y="{ly + lh / 2 + 6}" font-size="17" font-weight="700" '
                    f'fill="{c["title"]}">{label} <tspan font-weight="400" '
                    f'fill="{c["muted"]}">({n})</tspan></text>')
     for i in range(1, len(MILESTONES)):
@@ -773,13 +773,13 @@ def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
         out.append(
             f'<g class="lc-b{n}"><rect x="{bar["x"]:.1f}" y="{bar["y"]}" width="{bar["w"]:.1f}" '
             f'height="{LC_BAR}" rx="4" fill="{c["bar"]}" stroke="{c["bar_stroke"]}"/>'
-            f'<text x="{bar["x"] + 8:.1f}" y="{bar["y"] + 12.5}" font-size="11.5" '
+            f'<text x="{bar["x"] + 8:.1f}" y="{bar["y"] + 15.5}" font-size="14" '
             f'font-family="{mono}" fill="{c["text"]}">{sid}</text></g>'
         )
     # The program marker sweeping from target to post-market.
-    out.append(f'<g class="lc-m"><path d="M{LC_X0} 76V{bottom}" stroke="{c["marker"]}" '
-               f'stroke-width="2.5"/><circle cx="{LC_X0}" cy="76" r="6" fill="{c["marker"]}"/></g>')
-    out.append(f'<text x="{LC_W / 2}" y="{bottom + 28}" text-anchor="middle" font-size="13" '
+    out.append(f'<g class="lc-m"><path d="M{LC_X0} 86V{bottom}" stroke="{c["marker"]}" '
+               f'stroke-width="2.5"/><circle cx="{LC_X0}" cy="86" r="6" fill="{c["marker"]}"/></g>')
+    out.append(f'<text x="{LC_W / 2}" y="{bottom + 30}" text-anchor="middle" font-size="15" '
                f'fill="{c["muted"]}">Each bar is a skill over the milestones it covers. Skills '
                "call tested tools and checkers; every output is a draft for qualified "
                "review.</text>")
