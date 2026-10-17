@@ -4,6 +4,7 @@ description: Draft an ICH Q1A(R2) stability protocol with storage conditions and
 license: Apache-2.0
 metadata:
   stage: cmc
+  lifecycle: [ind, post-market]
   tier: 1
   standards: [ICH Q1A(R2), ICH Q1B, ICH Q1E, ICH M4Q, WHO TRS 1010 Annex 10]
   tools:

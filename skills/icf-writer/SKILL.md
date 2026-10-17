@@ -4,6 +4,7 @@ description: Draft an informed consent form in plain language from a protocol su
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [ind, phase-3]
   tier: 1
   standards: [21 CFR 50.25, 21 CFR Part 50, ICH E6(R3), Flesch-Kincaid grade level]
   tools:

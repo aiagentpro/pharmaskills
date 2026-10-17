@@ -4,6 +4,7 @@ description: Compute an ICER with dominance logic and a one-way sensitivity tabl
 license: Apache-2.0
 metadata:
   stage: medical-commercial
+  lifecycle: [phase-3, post-market]
   tier: 1
   standards: [ISPOR good practice reports, CHEERS 2022, NICE health technology evaluations manual]
   tools:

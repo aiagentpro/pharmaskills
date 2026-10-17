@@ -4,6 +4,7 @@ description: Write a sample size justification with formula, inputs, result and 
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [phase-1, phase-3]
   tier: 1
   standards: [ICH E9, ICH E9(R1), ICH E10]
   tools:

@@ -4,6 +4,7 @@ description: Draft a statistical analysis plan from a protocol and its estimands
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [phase-1, phase-3]
   tier: 2
   standards: [ICH E9, ICH E9(R1), ICH E3, ICH M11]
   tools:

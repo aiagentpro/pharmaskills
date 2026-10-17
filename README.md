@@ -129,7 +129,12 @@ checks it, and the same request can give a different answer tomorrow.
 
 ## Where it helps in the drug lifecycle
 
-![PharmaSkills lifecycle map: nine stages and 36 skills, with lifecycle-navigator above all stages](docs/assets/lifecycle.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lifecycle-dark.svg">
+    <img alt="PharmaSkills across the drug development lifecycle: a timeline from target, candidate and IND through phases 1 to 3, filing, approval and post-market, with 36 skills as bars over the milestones they cover in nine lanes; safety, quality, CMC and regulatory work run alongside development, and lifecycle-navigator routes a program to the skills for its next milestones" src="docs/assets/lifecycle-light.svg" width="100%">
+  </picture>
+</p>
 
 | Stage | The job it takes on | Skills | Checked against |
 | --- | --- | --- | --- |

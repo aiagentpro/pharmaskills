@@ -100,6 +100,7 @@ def make_skill(tmp_path: Path) -> Callable[..., Path]:
                 "outputs": ["result.md"],
                 "gxp_note": "Draft for qualified review. Not a validated system.",
                 "min_pharmaskills": "0.1.0",
+                "lifecycle": ["phase-1", "phase-3"],
             },
         }
         if meta_overrides:

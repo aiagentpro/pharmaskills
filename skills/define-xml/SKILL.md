@@ -4,6 +4,7 @@ description: Build, validate and render Define-XML 2.1 for SDTM datasets from a 
 license: Apache-2.0
 metadata:
   stage: clinical-data
+  lifecycle: [phase-1, filing]
   tier: 1
   standards: [Define-XML 2.1, SDTMIG 3.4, CDISC CT, ODM 1.3.2]
   tools:

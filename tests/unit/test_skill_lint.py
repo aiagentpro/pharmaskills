@@ -44,6 +44,14 @@ def test_sk003_missing_metadata_keys(make_skill: Maker) -> None:
     assert "SK003" in codes(folder2)
 
 
+def test_sk015_lifecycle_must_be_ordered_milestones(make_skill: Maker) -> None:
+    ok = make_skill("ok-span", meta_overrides={"metadata": {"lifecycle": ["ind", "phase-3"]}})
+    assert "SK015" not in codes(ok)
+    for i, bad in enumerate((["phase-3", "ind"], ["ind", "launch"], ["ind"], "ind")):
+        folder = make_skill(f"bad-span-{i}", meta_overrides={"metadata": {"lifecycle": bad}})
+        assert "SK015" in codes(folder), bad
+
+
 def test_sk004_name_must_match_folder(make_skill: Maker) -> None:
     folder = make_skill(meta_overrides={"name": "another-name"})
     assert "SK004" in codes(folder)

@@ -4,6 +4,7 @@ description: Screen a drug-event pair in FAERS with openFDA 2x2 counts and PRR, 
 license: Apache-2.0
 metadata:
   stage: safety
+  lifecycle: [phase-2, post-market]
   tier: 1
   standards: [EU GVP Module IX, CIOMS Working Group VIII, Evans 2001 PRR criteria, Bate 1998 IC]
   tools:

@@ -4,6 +4,7 @@ description: Build a competitor program landscape from ClinicalTrials.gov for an
 license: Apache-2.0
 metadata:
   stage: discovery
+  lifecycle: [target, phase-2]
   tier: 1
   standards: [ClinicalTrials.gov API v2, ICMJE trial registration]
   tools:

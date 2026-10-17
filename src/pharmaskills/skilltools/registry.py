@@ -22,6 +22,18 @@ STAGES = [
     "medical-commercial",
     "all",
 ]
+# Program milestones in order; ``metadata.lifecycle: [start, end]`` names the span a skill covers.
+MILESTONES = [
+    "target",
+    "candidate",
+    "ind",
+    "phase-1",
+    "phase-2",
+    "phase-3",
+    "filing",
+    "approval",
+    "post-market",
+]
 
 
 class SkillInfo(BaseModel):

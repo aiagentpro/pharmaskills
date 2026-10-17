@@ -4,6 +4,7 @@ description: Draft an investigator's brochure and its reference safety informati
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [ind, phase-3]
   tier: 2
   standards: [ICH E6(R3) investigator's brochure content, ICH E2F, EU CTR Annex]
   tools:

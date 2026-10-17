@@ -4,6 +4,7 @@ description: Generate numbered table, listing and figure shells and a tlf_index.
 license: Apache-2.0
 metadata:
   stage: clinical-data
+  lifecycle: [phase-1, phase-3]
   tier: 2
   standards: [ICH E3, ICH E9, CDISC ADaM]
   tools:
