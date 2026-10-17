@@ -4,6 +4,7 @@ description: Draft an IND-enabling nonclinical study plan by clinical stage and 
 license: Apache-2.0
 metadata:
   stage: preclinical
+  lifecycle: [candidate, ind]
   tier: 2
   standards: [ICH M3(R2), ICH S7A, ICH S7B, ICH S2(R1), ICH S5(R3), ICH S6(R1), ICH S9, 21 CFR 58]
   tools:

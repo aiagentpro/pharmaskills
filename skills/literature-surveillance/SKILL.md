@@ -4,6 +4,7 @@ description: Run a weekly PubMed search for named products, screen every record 
 license: Apache-2.0
 metadata:
   stage: safety
+  lifecycle: [phase-1, post-market]
   tier: 2
   standards: [EU GVP Module VI (VI.B.1.1.2 and VI.B.2), ICH E2D(R1), ICH E2A]
   tools:

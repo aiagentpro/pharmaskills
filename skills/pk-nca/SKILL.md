@@ -4,6 +4,7 @@ description: Run noncompartmental PK analysis on concentration-time data (AUClas
 license: Apache-2.0
 metadata:
   stage: preclinical
+  lifecycle: [candidate, phase-1]
   tier: 1
   standards: [FDA BA guidance (2022), EMA BE guideline CPMP/EWP/QWP/1401/98 Rev. 1]
   tools:

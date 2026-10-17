@@ -4,6 +4,7 @@ description: Run a PubMed literature review. Build a MeSH query, retrieve and de
 license: Apache-2.0
 metadata:
   stage: discovery
+  lifecycle: [target, filing]
   tier: 1
   standards: [PRISMA 2020, NCBI E-utilities, MeSH]
   tools:

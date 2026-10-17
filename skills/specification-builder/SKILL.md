@@ -4,6 +4,7 @@ description: Draft drug substance and drug product specifications per ICH Q6A (s
 license: Apache-2.0
 metadata:
   stage: cmc
+  lifecycle: [ind, approval]
   tier: 1
   standards: [ICH Q6A, ICH Q6B, ICH Q3A(R2), ICH Q3B(R2), ICH Q3C(R8), ICH Q3D(R2)]
   tools:

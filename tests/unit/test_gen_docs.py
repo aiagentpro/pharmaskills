@@ -94,12 +94,46 @@ def test_benchmarks_only_measured_values(generated: tuple[ModuleType, Path, dict
     assert "CDISC CORE" in text
 
 
-def test_lifecycle_svg_has_all_skills(generated: tuple[ModuleType, Path, dict]) -> None:
+@pytest.mark.parametrize("theme", ["light", "dark"])
+def test_lifecycle_svg_has_all_skills(
+    generated: tuple[ModuleType, Path, dict], theme: str
+) -> None:
     _, out, _ = generated
-    svg = (out / "assets" / "lifecycle.svg").read_text()
+    svg = (out / "assets" / f"lifecycle-{theme}.svg").read_text()
     assert "<title" in svg and 'role="img"' in svg
+    assert "prefers-reduced-motion" in svg
     for p in (ROOT / "skills").glob("*/SKILL.md"):
         assert p.parent.name in svg
+    assert not (out / "assets" / "lifecycle.svg").exists()
+
+
+def test_lifecycle_bars_start_at_their_milestone_and_never_overlap(
+    generated: tuple[ModuleType, Path, dict],
+) -> None:
+    mod, _, _ = generated
+    from pharmaskills.skilltools.registry import MILESTONES
+
+    skills = mod.load_skills(ROOT)
+    bars = mod.lifecycle_layout(skills)
+    by_id = {s["id"]: s for s in skills}
+    assert set(bars) == {s["id"] for s in skills if s["stage"] != "all"}
+    for sid, bar in bars.items():
+        start = MILESTONES.index(by_id[sid]["lifecycle"][0])
+        assert bar["x"] == mod.milestone_x(start), sid
+        assert bar["lane"] == by_id[sid]["stage"], sid
+    rows: dict[tuple[str, float], list[tuple[float, float]]] = {}
+    for bar in bars.values():
+        rows.setdefault((bar["lane"], bar["y"]), []).append((bar["x"], bar["x"] + bar["w"]))
+    for spans in rows.values():
+        spans.sort()
+        for (_, end), (start, _) in zip(spans, spans[1:], strict=False):
+            assert end <= start
+
+
+def test_readme_shows_the_lifecycle_in_light_and_dark() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert 'srcset="docs/assets/lifecycle-dark.svg"' in readme
+    assert 'src="docs/assets/lifecycle-light.svg"' in readme
 
 
 @pytest.mark.parametrize("theme", ["light", "dark"])

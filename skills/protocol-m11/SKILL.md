@@ -4,6 +4,7 @@ description: Draft a clinical trial protocol in ICH M11 structure with a five-at
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [ind, phase-3]
   tier: 1
   standards: [ICH M11, ICH E9(R1), ICH E6(R3), ICH E8(R1)]
   tools:

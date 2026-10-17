@@ -4,6 +4,7 @@ description: Profile small molecules from SMILES or SDF (MW, cLogP, TPSA, HBD, H
 license: Apache-2.0
 metadata:
   stage: discovery
+  lifecycle: [candidate, candidate]
   tier: 1
   standards: [Lipinski 2001 (Adv Drug Deliv Rev 46:3), Veber 2002 (J Med Chem 45:2615), PAINS (Baell and Holloway 2010), Brenk 2008]
   tools:

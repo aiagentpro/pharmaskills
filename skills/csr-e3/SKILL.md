@@ -4,6 +4,7 @@ description: Draft clinical study report sections structured to ICH E3 from a pr
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [phase-1, filing]
   tier: 1
   standards: [ICH E3, ICH E3 Q&A R1, ICH E9, ICH E6(R3)]
   tools:

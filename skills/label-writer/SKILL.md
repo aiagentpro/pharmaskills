@@ -4,6 +4,7 @@ description: Draft US PLR prescribing information or an EU SmPC in the required 
 license: Apache-2.0
 metadata:
   stage: medical-commercial
+  lifecycle: [filing, post-market]
   tier: 1
   standards: [21 CFR 201.56, 21 CFR 201.57, 21 CFR 201.80, EU SmPC guideline, FDA PLR guidance]
   tools:

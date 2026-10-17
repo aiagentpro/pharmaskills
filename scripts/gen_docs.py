@@ -78,6 +78,7 @@ def load_skills(root: Path) -> list[dict[str, Any]]:
                 "id": sid,
                 "description": str(fm.get("description", "")).strip(),
                 "stage": meta.get("stage", ""),
+                "lifecycle": list(meta.get("lifecycle", []) or []),
                 "tier": int(meta.get("tier", 0)),
                 "standards": list(meta.get("standards", []) or []),
                 "tools": list(meta.get("tools", []) or []),
@@ -614,52 +615,177 @@ SVG_STAGES = [
 ]
 
 
-def lifecycle_svg(skills: list[dict[str, Any]]) -> str:
-    """Accessible SVG of the nine stages with skill names, derived from the registry."""
-    w, card_w, card_h, gap, left, top = 1140, 352, 188, 22, 20, 96
-    h = top + 3 * (card_h + gap) + 8
-    out: list[str] = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" '
-        'role="img" aria-labelledby="lc-title lc-desc" font-family="Helvetica, Arial, sans-serif">',
-        '<title id="lc-title">PharmaSkills lifecycle map</title>',
-        f'<desc id="lc-desc">{len(skills)} skills across nine drug development stages: '
-        "discovery, preclinical, clinical development, clinical data, regulatory, safety, "
-        "CMC and manufacturing, quality and compliance, medical and access. The "
-        "lifecycle-navigator skill sits above all stages and routes requests.</desc>",
-        f'<rect width="{w}" height="{h}" fill="#ffffff"/>',
-        f'<rect x="{left}" y="16" width="{w - 2 * left}" height="52" rx="8" fill="#1b365d"/>',
-        f'<text x="{w / 2}" y="40" text-anchor="middle" font-size="17" font-weight="700" '
-        'fill="#ffffff">lifecycle-navigator</text>',
-        f'<text x="{w / 2}" y="59" text-anchor="middle" font-size="13" fill="#e8eef7">'
-        "routes a program to the stages below; safety, quality and regulatory work run "
-        "throughout</text>",
+MILESTONE_LABEL = {
+    "target": "Target",
+    "candidate": "Candidate",
+    "ind": "IND / CTA",
+    "phase-1": "Phase 1",
+    "phase-2": "Phase 2",
+    "phase-3": "Phase 3",
+    "filing": "NDA / MAA",
+    "approval": "Approval",
+    "post-market": "Post-market",
+}
+LC_THEMES = {
+    "light": {
+        "bg": "#ffffff", "lane": "#f6f8fb", "grid": "#e2e8f0", "title": "#1b365d",
+        "text": "#1a1a1a", "muted": "#475569", "bar": "#e6f4f6", "bar_stroke": "#0e7490",
+        "nav": "#1b365d", "nav_text": "#ffffff", "chev": "#1b365d", "chev_text": "#ffffff",
+        "marker": "#059669",
+    },
+    "dark": {
+        "bg": "#0d1117", "lane": "#11161d", "grid": "#21262d", "title": "#5eead4",
+        "text": "#e6edf3", "muted": "#9ba7b4", "bar": "#0f2a33", "bar_stroke": "#2dd4bf",
+        "nav": "#161b22", "nav_text": "#e6edf3", "chev": "#1f3a4d", "chev_text": "#e6edf3",
+        "marker": "#3fb950",
+    },
+}
+LC_X0, LC_COL = 186, 112
+LC_W = LC_X0 + 9 * LC_COL + 24
+LC_TOP, LC_ROW, LC_BAR, LC_LANE_PAD = 132, 21, 16, 6
+LC_CHAR = 6.8  # advance width of an 11.5px monospace glyph
+LC_SWEEP, LC_HOLD = 9.0, 3.5
+
+
+def milestone_x(index: int) -> float:
+    """Left edge of a milestone column in the lifecycle timeline."""
+    return LC_X0 + index * LC_COL
+
+
+def lifecycle_layout(skills: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Place each skill as a bar over its milestone span; bars pack into rows per lane."""
+    from pharmaskills.skilltools.registry import MILESTONES
+
+    bars: dict[str, dict[str, Any]] = {}
+    y = LC_TOP
+    for key, _ in SVG_STAGES:
+        lane = [s for s in skills if s["stage"] == key]
+        spans = []
+        for s in lane:
+            a, b = (MILESTONES.index(m) for m in s["lifecycle"])
+            x = milestone_x(a)
+            w = max(milestone_x(b + 1) - 4 - x, len(s["id"]) * LC_CHAR + 16)
+            spans.append((a, -b, s["id"], x, w))
+        rows: list[float] = []
+        for _a, _nb, sid, x, w in sorted(spans):
+            row = next((i for i, end in enumerate(rows) if end + 4 <= x), len(rows))
+            if row == len(rows):
+                rows.append(0.0)
+            rows[row] = x + w
+            bars[sid] = {"lane": key, "x": x, "w": w,
+                         "y": y + LC_LANE_PAD + row * LC_ROW, "row": row}
+        n_rows = max(len(rows), 1)
+        for sid in (s["id"] for s in lane):
+            bars[sid]["lane_y"], bars[sid]["lane_h"] = y, n_rows * LC_ROW + 2 * LC_LANE_PAD
+        y += n_rows * LC_ROW + 2 * LC_LANE_PAD + 6
+    return bars
+
+
+def lifecycle_svg(skills: list[dict[str, Any]], theme: str = "light") -> str:
+    """Animated swimlane of the program milestones: a marker sweeps the timeline and each
+    skill lights up when the program reaches it. Reduced motion shows the final frame."""
+    from pharmaskills.skilltools.registry import MILESTONES
+
+    c = LC_THEMES[theme]
+    bars = lifecycle_layout(skills)
+    lanes: dict[str, tuple[float, float]] = {}
+    for bar in bars.values():
+        lanes[bar["lane"]] = (bar["lane_y"], bar["lane_h"])
+    bottom = max(y + h for y, h in lanes.values())
+    h = bottom + 44
+    right = milestone_x(len(MILESTONES))
+    total = LC_SWEEP + LC_HOLD + 1.0
+    nav = next((s["id"] for s in skills if s["stage"] == "all"), "lifecycle-navigator")
+    counts = ", ".join(
+        f"{label.lower()} {sum(1 for s in skills if s['stage'] == key)}"
+        for key, label in SVG_STAGES
+    )
+
+    def pct(t: float) -> str:
+        return f"{t / total * 100:.3f}%"
+
+    def lit_at(x: float) -> float:
+        return 0.5 + (x - LC_X0) / (right - LC_X0) * LC_SWEEP
+
+    font = "Helvetica, Arial, sans-serif"
+    mono = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    css = [
+        f".lc-m{{animation:lc-m {total:.2f}s linear infinite;opacity:0}}",
+        f"@keyframes lc-m{{0%{{opacity:1;transform:translateX(0)}}"
+        f"{pct(0.5)}{{opacity:1;transform:translateX(0)}}"
+        f"{pct(0.5 + LC_SWEEP)}{{opacity:1;transform:translateX({right - LC_X0}px)}}"
+        f"{pct(0.5 + LC_SWEEP + 0.6)},100%{{opacity:0;transform:translateX({right - LC_X0}px)}}}}",
     ]
-    for i, (key, label) in enumerate(SVG_STAGES):
-        col, row = i % 3, i // 3
-        x = left + col * (card_w + gap)
-        y = top + row * (card_h + gap)
-        names = [s["id"] for s in sorted(skills, key=lambda k: k["id"]) if s["stage"] == key]
-        out.append(
-            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="8" fill="#f3f6fb" '
-            'stroke="#1b365d" stroke-width="1.5"/>'
+    out: list[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {LC_W} {h}" width="100%" '
+        f'role="img" aria-labelledby="lc-title lc-desc" font-family="{font}">',
+        '<title id="lc-title">PharmaSkills across the drug development lifecycle</title>',
+        f'<desc id="lc-desc">Timeline from target to post-market: '
+        f"{', '.join(MILESTONE_LABEL[m] for m in MILESTONES)}. {len(skills)} skills in nine "
+        f"lanes ({counts}); each skill is a bar over the milestones it covers, and safety, "
+        f"quality, CMC and regulatory work run alongside development. {nav} routes a program "
+        "to the skills for its next milestones.</desc>",
+        "<style>CSS</style>",
+        f'<rect width="{LC_W}" height="{h}" fill="{c["bg"]}"/>',
+        f'<rect x="20" y="14" width="{LC_W - 40}" height="50" rx="8" fill="{c["nav"]}"/>',
+        f'<text x="{LC_W / 2}" y="36" text-anchor="middle" font-size="16" font-weight="700" '
+        f'fill="{c["nav_text"]}">{nav}</text>',
+        f'<text x="{LC_W / 2}" y="55" text-anchor="middle" font-size="13" '
+        f'fill="{c["nav_text"]}" opacity="0.85">finds where your program is, lists the next '
+        "milestones and routes each step to a skill</text>",
+    ]
+    # Milestone chevrons along the top, lit as the marker passes.
+    for i, m in enumerate(MILESTONES):
+        x, y0, w, hh = milestone_x(i), 80, LC_COL - 2, 34
+        tip = 10
+        pts = (f"{x},{y0} {x + w - tip},{y0} {x + w},{y0 + hh / 2} {x + w - tip},{y0 + hh} "
+               f"{x},{y0 + hh}" + ("" if i == 0 else f" {x + tip},{y0 + hh / 2}"))
+        t = lit_at(x)
+        css.append(f".lc-h{i}{{animation:lc-h{i} {total:.2f}s linear infinite}}")
+        css.append(
+            f"@keyframes lc-h{i}{{0%,{pct(t)}{{opacity:.35}}{pct(t + 0.3)},100%{{opacity:1}}}}"
+        )
+        out.append(f'<g class="lc-h{i}"><polygon points="{pts}" fill="{c["chev"]}"/>'
+                   f'<text x="{x + w / 2 + (0 if i == 0 else 4)}" y="{y0 + 22}" '
+                   f'text-anchor="middle" font-size="12.5" font-weight="700" '
+                   f'fill="{c["chev_text"]}">{MILESTONE_LABEL[m]}</text></g>')
+    # Lanes with their stage label and a light column grid.
+    for key, label in SVG_STAGES:
+        if key not in lanes:
+            continue
+        ly, lh = lanes[key]
+        n = sum(1 for s in skills if s["stage"] == key)
+        out.append(f'<rect x="20" y="{ly}" width="{LC_W - 40}" height="{lh}" rx="6" '
+                   f'fill="{c["lane"]}"/>')
+        out.append(f'<text x="32" y="{ly + lh / 2 + 5}" font-size="13.5" font-weight="700" '
+                   f'fill="{c["title"]}">{label} <tspan font-weight="400" '
+                   f'fill="{c["muted"]}">({n})</tspan></text>')
+    for i in range(1, len(MILESTONES)):
+        x = milestone_x(i) - 2
+        out.append(f'<path d="M{x} {LC_TOP}V{bottom}" stroke="{c["grid"]}" stroke-width="1" '
+                   'stroke-dasharray="3 4"/>')
+    for n, (sid, bar) in enumerate(sorted(bars.items(), key=lambda kv: (kv[1]["y"], kv[1]["x"]))):
+        t = lit_at(bar["x"])
+        css.append(f".lc-b{n}{{animation:lc-b{n} {total:.2f}s linear infinite}}")
+        css.append(
+            f"@keyframes lc-b{n}{{0%,{pct(t)}{{opacity:.18}}{pct(t + 0.35)},100%{{opacity:1}}}}"
         )
         out.append(
-            f'<text x="{x + 16}" y="{y + 30}" font-size="16" font-weight="700" fill="#1b365d">'
-            f"{i + 1}. {label} ({len(names)})</text>"
+            f'<g class="lc-b{n}"><rect x="{bar["x"]:.1f}" y="{bar["y"]}" width="{bar["w"]:.1f}" '
+            f'height="{LC_BAR}" rx="4" fill="{c["bar"]}" stroke="{c["bar_stroke"]}"/>'
+            f'<text x="{bar["x"] + 8:.1f}" y="{bar["y"] + 12.5}" font-size="11.5" '
+            f'font-family="{mono}" fill="{c["text"]}">{sid}</text></g>'
         )
-        for j, n in enumerate(names):
-            out.append(
-                f'<text x="{x + 16}" y="{y + 56 + j * 18}" font-size="13" '
-                f'font-family="Menlo, Consolas, monospace" fill="#1a1a1a">{n}</text>'
-            )
-        if col < 2:
-            ax = x + card_w + 2
-            ay = y + card_h / 2
-            out.append(
-                f'<path d="M{ax} {ay} l{gap - 6} 0" stroke="#1b365d" stroke-width="2" fill="none"/>'
-            )
+    # The program marker sweeping from target to post-market.
+    out.append(f'<g class="lc-m"><path d="M{LC_X0} 76V{bottom}" stroke="{c["marker"]}" '
+               f'stroke-width="2.5"/><circle cx="{LC_X0}" cy="76" r="6" fill="{c["marker"]}"/></g>')
+    out.append(f'<text x="{LC_W / 2}" y="{bottom + 28}" text-anchor="middle" font-size="13" '
+               f'fill="{c["muted"]}">Each bar is a skill over the milestones it covers. Skills '
+               "call tested tools and checkers; every output is a draft for qualified "
+               "review.</text>")
+    css.append("@media (prefers-reduced-motion:reduce){*{animation:none!important}}")
     out.append("</svg>")
-    return "\n".join(out) + "\n"
+    return "\n".join(out).replace("<style>CSS</style>", f"<style>{''.join(css)}</style>") + "\n"
 
 
 ECO_THEMES = {
@@ -866,8 +992,8 @@ def generate(root: Path, out_docs: Path, readmes: bool = False) -> dict[str, Any
     bench = load_bench(root)
     (out_docs / "benchmarks.md").write_text(benchmarks_page(bench, skills))
     (out_docs / "assets").mkdir(parents=True, exist_ok=True)
-    svg = lifecycle_svg(skills)
-    (out_docs / "assets" / "lifecycle.svg").write_text(svg)
+    for theme in LC_THEMES:
+        (out_docs / "assets" / f"lifecycle-{theme}.svg").write_text(lifecycle_svg(skills, theme))
     for theme in ECO_THEMES:
         (out_docs / "assets" / f"ecosystem-{theme}.svg").write_text(
             ecosystem_svg(theme, len(skills), len(leaves), len(specs))
@@ -876,7 +1002,14 @@ def generate(root: Path, out_docs: Path, readmes: bool = False) -> dict[str, Any
         update_readmes(root, skills, bench)
         lc = root / "docs" / "lifecycle.md"
         if lc.is_file():
-            block = '<div class="lifecycle-map">\n' + svg + "</div>"
+            block = (
+                '<p class="lifecycle-map"><picture>\n'
+                '<source media="(prefers-color-scheme: dark)" srcset="assets/lifecycle-dark.svg">\n'
+                '<img alt="PharmaSkills across the drug development lifecycle: skills as bars '
+                'over the milestones from target to post-market" '
+                'src="assets/lifecycle-light.svg" width="100%">\n'
+                "</picture></p>"
+            )
             lc.write_text(replace_block(lc.read_text(), SVG_BEGIN, SVG_END, block))
     return {"skills": len(skills), "leaves": leaves, "tools": len(specs), "bench": bench}
 

@@ -4,6 +4,7 @@ description: Structure a GMP deviation investigation (timeline, 5 whys, Ishikawa
 license: Apache-2.0
 metadata:
   stage: quality
+  lifecycle: [phase-1, post-market]
   tier: 2
   standards: [ICH Q9(R1), ICH Q10, EU GMP Chapter 8, EU GMP Chapter 1, 21 CFR 211.192]
   tools:

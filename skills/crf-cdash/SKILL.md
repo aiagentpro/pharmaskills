@@ -4,6 +4,7 @@ description: Derive an eCRF specification from a protocol schedule of activities
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [ind, phase-3]
   tier: 1
   standards: [CDASHIG, CDASH model, CDISC CT, SDTMIG 3.4]
   tools:

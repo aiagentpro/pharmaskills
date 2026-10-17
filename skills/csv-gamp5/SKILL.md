@@ -4,6 +4,7 @@ description: Draft a computerised system validation pack using a GAMP 5 risk-bas
 license: Apache-2.0
 metadata:
   stage: quality
+  lifecycle: [ind, post-market]
   tier: 2
   standards: [GAMP 5 second edition, 21 CFR Part 11, EU GMP Annex 11, FDA CSA guidance, FDA-EMA AI principles (Jan 2026), ICH Q9(R1)]
   tools:

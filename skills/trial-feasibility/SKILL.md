@@ -4,6 +4,7 @@ description: Assess feasibility from comparable completed trials on ClinicalTria
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [ind, phase-3]
   tier: 1
   standards: [ClinicalTrials.gov API v2, ICH E8(R1), ICH E6(R3)]
   tools:

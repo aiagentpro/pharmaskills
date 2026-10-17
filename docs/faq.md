@@ -51,7 +51,8 @@ speak MCP can use them too, but only those five have install support. See [Insta
 
 1. Create `skills/<id>/SKILL.md` with the required frontmatter (`name`, `description`,
    `license: Apache-2.0`, and `metadata` with `stage`, `tier`, `standards`, `tools`, `inputs`,
-   `outputs`, `gxp_note`, `min_pharmaskills`) and the standard sections: Purpose, When to use /
+   `outputs`, `gxp_note`, `min_pharmaskills`, and `lifecycle: [start, end]`, the program
+   milestones the skill covers, from `target` to `post-market`) and the standard sections: Purpose, When to use /
    when not to use, Inputs, Workflow, Output contract, Verification, Guardrails, References,
    Examples.
 2. Add `references/`, `templates/` and `evals/cases/*.yaml` with fixtures that are synthetic.

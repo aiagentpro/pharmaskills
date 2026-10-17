@@ -4,6 +4,7 @@ description: Turn raw EDC exports into SDTM datasets (DM, AE, CM, VS, LB, EX, TS
 license: Apache-2.0
 metadata:
   stage: clinical-data
+  lifecycle: [phase-1, filing]
   tier: 1
   standards: [SDTMIG 3.4, SDTM v2.0, CDISC CT, Define-XML 2.1, Dataset-JSON 1.1, CDISC CORE]
   tools:

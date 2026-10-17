@@ -4,6 +4,7 @@ description: Turn an email, call note or literature article into a structured ca
 license: Apache-2.0
 metadata:
   stage: safety
+  lifecycle: [phase-1, post-market]
   tier: 1
   standards: [ICH E2B(R3), ICH E2A, ICH E2D(R1), EU GVP Module VI]
   tools:
