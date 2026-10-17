@@ -166,3 +166,16 @@ def test_no_dashes_and_deterministic(
     for path in out.rglob("*"):
         if path.is_file():
             assert path.read_text() == (second / path.relative_to(out)).read_text()
+
+
+def test_lifecycle_text_stays_readable_when_scaled_into_the_readme(
+    generated: tuple[ModuleType, Path, dict],
+) -> None:
+    _, out, _ = generated
+    svg = (out / "assets" / "lifecycle-light.svg").read_text()
+    width = float(re.search(r'viewBox="0 0 ([\d.]+)', svg).group(1))  # type: ignore[union-attr]
+    scale = 1012 / width  # GitHub README column width
+    skill = re.search(r'font-size="([\d.]+)"[^>]*>sdtm-mapper<', svg)
+    stage = re.search(r'font-size="([\d.]+)"[^>]*>Clinical data <', svg)
+    assert skill and float(skill.group(1)) * scale >= 11
+    assert stage and float(stage.group(1)) * scale >= 13
