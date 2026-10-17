@@ -416,9 +416,10 @@ def headline(bench: dict[str, Any] | None) -> str:
     engine = studies[0]["engine"]
     rec_ok = all(s["record_match"] == 1.0 for s in studies)
     return (
-        f"**Raw EDC to SDTM with {errors} validation errors on two synthetic studies "
-        f"({names}).** Measured {bench['date']}: {_pct(min(s['record_match'] for s in studies))}"
-        f" record match against the gold datasets ({recs:,} records), "
+        f"**Measured proof behind the SDTM scene:** raw EDC to SDTM with {errors} validation "
+        f"errors on two synthetic studies ({names}), measured {bench['date']}. "
+        f"{_pct(min(s['record_match'] for s in studies)).capitalize()} record match against the "
+        f"gold datasets ({recs:,} records), "
         f"{'byte-identical rebuild' if ident else 'rebuild differs'}, "
         f"{secs} s or less per study, validated by the `{engine}` checks"
         f"{' (CDISC CORE was not run in this build environment)' if 'native' in engine else ''}. "

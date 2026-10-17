@@ -24,6 +24,8 @@ PharmaSkills 是一个完整的生态系统，而不只是一组技能：36 个�
 | :---: | :---: | :---: | :---: |
 | 九个生命周期阶段 | 确定性，逐字节一致 | 适用于任何 MCP 智能体 | 两个合成研究，0 个错误 |
 
+**一个引擎，覆盖每个阶段。** 下方录屏是在合成数据上的 6 次真实运行，每个生命周期阶段一次：由原始 EDC 导出构建 SDTM、化合物概况、首次人体剂量、试验样本量、安全性信号筛查以及 ICH Q3A 杂质限度。每个数字都来自经过测试的代码，而不是模型。
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">

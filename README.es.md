@@ -24,6 +24,8 @@ PharmaSkills es un ecosistema completo, no solo un conjunto de skills: 36 skills
 | :---: | :---: | :---: | :---: |
 | nueve etapas del ciclo de vida | deterministas, idénticos byte a byte | para cualquier agente MCP | 0 errores en dos estudios sintéticos |
 
+**Un motor para cada etapa.** La grabación de abajo son seis ejecuciones reales con datos sintéticos, una por etapa del ciclo de vida: SDTM a partir de exportaciones de EDC sin procesar, un perfil de compuesto, una primera dosis en humanos, un tamaño de muestra para un ensayo, un cribado de señales de seguridad y los límites de impurezas de ICH Q3A. Cada número sale de código probado, no del modelo.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">

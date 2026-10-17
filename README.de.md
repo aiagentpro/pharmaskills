@@ -24,6 +24,8 @@ PharmaSkills ist ein ganzes Ökosystem, nicht nur eine Sammlung von Skills: 36 S
 | :---: | :---: | :---: | :---: |
 | neun Lebenszyklus-Phasen | deterministisch, bytegleich | für jeden MCP-Agenten | 0 Fehler in zwei synthetischen Studien |
 
+**Eine Engine für jede Phase.** Die Aufzeichnung unten zeigt sechs echte Läufe mit synthetischen Daten, einen pro Lebenszyklus-Phase: SDTM aus Roh-EDC-Exporten, ein Substanzprofil, eine Erstdosis am Menschen, eine Fallzahl für eine Studie, ein Sicherheitssignal-Screening und Grenzwerte für Verunreinigungen nach ICH Q3A. Jede Zahl stammt aus getestetem Code, nicht vom Modell.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">

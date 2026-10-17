@@ -146,3 +146,34 @@ def test_translated_readmes_show_the_demo_with_a_translated_description(lang: st
     assert 'srcset="docs/assets/demo-dark.svg"' in hero
     alt = re.search(r'<img alt="([^"]+)" src="docs/assets/demo-light.svg"', hero)
     assert alt and "Terminal recording" not in alt.group(1)
+
+
+NUMBER_WORDS = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+
+
+def _caption_before_demo(text: str) -> str:
+    before = text.split('<source media="(prefers-color-scheme: dark)" '
+                        'srcset="docs/assets/demo-dark.svg">', 1)[0]
+    block = before.rsplit("<p align=\"center\">", 1)[0].rstrip()
+    return block.rsplit("\n\n", 1)[-1]
+
+
+def test_english_caption_above_the_demo_matches_the_scenes(gen_demo) -> None:  # type: ignore[no-untyped-def]
+    caption = _caption_before_demo((ROOT / "README.md").read_text(encoding="utf-8"))
+    assert caption.startswith("**"), caption
+    assert f"{NUMBER_WORDS[len(gen_demo.SCENES)]} real runs" in caption, caption
+    assert "synthetic data" in caption
+
+
+@pytest.mark.parametrize("lang", TRANSLATIONS)
+def test_translated_readmes_caption_the_demo(lang: str) -> None:
+    caption = _caption_before_demo((ROOT / f"README.{lang}.md").read_text(encoding="utf-8"))
+    assert caption.startswith("**") and "pharmaskills setup" not in caption, caption
+    assert "SDTM" in caption and "ICH Q3A" in caption, caption
+
+
+def test_measured_result_below_the_demo_says_what_it_backs() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    after = readme.split('src="docs/assets/demo-light.svg"', 1)[1].split("```bash", 1)[0]
+    assert "<!-- BEGIN HEADLINE" in after
+    assert "**Measured proof behind the SDTM scene:" in after
