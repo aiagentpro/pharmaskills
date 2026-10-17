@@ -1,5 +1,5 @@
 site_name: PharmaSkills
-site_description: Pharma skills for AI agents. Skills, tested tools and live data across the drug development lifecycle.
+site_description: The tested engine for AI agents in pharma. Skills, an MCP server, live data connectors and checkers across the drug development lifecycle.
 site_url: https://aiagentpro.github.io/pharmaskills/
 repo_url: https://github.com/aiagentpro/pharmaskills
 repo_name: aiagentpro/pharmaskills

@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**面向 AI 智能体的技能、经过测试的工具和实时数据，覆盖药物研发全生命周期。**
+**面向制药行业 AI 智能体的、经过测试的引擎。**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,13 @@ PharmaSkills 是一个完整的生态系统，而不只是一组技能：36 个�
 | 36 个技能 | 104 个 CLI 命令 | 115 个 MCP 工具 | 18,771 条 SDTM 记录，100% 一致 |
 | :---: | :---: | :---: | :---: |
 | 九个生命周期阶段 | 确定性，逐字节一致 | 适用于任何 MCP 智能体 | 两个合成研究，0 个错误 |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="合成数据终端录屏：pharmaskills sdtm run 为研究 PSK-001 构建 SDTM，验证错误为 0；随后 pharmaskills bench sdtm 显示两项合成研究均为 0 错误、规格与记录 100% 匹配，且重建结果逐字节一致" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # 为找到的每个智能体安装工具、36 个技能和 MCP 服务器

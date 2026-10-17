@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**AI 에이전트를 위한 스킬, 테스트된 도구, 실시간 데이터. 의약품 개발 전 주기를 다룹니다.**
+**제약 분야 AI 에이전트를 위한 테스트된 엔진.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,13 @@ PharmaSkills는 스킬 모음이 아니라 하나의 생태계입니다. 의약�
 | 36개 스킬 | 104개 CLI 명령 | 115개 MCP 도구 | 18,771건 SDTM 레코드, 100% 일치 |
 | :---: | :---: | :---: | :---: |
 | 9개 생애주기 단계 | 결정론적, 바이트 단위 동일 | 모든 MCP 에이전트용 | 합성 시험 2건에서 오류 0 |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="합성 데이터 터미널 기록: pharmaskills sdtm run이 시험 PSK-001의 SDTM을 검증 오류 0건으로 생성하고, 이어서 pharmaskills bench sdtm이 두 합성 시험 모두에서 오류 0건, 사양 및 레코드 100% 일치, 바이트 단위로 동일한 재빌드를 보여 줍니다" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # 발견된 모든 에이전트에 도구, 36개 스킬, MCP 서버를 설치

@@ -1,4 +1,4 @@
-.PHONY: install test cov lint lint-skills dash license-guard eval bench docs package check clean
+.PHONY: install test cov lint lint-skills dash license-guard eval bench docs demo package check clean
 
 UV ?= uv
 
@@ -37,6 +37,10 @@ bench:
 docs:
 	$(UV) run python scripts/gen_docs.py
 	$(UV) run mkdocs build --strict
+
+# Rerecord the README terminal demo from a real run (timings change, so not part of docs)
+demo:
+	$(UV) run python scripts/gen_demo.py
 
 package:
 	$(UV) build

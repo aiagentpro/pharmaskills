@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1026 364" width="100%" role="img" aria-labelledby="demo-title demo-desc">
+<title id="demo-title">PharmaSkills terminal demo</title>
+<desc id="demo-desc">Recorded run on synthetic data: pharmaskills sdtm run PSK-001 --spec PSK-001/gold/spec.yaml --ct-file ct.txt; then pharmaskills bench sdtm --ct-file ct.txt. Results: PSK-001: OK in 1.07s validation: pharmaskills-native 0.6.2 errors=0 warnings=2; build errors=0 PSK-001: errors=0 spec=100.0% records=100.0% 0.76s identical=True (pharmaskills-native 0.6.2) PSK-002: errors=0 spec=100.0% records=100.0% 0.54s identical=True (pharmaskills-native 0.6.2)</desc>
+<style>text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:14px;fill:#e6edf3;white-space:pre}.muted{fill:#8b949e}.prompt{fill:#5eead4;font-weight:700}.ok{fill:#3fb950;font-weight:700}.all{animation:all 13.42s linear infinite}@keyframes all{0%,95.529%{opacity:1}100%{opacity:0}}.l0{animation:l0 13.42s step-end infinite}@keyframes l0{0%{opacity:0}2.981%{opacity:1}}.l1{animation:l1 13.42s step-end infinite}@keyframes l1{0%{opacity:0}4.844%{opacity:1}}.c1{transform:translateX(1026px);animation:c1 13.42s linear infinite}@keyframes c1{0%{transform:translateX(0)}4.844%{transform:translateX(0);animation-timing-function:steps(76,end)}21.833%{transform:translateX(640.68px);animation-timing-function:step-end}24.069%,100%{transform:translateX(1026px)}}.l2{animation:l2 13.42s step-end infinite}@keyframes l2{0%{opacity:0}25.559%{opacity:1}}.l3{animation:l3 13.42s step-end infinite}@keyframes l3{0%{opacity:0}26.751%{opacity:1}}.l4{animation:l4 13.42s step-end infinite}@keyframes l4{0%{opacity:0}27.943%{opacity:1}}.l5{animation:l5 13.42s step-end infinite}@keyframes l5{0%{opacity:0}29.136%{opacity:1}}.l6{animation:l6 13.42s step-end infinite}@keyframes l6{0%{opacity:0}30.328%{opacity:1}}.l7{animation:l7 13.42s step-end infinite}@keyframes l7{0%{opacity:0}31.520%{opacity:1}}.l8{animation:l8 13.42s step-end infinite}@keyframes l8{0%{opacity:0}40.164%{opacity:1}}.l9{animation:l9 13.42s step-end infinite}@keyframes l9{0%{opacity:0}42.027%{opacity:1}}.c9{transform:translateX(1026px);animation:c9 13.42s linear infinite}@keyframes c9{0%{transform:translateX(0)}42.027%{transform:translateX(0);animation-timing-function:steps(40,end)}50.969%{transform:translateX(337.2px);animation-timing-function:step-end}53.204%,100%{transform:translateX(1026px)}}.l10{animation:l10 13.42s step-end infinite}@keyframes l10{0%{opacity:0}54.694%{opacity:1}}.l11{animation:l11 13.42s step-end infinite}@keyframes l11{0%{opacity:0}55.887%{opacity:1}}.l12{animation:l12 13.42s step-end infinite}@keyframes l12{0%{opacity:0}57.079%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="demo-clip"><rect width="1026" height="364" rx="10"/></clipPath></defs>
+<g clip-path="url(#demo-clip)">
+<rect width="1026" height="364" fill="#0d1117"/>
+<rect width="1026" height="36" fill="#161b22"/>
+<circle cx="20" cy="18.0" r="6" fill="#ff5f57"/>
+<circle cx="40" cy="18.0" r="6" fill="#febc2e"/>
+<circle cx="60" cy="18.0" r="6" fill="#28c840"/>
+<text x="513.0" y="23.0" text-anchor="middle" class="muted" style="font-size:13px">pharmaskills: raw EDC to SDTM, synthetic data</text>
+<g class="all">
+<g class="l0"><text x="24" y="68"><tspan class="muted"># 1. Raw EDC exports to SDTM datasets, Define-XML and a validation report</tspan></text></g>
+<g class="l1"><text x="24" y="90"><tspan class="prompt">$ </tspan>pharmaskills sdtm run PSK-001 --spec PSK-001/gold/spec.yaml --ct-file ct.txt</text><g class="c1"><rect x="40.86" y="76" width="1026" height="22" fill="#0d1117"/><rect x="40.86" y="77" width="8.43" height="18" fill="#5eead4"/></g></g>
+<g class="l2"><text x="24" y="112">PSK-001: <tspan class="ok">OK</tspan> in 1.07s</text></g>
+<g class="l3"><text x="24" y="134">datasets: {'AE': 168, 'CM': 159, 'DM': 138, 'EX': 467, 'LB': 5913, 'SUPPAE': 9, 'SUPPDM': 120, 'TS': 16, 'VS': 3420}</text></g>
+<g class="l4"><text x="24" y="156">validation: pharmaskills-native 0.6.2 <tspan class="ok">errors=0</tspan> warnings=2; build <tspan class="ok">errors=0</tspan></text></g>
+<g class="l5"><text x="24" y="178">review queue: 0 rows; unapproved mappings: 0</text></g>
+<g class="l6"><text x="24" y="200">outputs under ./PSK-001/out</text></g>
+<g class="l7"><text x="24" y="222">report: ./PSK-001/out/run_manifest.json</text></g>
+<g class="l8"><text x="24" y="244"><tspan class="muted"># 2. Prove it: compare every record to the gold datasets, rebuild and diff</tspan></text></g>
+<g class="l9"><text x="24" y="266"><tspan class="prompt">$ </tspan>pharmaskills bench sdtm --ct-file ct.txt</text><g class="c9"><rect x="40.86" y="252" width="1026" height="22" fill="#0d1117"/><rect x="40.86" y="253" width="8.43" height="18" fill="#5eead4"/></g></g>
+<g class="l10"><text x="24" y="288">PSK-001: <tspan class="ok">errors=0</tspan> <tspan class="ok">spec=100.0%</tspan> <tspan class="ok">records=100.0%</tspan> 0.76s <tspan class="ok">identical=True</tspan> (pharmaskills-native 0.6.2)</text></g>
+<g class="l11"><text x="24" y="310">PSK-002: <tspan class="ok">errors=0</tspan> <tspan class="ok">spec=100.0%</tspan> <tspan class="ok">records=100.0%</tspan> 0.54s <tspan class="ok">identical=True</tspan> (pharmaskills-native 0.6.2)</text></g>
+<g class="l12"><text x="24" y="332">report: ./bench/results/2026-10-17/sdtm.json</text></g>
+</g></g>
+<rect x="0.5" y="0.5" width="1025" height="363" rx="10" fill="none" stroke="#30363d"/>
+</svg>

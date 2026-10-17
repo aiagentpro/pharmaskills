@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Skills, getestete Werkzeuge und Live-Daten für KI-Agenten über den gesamten Lebenszyklus der Arzneimittelentwicklung.**
+**Die getestete Engine für KI-Agenten in der Pharmaindustrie.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,13 @@ PharmaSkills ist ein ganzes Ökosystem, nicht nur eine Sammlung von Skills: 36 S
 | 36 Skills | 104 CLI-Befehle | 115 MCP-Werkzeuge | 18.771 SDTM-Datensätze, 100 % Übereinstimmung |
 | :---: | :---: | :---: | :---: |
 | neun Lebenszyklus-Phasen | deterministisch, bytegleich | für jeden MCP-Agenten | 0 Fehler in zwei synthetischen Studien |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="Terminalaufzeichnung mit synthetischen Daten: pharmaskills sdtm run erstellt SDTM für Studie PSK-001 mit 0 Validierungsfehlern, danach zeigt pharmaskills bench sdtm für beide synthetischen Studien 0 Fehler, 100 % Übereinstimmung von Spezifikation und Datensätzen und einen bytegleichen Neuaufbau" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # installiert Werkzeuge, 36 Skills und den MCP-Server in jeden gefundenen Agenten

@@ -231,3 +231,15 @@ def test_official_channels_are_listed_in_readme_and_security_policy() -> None:
 def test_readme_carries_the_mcp_registry_marker() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme
+
+
+POSITIONING = "The tested engine for AI agents in pharma."
+
+
+def test_positioning_line_leads_every_english_surface() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert f'<h3 align="center">{POSITIONING}</h3>' in readme
+    for rel in ("docs/index.md", "docs/assets/social-preview.html", "mkdocs.yml"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        assert POSITIONING.rstrip(".") in text, rel
+        assert "Skills, tested tools and live data" not in text, rel
