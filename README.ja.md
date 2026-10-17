@@ -27,7 +27,7 @@ PharmaSkills はスキル集ではなく、エコシステム全体です。医�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
-    <img alt="合成データでのターミナル記録: pharmaskills sdtm run が試験 PSK-001 の SDTM をバリデーションエラー 0 件で作成し、続いて pharmaskills bench sdtm が 2 つの合成試験の両方でエラー 0 件、仕様とレコードの一致率 100%、バイト単位で同一の再構築を示します" src="docs/assets/demo-light.svg" width="100%">
+    <img alt="合成データでのターミナル記録。ライフサイクルの段階ごとに 1 シーン: pharmaskills sdtm run と bench sdtm がバリデーションエラー 0 件、レコード一致率 100% で SDTM を作成。chem profile が化合物を Lipinski と Veber の基準で評価。stats hed がヒト初回投与量を算出。stats sample-size が 1 群 64 例を返す。stats disproportionality が PRR、ROR、IC を注意書き付きで算出。cmc impurity-thresholds が ICH Q3A の閾値を示します" src="docs/assets/demo-light.svg" width="100%">
   </picture>
 </p>
 

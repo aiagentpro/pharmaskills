@@ -48,7 +48,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
-    <img alt="Terminal recording on synthetic data: pharmaskills sdtm run builds SDTM for study PSK-001 with 0 validation errors, then pharmaskills bench sdtm shows 0 errors, 100% spec and record match and a byte-identical rebuild for both synthetic studies" src="docs/assets/demo-light.svg" width="100%">
+    <img alt="Terminal recording on synthetic data, one scene per lifecycle stage: pharmaskills sdtm run and bench sdtm build SDTM with 0 validation errors and a 100% record match; chem profile checks a compound against Lipinski and Veber; stats hed gives a first-in-human dose; stats sample-size returns 64 per arm; stats disproportionality gives PRR, ROR and IC with its own caveats; cmc impurity-thresholds gives the ICH Q3A limits" src="docs/assets/demo-light.svg" width="100%">
   </picture>
 </p>
 

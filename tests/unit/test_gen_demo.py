@@ -26,12 +26,26 @@ def gen_demo():  # type: ignore[no-untyped-def]
 
 
 SESSION = [
-    ("comment", "# 1. Raw EDC to SDTM"),
-    ("command", "pharmaskills sdtm run PSK-001"),
-    ("output", "PSK-001: OK in 1.02s"),
-    ("output", "validation: errors=0 warnings=2 <&>"),
-    ("command", "pharmaskills bench sdtm"),
-    ("output", "PSK-001: errors=0 spec=100.0% records=100.0% 0.83s identical=True"),
+    {
+        "stage": "Clinical data",
+        "lines": [
+            ("comment", "# Clinical data: raw EDC to SDTM"),
+            ("command", "pharmaskills sdtm run PSK-001"),
+            ("output", "PSK-001: OK in 1.02s"),
+            ("output", "validation: errors=0 warnings=2 <&>"),
+            ("skip", "... 3 more lines"),
+            ("command", "pharmaskills bench sdtm"),
+            ("output", "PSK-001: errors=0 spec=100.0% records=100.0% 0.83s identical=True"),
+        ],
+    },
+    {
+        "stage": "Clinical",
+        "lines": [
+            ("comment", "# Clinical: sample size"),
+            ("command", "pharmaskills stats sample-size --design two-means"),
+            ("output", "two-means: n per group 64 / 64 (total 128)"),
+        ],
+    },
 ]
 
 
@@ -43,26 +57,48 @@ def test_render_is_valid_accessible_svg_with_every_line(gen_demo, theme: str) ->
     ns = "{http://www.w3.org/2000/svg}"
     assert root.find(f"{ns}title") is not None and root.find(f"{ns}desc") is not None
     text = "".join(root.itertext())
-    for _kind, line in SESSION:
-        assert line in text, line
+    for scene in SESSION:
+        assert scene["stage"] in text
+        for _kind, line in scene["lines"]:
+            assert line in text, line
 
 
-def test_render_shows_the_final_frame_without_animation(gen_demo) -> None:  # type: ignore[no-untyped-def]
+def _base_css(svg: str) -> str:
+    css = re.search(r"<style>(.*)</style>", svg, re.S).group(1)  # type: ignore[union-attr]
+    return re.sub(r"@keyframes[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}", "", css).replace(" ", "")
+
+
+def test_without_animation_the_first_scene_shows_and_later_scenes_hide(gen_demo) -> None:  # type: ignore[no-untyped-def]
     svg = gen_demo.render_svg(SESSION, "light")
     assert "prefers-reduced-motion" in svg
-    # Base styles leave every line visible; only keyframes hide them.
-    base = re.sub(r"@keyframes[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}", "", svg)
-    assert "opacity:0" not in base.replace(" ", "")
+    base = _base_css(svg)
+    assert re.search(r"\.s1\{[^}]*opacity:0", base)
+    assert not re.search(r"\.s0\{[^}]*opacity:0", base)
+    assert not re.search(r"\.l\d+\{[^}]*opacity:0", base)
 
 
 def test_render_highlights_passing_results(gen_demo) -> None:  # type: ignore[no-untyped-def]
     svg = gen_demo.render_svg(SESSION, "dark")
-    for token in ("errors=0", "records=100.0%", "identical=True"):
+    for token in ("errors=0", "records=100.0%", "identical=True", "n per group 64 / 64"):
         assert re.search(rf'<tspan class="ok">{re.escape(token)}</tspan>', svg), token
 
 
 def test_render_is_deterministic(gen_demo) -> None:  # type: ignore[no-untyped-def]
     assert gen_demo.render_svg(SESSION, "light") == gen_demo.render_svg(SESSION, "light")
+
+
+def test_keep_marks_every_omitted_run_of_lines(gen_demo) -> None:  # type: ignore[no-untyped-def]
+    lines = ["a", "b", "c", "d", "e", "f"]
+    assert gen_demo.keep(lines, None) == [("output", x) for x in lines]
+    assert gen_demo.keep(lines, [0, 1, 3]) == [
+        ("output", "a"), ("output", "b"), ("skip", "... 1 more line"),
+        ("output", "d"), ("skip", "... 2 more lines"),
+    ]
+
+
+def test_keep_refuses_a_line_too_wide_for_the_terminal(gen_demo) -> None:  # type: ignore[no-untyped-def]
+    with pytest.raises(ValueError, match="too wide"):
+        gen_demo.keep(["x" * (gen_demo.MAX_COLS + 1)], None)
 
 
 def test_sanitize_replaces_the_temporary_directory(gen_demo, tmp_path: Path) -> None:  # type: ignore[no-untyped-def]
@@ -87,6 +123,8 @@ def test_committed_demo_matches_the_renderer(gen_demo) -> None:  # type: ignore[
         svg = (ROOT / "docs" / "assets" / f"demo-{theme}.svg").read_text(encoding="utf-8")
         ET.fromstring(svg)
         assert "errors=0" in svg and "identical=True" in svg
+        for stage in ("Clinical data", "Discovery", "Preclinical", "Clinical", "Safety", "CMC"):
+            assert f">{stage}<" in svg, stage
         assert "\u2014" not in svg and "\u2013" not in svg
 
 

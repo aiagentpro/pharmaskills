@@ -27,7 +27,7 @@ PharmaSkills 是一个完整的生态系统，而不只是一组技能：36 个�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
-    <img alt="合成数据终端录屏：pharmaskills sdtm run 为研究 PSK-001 构建 SDTM，验证错误为 0；随后 pharmaskills bench sdtm 显示两项合成研究均为 0 错误、规格与记录 100% 匹配，且重建结果逐字节一致" src="docs/assets/demo-light.svg" width="100%">
+    <img alt="合成数据终端录屏，每个生命周期阶段一个场景：pharmaskills sdtm run 和 bench sdtm 构建 SDTM，验证错误为 0、记录 100% 匹配；chem profile 按 Lipinski 和 Veber 规则评估化合物；stats hed 计算首次人体剂量；stats sample-size 给出每组 64 例；stats disproportionality 给出 PRR、ROR 和 IC 并附带自身的注意事项；cmc impurity-thresholds 给出 ICH Q3A 限度" src="docs/assets/demo-light.svg" width="100%">
   </picture>
 </p>
 
