@@ -137,7 +137,7 @@ jobs:
           body = pick.split("\n", 1)[1].strip() if pick else ""
           open("release-notes.md", "w", encoding="utf-8").write(body or f"Release {version}")
           PY
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           body_path: release-notes.md
           prerelease: ${{ contains(github.ref_name, '-') }}
