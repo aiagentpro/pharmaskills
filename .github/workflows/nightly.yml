@@ -7,7 +7,7 @@ jobs:
   model-evals:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v5
       - run: uv sync --extra dev --python 3.12
       - name: Model-backed evals (cost-capped by [eval] cost_cap_usd)
