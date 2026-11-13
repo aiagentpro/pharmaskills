@@ -68,7 +68,8 @@ first and call it from the skill; see the extension points in the repository's
 
 ## Is the package published?
 
-Not yet. See the pre-release note on [Install](install.md).
+Yes. Version 1.0 is on PyPI, npm and `ghcr.io/aiagentpro/pharmaskills`. See
+[Install](install.md).
 
 ## Who is it for?
 

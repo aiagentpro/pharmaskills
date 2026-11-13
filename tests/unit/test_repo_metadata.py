@@ -74,10 +74,25 @@ def test_pyproject_urls_and_docs_site_agree() -> None:
 def test_version_is_stable_and_no_surface_says_pre_release() -> None:
     major = int(_meta.VERSION.split(".")[0])
     assert major >= 1 and re.fullmatch(r"\d+\.\d+\.\d+", _meta.VERSION)
-    surfaces = [*READMES, "docs/index.md", "docs/install.md", "docs/faq.md", "SECURITY.md"]
+    history = {"DECISIONS.md", "PROGRESS.md"}
+    docs = [
+        p.relative_to(ROOT).as_posix()
+        for p in sorted((ROOT / "docs").rglob("*.md"))
+        if p.name not in history
+    ]
+    surfaces = [*READMES, *docs, "SECURITY.md"]
+    stale_phrases = (
+        "pre-1.0",
+        "pre--1.0",
+        "pre 1.0",
+        "0.6.x",
+        "pre-release",
+        "not yet published",
+        "once the owner publishes",
+    )
     for rel in surfaces:
         text = (ROOT / rel).read_text(encoding="utf-8").lower()
-        for stale in ("pre-1.0", "pre--1.0", "pre 1.0", "0.6.x"):
+        for stale in stale_phrases:
             assert stale not in text, f"{rel} still says {stale!r}"
 
 

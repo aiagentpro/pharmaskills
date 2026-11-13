@@ -191,10 +191,12 @@ def check_prerelease_text(rep: Report, version: str) -> None:
     if version.startswith(("0.", "1.0.0rc", "1.0.0a", "1.0.0b")):
         rep.add("INFO", "pre-release version", "pre-release notes may stay in the README")
         return
+    pages = [ROOT / "README.md", *sorted((ROOT / "docs").rglob("*.md"))]
     hits = [
-        p
-        for p in ("README.md", "docs/index.md", "docs/install.md")
-        if re.search(r"not yet published|pre-release", (ROOT / p).read_text(encoding="utf-8"), re.I)
+        p.relative_to(ROOT).as_posix()
+        for p in pages
+        if p.name not in {"DECISIONS.md", "PROGRESS.md"}
+        and re.search(r"not yet published|pre-release", p.read_text(encoding="utf-8"), re.I)
     ]
     rep.add(
         "WARN" if hits else "PASS", "pre-release notes removed for a final release", ", ".join(hits)

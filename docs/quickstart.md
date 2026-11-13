@@ -1,20 +1,18 @@
 # Quickstart
 
-!!! warning "Pre-release"
-    The package is not yet published. The commands below assume a clone of the repository and
-    [uv](https://docs.astral.sh/uv/). Once the owner publishes v1.0.0, replace `uv run
-    pharmaskills` with `pharmaskills` after `uv tool install pharmaskills`
-    (see [Install](install.md)).
+Needs [uv](https://docs.astral.sh/uv/). Steps 1 to 3 use the published package; step 4 uses the
+synthetic studies in the repository.
 
-## 1. Get the code and check the environment
+## 1. Install and check the environment
 
 ```bash
-git clone https://github.com/aiagentpro/pharmaskills
-cd pharmaskills
-uv sync --extra dev
-uv run pharmaskills doctor
-uv run pharmaskills skills list
+uv tool install pharmaskills
+pharmaskills doctor
+pharmaskills skills list
 ```
+
+`pipx install pharmaskills`, `npx pharmaskills` and the Docker image work too; see
+[Install](install.md).
 
 `doctor` reports Python, the CDISC CORE engine, the controlled terminology cache, network access
 and which agents are detected on the machine. A `WARN` for the terminology cache or network does
@@ -23,7 +21,7 @@ not stop anything that works offline.
 ## 2. Install the skills into your agent
 
 ```bash
-uv run pharmaskills skills install --agent claude-code
+pharmaskills skills install --agent claude-code
 ```
 
 Agents: `claude-code`, `codex`, `cursor`, `gemini-cli`, `opencode`. Add `--skill sdtm-mapper` to
@@ -35,7 +33,7 @@ that is clearly marked unverified; see [Install](install.md).
 Sample size for a two-arm trial, difference 0.5 SD, 90 percent power, 5 percent two-sided alpha:
 
 ```bash
-uv run pharmaskills stats sample-size --design two-means --delta 0.5 --sd 1 --power 0.9 --alpha 0.05
+pharmaskills stats sample-size --design two-means --delta 0.5 --sd 1 --power 0.9 --alpha 0.05
 ```
 
 The committed example output reports 86 per arm (172 in total). Every tool command accepts
@@ -44,7 +42,9 @@ The committed example output reports 86 per arm (172 in total). Every tool comma
 ## 4. Run the SDTM mapper on a synthetic study
 
 ```bash
-uv run pharmaskills sdtm run synthetic/studies/PSK-001 \
+git clone https://github.com/aiagentpro/pharmaskills
+cd pharmaskills
+pharmaskills sdtm run synthetic/studies/PSK-001 \
   --spec synthetic/studies/PSK-001/gold/spec.yaml \
   --ct-file tests/fixtures/ct/sdtm_terminology_subset.txt --no-model
 ```
