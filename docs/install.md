@@ -1,9 +1,8 @@
 # Install
 
-!!! warning "Status: pre-release"
-    The tools package `pharmaskills` is on PyPI. npm, GHCR and the plugin marketplace are
-    not published yet; channels that use them in the table below are planned for v1.0.0. You can
-    also install [from source](#from-source-works-today).
+PharmaSkills 1.0 is published on PyPI (`pharmaskills`), npm (`pharmaskills`, a launcher for the
+Python package) and GHCR (`ghcr.io/aiagentpro/pharmaskills`). You can also install
+[from source](#from-source).
 
 ## One command
 
@@ -33,7 +32,7 @@ There are two parts. They are versioned together.
 - The **tools package** (`pharmaskills`): the CLI, the deterministic checkers and the MCP
   server that skills call.
 
-## Channels (planned for v1.0.0)
+## Channels
 
 | Channel | Command |
 | --- | --- |
@@ -59,7 +58,7 @@ There are two parts. They are versioned together.
 only). The MCP client config formats for Codex (project scope) and OpenCode are flagged in the
 project notes for verification against the current client documentation.
 
-## From source (works today)
+## From source
 
 ```bash
 git clone https://github.com/aiagentpro/pharmaskills

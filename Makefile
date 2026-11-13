@@ -31,8 +31,12 @@ MODE ?= deterministic
 eval:
 	$(UV) run pharmaskills eval run $(if $(SKILL),--skill $(SKILL),) --mode $(MODE)
 
+# make bench -> measured SDTM, tool accuracy and safety results in bench/results/<today>/
+BENCH_DIR ?= bench/results/$(shell date +%Y-%m-%d)
 bench:
-	$(UV) run pharmaskills bench run
+	$(UV) run pharmaskills bench sdtm --ct-file tests/fixtures/ct/sdtm_terminology_subset.txt --out $(BENCH_DIR)/sdtm.json
+	$(UV) run pharmaskills bench tools --out $(BENCH_DIR)/tools.json
+	$(UV) run pharmaskills bench safety --out $(BENCH_DIR)/safety.json
 
 docs:
 	$(UV) run python scripts/gen_docs.py

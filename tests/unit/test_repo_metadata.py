@@ -66,7 +66,28 @@ def test_pyproject_urls_and_docs_site_agree() -> None:
     assert urls["Changelog"].startswith(REPO_URL)
     mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     assert f"site_url: {DOCS_URL}" in mkdocs
-    assert "Development Status :: 3 - Alpha" in project["classifiers"]
+    status = [c for c in project["classifiers"] if c.startswith("Development Status ::")]
+    # D53: 1.0 is Beta, because outputs are drafts and some cited values carry "verify" flags.
+    assert status == ["Development Status :: 4 - Beta"]
+
+
+def test_version_is_stable_and_no_surface_says_pre_release() -> None:
+    major = int(_meta.VERSION.split(".")[0])
+    assert major >= 1 and re.fullmatch(r"\d+\.\d+\.\d+", _meta.VERSION)
+    surfaces = [*READMES, "docs/index.md", "docs/install.md", "docs/faq.md", "SECURITY.md"]
+    for rel in surfaces:
+        text = (ROOT / rel).read_text(encoding="utf-8").lower()
+        for stale in ("pre-1.0", "pre--1.0", "pre 1.0", "0.6.x"):
+            assert stale not in text, f"{rel} still says {stale!r}"
+
+
+def test_release_workflow_does_not_publish_npm() -> None:
+    """D52: npm is published by the owner by hand; the tag publishes PyPI, GHCR and the release."""
+    wf = yaml.safe_load((ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8"))
+    jobs = wf["jobs"]
+    assert "npm" not in jobs
+    assert set(jobs["release"]["needs"]) == {"verify", "pypi", "docker"}
+    assert "npm publish" not in (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
 
 
 def test_codeowners_names_the_repository_owner() -> None:
@@ -243,3 +264,17 @@ def test_positioning_line_leads_every_english_surface() -> None:
         text = (ROOT / rel).read_text(encoding="utf-8")
         assert POSITIONING.rstrip(".") in text, rel
         assert "Skills, tested tools and live data" not in text, rel
+
+
+def test_make_bench_calls_only_real_bench_commands() -> None:
+    """`make bench` once called a `bench run` command that does not exist."""
+    import typer
+
+    from pharmaskills.cli import app
+
+    bench = typer.main.get_command(app).commands["bench"]  # type: ignore[attr-defined]
+    make = (ROOT / "Makefile").read_text(encoding="utf-8")
+    recipe = make.split("\nbench:\n", 1)[1].split("\n\n", 1)[0]
+    used = re.findall(r"pharmaskills bench (\w+)", recipe)
+    assert used and set(used) <= set(bench.commands), used
+    assert {"sdtm", "tools", "safety"} <= set(used)
