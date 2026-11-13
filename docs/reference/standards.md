@@ -11,7 +11,7 @@ Section structures that the structure checkers (`pharmaskills docs check-structu
 | [`ib`](#ib) | Investigator's brochure content | ICH E6 IB content list (project numbering) | 17 | 15 | https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf |
 | [`icf`](#icf) | Informed consent form elements (21 CFR 50.25) | 21 CFR 50.25(a) and (b) | 14 | 8 | https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50/subpart-B/section-50.25 |
 | [`ich-e3`](#ich-e3) | ICH E3 Clinical Study Report | 1995 with Q&A R1 | 83 | 74 | https://database.ich.org/sites/default/files/E3_Guideline.pdf |
-| [`ich-m11`](#ich-m11) | ICH M11 Clinical Electronic Structured Harmonised Protocol | M11 template, level-1 and level-2 headings | 51 | 45 | https://www.ich.org/page/multidisciplinary-guidelines |
+| [`ich-m11`](#ich-m11) | ICH M11 Clinical Electronic Structured Harmonised Protocol | Step 4 template (19 November 2025), level-1 and level-2 headings | 85 | 85 | https://database.ich.org/sites/default/files/ICH_Step4_M11_Final_Template_2025_1119.pdf |
 | [`ich-m4`](#ich-m4) | ICH M4 Common Technical Document | M4(R4) organisation of the CTD | 49 | 41 | https://www.ich.org/page/ctd |
 | [`pbrer`](#pbrer) | ICH E2C(R2) Periodic Benefit-Risk Evaluation Report | E2C(R2) Step 4 | 40 | 37 | https://database.ich.org/sites/default/files/E2C_R2_Guideline.pdf |
 | [`sap`](#sap) | Statistical analysis plan (ICH E9 and ICH E9(R1) topics) | E9 Step 4, E9(R1) Step 4 | 19 | 18 | https://database.ich.org/sites/default/files/E9_Guideline.pdf |
@@ -194,7 +194,7 @@ ICH E3 Clinical Study Report. Version: 1995 with Q&A R1. Citation prefix: ICH E3
 
 ## ich-m11
 
-ICH M11 Clinical Electronic Structured Harmonised Protocol. Version: M11 template, level-1 and level-2 headings. Citation prefix: ICH M11.
+ICH M11 Clinical Electronic Structured Harmonised Protocol. Version: Step 4 template (19 November 2025), level-1 and level-2 headings. Citation prefix: ICH M11.
 
 | Section | Title | Required | Citation |
 | --- | --- | --- | --- |
@@ -206,49 +206,83 @@ ICH M11 Clinical Electronic Structured Harmonised Protocol. Version: M11 templat
 | 2 | Introduction | yes | ICH M11 section 2 |
 | 2.1 | Purpose of trial | yes | ICH M11 section 2.1 |
 | 2.2 | Assessment of risks and benefits | yes | ICH M11 section 2.2 |
-| 3 | Trial objectives, endpoints and estimands | yes | ICH M11 section 3 |
-| 3.1 | Primary objective, endpoints and estimand | yes | ICH M11 section 3.1 |
-| 3.2 | Secondary objectives, endpoints and estimands | yes | ICH M11 section 3.2 |
-| 3.3 | Exploratory objectives and endpoints | no | ICH M11 section 3.3 |
+| 3 | Trial objectives and associated estimands | yes | ICH M11 section 3 |
+| 3.1 | Primary objective(s) and associated estimand(s) | yes | ICH M11 section 3.1 |
+| 3.2 | Secondary objective(s) and associated estimand(s) | yes | ICH M11 section 3.2 |
+| 3.3 | Exploratory objective(s) | yes | ICH M11 section 3.3 |
 | 4 | Trial design | yes | ICH M11 section 4 |
 | 4.1 | Description of trial design | yes | ICH M11 section 4.1 |
 | 4.2 | Rationale for trial design | yes | ICH M11 section 4.2 |
-| 4.3 | Trial stopping rules and discontinuation criteria | no | ICH M11 section 4.3 |
+| 4.3 | Trial stopping rules | yes | ICH M11 section 4.3 |
+| 4.4 | Start of trial and end of trial | yes | ICH M11 section 4.4 |
+| 4.5 | Access to trial intervention after end of trial | yes | ICH M11 section 4.5 |
 | 5 | Trial population | yes | ICH M11 section 5 |
-| 5.1 | Inclusion criteria | yes | ICH M11 section 5.1 |
-| 5.2 | Exclusion criteria | yes | ICH M11 section 5.2 |
-| 5.3 | Lifestyle considerations | no | ICH M11 section 5.3 |
-| 5.4 | Screen failures | yes | ICH M11 section 5.4 |
+| 5.1 | Description of trial population and rationale | yes | ICH M11 section 5.1 |
+| 5.2 | Inclusion criteria | yes | ICH M11 section 5.2 |
+| 5.3 | Exclusion criteria | yes | ICH M11 section 5.3 |
+| 5.4 | Contraception | yes | ICH M11 section 5.4 |
+| 5.5 | Lifestyle restrictions | yes | ICH M11 section 5.5 |
+| 5.6 | Screen failure and rescreening | yes | ICH M11 section 5.6 |
 | 6 | Trial intervention and concomitant therapy | yes | ICH M11 section 6 |
-| 6.1 | Description of trial intervention | yes | ICH M11 section 6.1 |
-| 6.2 | Preparation, handling, storage and accountability | yes | ICH M11 section 6.2 |
-| 6.3 | Measures to minimise bias: randomisation and blinding | yes | ICH M11 section 6.3 |
-| 6.4 | Intervention compliance | yes | ICH M11 section 6.4 |
-| 6.5 | Concomitant therapy | yes | ICH M11 section 6.5 |
-| 7 | Participant discontinuation of trial intervention and withdrawal from the trial | yes | ICH M11 section 7 |
-| 7.1 | Discontinuation of trial intervention | yes | ICH M11 section 7.1 |
-| 7.2 | Participant withdrawal from the trial | yes | ICH M11 section 7.2 |
-| 7.3 | Lost to follow-up | yes | ICH M11 section 7.3 |
+| 6.1 | Description of investigational trial intervention | yes | ICH M11 section 6.1 |
+| 6.2 | Rationale for investigational trial intervention dose and regimen | yes | ICH M11 section 6.2 |
+| 6.3 | Investigational trial intervention administration | yes | ICH M11 section 6.3 |
+| 6.4 | Investigational trial intervention dose modification | yes | ICH M11 section 6.4 |
+| 6.5 | Management of investigational trial intervention overdose | yes | ICH M11 section 6.5 |
+| 6.6 | Preparation, storage, handling and accountability of investigational trial intervention | yes | ICH M11 section 6.6 |
+| 6.7 | Investigational trial intervention assignment, randomisation and blinding | yes | ICH M11 section 6.7 |
+| 6.8 | Investigational trial intervention adherence | yes | ICH M11 section 6.8 |
+| 6.9 | Description of noninvestigational trial intervention | yes | ICH M11 section 6.9 |
+| 6.10 | Concomitant therapy | yes | ICH M11 section 6.10 |
+| 7 | Participant discontinuation of trial intervention and discontinuation or withdrawal from trial | yes | ICH M11 section 7 |
+| 7.1 | Discontinuation of trial intervention for individual participants | yes | ICH M11 section 7.1 |
+| 7.2 | Participant discontinuation or withdrawal from the trial | yes | ICH M11 section 7.2 |
+| 7.3 | Management of loss to follow-up | yes | ICH M11 section 7.3 |
 | 8 | Trial assessments and procedures | yes | ICH M11 section 8 |
-| 8.1 | Efficacy assessments and procedures | yes | ICH M11 section 8.1 |
-| 8.2 | Safety assessments and procedures | yes | ICH M11 section 8.2 |
-| 8.3 | Adverse events and serious adverse events | yes | ICH M11 section 8.3 |
-| 8.4 | Pharmacokinetics, pharmacodynamics and other assessments | no | ICH M11 section 8.4 |
-| 9 | Statistical considerations | yes | ICH M11 section 9 |
-| 9.1 | Statistical hypotheses | yes | ICH M11 section 9.1 |
-| 9.2 | Analysis sets | yes | ICH M11 section 9.2 |
-| 9.3 | Statistical analyses | yes | ICH M11 section 9.3 |
-| 9.4 | Sample size determination | yes | ICH M11 section 9.4 |
-| 9.5 | Interim analyses | no | ICH M11 section 9.5 |
-| 10 | Trial oversight and other general considerations | yes | ICH M11 section 10 |
-| 10.1 | Regulatory, ethical and trial oversight considerations | yes | ICH M11 section 10.1 |
-| 10.2 | Informed consent process | yes | ICH M11 section 10.2 |
-| 10.3 | Data handling and record keeping | yes | ICH M11 section 10.3 |
-| 10.4 | Quality assurance and quality control | yes | ICH M11 section 10.4 |
-| 10.5 | Publication policy | no | ICH M11 section 10.5 |
-| 11 | Appendix: supporting details | yes | ICH M11 section 11 |
-| 12 | Appendix: glossary of terms | yes | ICH M11 section 12 |
-| 13 | References | yes | ICH M11 section 13 |
+| 8.1 | Trial assessments and procedures considerations | yes | ICH M11 section 8.1 |
+| 8.2 | Screening/baseline assessments and procedures | yes | ICH M11 section 8.2 |
+| 8.3 | Efficacy assessments and procedures | yes | ICH M11 section 8.3 |
+| 8.4 | Safety assessments and procedures | yes | ICH M11 section 8.4 |
+| 8.5 | Pharmacokinetics | yes | ICH M11 section 8.5 |
+| 8.6 | Biomarkers | yes | ICH M11 section 8.6 |
+| 8.7 | Immunogenicity assessments | yes | ICH M11 section 8.7 |
+| 8.8 | Medical resource utilisation and health economics | yes | ICH M11 section 8.8 |
+| 9 | Adverse events, serious adverse events, product complaints, pregnancy and postpartum information, and special safety situations | yes | ICH M11 section 9 |
+| 9.1 | Definitions | yes | ICH M11 section 9.1 |
+| 9.2 | Timing and procedures for collection and reporting | yes | ICH M11 section 9.2 |
+| 9.3 | Pregnancy and postpartum information | yes | ICH M11 section 9.3 |
+| 9.4 | Special safety situations | yes | ICH M11 section 9.4 |
+| 10 | Statistical considerations | yes | ICH M11 section 10 |
+| 10.1 | General considerations | yes | ICH M11 section 10.1 |
+| 10.2 | Analysis sets | yes | ICH M11 section 10.2 |
+| 10.3 | Analyses of demographics and other baseline variables | yes | ICH M11 section 10.3 |
+| 10.4 | Analyses associated with the primary objective(s) | yes | ICH M11 section 10.4 |
+| 10.5 | Analyses associated with the secondary objective(s) | yes | ICH M11 section 10.5 |
+| 10.6 | Analyses associated with the exploratory objective(s) | yes | ICH M11 section 10.6 |
+| 10.7 | Safety analyses | yes | ICH M11 section 10.7 |
+| 10.8 | Other analyses | yes | ICH M11 section 10.8 |
+| 10.9 | Interim analyses | yes | ICH M11 section 10.9 |
+| 10.10 | Multiplicity adjustments | yes | ICH M11 section 10.10 |
+| 10.11 | Sample size determination | yes | ICH M11 section 10.11 |
+| 11 | Trial oversight and other general considerations | yes | ICH M11 section 11 |
+| 11.1 | Regulatory and ethical considerations | yes | ICH M11 section 11.1 |
+| 11.2 | Trial oversight | yes | ICH M11 section 11.2 |
+| 11.3 | Informed consent process | yes | ICH M11 section 11.3 |
+| 11.4 | Committees | yes | ICH M11 section 11.4 |
+| 11.5 | Insurance and indemnity | yes | ICH M11 section 11.5 |
+| 11.6 | Risk-based quality management | yes | ICH M11 section 11.6 |
+| 11.7 | Data governance | yes | ICH M11 section 11.7 |
+| 11.8 | Data protection | yes | ICH M11 section 11.8 |
+| 11.9 | Source records | yes | ICH M11 section 11.9 |
+| 11.10 | Protocol deviations | yes | ICH M11 section 11.10 |
+| 11.11 | Early site closure | yes | ICH M11 section 11.11 |
+| 11.12 | Data dissemination | yes | ICH M11 section 11.12 |
+| 12 | Appendix: supporting details | yes | ICH M11 section 12 |
+| 12.1 | Clinical laboratory tests | yes | ICH M11 section 12.1 |
+| 12.2 | Country/region-specific differences | yes | ICH M11 section 12.2 |
+| 12.3 | Prior protocol amendment(s) | yes | ICH M11 section 12.3 |
+| 13 | Appendix: glossary of terms and abbreviations | yes | ICH M11 section 13 |
+| 14 | Appendix: references | yes | ICH M11 section 14 |
 
 ## ich-m4
 

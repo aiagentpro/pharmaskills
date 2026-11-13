@@ -12,8 +12,8 @@ Synopsis text.
 
 Purpose text.
 
-## 3 Trial objectives, endpoints and estimands
+## 3 Trial objectives and associated estimands
 
-### 3.1 Primary objective, endpoints and estimand
+### 3.1 Primary objective(s) and associated estimand(s)
 
 Text.
