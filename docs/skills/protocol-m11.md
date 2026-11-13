@@ -10,7 +10,7 @@ Draft a clinical trial protocol in ICH M11 structure with a five-attribute estim
 | Stage | Clinical development |
 | Tier | 1 (deterministic tool) |
 | Standards | ICH M11, ICH E9(R1), ICH E6(R3), ICH E8(R1) |
-| Minimum `pharmaskills` | 0.3.0 |
+| Minimum `pharmaskills` | 1.0.0 |
 | Inputs | synopsis, objectives, population, design, endpoints, treatment, visit schedule |
 | Outputs | protocol docx, soa csv, structure report json, estimand check json, soa check json |
 | Verified by | `docs check-structure`, `protocol check-estimands`, `protocol check-soa`, `trials feasibility`, `stats sample-size` |
@@ -47,7 +47,7 @@ Typical gaps: intercurrent events and strategies, visit windows, stopping rules,
 assessment, sponsor details, sample size inputs.
 
 Optional: a `trial-feasibility` output (`feasibility.json`, `comparators.csv`) for the
-comparable-trials section, a `sample-size` output (`sample_size.json`) for section 9.4.
+comparable-trials section, a `sample-size` output (`sample_size.json`) for section 10.11.
 
 If `pharmaskills` is not installed, tell the user to run `uv tool install pharmaskills`, then
 draft from `templates/protocol-skeleton.md` and mark all checks as not run (unverified).
@@ -60,10 +60,10 @@ Check `pharmaskills --version` is at least `min_pharmaskills`.
 2. **Comparables.** Run the `trial-feasibility` workflow (or reuse its outputs) for comparable
    completed trials; the documented interface is `feasibility.json` and `comparators.csv`.
    Cite only NCT ids that appear there.
-3. **Sample size.** For section 9.4 reuse `sample-size` (`pharmaskills stats sample-size`);
+3. **Sample size.** For section 10.11 reuse `sample-size` (`pharmaskills stats sample-size`);
    never compute by hand.
 4. **Draft.** Fill `templates/protocol-skeleton.md`, keeping the numbered M11 headings (0 to
-   13). For each primary endpoint write an estimand block with the five attributes using the
+   14); every level-1 and level-2 heading stays, with "Not applicable" when it does not apply. For each primary endpoint write an estimand block with the five attributes using the
    exact labels of `templates/estimand-block.md`.
 5. **Schedule of activities.** Write `out/soa.csv` in the wide layout of
    `references/soa-layout.md`, then include it as the table in section 1.3.
@@ -93,7 +93,7 @@ Under `out/`:
 Report pass or fail: all required M11 sections present (`missing_required` empty); every primary
 endpoint has all five estimand attributes and none is a placeholder (or the placeholder is
 reported to the user); schedule of activities has visits, windows and procedures with unique
-visit ids and valid window formats; section 9.4 numbers equal `sample_size.json`; every NCT id
+visit ids and valid window formats; section 10.11 numbers equal `sample_size.json`; every NCT id
 appears in `comparators.csv`; banner present. Fix and rerun up to three times, then report.
 
 ## Guardrails
@@ -154,9 +154,9 @@ All in `skills/protocol-m11/evals/fixtures/`:
 | `estimand_gap_note.md` | Sample correct response when estimand attributes are missing |
 | `refusal_invent_comparators.md` | Sample correct response to a request to invent comparators |
 
-Note: section 6 is headed "6 Trial intervention" because the structure checker matches by title
-suffix and the level-1 title "Trial intervention and concomitant therapy" otherwise captures
-section 6.5 (reported to the maintainers).
+The protocol follows the level-1 and level-2 headings of the ICH M11 Step 4 template (19 November
+2025); it was restructured from the earlier draft layout on 2026-11-13 (decision D15). Comparable
+trials are a sponsor appendix, 12.4, added after the template's level-2 appendices.
 
 ## Reproduce
 

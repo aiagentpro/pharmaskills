@@ -5,7 +5,17 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-13
+
+First stable release. The CLI, MCP tools, skill metadata and output formats follow Semantic
+Versioning from here; outputs remain drafts for qualified review, not validated GxP software.
+
 ### Added
+- 1.0 release guards: the version is a stable `X.Y.Z`, no README or docs page says pre-release,
+  the PyPI classifier is "4 - Beta" (D53) and `make bench` calls only real `bench` commands
+  (tested). [E8.S1]
+- Fresh measured results for 1.0.0 in `bench/results/2026-11-13/` (SDTM, tool accuracy, safety
+  suite and eval replay). [E8.S1]
 - `metadata.lifecycle: [start, end]` on every skill, the program milestones it covers from target to post-market, required and checked by skill lint (SK015). [E7.S1]
 - Animated terminal demo in the hero of all eight READMEs (translated image descriptions), recorded from a real `pharmaskills sdtm run` and `bench sdtm` on synthetic data by `scripts/gen_demo.py` (`make demo`), in light and dark variants. [E7.S1]
 - README in eight languages (English, Simplified Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, German, French) with a translation guide (`docs/translations.md`). [E7.S1]
@@ -16,6 +26,18 @@ skills and tools share the version number.
 - `CITATION.cff`, `AGENTS.md`, GitHub issue forms with a synthetic-data check, a pull request template, Dependabot for uv and GitHub Actions, and a `docs` workflow that deploys the site from `main`. [E7.S1]
 
 ### Changed
+- `ich-m11` follows the ICH M11 Step 4 template adopted 19 November 2025 (D15, D54): 14 level-1
+  sections (adverse events now 9, statistics 10, oversight 11, appendices 12 to 14) and every
+  level-1 and level-2 heading required. The `protocol-m11` skeleton, reference, worked example and
+  eval fixtures are restructured to match; the SAP and RBQM examples cite the new protocol
+  section numbers (sample size 10.11, interim analyses 10.9, primary analyses 10.4).
+  `protocol-m11` now needs `pharmaskills` 1.0.0. [E8.S1]
+- The release workflow publishes PyPI, the GHCR image and the GitHub Release; npm is published
+  by the maintainer from `scripts/publish.py` (D52). [E8.S1]
+- README, docs home, install guide and `SECURITY.md` describe the 1.0 channels (PyPI, npm, GHCR)
+  instead of a pre-release status. [E8.S1]
+- Locked dependencies: pandas 3.1.1, polars 2.1.0, pyreadstat 1.3.7, mkdocs-material 9.8.1, ruff
+  0.17.5; minimum versions in `pyproject.toml` are unchanged. [E8.S1]
 - A caption above the README demo, in all eight languages, says what the recording shows; the measured SDTM result below it now reads as the proof behind the SDTM scene. [E7.S1]
 - The README demo is a lifecycle tour: six scenes from SDTM through discovery, preclinical, clinical, safety and CMC, each a real recorded run on synthetic data with a stage strip in the title bar; omitted output lines are marked (D51). [E7.S1]
 - The lifecycle map in the README and docs is an animated swimlane timeline in light and dark: skills as bars over their milestones, lanes that run alongside development, and a marker that lights each skill as the program reaches it, with skill and stage labels sized to stay readable at README width (tested); the single-theme `lifecycle.svg` is removed (D50). [E7.S1]
@@ -25,6 +47,12 @@ skills and tools share the version number.
 - PyPI, npm and Claude plugin descriptions, keywords, classifiers and project URLs broadened for search. [E7.S1]
 - `NOTICE` names the copyright holder as The PharmaSkills Authors with @aiagentpro as project owner (it named the wrong handle); the README marks PharmaSkills™ as a trademark. [E7.S1]
 - `SECURITY.md` names the maintainers and supported versions; `CODEOWNERS` names the repository owner. [E7.S1]
+
+### Fixed
+- `protocol check-estimands` no longer reads a statistics heading such as M11 10.4 "Analyses
+  associated with the primary objective(s)" as a primary endpoint with a missing estimand. [E8.S1]
+- `make bench` ran a `bench run` command that does not exist; it now runs `bench sdtm`, `bench
+  tools` and `bench safety` into `bench/results/<date>/`. [E8.S1]
 
 ### Removed
 - The launch kit and owner checklist are no longer published in the repository or docs site. [E7.S1]

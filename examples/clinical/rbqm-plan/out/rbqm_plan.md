@@ -29,7 +29,7 @@ The register `risk_register.csv` holds 10 risks. Each is rated for likelihood, i
 detectability (low, medium, high) and has a mitigation. Three risks affect primary endpoint
 data and each has a QTL (R01, R02, R03). Highest priority: R01 (missing week 12 HbA1c), because
 missing primary data directly erodes the evaluable numbers behind the sample size (86 per arm
-evaluable, 102 enrolled, protocol section 9.4).
+evaluable, 102 enrolled, protocol section 10.11).
 
 ## 4 Risk controls
 
@@ -55,7 +55,7 @@ evaluable, 102 enrolled, protocol section 9.4).
 
 | QTL | Parameter | Limit | Basis | Action when crossed |
 | --- | --- | --- | --- | --- |
-| Q1 | Participants with missing week 12 HbA1c | above 15 percent of randomised | the dropout assumed in the sample size (protocol section 9.4) | evaluate causes, document, discuss with statistician whether the power assumption still holds, corrective action |
+| Q1 | Participants with missing week 12 HbA1c | above 15 percent of randomised | the dropout assumed in the sample size (protocol section 10.11) | evaluate causes, document, discuss with statistician whether the power assumption still holds, corrective action |
 | Q2 | Randomised participants not meeting the HbA1c inclusion criterion | above 5 percent | proposed, to be confirmed by the study team | review eligibility process and the estimand population |
 | Q3 | Week 12 HbA1c out of window or unevaluable | above 10 percent of participants | proposed, to be confirmed by the study team | review laboratory logistics and window handling |
 
@@ -86,7 +86,7 @@ important deviations from QTLs (ICH E3). The register is re-baselined after prot
 
 - `pharmaskills protocol check-risk-register out/risk_register.csv`: exit 0, 10 risks, 3 primary
   endpoint risks, 3 with a QTL (`risk_register_check.json`).
-- Q1 equals the 15 percent dropout assumption in protocol section 9.4.
+- Q1 equals the 15 percent dropout assumption in protocol section 10.11.
 
 ## Provenance
 

@@ -21,10 +21,10 @@ anywhere else is not the official project and is not reviewed by its maintainers
 - Source: <https://github.com/aiagentpro/pharmaskills>
 - Python package: <https://pypi.org/project/pharmaskills/>
 - Documentation: <https://aiagentpro.github.io/pharmaskills/>
+- npm launcher: <https://www.npmjs.com/package/pharmaskills>
+- Container image: `ghcr.io/aiagentpro/pharmaskills`
 
-The npm package `pharmaskills` is not published yet; anything under that name before an
-announced release here is not ours. Report a lookalike package or impersonating fork through the
-private reporting channel above.
+Report a lookalike package or impersonating fork through the private reporting channel above.
 
 ## Maintainers
 

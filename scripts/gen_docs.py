@@ -911,7 +911,7 @@ def ecosystem_svg(theme: str, n_skills: int, n_commands: int, n_tools: int) -> s
          "[DATA NEEDED] instead of guesses", 14, "muted", "400", "middle")
     arrow(842, 640, 878, 640)
     out.append(
-        f'<rect x="880" y="608" width="300" height="64" rx="10" fill="#059669" '
+        '<rect x="880" y="608" width="300" height="64" rx="10" fill="#059669" '
         'stroke="#059669" stroke-width="1.5"/>'
     )
     out.append(

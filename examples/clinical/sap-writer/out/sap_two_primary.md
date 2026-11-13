@@ -143,7 +143,7 @@ hypoglycaemia (descriptive if not tested). Safety analyses carry no multiplicity
 
 ## 12 Interim analyses
 
-No interim analysis is planned (protocol section 9.5). If one is added by protocol amendment,
+No interim analysis is planned (protocol section 10.9). If one is added by protocol amendment,
 this SAP will be amended before it is performed and will define the stopping boundaries,
 the alpha-spending function and who sees unblinded results (ICH E9 section 4.5).
 
@@ -164,7 +164,7 @@ for safety.
 
 ## 15 Sample size
 
-From protocol section 9.4: 86 evaluable participants per arm (172 in total) for a difference of 0.5
+From protocol section 10.11: 86 evaluable participants per arm (172 in total) for a difference of 0.5
 standard deviations, power 90 percent, two-sided alpha 0.05; 102 per arm (204 in total) enrolled
 allowing for 15 percent dropout. The calculation is the output of `pharmaskills stats sample-size`
 in the protocol; [DATA NEEDED: clinical justification of the effect size and the SD source].

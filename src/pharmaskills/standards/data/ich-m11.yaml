@@ -1,12 +1,15 @@
 # Structure of a protocol following the ICH M11 CeSHarP template (Clinical electronic
-# Structured Harmonised Protocol), written for this project from the public template headings.
-# Verify against the current M11 version before relying on exact numbering (logged in
-# docs/DECISIONS.md). No template text is reproduced.
+# Structured Harmonised Protocol), written for this project from the level-1 and level-2
+# headings of the Step 4 template adopted on 19 November 2025 (verified 2026-11-13, decision
+# D15). The template says level-1 and level-2 headings are not deleted or modified; a heading
+# that does not apply is kept with "Not applicable", so every section here is required.
+# Additional level-2 appendices (12.X) are sponsor-defined and not listed. Section 0 is the
+# unnumbered title page. No template text is reproduced.
 id: ich-m11
 title: ICH M11 Clinical Electronic Structured Harmonised Protocol
-version: "M11 template, level-1 and level-2 headings"
+version: "Step 4 template (19 November 2025), level-1 and level-2 headings"
 citation_prefix: ICH M11
-source_url: https://www.ich.org/page/multidisciplinary-guidelines
+source_url: https://database.ich.org/sites/default/files/ICH_Step4_M11_Final_Template_2025_1119.pdf
 sections:
   - {id: "0", title: "Title page"}
   - {id: "1", title: "Protocol summary"}
@@ -16,46 +19,80 @@ sections:
   - {id: "2", title: "Introduction"}
   - {id: "2.1", title: "Purpose of trial", parent: "2"}
   - {id: "2.2", title: "Assessment of risks and benefits", parent: "2"}
-  - {id: "3", title: "Trial objectives, endpoints and estimands"}
-  - {id: "3.1", title: "Primary objective, endpoints and estimand", parent: "3"}
-  - {id: "3.2", title: "Secondary objectives, endpoints and estimands", parent: "3"}
-  - {id: "3.3", title: "Exploratory objectives and endpoints", parent: "3", required: false}
+  - {id: "3", title: "Trial objectives and associated estimands"}
+  - {id: "3.1", title: "Primary objective(s) and associated estimand(s)", parent: "3"}
+  - {id: "3.2", title: "Secondary objective(s) and associated estimand(s)", parent: "3"}
+  - {id: "3.3", title: "Exploratory objective(s)", parent: "3"}
   - {id: "4", title: "Trial design"}
   - {id: "4.1", title: "Description of trial design", parent: "4"}
   - {id: "4.2", title: "Rationale for trial design", parent: "4"}
-  - {id: "4.3", title: "Trial stopping rules and discontinuation criteria", parent: "4", required: false}
+  - {id: "4.3", title: "Trial stopping rules", parent: "4"}
+  - {id: "4.4", title: "Start of trial and end of trial", parent: "4"}
+  - {id: "4.5", title: "Access to trial intervention after end of trial", parent: "4"}
   - {id: "5", title: "Trial population"}
-  - {id: "5.1", title: "Inclusion criteria", parent: "5"}
-  - {id: "5.2", title: "Exclusion criteria", parent: "5"}
-  - {id: "5.3", title: "Lifestyle considerations", parent: "5", required: false}
-  - {id: "5.4", title: "Screen failures", parent: "5"}
+  - {id: "5.1", title: "Description of trial population and rationale", parent: "5"}
+  - {id: "5.2", title: "Inclusion criteria", parent: "5"}
+  - {id: "5.3", title: "Exclusion criteria", parent: "5"}
+  - {id: "5.4", title: "Contraception", parent: "5"}
+  - {id: "5.5", title: "Lifestyle restrictions", parent: "5"}
+  - {id: "5.6", title: "Screen failure and rescreening", parent: "5"}
   - {id: "6", title: "Trial intervention and concomitant therapy"}
-  - {id: "6.1", title: "Description of trial intervention", parent: "6"}
-  - {id: "6.2", title: "Preparation, handling, storage and accountability", parent: "6"}
-  - {id: "6.3", title: "Measures to minimise bias: randomisation and blinding", parent: "6"}
-  - {id: "6.4", title: "Intervention compliance", parent: "6"}
-  - {id: "6.5", title: "Concomitant therapy", parent: "6"}
-  - {id: "7", title: "Participant discontinuation of trial intervention and withdrawal from the trial"}
-  - {id: "7.1", title: "Discontinuation of trial intervention", parent: "7"}
-  - {id: "7.2", title: "Participant withdrawal from the trial", parent: "7"}
-  - {id: "7.3", title: "Lost to follow-up", parent: "7"}
+  - {id: "6.1", title: "Description of investigational trial intervention", parent: "6"}
+  - {id: "6.2", title: "Rationale for investigational trial intervention dose and regimen", parent: "6"}
+  - {id: "6.3", title: "Investigational trial intervention administration", parent: "6"}
+  - {id: "6.4", title: "Investigational trial intervention dose modification", parent: "6"}
+  - {id: "6.5", title: "Management of investigational trial intervention overdose", parent: "6"}
+  - {id: "6.6", title: "Preparation, storage, handling and accountability of investigational trial intervention", parent: "6"}
+  - {id: "6.7", title: "Investigational trial intervention assignment, randomisation and blinding", parent: "6"}
+  - {id: "6.8", title: "Investigational trial intervention adherence", parent: "6"}
+  - {id: "6.9", title: "Description of noninvestigational trial intervention", parent: "6"}
+  - {id: "6.10", title: "Concomitant therapy", parent: "6"}
+  - {id: "7", title: "Participant discontinuation of trial intervention and discontinuation or withdrawal from trial"}
+  - {id: "7.1", title: "Discontinuation of trial intervention for individual participants", parent: "7"}
+  - {id: "7.2", title: "Participant discontinuation or withdrawal from the trial", parent: "7"}
+  - {id: "7.3", title: "Management of loss to follow-up", parent: "7"}
   - {id: "8", title: "Trial assessments and procedures"}
-  - {id: "8.1", title: "Efficacy assessments and procedures", parent: "8"}
-  - {id: "8.2", title: "Safety assessments and procedures", parent: "8"}
-  - {id: "8.3", title: "Adverse events and serious adverse events", parent: "8"}
-  - {id: "8.4", title: "Pharmacokinetics, pharmacodynamics and other assessments", parent: "8", required: false}
-  - {id: "9", title: "Statistical considerations"}
-  - {id: "9.1", title: "Statistical hypotheses", parent: "9"}
-  - {id: "9.2", title: "Analysis sets", parent: "9"}
-  - {id: "9.3", title: "Statistical analyses", parent: "9"}
-  - {id: "9.4", title: "Sample size determination", parent: "9"}
-  - {id: "9.5", title: "Interim analyses", parent: "9", required: false}
-  - {id: "10", title: "Trial oversight and other general considerations"}
-  - {id: "10.1", title: "Regulatory, ethical and trial oversight considerations", parent: "10"}
-  - {id: "10.2", title: "Informed consent process", parent: "10"}
-  - {id: "10.3", title: "Data handling and record keeping", parent: "10"}
-  - {id: "10.4", title: "Quality assurance and quality control", parent: "10"}
-  - {id: "10.5", title: "Publication policy", parent: "10", required: false}
-  - {id: "11", title: "Appendix: supporting details"}
-  - {id: "12", title: "Appendix: glossary of terms"}
-  - {id: "13", title: "References"}
+  - {id: "8.1", title: "Trial assessments and procedures considerations", parent: "8"}
+  - {id: "8.2", title: "Screening/baseline assessments and procedures", parent: "8"}
+  - {id: "8.3", title: "Efficacy assessments and procedures", parent: "8"}
+  - {id: "8.4", title: "Safety assessments and procedures", parent: "8"}
+  - {id: "8.5", title: "Pharmacokinetics", parent: "8"}
+  - {id: "8.6", title: "Biomarkers", parent: "8"}
+  - {id: "8.7", title: "Immunogenicity assessments", parent: "8"}
+  - {id: "8.8", title: "Medical resource utilisation and health economics", parent: "8"}
+  - {id: "9", title: "Adverse events, serious adverse events, product complaints, pregnancy and postpartum information, and special safety situations"}
+  - {id: "9.1", title: "Definitions", parent: "9"}
+  - {id: "9.2", title: "Timing and procedures for collection and reporting", parent: "9"}
+  - {id: "9.3", title: "Pregnancy and postpartum information", parent: "9"}
+  - {id: "9.4", title: "Special safety situations", parent: "9"}
+  - {id: "10", title: "Statistical considerations"}
+  - {id: "10.1", title: "General considerations", parent: "10"}
+  - {id: "10.2", title: "Analysis sets", parent: "10"}
+  - {id: "10.3", title: "Analyses of demographics and other baseline variables", parent: "10"}
+  - {id: "10.4", title: "Analyses associated with the primary objective(s)", parent: "10"}
+  - {id: "10.5", title: "Analyses associated with the secondary objective(s)", parent: "10"}
+  - {id: "10.6", title: "Analyses associated with the exploratory objective(s)", parent: "10"}
+  - {id: "10.7", title: "Safety analyses", parent: "10"}
+  - {id: "10.8", title: "Other analyses", parent: "10"}
+  - {id: "10.9", title: "Interim analyses", parent: "10"}
+  - {id: "10.10", title: "Multiplicity adjustments", parent: "10"}
+  - {id: "10.11", title: "Sample size determination", parent: "10"}
+  - {id: "11", title: "Trial oversight and other general considerations"}
+  - {id: "11.1", title: "Regulatory and ethical considerations", parent: "11"}
+  - {id: "11.2", title: "Trial oversight", parent: "11"}
+  - {id: "11.3", title: "Informed consent process", parent: "11"}
+  - {id: "11.4", title: "Committees", parent: "11"}
+  - {id: "11.5", title: "Insurance and indemnity", parent: "11"}
+  - {id: "11.6", title: "Risk-based quality management", parent: "11"}
+  - {id: "11.7", title: "Data governance", parent: "11"}
+  - {id: "11.8", title: "Data protection", parent: "11"}
+  - {id: "11.9", title: "Source records", parent: "11"}
+  - {id: "11.10", title: "Protocol deviations", parent: "11"}
+  - {id: "11.11", title: "Early site closure", parent: "11"}
+  - {id: "11.12", title: "Data dissemination", parent: "11"}
+  - {id: "12", title: "Appendix: supporting details"}
+  - {id: "12.1", title: "Clinical laboratory tests", parent: "12"}
+  - {id: "12.2", title: "Country/region-specific differences", parent: "12"}
+  - {id: "12.3", title: "Prior protocol amendment(s)", parent: "12"}
+  - {id: "13", title: "Appendix: glossary of terms and abbreviations"}
+  - {id: "14", title: "Appendix: references"}

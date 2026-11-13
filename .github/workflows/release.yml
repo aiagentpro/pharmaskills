@@ -1,7 +1,8 @@
-# Release pipeline (PRD s17, E6.S1 2a, decisions D27 and D28). Runs on tags v*.
-# Owner setup before the first tag: see docs/DECISIONS.md D27 and the checklist in the
-# release report: PyPI trusted publisher + environment `pypi`, npm token or trusted publisher +
-# environment `npm`, GHCR package visibility, and the GitHub org name.
+# Release pipeline (PRD s17, E6.S1 2a, decisions D27, D28 and D52). Runs on tags v*.
+# Publishes PyPI (trusted publishing), the GHCR image and the GitHub Release. npm is published
+# by the owner by hand from `scripts/build_npm_package.py` output (D52), so no npm job runs here.
+# Owner setup before the first tag: PyPI trusted publisher for this workflow with environment
+# `pypi`, and GHCR package visibility set to public after the first push.
 name: release
 on:
   push:
@@ -57,32 +58,6 @@ jobs:
           # the very first upload, then add the trusted publisher and delete the secret
           password: ${{ secrets.PYPI_API_TOKEN }}
 
-  npm:
-    needs: [verify]
-    runs-on: ubuntu-latest
-    environment: npm
-    permissions:
-      contents: read
-      id-token: write # npm provenance attestation
-    steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          registry-url: "https://registry.npmjs.org"
-      - run: uv sync --python 3.12
-      - run: uv run python scripts/build_npm_package.py
-      - run: npm pack --dry-run
-        working-directory: dist/npm
-      - name: Publish with provenance
-        working-directory: dist/npm
-        run: npm publish --provenance --access public
-        env:
-          # Automation token. With npm trusted publishing configured for this workflow the
-          # token can be removed (requires npm >= 11.5.1).
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-
   docker:
     needs: [verify]
     runs-on: ubuntu-latest
@@ -118,7 +93,7 @@ jobs:
           cache-to: type=gha,mode=max
 
   release:
-    needs: [verify, pypi, npm, docker]
+    needs: [verify, pypi, docker]
     runs-on: ubuntu-latest
     permissions:
       contents: write

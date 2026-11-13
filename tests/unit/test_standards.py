@@ -36,6 +36,31 @@ def test_m11_and_m4_key_sections() -> None:
     assert {"2.4", "2.6", "2.7", "3.2.P", "4.2.3", "5.3.5"} <= set(m4.by_id())
 
 
+def test_m11_follows_the_final_step4_template() -> None:
+    """D15: level-1 headings of the ICH M11 Step 4 template adopted 19 November 2025."""
+    m11 = load_standard("ich-m11")
+    top = {s.id: s.title.lower() for s in m11.top_level()}
+    assert list(top) == ["0", *[str(i) for i in range(1, 15)]]
+    assert top["9"].startswith("adverse events, serious adverse events, product complaints")
+    assert top["10"] == "statistical considerations"
+    assert top["11"] == "trial oversight and other general considerations"
+    assert top["14"] == "appendix: references"
+    ids = set(m11.by_id())
+    assert {"4.4", "4.5", "5.6", "6.10", "8.8", "9.4", "10.9", "10.11", "11.12", "12.3"} <= ids
+    # Step 4 template: level-1 and level-2 headings are never deleted ("Not applicable" instead).
+    assert all(s.required for s in m11.sections)
+
+
+def test_m11_numbered_headings_pass_including_suffix_titles() -> None:
+    """Level-1 titles that end with a level-2 title (6 and 6.10, 9 and 9.4) still pass."""
+    m11 = load_standard("ich-m11")
+    heads = [f"{s.id} {s.title}" for s in m11.sections]
+    rep = check_headings(heads, m11)
+    assert rep.passed and not rep.out_of_order
+    without_sample_size = [h for h in heads if not h.startswith("10.11 ")]
+    assert check_headings(without_sample_size, m11).missing_required == ["10.11"]
+
+
 def test_unknown_standard_lists_available() -> None:
     with pytest.raises(StandardError, match="available"):
         load_standard("ich-zzz")
