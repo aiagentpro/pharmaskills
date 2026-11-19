@@ -4,10 +4,9 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pharmaskills"
-dynamic = ["version"]
+dynamic = ["version", "readme"]
 description = "Pharma skills for AI agents: 36 drug development skills, deterministic tools (SDTM, Define-XML, ADaM, E2B) and an MCP server, with every output checked against its standard."
-readme = "README.md"
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.11,<3.15"
 license = { text = "Apache-2.0" }
 authors = [{ name = "The PharmaSkills Authors" }]
 keywords = [
@@ -25,18 +24,20 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Topic :: Scientific/Engineering",
   "Topic :: Scientific/Engineering :: Medical Science Apps.",
   "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 dependencies = [
-  "typer>=0.12",
+  # Typer 0.29 removed `param.type`, which the MCP server reads to build tool schemas (D57).
+  "typer>=0.12,<0.29",
   "pydantic>=2.7",
   "pyyaml>=6.0",
   "polars>=1.0",
   "pyreadstat>=1.2",
   # pyreadstat returns pandas frames when reading XPT; on Python 3.12 pandas also arrives
-  # through cdisc-rules-engine, so without this 3.11 and 3.13 installs cannot read XPT.
+  # through cdisc-rules-engine, so without this 3.11, 3.13 and 3.14 installs cannot read XPT.
   "pandas>=2.0",
   "python-docx>=1.1",
   "openpyxl>=3.1",
@@ -89,11 +90,16 @@ include = [
   "src",
   "skills",
   "scripts/hatch_build.py",
+  "scripts/hatch_metadata.py",
+  "scripts/pypi_readme.py",
   "README.md",
   "LICENSE",
   "NOTICE",
   "DISCLAIMER.md",
 ]
+
+[tool.hatch.metadata.hooks.custom]
+path = "scripts/hatch_metadata.py"
 
 [tool.hatch.build.hooks.custom]
 path = "scripts/hatch_build.py"

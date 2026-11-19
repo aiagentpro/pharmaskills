@@ -70,14 +70,14 @@ function pythonVersionOk(exe, extraArgs, env) {
     const m = /^(\d+)\.(\d+)/.exec((res.stdout || "").trim());
     if (!m) return null;
     const minor = Number(m[2]);
-    return Number(m[1]) === 3 && minor >= 11 && minor <= 13 ? `${m[1]}.${m[2]}` : null;
+    return Number(m[1]) === 3 && minor >= 11 && minor <= 14 ? `${m[1]}.${m[2]}` : null;
   } catch (_err) {
     return null;
   }
 }
 
 function findPython(env) {
-  const names = ["python3.13", "python3.12", "python3.11", "python3", "python"];
+  const names = ["python3.14", "python3.13", "python3.12", "python3.11", "python3", "python"];
   for (const name of names) {
     const exe = which(name, env);
     if (exe && pythonVersionOk(exe, [], env)) return exe;
@@ -85,7 +85,7 @@ function findPython(env) {
   if (IS_WIN) {
     const py = which("py", env);
     if (py) {
-      for (const v of ["-3.13", "-3.12", "-3.11"]) {
+      for (const v of ["-3.14", "-3.13", "-3.12", "-3.11"]) {
         if (pythonVersionOk(py, [v], env)) return `${py} ${v}`;
       }
     }
@@ -129,7 +129,7 @@ function runExternal(argv, env) {
       "pharmaskills needs uv (preferred) or pipx to run the pinned Python package.",
       python
         ? `Python found: ${python}. Nothing is installed silently. Install uv with:`
-        : "No uv, pipx or Python 3.11 to 3.13 found. Install uv with:",
+        : "No uv, pipx or Python 3.11 to 3.14 found. Install uv with:",
       `  ${install}`,
       `Then run again, or install directly: uv tool install ${PACKAGE}==${PINNED_VERSION}`,
     ];

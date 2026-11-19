@@ -79,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # または指定: codex、cursor�
 uvx pharmaskills setup --dry-run             # 変更内容の表示のみ
 ```
 
-Claude Code に手動で接続する場合: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`。その他のクライアントでは `pharmaskills mcp install --client <agent> --dry-run` が正確な設定を表示します。その後、エージェントに次のように依頼します。
+Claude Code に手動で接続する場合: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`。その他のクライアントでは `pharmaskills mcp install --client <agent> --dry-run` が正確な設定を表示します。その後、このリポジトリのクローン（`git clone https://github.com/aiagentpro/pharmaskills`。合成試験データが含まれます）で、エージェントに次のように依頼します。
 
 > `synthetic/studies/PSK-001/raw` の生の EDC エクスポートを SDTM にマッピングし、レビューが必要なマッピングを示してください。
 

@@ -79,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # 或指定智能体：codex、curs
 uvx pharmaskills setup --dry-run             # 只显示将要进行的更改
 ```
 
-手动连接 Claude Code：`claude mcp add pharmaskills -- uvx pharmaskills mcp serve`。其他客户端：`pharmaskills mcp install --client <agent> --dry-run` 会打印准确的配置。然后在智能体中提问：
+手动连接 Claude Code：`claude mcp add pharmaskills -- uvx pharmaskills mcp serve`。其他客户端：`pharmaskills mcp install --client <agent> --dry-run` 会打印准确的配置。然后在本仓库的克隆目录中（`git clone https://github.com/aiagentpro/pharmaskills`，其中包含合成研究数据）向智能体提问：
 
 > 把 `synthetic/studies/PSK-001/raw` 中的原始 EDC 导出映射到 SDTM，并列出需要审核的映射。
 

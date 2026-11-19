@@ -183,7 +183,8 @@ uvx pharmaskills setup --agent claude-code   # or name one (repeatable)
 uvx pharmaskills setup --dry-run             # show what would change
 ```
 
-Run it again after an upgrade to refresh the skills. Then ask your agent:
+Run it again after an upgrade to refresh the skills. Then, in a clone of this repository
+(`git clone https://github.com/aiagentpro/pharmaskills`, where the synthetic studies live), ask your agent:
 
 > Map the raw EDC exports in `synthetic/studies/PSK-001/raw` to SDTM and show me the mappings that
 > need review.
@@ -278,7 +279,7 @@ Trust comes in layers. Each one is automated, and you can rerun all of them.
 
 | Layer | What it proves | Run it |
 | --- | --- | --- |
-| **Unit and integration tests** (900+) | Every calculator, builder, validator and connector behaves correctly, on Linux, macOS and Windows, Python 3.11 to 3.13 | `make test` |
+| **Unit and integration tests** (900+) | Every calculator, builder, validator and connector behaves correctly, on Linux, macOS and Windows, Python 3.11 to 3.14 | `make test` |
 | **Reference calculations** | Tool numbers match published references, such as G\*Power for sample size and the FDA 2005 guidance for HED | `pharmaskills stats accuracy` |
 | **SDTM benchmark** | The engine rebuilds the gold SDTM of two synthetic studies: 18,771 records, 100% match, 0 errors, byte-identical on rebuild | `pharmaskills bench sdtm` |
 | **Skill evals** (197 cases) | Each skill's cases, checkers and committed outputs agree, including 54 adversarial cases: missing data, out-of-scope requests and invented-number traps | `make eval` |
