@@ -53,6 +53,17 @@ Versioning from here; outputs remain drafts for qualified review, not validated 
   associated with the primary objective(s)" as a primary endpoint with a missing estimand. [E8.S1]
 - `make bench` ran a `bench run` command that does not exist; it now runs `bench sdtm`, `bench
   tools` and `bench safety` into `bench/results/<date>/`. [E8.S1]
+- `pharmaskills mcp serve` crashed on a fresh install because Typer 0.29 changed its parameter
+  objects. Typer is capped below 0.29 (D57), and the release check now lists the MCP tools from
+  the built wheel. [E8.S1]
+- `uvx pharmaskills setup` reported "FAIL doctor" on machines whose default Python is 3.14,
+  because uv installs onto it regardless of the upper bound. Python 3.14 is now supported
+  (D58). [E8.S1]
+- The PyPI page showed broken images and links because the README uses repository-relative
+  paths. The build now rewrites them to absolute GitHub URLs at the release tag
+  (D59). [E8.S1]
+- The README quickstart prompts name the synthetic studies; it now says they are in a clone of
+  the repository. [E8.S1]
 
 ### Removed
 - The launch kit and owner checklist are no longer published in the repository or docs site. [E7.S1]

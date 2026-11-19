@@ -79,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # 또는 지정: codex, cursor, gem
 uvx pharmaskills setup --dry-run             # 변경 내용만 표시
 ```
 
-Claude Code에 직접 연결: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. 다른 클라이언트는 `pharmaskills mcp install --client <agent> --dry-run`이 정확한 설정을 출력합니다. 그다음 에이전트에게 이렇게 요청해 보세요.
+Claude Code에 직접 연결: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. 다른 클라이언트는 `pharmaskills mcp install --client <agent> --dry-run`이 정확한 설정을 출력합니다. 그다음 이 저장소를 클론한 폴더(`git clone https://github.com/aiagentpro/pharmaskills`, 합성 연구 데이터가 들어 있음)에서 에이전트에게 이렇게 요청해 보세요.
 
 > `synthetic/studies/PSK-001/raw`의 원시 EDC 내보내기를 SDTM으로 매핑하고 검토가 필요한 매핑을 보여 줘.
 

@@ -203,6 +203,15 @@ def check_prerelease_text(rep: Report, version: str) -> None:
     )
 
 
+def pypi_description_status(metadata: str) -> tuple[str, str, str]:
+    """PyPI renders the README away from the repository: every image and link must be absolute."""
+    body = re.sub(r"```.*?```", "", metadata.split("\n\n", 1)[-1], flags=re.S)
+    rel = re.findall(r'(?:src|srcset|href)="(?![a-z][a-z0-9+.-]*:|#)([^"]+)"', body)
+    rel += re.findall(r"\]\((?![a-z][a-z0-9+.-]*:|#)([^)\s]+)\)", body)
+    name = "PyPI description has absolute images and links (D59)"
+    return ("FAIL", name, ", ".join(sorted(set(rel))[:5])) if rel else ("PASS", name, "")
+
+
 def check_build(rep: Report) -> list[Path]:
     if DIST.exists():
         for p in DIST.glob("pharmaskills-*"):
@@ -225,6 +234,10 @@ def check_build(rep: Report) -> list[Path]:
         )
         bad = [n for n in names if "/evals/" in n or "/examples/" in n or n.endswith(".env")]
         rep.add("PASS" if not bad else "FAIL", "wheel has no evals, examples or .env")
+        meta_name = next(n for n in names if n.endswith(".dist-info/METADATA"))
+        with zipfile.ZipFile(wheels[0]) as z:
+            meta = z.read(meta_name).decode("utf-8")
+        rep.add(*pypi_description_status(meta))
     dist_files = [str(p) for p in (*wheels, *sdists)]
     tw = run(["uvx", "twine", "check", *dist_files])
     rep.add(
@@ -254,6 +267,15 @@ def check_clean_install(rep: Report, wheels: list[Path], version: str) -> None:
         sl = run([cli, "skills", "list", "--json"], cwd=Path(tmp))
         n = len(re.findall(r'"id"', sl.stdout))
         rep.add("PASS" if n == EXPECTED_SKILLS else "FAIL", "skills listed from the wheel", str(n))
+        # The MCP server builds its tool schemas from the CLI; a new Typer release broke this once
+        # (D57) while every other check passed, so the installed server is exercised directly.
+        mt = run([cli, "mcp", "tools", "--json"], cwd=Path(tmp))
+        tools = len(re.findall(r'"name"', mt.stdout)) if mt.returncode == 0 else 0
+        rep.add(
+            "PASS" if tools else "FAIL",
+            "MCP server lists its tools from the wheel",
+            str(tools) if tools else (mt.stderr.strip().splitlines() or ["no output"])[-1][-200:],
+        )
         for cmd in (
             [
                 "stats",
