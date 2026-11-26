@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Rubrics (1 to 5 anchored criteria) and judge interfaces."""
 
 from __future__ import annotations

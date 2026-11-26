@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills sdtm``: init, profile, propose, review, build, validate, repair, document, run."""
 
 from __future__ import annotations

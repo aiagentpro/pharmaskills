@@ -4,6 +4,7 @@ description: Specify ADSL and ADAE from SDTM datasets and the SAP, then build th
 license: Apache-2.0
 metadata:
   stage: clinical-data
+  lifecycle: [phase-1, filing]
   tier: 1
   standards: [ADaMIG 1.3, ADaM OCCDS 1.0, SDTMIG 3.4, ICH E9]
   tools:

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """CAPA and deviation investigation completeness check (ICH Q9(R1), Q10; EU GMP)."""
 
 from __future__ import annotations

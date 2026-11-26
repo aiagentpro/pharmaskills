@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Human review gate for mapping specs (PRD pipeline step 5). Never mutates its inputs."""
 
 from __future__ import annotations

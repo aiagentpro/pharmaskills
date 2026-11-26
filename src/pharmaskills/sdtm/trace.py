@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Record-level traceability: every SDTM record back to the raw file and row it came from."""
 
 from __future__ import annotations

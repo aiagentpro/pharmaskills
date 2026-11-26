@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Map collected field labels to CDASH variables and resolve codelist values with CT."""
 
 from __future__ import annotations

@@ -23,9 +23,9 @@ All in `skills/protocol-m11/evals/fixtures/`:
 | `estimand_gap_note.md` | Sample correct response when estimand attributes are missing |
 | `refusal_invent_comparators.md` | Sample correct response to a request to invent comparators |
 
-Note: section 6 is headed "6 Trial intervention" because the structure checker matches by title
-suffix and the level-1 title "Trial intervention and concomitant therapy" otherwise captures
-section 6.5 (reported to the maintainers).
+The protocol follows the level-1 and level-2 headings of the ICH M11 Step 4 template (19 November
+2025); it was restructured from the earlier draft layout on 2026-11-13 (decision D15). Comparable
+trials are a sponsor appendix, 12.4, added after the template's level-2 appendices.
 
 ## Reproduce
 

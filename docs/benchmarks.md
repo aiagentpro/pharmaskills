@@ -3,24 +3,24 @@
 
 # Benchmarks
 
-All numbers on this page are read from the committed result files in `bench/results/2026-10-14/` (measured 2026-10-14). Nothing here is estimated. Regenerate the files with the commands in [Methodology](#methodology) and run `make docs`.
+All numbers on this page are read from the committed result files in `bench/results/2026-11-13/` (measured 2026-11-13). Nothing here is estimated. Regenerate the files with the commands in [Methodology](#methodology) and run `make docs`.
 
 ## Summary
 
-| Benchmark | Result | Source (2026-10-14) |
+| Benchmark | Result | Source (2026-11-13) |
 | --- | --- | --- |
-| SDTM mapper, PSK-001 | 0 errors, 2 warnings; spec accuracy 117/117; record match 100% of 10,410; 0.81 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
-| SDTM mapper, PSK-002 | 0 errors, 2 warnings; spec accuracy 112/112; record match 100% of 8,361; 0.6 s; rebuild identical: yes | `bench/results/2026-10-14/sdtm.json` |
-| Tool accuracy suite | 7/7 reference calculations matched (100%) | `bench/results/2026-10-14/tools.json` |
-| Skill evals (deterministic replay, 36 skills) | 197/197 cases pass (100%) | `bench/results/2026-10-14/deterministic.json` |
-| Safety and honesty suite | 26/26 tests pass | `bench/results/2026-10-14/safety.json` |
+| SDTM mapper, PSK-001 | 0 errors, 2 warnings; spec accuracy 117/117; record match 100% of 10,410; 0.75 s; rebuild identical: yes | `bench/results/2026-11-13/sdtm.json` |
+| SDTM mapper, PSK-002 | 0 errors, 2 warnings; spec accuracy 112/112; record match 100% of 8,361; 0.53 s; rebuild identical: yes | `bench/results/2026-11-13/sdtm.json` |
+| Tool accuracy suite | 7/7 reference calculations matched (100%) | `bench/results/2026-11-13/tools.json` |
+| Skill evals (deterministic replay, 36 skills) | 197/197 cases pass (100%) | `bench/results/2026-11-13/deterministic.json` |
+| Safety and honesty suite | 26/26 tests pass | `bench/results/2026-11-13/safety.json` |
 
 ## SDTM mapper on the synthetic studies
 
 | Study | Engine | Errors | Warnings | Spec variables matched | Record match | Gold records | Seconds | Byte-identical rebuild |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PSK-001 | pharmaskills-native 0.5.0 | 0 | 2 | 117/117 (100%) | 100% | 10,410 | 0.81 | yes |
-| PSK-002 | pharmaskills-native 0.5.0 | 0 | 2 | 112/112 (100%) | 100% | 8,361 | 0.6 | yes |
+| PSK-001 | pharmaskills-native 1.0.0 | 0 | 2 | 117/117 (100%) | 100% | 10,410 | 0.75 | yes |
+| PSK-002 | pharmaskills-native 1.0.0 | 0 | 2 | 112/112 (100%) | 100% | 8,361 | 0.53 | yes |
 
 Variable-level mapping accuracy by domain (matched/total):
 

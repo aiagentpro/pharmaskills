@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Reference suite: recompute fixed reference cases to publish a tool accuracy percentage."""
 
 from __future__ import annotations

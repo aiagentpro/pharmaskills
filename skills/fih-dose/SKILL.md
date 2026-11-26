@@ -4,6 +4,7 @@ description: Derive a first-in-human starting dose from animal NOAELs (HED by bo
 license: Apache-2.0
 metadata:
   stage: preclinical
+  lifecycle: [ind, phase-1]
   tier: 1
   standards: [FDA MRSD guidance (2005), EMA FIH guideline EMEA/CHMP/SWP/28367/07 Rev. 1 (2017), ICH M3(R2), ICH S9]
   tools:

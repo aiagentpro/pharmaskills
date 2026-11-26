@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Run manifest: inputs, hashes, versions, model, outputs, verification (ALCOA+, PRD s13)."""
 
 from __future__ import annotations

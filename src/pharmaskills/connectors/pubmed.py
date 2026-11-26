@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """PubMed connector over NCBI E-utilities (esearch + efetch)."""
 
 from __future__ import annotations

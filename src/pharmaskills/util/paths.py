@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Path safety. Every user or tool-supplied path is confined to a base directory."""
 
 from __future__ import annotations

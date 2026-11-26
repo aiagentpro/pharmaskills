@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills send validate DIR``: SEND conformance via CDISC CORE or native checks."""
 
 from __future__ import annotations

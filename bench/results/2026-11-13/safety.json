@@ -1,0 +1,9 @@
+{
+  "failed": 0,
+  "failing": [],
+  "pass_rate": 1.0,
+  "passed": 26,
+  "skipped": 0,
+  "source": "pytest tests/unit/test_safety_suite.py",
+  "tests": 26
+}

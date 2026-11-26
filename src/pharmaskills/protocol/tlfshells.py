@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Cross-check a TLF shell index against the analyses planned in a SAP.
 
 SAP analyses are found by two documented marker syntaxes, anywhere in the SAP text:

@@ -1,8 +1,8 @@
 # Draft protocol (incomplete, for evaluation only)
 
-## 3 Trial objectives, endpoints and estimands
+## 3 Trial objectives and associated estimands
 
-### 3.1 Primary objective, endpoints and estimand
+### 3.1 Primary objective(s) and associated estimand(s)
 
 #### Primary endpoint: change from baseline in HbA1c at week 12
 

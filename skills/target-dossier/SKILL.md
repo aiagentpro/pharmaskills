@@ -4,6 +4,7 @@ description: Build a target assessment dossier for a gene or protein and disease
 license: Apache-2.0
 metadata:
   stage: discovery
+  lifecycle: [target, target]
   tier: 1
   standards: [Open Targets Platform, UniProtKB, ChEMBL, NCBI E-utilities]
   tools:

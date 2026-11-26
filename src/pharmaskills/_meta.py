@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Single source of truth for the product identity (PRD s22).
 
 A rename is one package-directory move plus ``[project] name`` in
@@ -6,6 +8,8 @@ A rename is one package-directory move plus ``[project] name`` in
 
 NAME = "pharmaskills"
 DISPLAY_NAME = "PharmaSkills"
-VERSION = "0.6.2"
+VERSION = "1.0.0"
 TAGLINE = "Pharma skills for AI agents."
+# Copyright holder used in NOTICE and every SPDX header; contributors are listed in AUTHORS.
+COPYRIGHT = "2026 The PharmaSkills Authors"
 USER_AGENT = f"{NAME}/{VERSION} (+https://github.com/aiagentpro/{NAME})"

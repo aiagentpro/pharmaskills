@@ -1,6 +1,6 @@
 # PharmaSkills
 
-**Skills, tested tools and live data for AI agents, across the drug development lifecycle.**
+**The tested engine for AI agents in pharma.**
 
 Pharma skills for AI agents, from target to label. PharmaSkills teaches your agent the drug
 development lifecycle and gives it deterministic tools for anything that must be exact: SDTM,
@@ -11,9 +11,9 @@ output claims. The agent drafts. The tools compute and check. You review.
 uvx pharmaskills setup     # installs the tools, 36 skills and the MCP server into every agent it finds
 ```
 
-!!! warning "Status: pre-1.0"
-    The tools package is on [PyPI](https://pypi.org/project/pharmaskills/); npm, GHCR and the
-    plugin marketplaces are coming. Everything PharmaSkills produces is a **draft** for qualified
+!!! warning "Status: 1.0, drafts for qualified review"
+    Install from [PyPI](https://pypi.org/project/pharmaskills/), npm or the Docker image
+    `ghcr.io/aiagentpro/pharmaskills`. Everything PharmaSkills produces is a **draft** for qualified
     review. It is not validated GxP software. See the
     [disclaimer](https://github.com/aiagentpro/pharmaskills/blob/main/DISCLAIMER.md) and
     [Guardrails and validation](guardrails-validation.md).

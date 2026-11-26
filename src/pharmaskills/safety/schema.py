@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Validation of ICH E2B(R3) ICSR files produced by ``pharmaskills.safety.e2b``.
 
 Which validation ran is always recorded as ``info`` issues on the report:

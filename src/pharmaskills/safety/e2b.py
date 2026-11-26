@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Builder for ICH E2B(R3) ICSR messages (HL7 v3 MCCI_IN200100UV01 / PORR_IN049016UV).
 
 IMPORTANT: the element structure and identifiers below were written from knowledge of the ICH

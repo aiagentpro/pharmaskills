@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Flesch-Kincaid grade level and Flesch reading ease with a documented syllable heuristic.
 
 Words are runs of letters (apostrophes and hyphens inside words are kept). Sentences end at

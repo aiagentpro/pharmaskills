@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Check that every primary endpoint has an estimand with the five ICH E9(R1) attributes."""
 
 from __future__ import annotations
@@ -34,6 +36,9 @@ _PLACEHOLDER = re.compile(r"\[DATA NEEDED|\bTBD\b|\bTBC\b|to be determined|^\W*$
 _HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.*?)\s*#*\s*$")
 _PRIMARY_HEADING = re.compile(r"(?i)\bprimary\b.*\b(endpoint|estimand|objective)")
 _NON_PRIMARY = re.compile(r"(?i)\b(secondary|exploratory|supplementary|sensitivity)\b")
+# Statistics headings such as ICH M11 Step 4 "10.4 Analyses associated with the primary
+# objective(s)" describe how an estimand is analysed, not the estimand itself.
+_ANALYSIS_HEADING = re.compile(r"(?i)\banalys[ie]s\b")
 _PRIMARY_LABEL = re.compile(
     r"^\s*(?:[-*]\s+)?\**\s*(primary (?:endpoint|estimand)[^:|]{0,40}?)\s*:\s*\**\s*(.*)$", re.I
 )
@@ -93,7 +98,9 @@ def _parse_text(lines: list[str]) -> list[EndpointBlock]:
         h = _HEADING.match(line)
         if h:
             level, text = len(h.group(1)), h.group(2)
-            if _NON_PRIMARY.search(text) and not _PRIMARY_HEADING.search(text):
+            if _ANALYSIS_HEADING.search(text) or (
+                _NON_PRIMARY.search(text) and not _PRIMARY_HEADING.search(text)
+            ):
                 if current is None or level <= current.level:
                     current = None
                 continue

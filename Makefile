@@ -1,4 +1,4 @@
-.PHONY: install test cov lint lint-skills dash license-guard eval bench docs package check clean
+.PHONY: install test cov lint lint-skills dash license-guard eval bench docs demo package check clean
 
 UV ?= uv
 
@@ -31,12 +31,20 @@ MODE ?= deterministic
 eval:
 	$(UV) run pharmaskills eval run $(if $(SKILL),--skill $(SKILL),) --mode $(MODE)
 
+# make bench -> measured SDTM, tool accuracy and safety results in bench/results/<today>/
+BENCH_DIR ?= bench/results/$(shell date +%Y-%m-%d)
 bench:
-	$(UV) run pharmaskills bench run
+	$(UV) run pharmaskills bench sdtm --ct-file tests/fixtures/ct/sdtm_terminology_subset.txt --out $(BENCH_DIR)/sdtm.json
+	$(UV) run pharmaskills bench tools --out $(BENCH_DIR)/tools.json
+	$(UV) run pharmaskills bench safety --out $(BENCH_DIR)/safety.json
 
 docs:
 	$(UV) run python scripts/gen_docs.py
 	$(UV) run mkdocs build --strict
+
+# Rerecord the README terminal demo from a real run (timings change, so not part of docs)
+demo:
+	$(UV) run python scripts/gen_demo.py
 
 package:
 	$(UV) build

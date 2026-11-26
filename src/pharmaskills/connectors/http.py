@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Shared HTTP client for connectors: retries, rate limiting, disk cache, user agent.
 
 Connector requests carry only the query parameters the caller supplies. Nothing is sent to any

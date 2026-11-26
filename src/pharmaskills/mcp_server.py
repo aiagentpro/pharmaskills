@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """MCP server: every deterministic CLI command exposed generically as an MCP tool.
 
 Tools are derived by introspecting ``pharmaskills.cli.app`` (click parameters become the JSON

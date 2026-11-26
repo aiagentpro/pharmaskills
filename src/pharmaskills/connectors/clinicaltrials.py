@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ClinicalTrials.gov API v2 connector (https://clinicaltrials.gov/data-api/api)."""
 
 from __future__ import annotations

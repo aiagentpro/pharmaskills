@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Skill lint: enforces the authoring contract of PRD s8 and the s17 skill-lint layer."""
 
 from __future__ import annotations
@@ -10,7 +12,7 @@ import yaml
 
 from pharmaskills.qa.dashcheck import find_dashes
 from pharmaskills.skilltools.frontmatter import FrontmatterError, parse_skill_file
-from pharmaskills.skilltools.registry import STAGES, list_skill_dirs
+from pharmaskills.skilltools.registry import MILESTONES, STAGES, list_skill_dirs
 
 REQUIRED_SECTIONS = [
     "purpose",
@@ -32,6 +34,7 @@ REQUIRED_META_KEYS = [
     "outputs",
     "gxp_note",
     "min_pharmaskills",
+    "lifecycle",
 ]
 MAX_DESCRIPTION = 300
 MAX_BODY_LINES = 400
@@ -108,6 +111,14 @@ def lint_skill(folder: Path, repo_root: Path) -> list[LintIssue]:
         add("SK006", f"metadata.stage {md.get('stage')!r} not in {STAGES}")
     if md.get("tier") is not None and md.get("tier") not in (1, 2):
         add("SK006", f"metadata.tier {md.get('tier')!r} must be 1 or 2")
+    span = md.get("lifecycle")
+    if span is not None and not (
+        isinstance(span, list)
+        and len(span) == 2
+        and all(m in MILESTONES for m in span)
+        and MILESTONES.index(span[0]) <= MILESTONES.index(span[1])
+    ):
+        add("SK015", f"metadata.lifecycle {span!r} must be [start, end] in {MILESTONES} order")
     if md.get("tier") == 1 and not md.get("tools"):
         add("SK014", "Tier 1 skills must declare at least one deterministic tool in metadata.tools")
 

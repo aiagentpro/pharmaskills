@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills mcp``: serve the MCP server and install client configuration.
 
 Config formats and how sure we are of them (verify against each client's current docs):

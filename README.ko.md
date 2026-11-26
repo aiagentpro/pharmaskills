@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**AI 에이전트를 위한 스킬, 테스트된 도구, 실시간 데이터. 의약품 개발 전 주기를 다룹니다.**
+**제약 분야 AI 에이전트를 위한 테스트된 엔진.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,15 @@ PharmaSkills는 스킬 모음이 아니라 하나의 생태계입니다. 의약�
 | 36개 스킬 | 104개 CLI 명령 | 115개 MCP 도구 | 18,771건 SDTM 레코드, 100% 일치 |
 | :---: | :---: | :---: | :---: |
 | 9개 생애주기 단계 | 결정론적, 바이트 단위 동일 | 모든 MCP 에이전트용 | 합성 시험 2건에서 오류 0 |
+
+**하나의 엔진, 모든 단계.** 아래 기록은 합성 데이터로 실제 실행한 6건으로, 수명 주기 단계마다 하나씩입니다: 원시 EDC 내보내기로 만든 SDTM, 화합물 프로파일, 인체 첫 투여 용량, 시험 표본 크기, 안전성 신호 선별, ICH Q3A 불순물 기준값. 모든 숫자는 모델이 아니라 테스트된 코드에서 나옵니다.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="합성 데이터 터미널 기록, 수명 주기 단계마다 한 장면: pharmaskills sdtm run과 bench sdtm이 검증 오류 0건, 레코드 100% 일치로 SDTM을 생성하고, chem profile이 화합물을 Lipinski와 Veber 기준으로 평가하고, stats hed가 인체 첫 투여 용량을 계산하고, stats sample-size가 군당 64명을 반환하고, stats disproportionality가 자체 주의 사항과 함께 PRR, ROR, IC를 계산하고, cmc impurity-thresholds가 ICH Q3A 기준값을 제시합니다" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # 발견된 모든 에이전트에 도구, 36개 스킬, MCP 서버를 설치
@@ -70,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # 또는 지정: codex, cursor, gem
 uvx pharmaskills setup --dry-run             # 변경 내용만 표시
 ```
 
-Claude Code에 직접 연결: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. 다른 클라이언트는 `pharmaskills mcp install --client <agent> --dry-run`이 정확한 설정을 출력합니다. 그다음 에이전트에게 이렇게 요청해 보세요.
+Claude Code에 직접 연결: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. 다른 클라이언트는 `pharmaskills mcp install --client <agent> --dry-run`이 정확한 설정을 출력합니다. 그다음 이 저장소를 클론한 폴더(`git clone https://github.com/aiagentpro/pharmaskills`, 합성 연구 데이터가 들어 있음)에서 에이전트에게 이렇게 요청해 보세요.
 
 > `synthetic/studies/PSK-001/raw`의 원시 EDC 내보내기를 SDTM으로 매핑하고 검토가 필요한 매핑을 보여 줘.
 

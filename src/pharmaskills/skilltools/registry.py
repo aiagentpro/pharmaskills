@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Skill registry built from SKILL.md frontmatter. Reused by lifecycle-navigator and MCP."""
 
 from __future__ import annotations
@@ -19,6 +21,18 @@ STAGES = [
     "quality",
     "medical-commercial",
     "all",
+]
+# Program milestones in order; ``metadata.lifecycle: [start, end]`` names the span a skill covers.
+MILESTONES = [
+    "target",
+    "candidate",
+    "ind",
+    "phase-1",
+    "phase-2",
+    "phase-3",
+    "filing",
+    "approval",
+    "post-market",
 ]
 
 

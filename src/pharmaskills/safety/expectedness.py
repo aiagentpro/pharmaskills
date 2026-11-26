@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Expectedness against a supplied label (reference safety information).
 
 Matching is deterministic: lower-casing, punctuation removal, simple plural stripping and a

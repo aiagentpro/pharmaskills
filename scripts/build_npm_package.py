@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Stage the publishable npm launcher package into dist/npm/.
 
 The version and agent table are generated from ``src/pharmaskills/_meta.py`` and

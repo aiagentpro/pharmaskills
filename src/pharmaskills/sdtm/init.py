@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Draft ``study.yaml`` from a protocol DOCX (structured tables) and the raw files (step 0)."""
 
 from __future__ import annotations

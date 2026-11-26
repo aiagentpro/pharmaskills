@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Pre-publish checks and guarded publishing for PyPI, TestPyPI and npm.
 
     uv run python scripts/publish.py check                 # read-only checks, no uploads
@@ -189,14 +191,25 @@ def check_prerelease_text(rep: Report, version: str) -> None:
     if version.startswith(("0.", "1.0.0rc", "1.0.0a", "1.0.0b")):
         rep.add("INFO", "pre-release version", "pre-release notes may stay in the README")
         return
+    pages = [ROOT / "README.md", *sorted((ROOT / "docs").rglob("*.md"))]
     hits = [
-        p
-        for p in ("README.md", "docs/index.md", "docs/install.md")
-        if re.search(r"not yet published|pre-release", (ROOT / p).read_text(encoding="utf-8"), re.I)
+        p.relative_to(ROOT).as_posix()
+        for p in pages
+        if p.name not in {"DECISIONS.md", "PROGRESS.md"}
+        and re.search(r"not yet published|pre-release", p.read_text(encoding="utf-8"), re.I)
     ]
     rep.add(
         "WARN" if hits else "PASS", "pre-release notes removed for a final release", ", ".join(hits)
     )
+
+
+def pypi_description_status(metadata: str) -> tuple[str, str, str]:
+    """PyPI renders the README away from the repository: every image and link must be absolute."""
+    body = re.sub(r"```.*?```", "", metadata.split("\n\n", 1)[-1], flags=re.S)
+    rel = re.findall(r'(?:src|srcset|href)="(?![a-z][a-z0-9+.-]*:|#)([^"]+)"', body)
+    rel += re.findall(r"\]\((?![a-z][a-z0-9+.-]*:|#)([^)\s]+)\)", body)
+    name = "PyPI description has absolute images and links (D59)"
+    return ("FAIL", name, ", ".join(sorted(set(rel))[:5])) if rel else ("PASS", name, "")
 
 
 def check_build(rep: Report) -> list[Path]:
@@ -221,6 +234,10 @@ def check_build(rep: Report) -> list[Path]:
         )
         bad = [n for n in names if "/evals/" in n or "/examples/" in n or n.endswith(".env")]
         rep.add("PASS" if not bad else "FAIL", "wheel has no evals, examples or .env")
+        meta_name = next(n for n in names if n.endswith(".dist-info/METADATA"))
+        with zipfile.ZipFile(wheels[0]) as z:
+            meta = z.read(meta_name).decode("utf-8")
+        rep.add(*pypi_description_status(meta))
     dist_files = [str(p) for p in (*wheels, *sdists)]
     tw = run(["uvx", "twine", "check", *dist_files])
     rep.add(
@@ -250,6 +267,15 @@ def check_clean_install(rep: Report, wheels: list[Path], version: str) -> None:
         sl = run([cli, "skills", "list", "--json"], cwd=Path(tmp))
         n = len(re.findall(r'"id"', sl.stdout))
         rep.add("PASS" if n == EXPECTED_SKILLS else "FAIL", "skills listed from the wheel", str(n))
+        # The MCP server builds its tool schemas from the CLI; a new Typer release broke this once
+        # (D57) while every other check passed, so the installed server is exercised directly.
+        mt = run([cli, "mcp", "tools", "--json"], cwd=Path(tmp))
+        tools = len(re.findall(r'"name"', mt.stdout)) if mt.returncode == 0 else 0
+        rep.add(
+            "PASS" if tools else "FAIL",
+            "MCP server lists its tools from the wheel",
+            str(tools) if tools else (mt.stderr.strip().splitlines() or ["no output"])[-1][-200:],
+        )
         for cmd in (
             [
                 "stats",

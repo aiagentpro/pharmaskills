@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills setup``: one command that makes a machine ready to use PharmaSkills.
 
 Steps, in order, each reported on its own line and none of them destructive:

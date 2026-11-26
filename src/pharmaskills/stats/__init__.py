@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Deterministic statistics calculators: sample size, NCA, HED, PV signals, shelf life, HEOR."""
 
 from pharmaskills.stats.accuracy import accuracy_pct, reference_suite

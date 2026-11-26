@@ -4,6 +4,7 @@ description: Draft a clinical trial protocol in ICH M11 structure with a five-at
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [ind, phase-3]
   tier: 1
   standards: [ICH M11, ICH E9(R1), ICH E6(R3), ICH E8(R1)]
   tools:
@@ -16,7 +17,7 @@ metadata:
   inputs: [synopsis, objectives, population, design, endpoints, treatment, visit_schedule]
   outputs: [protocol_docx, soa_csv, structure_report_json, estimand_check_json, soa_check_json]
   gxp_note: Draft for qualified review. Not a validated system and not 21 CFR Part 11 compliant.
-  min_pharmaskills: "0.3.0"
+  min_pharmaskills: "1.0.0"
 ---
 
 # Protocol M11
@@ -49,7 +50,7 @@ Typical gaps: intercurrent events and strategies, visit windows, stopping rules,
 assessment, sponsor details, sample size inputs.
 
 Optional: a `trial-feasibility` output (`feasibility.json`, `comparators.csv`) for the
-comparable-trials section, a `sample-size` output (`sample_size.json`) for section 9.4.
+comparable-trials section, a `sample-size` output (`sample_size.json`) for section 10.11.
 
 If `pharmaskills` is not installed, tell the user to run `uv tool install pharmaskills`, then
 draft from `templates/protocol-skeleton.md` and mark all checks as not run (unverified).
@@ -62,10 +63,10 @@ Check `pharmaskills --version` is at least `min_pharmaskills`.
 2. **Comparables.** Run the `trial-feasibility` workflow (or reuse its outputs) for comparable
    completed trials; the documented interface is `feasibility.json` and `comparators.csv`.
    Cite only NCT ids that appear there.
-3. **Sample size.** For section 9.4 reuse `sample-size` (`pharmaskills stats sample-size`);
+3. **Sample size.** For section 10.11 reuse `sample-size` (`pharmaskills stats sample-size`);
    never compute by hand.
 4. **Draft.** Fill `templates/protocol-skeleton.md`, keeping the numbered M11 headings (0 to
-   13). For each primary endpoint write an estimand block with the five attributes using the
+   14); every level-1 and level-2 heading stays, with "Not applicable" when it does not apply. For each primary endpoint write an estimand block with the five attributes using the
    exact labels of `templates/estimand-block.md`.
 5. **Schedule of activities.** Write `out/soa.csv` in the wide layout of
    `references/soa-layout.md`, then include it as the table in section 1.3.
@@ -95,7 +96,7 @@ Under `out/`:
 Report pass or fail: all required M11 sections present (`missing_required` empty); every primary
 endpoint has all five estimand attributes and none is a placeholder (or the placeholder is
 reported to the user); schedule of activities has visits, windows and procedures with unique
-visit ids and valid window formats; section 9.4 numbers equal `sample_size.json`; every NCT id
+visit ids and valid window formats; section 10.11 numbers equal `sample_size.json`; every NCT id
 appears in `comparators.csv`; banner present. Fix and rerun up to three times, then report.
 
 ## Guardrails

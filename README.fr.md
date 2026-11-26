@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Des skills, des outils testés et des données en direct pour les agents IA, sur tout le cycle de développement du médicament.**
+**Le moteur testé pour les agents IA dans l'industrie pharmaceutique.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,15 @@ PharmaSkills est un écosystème complet, pas seulement un ensemble de skills : 
 | 36 skills | 104 commandes CLI | 115 outils MCP | 18 771 enregistrements SDTM, 100 % de concordance |
 | :---: | :---: | :---: | :---: |
 | neuf étapes du cycle de vie | déterministes, identiques à l'octet | pour tout agent MCP | 0 erreur sur deux études synthétiques |
+
+**Un moteur pour chaque étape.** L'enregistrement ci-dessous montre six exécutions réelles sur données synthétiques, une par étape du cycle de vie : SDTM construit à partir d'exports EDC bruts, un profil de composé, une première dose chez l'humain, une taille d'échantillon pour un essai, un criblage de signaux de sécurité et les seuils d'impuretés ICH Q3A. Chaque chiffre vient de code testé, pas du modèle.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="Enregistrement de terminal sur données synthétiques, une scène par étape du cycle de vie : pharmaskills sdtm run et bench sdtm construisent le SDTM avec 0 erreur de validation et 100 % de correspondance des enregistrements ; chem profile évalue un composé selon Lipinski et Veber ; stats hed calcule la première dose chez l'humain ; stats sample-size donne 64 par bras ; stats disproportionality donne PRR, ROR et IC avec ses propres réserves ; cmc impurity-thresholds donne les seuils ICH Q3A" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # installe les outils, les 36 skills et le serveur MCP dans chaque agent trouvé
@@ -70,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # ou un seul : codex, cursor, gemin
 uvx pharmaskills setup --dry-run             # affiche seulement les changements
 ```
 
-Connexion manuelle à Claude Code : `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Pour les autres clients, `pharmaskills mcp install --client <agent> --dry-run` affiche l'entrée exacte. Demandez ensuite à votre agent :
+Connexion manuelle à Claude Code : `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Pour les autres clients, `pharmaskills mcp install --client <agent> --dry-run` affiche l'entrée exacte. Ensuite, dans un clone de ce dépôt (`git clone https://github.com/aiagentpro/pharmaskills`, qui contient les études synthétiques), demandez à votre agent :
 
 > Mappe en SDTM les exports EDC bruts de `synthetic/studies/PSK-001/raw` et montre-moi les mappings à relire.
 

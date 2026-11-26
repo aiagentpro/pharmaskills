@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills safety``: minimum criteria, seriousness, expectedness, E2B(R3) build/validate.
 
 Summaries on stdout never include case content values (verbatim terms, narrative); the full

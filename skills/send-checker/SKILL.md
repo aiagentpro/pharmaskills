@@ -4,6 +4,7 @@ description: Validate SEND (SENDIG) XPT datasets with pharmaskills send validate
 license: Apache-2.0
 metadata:
   stage: preclinical
+  lifecycle: [candidate, ind]
   tier: 1
   standards: [SENDIG 3.1, CDISC CORE, FDA Study Data Technical Conformance Guide, SAS XPORT v5]
   tools:

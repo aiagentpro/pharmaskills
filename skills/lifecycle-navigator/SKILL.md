@@ -4,6 +4,7 @@ description: Place a drug program on the nine-stage lifecycle map, list the next
 license: Apache-2.0
 metadata:
   stage: all
+  lifecycle: [target, post-market]
   tier: 2
   standards: [21 CFR 312, EU CTR 536/2014, ICH M3(R2), ICH E8(R1), ICH Q6B, ICH S6(R1)]
   tools:

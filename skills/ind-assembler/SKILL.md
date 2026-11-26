@@ -4,6 +4,7 @@ description: Map available documents to 21 CFR 312.23(a) IND content items, Form
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [ind, ind]
   tier: 1
   standards: [21 CFR 312.23, 21 CFR 312.22, Form FDA 1571, Form FDA 1572, ICH M4, FDA eCTD guidance]
   tools:

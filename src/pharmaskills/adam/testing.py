@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Derivation unit checks for ``adam test``.
 
 The built-in checks recompute SAFFL and TRTEMFL with plain Python straight from the SDTM

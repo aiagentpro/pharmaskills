@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Sample size calculators (pure, deterministic).
 
 Two-sample t (exact noncentral-t search), two proportions (normal approximation),

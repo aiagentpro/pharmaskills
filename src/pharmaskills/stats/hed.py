@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Human equivalent dose and maximum recommended starting dose (FDA 2005 guidance).
 
 Source: FDA, "Estimating the Maximum Safe Starting Dose in Initial Clinical Trials for

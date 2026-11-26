@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """MedDRA hook: reads a user-supplied, licensed MedDRA ASCII release. Nothing is bundled.
 
 Expected files in the directory (``$`` separated, trailing ``$``):

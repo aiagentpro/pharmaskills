@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """PRISMA 2020 flow-count reconciliation for ``prisma.json``.
 
 Schema (all counts are non-negative integers)::

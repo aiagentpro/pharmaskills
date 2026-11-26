@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Skills, getestete Werkzeuge und Live-Daten für KI-Agenten über den gesamten Lebenszyklus der Arzneimittelentwicklung.**
+**Die getestete Engine für KI-Agenten in der Pharmaindustrie.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,15 @@ PharmaSkills ist ein ganzes Ökosystem, nicht nur eine Sammlung von Skills: 36 S
 | 36 Skills | 104 CLI-Befehle | 115 MCP-Werkzeuge | 18.771 SDTM-Datensätze, 100 % Übereinstimmung |
 | :---: | :---: | :---: | :---: |
 | neun Lebenszyklus-Phasen | deterministisch, bytegleich | für jeden MCP-Agenten | 0 Fehler in zwei synthetischen Studien |
+
+**Eine Engine für jede Phase.** Die Aufzeichnung unten zeigt sechs echte Läufe mit synthetischen Daten, einen pro Lebenszyklus-Phase: SDTM aus Roh-EDC-Exporten, ein Substanzprofil, eine Erstdosis am Menschen, eine Fallzahl für eine Studie, ein Sicherheitssignal-Screening und Grenzwerte für Verunreinigungen nach ICH Q3A. Jede Zahl stammt aus getestetem Code, nicht vom Modell.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="Terminalaufzeichnung mit synthetischen Daten, eine Szene pro Lebenszyklus-Phase: pharmaskills sdtm run und bench sdtm erstellen SDTM mit 0 Validierungsfehlern und 100 % Übereinstimmung der Datensätze; chem profile prüft eine Substanz nach Lipinski und Veber; stats hed ermittelt die Erstdosis am Menschen; stats sample-size ergibt 64 pro Arm; stats disproportionality liefert PRR, ROR und IC mit eigenen Einschränkungen; cmc impurity-thresholds liefert die Grenzwerte nach ICH Q3A" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # installiert Werkzeuge, 36 Skills und den MCP-Server in jeden gefundenen Agenten
@@ -70,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # oder gezielt: codex, cursor, gemi
 uvx pharmaskills setup --dry-run             # zeigt nur die Änderungen
 ```
 
-Claude Code von Hand verbinden: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Für andere Clients gibt `pharmaskills mcp install --client <agent> --dry-run` den genauen Eintrag aus. Fragen Sie dann Ihren Agenten:
+Claude Code von Hand verbinden: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Für andere Clients gibt `pharmaskills mcp install --client <agent> --dry-run` den genauen Eintrag aus. Fragen Sie dann in einem Klon dieses Repositorys (`git clone https://github.com/aiagentpro/pharmaskills`, dort liegen die synthetischen Studien) Ihren Agenten:
 
 > Mappe die Roh-EDC-Exporte in `synthetic/studies/PSK-001/raw` auf SDTM und zeige mir die Mappings, die geprüft werden müssen.
 

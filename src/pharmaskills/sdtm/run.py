@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end orchestration of the SDTM pipeline for one study folder."""
 
 from __future__ import annotations

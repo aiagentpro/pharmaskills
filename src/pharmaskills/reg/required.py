@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Required nonclinical studies by modality and clinical stage (ICH M3(R2) and companions).
 
 The table lives in ``reg/data/required_studies.yaml``; this module loads it, validates the

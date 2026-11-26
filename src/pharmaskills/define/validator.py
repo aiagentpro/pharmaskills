@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Structural validation of Define-XML 2.1 files.
 
 Checks run (engine ``pharmaskills-define-structural``): root element and namespaces, required

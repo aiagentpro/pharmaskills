@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Build DOCX (with Markdown alongside) from Markdown or simple blocks.
 
 The DOCX has real heading styles, a title page, the draft banner in the header and as the first

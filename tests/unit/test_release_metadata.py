@@ -14,6 +14,7 @@ from pathlib import Path
 from types import ModuleType
 
 import pytest
+import yaml
 
 from pharmaskills import _meta
 
@@ -247,3 +248,91 @@ def test_npm_pack_dry_run(staged: Path) -> None:
     names = {f["path"] for f in info["files"]}
     assert "bin/pharmaskills.js" in names and "package.json" in names
     assert not [n for n in names if "evals" in n]
+
+
+def _typer_requirement() -> str:
+    import tomllib
+
+    deps = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"][
+        "dependencies"
+    ]
+    return next(d for d in deps if re.match(r"typer\b", d))
+
+
+def test_typer_is_capped_below_the_release_that_breaks_mcp_introspection() -> None:
+    """D57: Typer 0.29 dropped `param.type`, so a fresh install crashed `mcp serve`."""
+    from packaging.requirements import Requirement
+
+    spec = Requirement(_typer_requirement()).specifier
+    assert "0.29.0" not in spec and "0.29.2" not in spec
+    assert "0.28.0" in spec
+    lock = (ROOT / "uv.lock").read_text(encoding="utf-8")
+    locked = re.search(r'name = "typer"\nversion = "([^"]+)"', lock)
+    assert locked and locked.group(1) in spec
+
+
+def _load_publish() -> ModuleType:
+    spec = importlib.util.spec_from_file_location("publish", ROOT / "scripts" / "publish.py")
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["publish"] = mod  # dataclasses resolve their module through sys.modules
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.mark.parametrize(("mcp_rc", "expected"), [(0, "PASS"), (1, "FAIL")])
+def test_clean_install_check_exercises_the_mcp_server(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, mcp_rc: int, expected: str
+) -> None:
+    pub = _load_publish()
+    calls: list[list[str]] = []
+
+    def fake_run(cmd: list[str], cwd: Path | None = None, **_: object) -> object:
+        calls.append(cmd)
+        out, rc = "", 0
+        if cmd[-1] == "--version":
+            out = f"pharmaskills {_meta.VERSION}"
+        elif cmd[1:3] == ["skills", "list"]:
+            out = '"id"' * pub.EXPECTED_SKILLS
+        elif cmd[1:3] == ["mcp", "tools"]:
+            out = json.dumps({"data": {"tools": [{"name": "stats_sample_size"}]}})
+            rc = mcp_rc
+        elif "sample-size" in cmd:
+            Path(cmd[cmd.index("--out") + 1]).write_text('"n_group1": 86')
+        return subprocess.CompletedProcess(cmd, rc, out, "")
+
+    monkeypatch.setattr(pub, "run", fake_run)
+    rep = pub.Report()
+    pub.check_clean_install(rep, [tmp_path / "x.whl"], _meta.VERSION)
+    assert any(c[1:3] == ["mcp", "tools"] for c in calls)
+    rows = {name: status for status, name, _ in rep.rows}
+    assert rows["MCP server lists its tools from the wheel"] == expected
+
+
+def test_python_314_is_supported_on_every_surface(staged: Path) -> None:
+    """D58: uv ignores the upper bound of requires-python, so `uvx pharmaskills setup` lands on
+    whatever Python a machine defaults to; 3.14 is that default on current macOS Homebrew."""
+    import tomllib
+
+    from packaging.specifiers import SpecifierSet
+
+    from pharmaskills import doctor
+
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    spec = SpecifierSet(project["requires-python"])
+    assert "3.14.0" in spec and "3.11.0" in spec and "3.10.9" not in spec
+    assert "Programming Language :: Python :: 3.14" in project["classifiers"]
+    assert doctor.SUPPORTED_PYTHON == ((3, 11), (3, 14))
+    ci = yaml.safe_load((ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8"))
+    matrix = next(j["strategy"]["matrix"]["python"] for j in ci["jobs"].values() if "strategy" in j)
+    assert "3.14" in matrix
+    launcher = (staged / "bin" / "pharmaskills.js").read_text(encoding="utf-8")
+    assert "minor <= 14" in launcher and '"python3.14"' in launcher and '"-3.14"' in launcher
+
+
+def test_doctor_python_range(monkeypatch: pytest.MonkeyPatch) -> None:
+    from pharmaskills import doctor
+
+    for version, status in (((3, 14, 0), "ok"), ((3, 11, 0), "ok"), ((3, 15, 0), "fail")):
+        monkeypatch.setattr(doctor.sys, "version_info", (*version, "final", 0))
+        assert doctor.check_python().status == status

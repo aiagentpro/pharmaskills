@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Environment check: Python, CORE, CT cache, network, installed agents."""
 
 from __future__ import annotations
@@ -13,7 +15,7 @@ import httpx
 from pharmaskills._meta import NAME, USER_AGENT, VERSION
 from pharmaskills.config import Settings, load_settings
 
-SUPPORTED_PYTHON = ((3, 11), (3, 13))
+SUPPORTED_PYTHON = ((3, 11), (3, 14))
 NETWORK_PROBE_URL = "https://clinicaltrials.gov/api/v2/version"
 
 AGENTS: dict[str, tuple[str, ...]] = {
@@ -44,7 +46,7 @@ def check_python() -> DoctorCheck:
     low, high = SUPPORTED_PYTHON
     if low <= v <= high:
         return DoctorCheck("python", "ok", f"{v[0]}.{v[1]}")
-    return DoctorCheck("python", "fail", f"{v[0]}.{v[1]} is outside supported 3.11 to 3.13")
+    return DoctorCheck("python", "fail", f"{v[0]}.{v[1]} is outside supported 3.11 to 3.14")
 
 
 def check_core() -> DoctorCheck:

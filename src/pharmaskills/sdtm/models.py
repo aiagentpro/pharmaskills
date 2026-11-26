@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Model access for the standalone ``sdtm propose`` and ``sdtm repair`` commands.
 
 This is the only module that talks to an LLM provider. It speaks plain HTTP (no vendor SDK),

@@ -4,6 +4,7 @@ description: Draft a PBRER (ICH E2C(R2)) or DSUR (ICH E2F) section structure wit
 license: Apache-2.0
 metadata:
   stage: safety
+  lifecycle: [phase-1, post-market]
   tier: 2
   standards: [ICH E2C(R2), ICH E2F, EU GVP Module VII]
   tools:

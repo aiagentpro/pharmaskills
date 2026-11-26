@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Platform-independent deterministic RNG (splitmix64); Python's random is not stable across
 versions for every method, and the generator must be byte-identical for a given seed."""
 

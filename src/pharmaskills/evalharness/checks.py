@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Check implementations. Each takes a ``Check`` and an ``EvalContext`` and returns a result."""
 
 from __future__ import annotations

@@ -1,13 +1,13 @@
 {
   "name": "pharmaskills",
-  "version": "0.6.2",
+  "version": "1.0.0",
   "description": "Pharma skills for AI agents: 36 drug development skills with deterministic tools for SDTM, Define-XML, ADaM, E2B(R3), PK and document checks. Drafts for qualified review, not validated GxP software.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "pharmaskills": {
       "command": "uvx",
       "args": [
-        "pharmaskills@0.6.2",
+        "pharmaskills@1.0.0",
         "mcp",
         "serve"
       ]

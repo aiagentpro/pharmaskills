@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills lit``: PRISMA count reconciliation and screening log checks."""
 
 from __future__ import annotations

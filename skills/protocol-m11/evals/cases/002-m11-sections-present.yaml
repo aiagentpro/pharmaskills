@@ -14,14 +14,14 @@ checks:
         missing_required: {type: array, maxItems: 0}
         present:
           type: array
-          contains: {const: "9"}
+          contains: {const: "10"}
   - type: contains_section
     standard: ich-m11
     section: "3.1"
     path: out/protocol.docx
   - type: contains_section
     standard: ich-m11
-    section: "9.4"
+    section: "10.11"
     path: out/protocol.docx
   - type: contains_section
     standard: ich-m11

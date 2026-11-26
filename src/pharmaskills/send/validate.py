@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """SEND dataset validation: CDISC CORE (sendig 3-1) when configured, else native checks.
 
 Native checks are structural and approximate; they are NOT CDISC CORE rules and the report says

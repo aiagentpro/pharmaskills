@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Disproportionality statistics for spontaneous reports (2x2 table).
 
 Table: a = event with drug, b = no event with drug, c = event without drug,

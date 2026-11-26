@@ -4,6 +4,7 @@ description: Fetch an official guidance page (FDA, EMA, ICH, MHRA), summarise wh
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [target, post-market]
   tier: 2
   standards: [ICH guideline process, FDA guidance for industry, EMA scientific guidelines]
   tools:

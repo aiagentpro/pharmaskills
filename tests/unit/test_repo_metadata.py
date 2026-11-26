@@ -66,7 +66,43 @@ def test_pyproject_urls_and_docs_site_agree() -> None:
     assert urls["Changelog"].startswith(REPO_URL)
     mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     assert f"site_url: {DOCS_URL}" in mkdocs
-    assert "Development Status :: 3 - Alpha" in project["classifiers"]
+    status = [c for c in project["classifiers"] if c.startswith("Development Status ::")]
+    # D53: 1.0 is Beta, because outputs are drafts and some cited values carry "verify" flags.
+    assert status == ["Development Status :: 4 - Beta"]
+
+
+def test_version_is_stable_and_no_surface_says_pre_release() -> None:
+    major = int(_meta.VERSION.split(".")[0])
+    assert major >= 1 and re.fullmatch(r"\d+\.\d+\.\d+", _meta.VERSION)
+    history = {"DECISIONS.md", "PROGRESS.md"}
+    docs = [
+        p.relative_to(ROOT).as_posix()
+        for p in sorted((ROOT / "docs").rglob("*.md"))
+        if p.name not in history
+    ]
+    surfaces = [*READMES, *docs, "SECURITY.md"]
+    stale_phrases = (
+        "pre-1.0",
+        "pre--1.0",
+        "pre 1.0",
+        "0.6.x",
+        "pre-release",
+        "not yet published",
+        "once the owner publishes",
+    )
+    for rel in surfaces:
+        text = (ROOT / rel).read_text(encoding="utf-8").lower()
+        for stale in stale_phrases:
+            assert stale not in text, f"{rel} still says {stale!r}"
+
+
+def test_release_workflow_does_not_publish_npm() -> None:
+    """D52: npm is published by the owner by hand; the tag publishes PyPI, GHCR and the release."""
+    wf = yaml.safe_load((ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8"))
+    jobs = wf["jobs"]
+    assert "npm" not in jobs
+    assert set(jobs["release"]["needs"]) == {"verify", "pypi", "docker"}
+    assert "npm publish" not in (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
 
 
 def test_codeowners_names_the_repository_owner() -> None:
@@ -188,6 +224,72 @@ def test_prompt_only_contrast_is_made_once_in_why_section() -> None:
         assert "prompt pack" not in (ROOT / rel).read_text(encoding="utf-8").lower(), rel
 
 
+HEADER = (
+    f"# SPDX-FileCopyrightText: {_meta.COPYRIGHT}",
+    "# SPDX-License-Identifier: Apache-2.0",
+)
+
+
+def _shipped_python() -> list[Path]:
+    dirs = (ROOT / "src", ROOT / "scripts", ROOT / "synthetic" / "generator")
+    return sorted(p for d in dirs for p in d.rglob("*.py") if "__pycache__" not in p.parts)
+
+
+def test_every_shipped_python_file_carries_copyright_and_licence_header() -> None:
+    missing = []
+    for path in _shipped_python():
+        lines = path.read_text(encoding="utf-8").splitlines()
+        if lines and lines[0].startswith("#!"):
+            lines = lines[1:]
+        if tuple(lines[:2]) != HEADER:
+            missing.append(str(path.relative_to(ROOT)))
+    assert not missing, f"{len(missing)} files lack the SPDX header, e.g. {missing[:5]}"
+
+
+def test_notice_and_authors_name_the_copyright_holder_and_owner() -> None:
+    notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
+    assert f"Copyright {_meta.COPYRIGHT}" in notice
+    assert "@aiagentpro" in notice and "@vikas" not in notice
+    authors = (ROOT / "AUTHORS").read_text(encoding="utf-8")
+    assert "aiagentpro" in authors
+
+
+def test_official_channels_are_listed_in_readme_and_security_policy() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    for text in (readme, security):
+        assert "Official channels" in text
+        for url in (REPO_URL, DOCS_URL, f"https://pypi.org/project/{_meta.NAME}/"):
+            assert url in text, url
+    assert "PharmaSkills™" in readme
+
+
 def test_readme_carries_the_mcp_registry_marker() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"mcp-name: io.github.aiagentpro/{_meta.NAME}" in readme
+
+
+POSITIONING = "The tested engine for AI agents in pharma."
+
+
+def test_positioning_line_leads_every_english_surface() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert f'<h3 align="center">{POSITIONING}</h3>' in readme
+    for rel in ("docs/index.md", "docs/assets/social-preview.html", "mkdocs.yml"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        assert POSITIONING.rstrip(".") in text, rel
+        assert "Skills, tested tools and live data" not in text, rel
+
+
+def test_make_bench_calls_only_real_bench_commands() -> None:
+    """`make bench` once called a `bench run` command that does not exist."""
+    import typer
+
+    from pharmaskills.cli import app
+
+    bench = typer.main.get_command(app).commands["bench"]  # type: ignore[attr-defined]
+    make = (ROOT / "Makefile").read_text(encoding="utf-8")
+    recipe = make.split("\nbench:\n", 1)[1].split("\n\n", 1)[0]
+    used = re.findall(r"pharmaskills bench (\w+)", recipe)
+    assert used and set(used) <= set(bench.commands), used
+    assert {"sdtm", "tools", "safety"} <= set(used)

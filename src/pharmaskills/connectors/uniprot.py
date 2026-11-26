@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """UniProt REST connector (https://rest.uniprot.org)."""
 
 from __future__ import annotations

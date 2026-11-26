@@ -7,7 +7,7 @@
 
 # PharmaSkills
 
-**Skills, herramientas probadas y datos en vivo para agentes de IA, en todo el ciclo de desarrollo de fármacos.**
+**El motor probado para agentes de IA en la industria farmacéutica.**
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> ·
@@ -23,6 +23,15 @@ PharmaSkills es un ecosistema completo, no solo un conjunto de skills: 36 skills
 | 36 skills | 104 comandos de la CLI | 115 herramientas MCP | 18.771 registros SDTM, 100% de coincidencia |
 | :---: | :---: | :---: | :---: |
 | nueve etapas del ciclo de vida | deterministas, idénticos byte a byte | para cualquier agente MCP | 0 errores en dos estudios sintéticos |
+
+**Un motor para cada etapa.** La grabación de abajo son seis ejecuciones reales con datos sintéticos, una por etapa del ciclo de vida: SDTM a partir de exportaciones de EDC sin procesar, un perfil de compuesto, una primera dosis en humanos, un tamaño de muestra para un ensayo, un cribado de señales de seguridad y los límites de impurezas de ICH Q3A. Cada número sale de código probado, no del modelo.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/demo-dark.svg">
+    <img alt="Grabación de terminal con datos sintéticos, una escena por etapa del ciclo de vida: pharmaskills sdtm run y bench sdtm construyen SDTM con 0 errores de validación y 100 % de coincidencia de registros; chem profile evalúa un compuesto según Lipinski y Veber; stats hed calcula la primera dosis en humanos; stats sample-size da 64 por brazo; stats disproportionality da PRR, ROR e IC con sus propias advertencias; cmc impurity-thresholds da los límites de ICH Q3A" src="docs/assets/demo-light.svg" width="100%">
+  </picture>
+</p>
 
 ```bash
 uvx pharmaskills setup     # instala las herramientas, las 36 skills y el servidor MCP en cada agente que encuentre
@@ -70,7 +79,7 @@ uvx pharmaskills setup --agent claude-code   # o uno concreto: codex, cursor, ge
 uvx pharmaskills setup --dry-run             # solo muestra los cambios
 ```
 
-Conexión manual con Claude Code: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Para otros clientes, `pharmaskills mcp install --client <agent> --dry-run` muestra la configuración exacta. Después, pide a tu agente:
+Conexión manual con Claude Code: `claude mcp add pharmaskills -- uvx pharmaskills mcp serve`. Para otros clientes, `pharmaskills mcp install --client <agent> --dry-run` muestra la configuración exacta. Después, en un clon de este repositorio (`git clone https://github.com/aiagentpro/pharmaskills`, donde están los estudios sintéticos), pide a tu agente:
 
 > Mapea a SDTM las exportaciones EDC sin procesar de `synthetic/studies/PSK-001/raw` y muéstrame los mapeos que necesitan revisión.
 

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Load and normalise ClinicalTrials.gov study records (connector output or raw API v2 JSON)."""
 
 from __future__ import annotations

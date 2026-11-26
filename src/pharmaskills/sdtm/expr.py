@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Restricted expression language for the ``expr`` DSL operation.
 
 Parsed with ``ast`` and interpreted by a whitelist walker. There is no ``eval``, no attribute

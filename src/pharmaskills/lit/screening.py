@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Screening log checks: every record has a PMID, a decision (include or exclude) and a reason."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Structure checks of DOCX, Markdown and plain-text documents against a standard."""
 
 from __future__ import annotations

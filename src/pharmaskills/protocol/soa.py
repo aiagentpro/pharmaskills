@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Check a schedule of activities CSV: visits, windows and procedure rows.
 
 Layout (wide): the first column is ``item``; every other column is a visit. Three metadata rows

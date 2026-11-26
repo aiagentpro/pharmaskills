@@ -4,6 +4,7 @@ description: Draft a risk-based quality management plan and risk register from a
 license: Apache-2.0
 metadata:
   stage: clinical
+  lifecycle: [phase-1, phase-3]
   tier: 2
   standards: [ICH E6(R3), ICH E8(R1), ICH E9(R1)]
   tools:

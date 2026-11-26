@@ -50,6 +50,23 @@ PARTIAL_MD = """## Primary endpoint: Body weight
 """
 
 
+def test_m11_step4_analysis_heading_is_not_an_endpoint(tmp_path: Path) -> None:
+    """Final M11 template: 10.4 "Analyses associated with the primary objective(s)" is a
+    statistics section, not a primary endpoint missing its estimand."""
+    f = tmp_path / "p.md"
+    f.write_text(
+        GOOD_MD.replace(
+            "Trial objectives, endpoints and estimands", "Trial objectives and associated estimands"
+        )
+        + "\n## 10 Statistical considerations\n\n"
+        "### 10.4 Analyses associated with the primary objective(s)\n\n"
+        "Mixed model for repeated measures.\n\n"
+        "#### Primary analysis of the primary estimand\n\nANCOVA.\n"
+    )
+    rep = check_estimands(f)
+    assert rep["passed"] and rep["primary_endpoints"] == 1, rep
+
+
 def test_complete_markdown_passes(tmp_path: Path) -> None:
     f = tmp_path / "p.md"
     f.write_text(GOOD_MD)

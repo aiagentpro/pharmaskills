@@ -1,0 +1,104 @@
+{
+  "studies": [
+    {
+      "engine": "pharmaskills-native 1.0.0",
+      "errors": 0,
+      "per_domain": {
+        "AE": {
+          "accuracy": 1.0,
+          "matched": 18,
+          "total": 18
+        },
+        "CM": {
+          "accuracy": 1.0,
+          "matched": 15,
+          "total": 15
+        },
+        "DM": {
+          "accuracy": 1.0,
+          "matched": 24,
+          "total": 24
+        },
+        "EX": {
+          "accuracy": 1.0,
+          "matched": 14,
+          "total": 14
+        },
+        "LB": {
+          "accuracy": 1.0,
+          "matched": 23,
+          "total": 23
+        },
+        "TS": {
+          "accuracy": 1.0,
+          "matched": 6,
+          "total": 6
+        },
+        "VS": {
+          "accuracy": 1.0,
+          "matched": 17,
+          "total": 17
+        }
+      },
+      "rebuild_identical": true,
+      "record_match": 1.0,
+      "records_gold": 10410,
+      "seconds": 0.75,
+      "spec_accuracy": 1.0,
+      "spec_matched": 117,
+      "spec_total": 117,
+      "study": "PSK-001",
+      "warnings": 2
+    },
+    {
+      "engine": "pharmaskills-native 1.0.0",
+      "errors": 0,
+      "per_domain": {
+        "AE": {
+          "accuracy": 1.0,
+          "matched": 18,
+          "total": 18
+        },
+        "CM": {
+          "accuracy": 1.0,
+          "matched": 15,
+          "total": 15
+        },
+        "DM": {
+          "accuracy": 1.0,
+          "matched": 24,
+          "total": 24
+        },
+        "EX": {
+          "accuracy": 1.0,
+          "matched": 14,
+          "total": 14
+        },
+        "LB": {
+          "accuracy": 1.0,
+          "matched": 18,
+          "total": 18
+        },
+        "TS": {
+          "accuracy": 1.0,
+          "matched": 6,
+          "total": 6
+        },
+        "VS": {
+          "accuracy": 1.0,
+          "matched": 17,
+          "total": 17
+        }
+      },
+      "rebuild_identical": true,
+      "record_match": 1.0,
+      "records_gold": 8361,
+      "seconds": 0.53,
+      "spec_accuracy": 1.0,
+      "spec_matched": 112,
+      "spec_total": 112,
+      "study": "PSK-002",
+      "warnings": 2
+    }
+  ]
+}

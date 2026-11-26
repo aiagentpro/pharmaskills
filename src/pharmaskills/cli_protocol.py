@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """``pharmaskills protocol``: estimand and schedule-of-activities checks."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """ICH Q3A(R2) and Q3B(R2) impurity thresholds from the maximum daily dose.
 
 Tables are numeric limits only (Q3A(R2) Attachment 1, Q3B(R2) Attachment 1 and 2). Each band

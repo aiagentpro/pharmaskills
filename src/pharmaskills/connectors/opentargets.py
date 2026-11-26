@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Open Targets Platform GraphQL connector (target-disease associations, tractability)."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Connector registry: built-ins plus the ``pharmaskills.connectors`` entry-point group."""
 
 from __future__ import annotations

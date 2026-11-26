@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Draft banner and provenance block (PRD s13). Inserted into every generated document."""
 
 from __future__ import annotations

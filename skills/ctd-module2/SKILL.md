@@ -4,6 +4,7 @@ description: Draft CTD Module 2 summaries (2.4 and 2.6 nonclinical, 2.5 and 2.7 
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [filing, filing]
   tier: 1
   standards: [ICH M4, ICH M4S, ICH M4E, ICH M4Q, ICH S6, ICH E3]
   tools:

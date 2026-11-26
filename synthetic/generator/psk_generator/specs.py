@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Gold mapping specs and study.yaml for the two synthetic layouts."""
 
 from __future__ import annotations

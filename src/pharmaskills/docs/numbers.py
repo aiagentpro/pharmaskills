@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Trace numbers in a document to TLF outputs.
 
 Numbers are extracted from the document with documented exclusion heuristics, then verified

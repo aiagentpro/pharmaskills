@@ -4,6 +4,7 @@ description: Draft a health authority query response that restates each question
 license: Apache-2.0
 metadata:
   stage: regulatory
+  lifecycle: [ind, post-market]
   tier: 2
   standards: [ICH E3 section 12, ICH M3(R2), agency guidance as cited by the user]
   tools:

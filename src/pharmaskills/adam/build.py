@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """Build ADSL and ADAE from SDTM XPT datasets: datasets, spec workbook, code and report."""
 
 from __future__ import annotations

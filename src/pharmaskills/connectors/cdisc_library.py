@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The PharmaSkills Authors
+# SPDX-License-Identifier: Apache-2.0
 """CDISC Library API connector. Needs a (free) API key in ``CDISC_LIBRARY_API_KEY``.
 
 Without a key the connector reports ``not configured`` and the rest of the toolkit keeps working
