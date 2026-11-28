@@ -271,6 +271,25 @@ def test_typer_is_capped_below_the_release_that_breaks_mcp_introspection() -> No
     assert locked and locked.group(1) in spec
 
 
+# First patched versions for the Dependabot advisories raised when the repo went public (D60).
+PATCHED_FLOORS = {
+    "pillow": "13.0.0",
+    "certifi": "2026.10.18",
+    "opentelemetry-api": "1.45.2",
+    "setuptools": "84.1.0",
+}
+
+
+@pytest.mark.parametrize("name", sorted(PATCHED_FLOORS))
+def test_lock_pins_patched_versions_of_advised_packages(name: str) -> None:
+    from packaging.version import Version
+
+    lock = (ROOT / "uv.lock").read_text(encoding="utf-8")
+    locked = re.search(rf'name = "{re.escape(name)}"\nversion = "([^"]+)"', lock)
+    assert locked, f"{name} is not in uv.lock"
+    assert Version(locked.group(1)) >= Version(PATCHED_FLOORS[name])
+
+
 def _load_publish() -> ModuleType:
     spec = importlib.util.spec_from_file_location("publish", ROOT / "scripts" / "publish.py")
     assert spec and spec.loader
