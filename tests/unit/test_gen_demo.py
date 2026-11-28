@@ -8,7 +8,7 @@ import importlib.util
 import re
 import sys
 import xml.etree.ElementTree as ET
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 import pytest
 
@@ -111,8 +111,8 @@ def test_sanitize_handles_a_temporary_directory_behind_a_symlink(gen_demo) -> No
         def __str__(self) -> str:
             return "/var/t"
 
-        def resolve(self) -> Path:
-            return Path("/private/var/t")
+        def resolve(self) -> PurePosixPath:  # POSIX on every OS, so Windows CI sees "/" too
+            return PurePosixPath("/private/var/t")
 
     out = gen_demo.sanitize("report: /private/var/t/out/a.json and /var/t/b", Tmp())
     assert out == ["report: ./out/a.json and ./b"]
