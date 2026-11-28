@@ -58,6 +58,16 @@ def test_citation_version_and_links() -> None:
     assert cff["url"] == DOCS_URL
 
 
+def test_citation_release_date_matches_the_changelog() -> None:
+    cff = yaml.safe_load((ROOT / "CITATION.cff").read_text(encoding="utf-8"))
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    match = re.search(
+        rf"^## \[{re.escape(_meta.VERSION)}\] - (\d{{4}}-\d{{2}}-\d{{2}})$", changelog, re.M
+    )
+    assert match, f"CHANGELOG.md has no dated entry for {_meta.VERSION}"
+    assert str(cff["date-released"]) == match.group(1), "CITATION.cff date-released drifted"
+
+
 def test_pyproject_urls_and_docs_site_agree() -> None:
     project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
     urls = project["urls"]
