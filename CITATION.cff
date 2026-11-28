@@ -10,7 +10,7 @@ abstract: >-
 authors:
   - name: "The PharmaSkills Authors"
 version: "1.0.0"
-date-released: "2026-10-16"
+date-released: "2026-11-28"
 license: Apache-2.0
 repository-code: "https://github.com/aiagentpro/pharmaskills"
 url: "https://aiagentpro.github.io/pharmaskills/"

@@ -5,7 +5,7 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-11-13
+## [1.0.0] - 2026-11-28
 
 First stable release. The CLI, MCP tools, skill metadata and output formats follow Semantic
 Versioning from here; outputs remain drafts for qualified review, not validated GxP software.
