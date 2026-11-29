@@ -8,7 +8,8 @@ skills and tools share the version number.
 ### Changed
 - The release workflow publishes npm through OIDC trusted publishing with provenance, after PyPI
   serves the version, instead of a maintainer publishing by hand (D62, supersedes D52 for npm).
-  `docs/releasing.md` describes a release, re-runs and the one-time setup. [E8.S1]
+  `docs/releasing.md` describes a release, re-runs and the one-time setup, and
+  `scripts/npm-trust.sh` sets the npm trusted publisher. [E8.S1]
 
 ### Fixed
 - The 1.0.0 Docker image failed to build because it did not copy the PyPI README hook; the build

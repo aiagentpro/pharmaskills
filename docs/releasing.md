@@ -40,6 +40,10 @@ On pypi.org, project `pharmaskills`, Publishing: add a GitHub trusted publisher 
 Trusted publishing can only be configured for a package that exists; `pharmaskills` was claimed
 with a placeholder publish.
 
+Run `sh scripts/npm-trust.sh` once. It logs in through the browser when needed, sets the trusted
+publisher below and deprecates the `0.0.0-stage` placeholder; npm asks for two-factor
+confirmation on each step. By hand, the same steps are:
+
 1. On npmjs.com, package `pharmaskills`, Settings, Trusted publishing: add a GitHub Actions
    publisher with organization or user `aiagentpro`, repository `pharmaskills`, workflow
    `release.yml`, environment `npm-publish`.

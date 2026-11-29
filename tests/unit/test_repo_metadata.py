@@ -106,6 +106,24 @@ def test_version_is_stable_and_no_surface_says_pre_release() -> None:
             assert stale not in text, f"{rel} still says {stale!r}"
 
 
+def test_npm_trust_script_matches_the_release_job() -> None:
+    """D62: scripts/npm-trust.sh binds the npm trusted publisher the npm job authenticates as."""
+    script = (ROOT / "scripts" / "npm-trust.sh").read_text(encoding="utf-8")
+    npm_job = yaml.safe_load((ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8"))[
+        "jobs"
+    ]["npm"]
+    settings = dict(re.findall(r"^([A-Z]+)=(\S+)$", script, re.M))
+    assert settings["PACKAGE"] == "pharmaskills"
+    assert settings["REPO"] == "aiagentpro/pharmaskills"
+    assert settings["WORKFLOW"] == "release.yml"
+    assert settings["ENVIRONMENT"] == npm_job["environment"]
+    assert "trust github" in script and "--allow-publish" in script
+    assert "deprecate" in script, "the placeholder version must be deprecated"
+    assert "npm token" not in script.lower() or "no token" in script.lower()
+    if shutil.which("sh"):
+        assert subprocess.run(["sh", "-n", str(ROOT / "scripts" / "npm-trust.sh")]).returncode == 0
+
+
 def test_release_workflow_publishes_npm_by_trusted_publishing_only() -> None:
     """D62 (supersedes D52): npm is published by OIDC trusted publishing, never a token."""
     text = (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
