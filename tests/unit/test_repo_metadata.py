@@ -119,6 +119,8 @@ def test_npm_trust_script_matches_the_release_job() -> None:
     assert settings["ENVIRONMENT"] == npm_job["environment"]
     assert "trust github" in script and "--allow-publish" in script
     assert "deprecate" in script, "the placeholder version must be deprecated"
+    # npm's browser two-factor step polls a terminal; without one it fails at once with EOTP
+    assert "[ -t 0 ]" in script and "[ -t 1 ]" in script
     assert "npm token" not in script.lower() or "no token" in script.lower()
     if shutil.which("sh"):
         assert subprocess.run(["sh", "-n", str(ROOT / "scripts" / "npm-trust.sh")]).returncode == 0
