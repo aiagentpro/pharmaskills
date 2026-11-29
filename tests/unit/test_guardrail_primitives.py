@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
-from datetime import date
+from datetime import UTC, date, datetime, tzinfo
 from pathlib import Path
+
+import pytest
 
 from pharmaskills.banners import (
     BANNER_TEMPLATE,
@@ -79,6 +81,28 @@ def test_history_archives_previous_version(tmp_path: Path) -> None:
     assert target.read_text() == "v2"
     safe_write_text(target, "v3")
     assert len(list((tmp_path / "out" / HISTORY_DIR).glob("report.md.*"))) == 2
+
+
+def test_history_keeps_every_version_when_the_clock_does_not_move(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Windows CI: two writes in one clock tick gave the same archive name and lost a version."""
+    import pharmaskills.history as history
+
+    frozen = datetime(2026, 11, 29, 9, 0, 0, 123456, tzinfo=UTC)
+
+    class FrozenClock(datetime):
+        @classmethod
+        def now(cls, tz: tzinfo | None = None) -> datetime:  # type: ignore[override]
+            return frozen
+
+    monkeypatch.setattr(history, "datetime", FrozenClock)
+    target = tmp_path / "report.md"
+    for text in ("v1", "v2", "v3", "v4"):
+        safe_write_text(target, text)
+    archived = sorted((tmp_path / HISTORY_DIR).glob("report.md.*"))
+    assert sorted(p.read_text() for p in archived) == ["v1", "v2", "v3"]
+    assert target.read_text() == "v4"
 
 
 def test_hash_helpers(tmp_path: Path) -> None:
