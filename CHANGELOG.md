@@ -16,6 +16,9 @@ skills and tools share the version number.
   stage now copies everything the sdist builds from, and the release workflow can rebuild the
   image and GitHub Release for an existing tag by dispatch (D61). The 1.0.0 image was rebuilt
   this way. [E8.S1]
+- `.history/` archiving lost a previous version when two writes landed in the same clock tick
+  (seen on Windows CI): the second archive overwrote the first. A taken archive name now gets a
+  counter suffix. [E8.S1]
 
 ## [1.0.0] - 2026-11-28
 

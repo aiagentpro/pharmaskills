@@ -20,6 +20,10 @@ def archive_existing(path: Path | str) -> Path | None:
     dest_dir = p.parent / HISTORY_DIR
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / f"{p.name}.{stamp}"
+    n = 1
+    while dest.exists():  # same clock tick (coarse on Windows): never overwrite an archive
+        dest = dest_dir / f"{p.name}.{stamp}-{n}"
+        n += 1
     shutil.move(str(p), dest)
     return dest
 
