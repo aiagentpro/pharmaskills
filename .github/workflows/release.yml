@@ -1,10 +1,10 @@
-# Release pipeline (PRD s17, E6.S1 2a, decisions D27, D28 and D52). Runs on tags v*.
-# Publishes PyPI (trusted publishing), the GHCR image and the GitHub Release. npm is published
-# by the owner by hand from `scripts/build_npm_package.py` output (D52), so no npm job runs here.
-# Owner setup before the first tag: PyPI trusted publisher for this workflow with environment
-# `pypi`, and GHCR package visibility set to public after the first push.
+# Release pipeline (PRD s17, E6.S1 2a, decisions D27, D28 and D62). Runs on tags v*.
+# Publishes PyPI, npm (both by OIDC trusted publishing, no tokens), the GHCR image and the GitHub
+# Release. Owner setup: a trusted publisher for this workflow on PyPI (environment `pypi`) and on
+# npm (environment `npm-publish`); see docs/releasing.md.
 # Release tags are immutable, so a failed image or GitHub Release for an existing tag is re-run
-# with workflow_dispatch from the branch that carries the fix; dispatch never uploads to PyPI (D61).
+# with workflow_dispatch from the branch that carries the fix; dispatch never uploads to PyPI (D61)
+# and publishes npm only when that version is not on npm yet (D62).
 name: release
 on:
   push:
@@ -76,6 +76,62 @@ jobs:
           # empty means trusted publishing (OIDC); set the PYPI_API_TOKEN secret only to bootstrap
           # the very first upload, then add the trusted publisher and delete the secret
           password: ${{ secrets.PYPI_API_TOKEN }}
+
+  npm:
+    # The launcher pins the exact PyPI version, so it publishes after PyPI (or after a dispatch,
+    # which skips PyPI). Protected environment; the npm trusted publisher is bound to it (D62).
+    needs: [verify, pypi]
+    if: >-
+      always() && needs.verify.result == 'success' &&
+      (needs.pypi.result == 'success' || needs.pypi.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment: npm-publish
+    permissions:
+      contents: read
+      id-token: write # npm trusted publishing (OIDC) and provenance
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v5
+      # No registry URL and no token: npm exchanges the OIDC token itself.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Upgrade npm for trusted publishing (11.5.1 or later)
+        run: |
+          npm install -g npm@12.2.2
+          npm --version
+      - name: Build the launcher package
+        run: uv run --python 3.12 python scripts/build_npm_package.py --out dist/npm
+      - name: Wait until PyPI serves the pinned version
+        run: |
+          for _ in $(seq 1 40); do
+            if curl -fsS "https://pypi.org/pypi/pharmaskills/${VERSION#v}/json" >/dev/null; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "pharmaskills ${VERSION#v} is not on PyPI; the launcher would not run" >&2
+          exit 1
+      - name: Publish with provenance unless the version is already on npm
+        working-directory: dist/npm
+        run: |
+          if npm view "pharmaskills@${VERSION#v}" version >/dev/null 2>&1; then
+            echo "pharmaskills@${VERSION#v} is already on npm; nothing to publish"
+            exit 0
+          fi
+          npm publish --access public --provenance
+      - name: Check the published version
+        run: |
+          for _ in $(seq 1 20); do
+            if [ "$(npm view "pharmaskills@${VERSION#v}" version 2>/dev/null)" = "${VERSION#v}" ]; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "pharmaskills@${VERSION#v} is not visible on npm" >&2
+          exit 1
 
   docker:
     needs: [verify]

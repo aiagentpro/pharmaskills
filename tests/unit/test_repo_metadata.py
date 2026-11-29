@@ -106,13 +106,44 @@ def test_version_is_stable_and_no_surface_says_pre_release() -> None:
             assert stale not in text, f"{rel} still says {stale!r}"
 
 
-def test_release_workflow_does_not_publish_npm() -> None:
-    """D52: npm is published by the owner by hand; the tag publishes PyPI, GHCR and the release."""
-    wf = yaml.safe_load((ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8"))
-    jobs = wf["jobs"]
-    assert "npm" not in jobs
-    assert set(jobs["release"]["needs"]) == {"verify", "pypi", "docker"}
-    assert "npm publish" not in (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
+def test_npm_trust_script_matches_the_release_job() -> None:
+    """D62: scripts/npm-trust.sh binds the npm trusted publisher the npm job authenticates as."""
+    script = (ROOT / "scripts" / "npm-trust.sh").read_text(encoding="utf-8")
+    npm_job = yaml.safe_load((ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8"))[
+        "jobs"
+    ]["npm"]
+    settings = dict(re.findall(r"^([A-Z]+)=(\S+)$", script, re.M))
+    assert settings["PACKAGE"] == "pharmaskills"
+    assert settings["REPO"] == "aiagentpro/pharmaskills"
+    assert settings["WORKFLOW"] == "release.yml"
+    assert settings["ENVIRONMENT"] == npm_job["environment"]
+    assert "trust github" in script and "--allow-publish" in script
+    assert "deprecate" in script, "the placeholder version must be deprecated"
+    assert "npm token" not in script.lower() or "no token" in script.lower()
+    if shutil.which("sh"):
+        assert subprocess.run(["sh", "-n", str(ROOT / "scripts" / "npm-trust.sh")]).returncode == 0
+
+
+def test_release_workflow_publishes_npm_by_trusted_publishing_only() -> None:
+    """D62 (supersedes D52): npm is published by OIDC trusted publishing, never a token."""
+    text = (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
+    wf = yaml.safe_load(text)
+    npm = wf["jobs"]["npm"]
+    assert npm["environment"] == "npm-publish"
+    assert npm["permissions"] == {"contents": "read", "id-token": "write"}
+    # the launcher pins the PyPI version, so npm waits for PyPI (or a dispatch that skips it)
+    assert set(npm["needs"]) == {"verify", "pypi"}
+    assert "needs.pypi.result == 'skipped'" in npm["if"]
+    for token in ("NPM_TOKEN", "NODE_AUTH_TOKEN", "registry-url"):
+        assert token not in text, f"release.yml must not use {token}; npm exchanges the OIDC token"
+    steps = "\n".join(str(s.get("run", "")) for s in npm["steps"])
+    assert "npm publish --access public --provenance" in steps
+    assert "npm view" in steps, "a version already on npm must be skipped so re-runs succeed"
+    assert "pypi.org/pypi/pharmaskills" in steps, "npm must wait until PyPI serves the version"
+    upgrade = re.search(r"npm install -g npm@(\d+)\.(\d+)\.(\d+)", steps)
+    assert upgrade, "pin an exact npm version"
+    assert tuple(map(int, upgrade.groups())) >= (11, 5, 1), "trusted publishing needs npm 11.5.1+"
+    assert set(wf["jobs"]["release"]["needs"]) == {"verify", "pypi", "docker"}
 
 
 def test_dockerfile_build_stage_copies_everything_the_sdist_builds_from() -> None:

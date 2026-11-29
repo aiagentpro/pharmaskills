@@ -15,8 +15,8 @@
 
 Owner actions before the tag: make the repository public and re-apply its settings, add the PyPI
 trusted publisher for `release.yml` (environment `pypi`), keep `nightly` disabled, enable Actions,
-then push the `v1.0.0` tag (PyPI, GHCR, GitHub Release) and publish npm with
-`scripts/publish.py npm` (D52).
+then push the `v1.0.0` tag (PyPI, GHCR, GitHub Release). npm is published by the `npm` job in
+`release.yml` through trusted publishing (D62, see [Releasing](releasing.md)).
 
 ## Known gaps
 

@@ -99,4 +99,5 @@ nav:
       - Guardrail enforcement map: GUARDRAILS.md
       - Progress: PROGRESS.md
       - Decisions: DECISIONS.md
+      - Releasing: releasing.md
       - Translations: translations.md

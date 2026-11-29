@@ -5,6 +5,21 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+### Changed
+- The release workflow publishes npm through OIDC trusted publishing with provenance, after PyPI
+  serves the version, instead of a maintainer publishing by hand (D62, supersedes D52 for npm).
+  `docs/releasing.md` describes a release, re-runs and the one-time setup, and
+  `scripts/npm-trust.sh` sets the npm trusted publisher. [E8.S1]
+
+### Fixed
+- The 1.0.0 Docker image failed to build because it did not copy the PyPI README hook; the build
+  stage now copies everything the sdist builds from, and the release workflow can rebuild the
+  image and GitHub Release for an existing tag by dispatch (D61). The 1.0.0 image was rebuilt
+  this way. [E8.S1]
+- `.history/` archiving lost a previous version when two writes landed in the same clock tick
+  (seen on Windows CI): the second archive overwrote the first. A taken archive name now gets a
+  counter suffix. [E8.S1]
+
 ## [1.0.0] - 2026-11-28
 
 First stable release. The CLI, MCP tools, skill metadata and output formats follow Semantic
@@ -64,9 +79,6 @@ Versioning from here; outputs remain drafts for qualified review, not validated 
   (D59). [E8.S1]
 - The README quickstart prompts name the synthetic studies; it now says they are in a clone of
   the repository. [E8.S1]
-- The Docker image failed to build because it did not copy the PyPI README hook; the build stage
-  now copies everything the sdist builds from, and the release workflow can rebuild the image and
-  GitHub Release for an existing tag (D61). [E8.S1]
 
 ### Security
 - `uv.lock` pins the patched pillow 13.0.0, certifi 2026.11.20, opentelemetry-api 1.45.2 and
