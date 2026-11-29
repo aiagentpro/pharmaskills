@@ -25,6 +25,14 @@ WORKFLOW=release.yml
 ENVIRONMENT=npm-publish
 PLACEHOLDER=0.0.0-stage
 
+# npm's browser two-factor step prints a link and waits in the terminal for the approval.
+# Without an interactive terminal (an agent's `!` shell, CI) it fails at once with EOTP.
+if ! [ -t 0 ] || ! [ -t 1 ]; then
+	echo "npm-trust: run this in an interactive terminal (Terminal, iTerm), not a piped or" >&2
+	echo "npm-trust: agent shell: npm waits there for the browser two-factor approval." >&2
+	exit 2
+fi
+
 command -v npx >/dev/null 2>&1 || {
 	echo "npm-trust: npx not found; install Node.js (https://nodejs.org) first" >&2
 	exit 2
