@@ -5,6 +5,10 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+### Added
+- `glama.json` names the maintainer of the Glama MCP directory listing, and
+  `docs/assets/logo-512.png` is the square logo used as its thumbnail. [E8.S1]
+
 ## [1.0.2] - 2026-11-29
 
 ### Added
