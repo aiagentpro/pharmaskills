@@ -10,8 +10,9 @@ then runs:
 | `npm` | Waits until PyPI serves the version, builds the launcher, publishes it with provenance; skips a version already on npm | npm trusted publishing, environment `npm-publish` |
 | `docker` | Builds and pushes `ghcr.io/aiagentpro/pharmaskills` for amd64 and arm64 | `GITHUB_TOKEN` |
 | `release` | Creates the GitHub Release from the CHANGELOG section | `GITHUB_TOKEN` |
+| `mcp-registry` | Stable versions only: publishes `server.json` to the official MCP Registry after PyPI, npm and the image exist, then reads the listing back; skips a version already listed | GitHub OIDC, environment `mcp-registry` |
 
-No PyPI or npm token is stored in the repository (D62).
+No PyPI, npm or MCP Registry token is stored in the repository (D62, D63).
 
 ## Cutting a release
 
@@ -54,6 +55,19 @@ confirmation on each step. By hand, the same steps are:
    by version: `npm deprecate "pharmaskills@<1.0.0" "placeholder"`.
 
 The environment `npm-publish` exists in the repository settings and allows only `main` and
+`v*` tags to deploy to it.
+
+### MCP Registry
+
+The listing is `io.github.aiagentpro/pharmaskills` in the official MCP Registry
+(registry.modelcontextprotocol.io), described by `server.json` at the repository root. Its
+versions must match `_meta.VERSION` (tested). The `mcp-registry` job logs in with GitHub OIDC,
+which proves the `io.github.aiagentpro` namespace, so there is no registry account or token.
+The registry checks that each package names the server: the `mcp-name:` line in the README
+(the PyPI description), `mcpName` in the npm `package.json` and the
+`io.modelcontextprotocol.server.name` label on the image.
+
+The environment `mcp-registry` exists in the repository settings and allows only `main` and
 `v*` tags to deploy to it.
 
 ### Fallback

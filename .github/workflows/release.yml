@@ -5,6 +5,8 @@
 # Release tags are immutable, so a failed image or GitHub Release for an existing tag is re-run
 # with workflow_dispatch from the branch that carries the fix; dispatch never uploads to PyPI (D61)
 # and publishes npm only when that version is not on npm yet (D62).
+# Last, for stable versions, mcp-registry publishes server.json to the official MCP Registry with
+# GitHub OIDC, after every package it lists exists (D63).
 name: release
 on:
   push:
@@ -18,6 +20,11 @@ on:
 
 env:
   VERSION: ${{ github.event_name == 'push' && github.ref_name || format('v{0}', inputs.version) }}
+  # mcp-publisher from github.com/modelcontextprotocol/registry releases; the sha256 is that of
+  # mcp-publisher_linux_amd64.tar.gz of this version.
+  MCP_PUBLISHER_VERSION: "1.8.6"
+  MCP_PUBLISHER_SHA256: 1fbe93fc0783c2394d8012c8d6e50a59e98cb2cc2d216264cc69f405d0e21340
+  MCP_REGISTRY_URL: https://registry.modelcontextprotocol.io
 
 permissions:
   contents: read
@@ -195,3 +202,59 @@ jobs:
           tag_name: ${{ env.VERSION }}
           body_path: release-notes.md
           prerelease: ${{ contains(env.VERSION, '-') }}
+
+  mcp-registry:
+    # The registry validates every package it lists (the mcp-name line in the PyPI description,
+    # mcpName in the npm package.json, the image label), so it runs after all three exist.
+    # Pre-releases are not listed: the registry could make one its latest version (D63).
+    needs: [verify, pypi, npm, docker]
+    if: >-
+      always() && !contains(github.ref_name, '-') && !contains(inputs.version, '-') &&
+      needs.verify.result == 'success' && needs.npm.result == 'success' &&
+      needs.docker.result == 'success' &&
+      (needs.pypi.result == 'success' || needs.pypi.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment: mcp-registry
+    permissions:
+      contents: read
+      id-token: write # mcp-publisher login github-oidc (the io.github.aiagentpro namespace)
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: server.json lists this version
+        run: |
+          python3 - <<'PY'
+          import json, os
+          version = os.environ["VERSION"].lstrip("v")
+          data = json.load(open("server.json", encoding="utf-8"))
+          found = {data["version"], *(p.get("version") or p["identifier"].rsplit(":", 1)[1] for p in data["packages"])}
+          if found != {version}:
+              raise SystemExit(f"server.json versions {sorted(found)} do not match {version}")
+          PY
+      - name: Install mcp-publisher (pinned version and sha256)
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/mcp-publisher.tar.gz" \
+            "https://github.com/modelcontextprotocol/registry/releases/download/v${MCP_PUBLISHER_VERSION}/mcp-publisher_linux_amd64.tar.gz"
+          echo "${MCP_PUBLISHER_SHA256}  $RUNNER_TEMP/mcp-publisher.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/mcp-publisher.tar.gz" -C "$RUNNER_TEMP" mcp-publisher
+      - name: Log in with GitHub OIDC and publish server.json (skipped when the version is listed)
+        run: |
+          url="${MCP_REGISTRY_URL}/v0.1/servers/io.github.aiagentpro%2Fpharmaskills/versions/${VERSION#v}"
+          if [ "$(curl -sS -o /dev/null -w '%{http_code}' "$url")" = 200 ]; then
+            echo "the registry already lists ${VERSION#v}; skipping publish"
+            exit 0
+          fi
+          "$RUNNER_TEMP/mcp-publisher" login github-oidc
+          "$RUNNER_TEMP/mcp-publisher" publish
+      - name: The registry lists this version
+        run: |
+          url="${MCP_REGISTRY_URL}/v0.1/servers/io.github.aiagentpro%2Fpharmaskills/versions/${VERSION#v}"
+          for _ in $(seq 1 6); do
+            if curl -fsS "$url" | grep -q "\"version\": *\"${VERSION#v}\""; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "the registry does not list ${VERSION#v} at $url" >&2
+          exit 1
