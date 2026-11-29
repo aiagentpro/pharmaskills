@@ -89,3 +89,15 @@ def test_release_workflow_publishes_the_listing_by_github_oidc() -> None:
 def test_releasing_doc_covers_the_registry_setup() -> None:
     doc = (ROOT / "docs" / "releasing.md").read_text(encoding="utf-8")
     assert "mcp-registry" in doc and MCP_NAME in doc
+
+
+def test_glama_listing_names_the_maintainer_and_has_a_square_thumbnail() -> None:
+    """Glama reads glama.json to grant its maintainer the listing; its thumbnail must be square."""
+    data = json.loads((ROOT / "glama.json").read_text(encoding="utf-8"))
+    assert data["$schema"] == "https://glama.ai/mcp/schemas/server.json"
+    owners = (ROOT / ".github" / "CODEOWNERS").read_text(encoding="utf-8").split()[1:]
+    assert data["maintainers"] == [o.lstrip("@") for o in owners]
+    png = (ROOT / "docs" / "assets" / "logo-512.png").read_bytes()
+    assert png[:8] == b"\x89PNG\r\n\x1a\n" and len(png) < 2_000_000, "Glama takes a PNG under 2 MB"
+    width, height = int.from_bytes(png[16:20], "big"), int.from_bytes(png[20:24], "big")
+    assert width == height >= 256
