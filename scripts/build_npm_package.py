@@ -23,6 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 NPM_SRC = ROOT / "npm"
 ENTRIES = ("SKILL.md", "references", "templates", "scripts")
+MCP_NAME = "io.github.aiagentpro/pharmaskills"
 REPO_URL = "https://github.com/aiagentpro/pharmaskills"
 
 
@@ -49,6 +50,8 @@ def package_json(meta: dict[str, str]) -> dict[str, Any]:
         "description": meta["TAGLINE"]
         + " Launcher for the PyPI package: runs the pinned version through uvx or pipx.",
         "license": "Apache-2.0",
+        # Ownership marker for the official MCP Registry listing (server.json, D63).
+        "mcpName": MCP_NAME,
         "bin": {meta["NAME"]: "bin/pharmaskills.js"},
         "files": ["bin/", "skills/", ".claude-plugin/", "README.md", "LICENSE", "NOTICE"],
         "engines": {"node": ">=18"},
