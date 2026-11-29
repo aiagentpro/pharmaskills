@@ -9,7 +9,7 @@ RUN pip install "build>=1.2" "hatchling>=1.25"
 COPY pyproject.toml README.md LICENSE NOTICE DISCLAIMER.md ./
 COPY src ./src
 COPY skills ./skills
-COPY scripts/hatch_build.py ./scripts/hatch_build.py
+COPY scripts/hatch_build.py scripts/hatch_metadata.py scripts/pypi_readme.py ./scripts/
 RUN python -m build --wheel --no-isolation --outdir /dist
 
 FROM python:3.12-slim AS runtime
