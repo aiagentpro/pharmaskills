@@ -8,7 +8,7 @@ A rename is one package-directory move plus ``[project] name`` in
 
 NAME = "pharmaskills"
 DISPLAY_NAME = "PharmaSkills"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 TAGLINE = "Pharma skills for AI agents."
 # Copyright holder used in NOTICE and every SPDX header; contributors are listed in AUTHORS.
 COPYRIGHT = "2026 The PharmaSkills Authors"
