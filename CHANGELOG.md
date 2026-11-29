@@ -5,6 +5,15 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-11-29
+
+### Added
+- PharmaSkills is listed in the official MCP Registry as `io.github.aiagentpro/pharmaskills`,
+  with the PyPI, npm and Docker packages (`server.json`). The release workflow publishes each
+  stable version there with GitHub OIDC, after the packages exist; the npm package carries
+  `mcpName` and the image the `io.modelcontextprotocol.server.name` label the registry checks
+  (D63). [E8.S1]
+
 ## [1.0.1] - 2026-11-29
 
 ### Changed

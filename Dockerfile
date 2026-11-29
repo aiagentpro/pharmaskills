@@ -18,7 +18,8 @@ LABEL org.opencontainers.image.title="pharmaskills" \
       org.opencontainers.image.description="Pharma skills for AI agents: CLI and MCP server" \
       org.opencontainers.image.source="https://github.com/aiagentpro/pharmaskills" \
       org.opencontainers.image.licenses="Apache-2.0" \
-      org.opencontainers.image.version="${VERSION}"
+      org.opencontainers.image.version="${VERSION}" \
+      io.modelcontextprotocol.server.name="io.github.aiagentpro/pharmaskills"
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_NO_CACHE_DIR=1 \
     PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PATH="/opt/venv/bin:${PATH}"
