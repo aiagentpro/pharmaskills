@@ -5,6 +5,8 @@ skills and tools share the version number.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-11-29
+
 ### Changed
 - The release workflow publishes npm through OIDC trusted publishing with provenance, after PyPI
   serves the version, instead of a maintainer publishing by hand (D62, supersedes D52 for npm).
@@ -19,6 +21,8 @@ skills and tools share the version number.
 - `.history/` archiving lost a previous version when two writes landed in the same clock tick
   (seen on Windows CI): the second archive overwrote the first. A taken archive name now gets a
   counter suffix. [E8.S1]
+- `scripts/npm-trust.sh` stops with a clear message when it is not run in an interactive
+  terminal, where npm's browser two-factor step cannot wait. [E8.S1]
 
 ## [1.0.0] - 2026-11-28
 

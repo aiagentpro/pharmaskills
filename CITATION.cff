@@ -9,8 +9,8 @@ abstract: >-
   server. Outputs are drafts for qualified review, not validated GxP software.
 authors:
   - name: "The PharmaSkills Authors"
-version: "1.0.0"
-date-released: "2026-11-28"
+version: "1.0.1"
+date-released: "2026-11-29"
 license: Apache-2.0
 repository-code: "https://github.com/aiagentpro/pharmaskills"
 url: "https://aiagentpro.github.io/pharmaskills/"
