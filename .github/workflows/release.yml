@@ -3,10 +3,21 @@
 # by the owner by hand from `scripts/build_npm_package.py` output (D52), so no npm job runs here.
 # Owner setup before the first tag: PyPI trusted publisher for this workflow with environment
 # `pypi`, and GHCR package visibility set to public after the first push.
+# Release tags are immutable, so a failed image or GitHub Release for an existing tag is re-run
+# with workflow_dispatch from the branch that carries the fix; dispatch never uploads to PyPI (D61).
 name: release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Existing release version to rebuild the image and GitHub Release for (e.g. 1.0.0)"
+        required: true
+        type: string
+
+env:
+  VERSION: ${{ github.event_name == 'push' && github.ref_name || format('v{0}', inputs.version) }}
 
 permissions:
   contents: read
@@ -23,11 +34,18 @@ jobs:
       - run: uv sync --extra dev --python 3.12
       - name: Tag matches package version
         run: |
-          version="$(uv run python -c 'from pharmaskills._meta import VERSION; print(VERSION)')"
-          if [ "${GITHUB_REF_NAME}" != "v${version}" ]; then
-            echo "tag ${GITHUB_REF_NAME} does not match version v${version}" >&2
+          if ! printf '%s' "${VERSION}" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$'; then
+            echo "not a release version: ${VERSION}" >&2
             exit 1
           fi
+          version="$(uv run python -c 'from pharmaskills._meta import VERSION; print(VERSION)')"
+          if [ "${VERSION}" != "v${version}" ]; then
+            echo "tag ${VERSION} does not match version v${version}" >&2
+            exit 1
+          fi
+      - name: Dispatch only rebuilds a tag that exists
+        if: github.event_name == 'workflow_dispatch'
+        run: git ls-remote --exit-code --tags origin "refs/tags/${VERSION}"
       - run: uv run pytest tests/unit/test_release_metadata.py
       - run: uv run ruff check src tests scripts
       - run: uv run mypy
@@ -37,6 +55,7 @@ jobs:
 
   pypi:
     needs: [verify]
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
@@ -78,10 +97,10 @@ jobs:
         with:
           images: ghcr.io/aiagentpro/pharmaskills
           tags: |
-            type=semver,pattern={{version}}
-            type=semver,pattern={{major}}.{{minor}}
-            type=semver,pattern={{major}},enable=${{ !startsWith(github.ref_name, 'v0.') }}
-            type=raw,value=latest,enable=${{ !contains(github.ref_name, '-') }}
+            type=semver,pattern={{version}},value=${{ env.VERSION }}
+            type=semver,pattern={{major}}.{{minor}},value=${{ env.VERSION }}
+            type=semver,pattern={{major}},value=${{ env.VERSION }},enable=${{ !startsWith(env.VERSION, 'v0.') }}
+            type=raw,value=latest,enable=${{ !contains(env.VERSION, '-') }}
       - uses: docker/build-push-action@v6
         with:
           context: .
@@ -94,6 +113,9 @@ jobs:
 
   release:
     needs: [verify, pypi, docker]
+    if: >-
+      always() && needs.verify.result == 'success' && needs.docker.result == 'success' &&
+      (needs.pypi.result == 'success' || needs.pypi.result == 'skipped')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -103,7 +125,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, re
-          version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          version = os.environ["VERSION"].lstrip("v")
           text = open("CHANGELOG.md", encoding="utf-8").read()
           parts = re.split(r"(?m)^## ", text)
           pick = next((p for p in parts if p.startswith(f"[{version}]")), None)
@@ -114,5 +136,6 @@ jobs:
           PY
       - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ env.VERSION }}
           body_path: release-notes.md
-          prerelease: ${{ contains(github.ref_name, '-') }}
+          prerelease: ${{ contains(env.VERSION, '-') }}

@@ -64,6 +64,9 @@ Versioning from here; outputs remain drafts for qualified review, not validated 
   (D59). [E8.S1]
 - The README quickstart prompts name the synthetic studies; it now says they are in a clone of
   the repository. [E8.S1]
+- The Docker image failed to build because it did not copy the PyPI README hook; the build stage
+  now copies everything the sdist builds from, and the release workflow can rebuild the image and
+  GitHub Release for an existing tag (D61). [E8.S1]
 
 ### Security
 - `uv.lock` pins the patched pillow 13.0.0, certifi 2026.11.20, opentelemetry-api 1.45.2 and

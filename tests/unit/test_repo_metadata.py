@@ -115,6 +115,34 @@ def test_release_workflow_does_not_publish_npm() -> None:
     assert "npm publish" not in (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
 
 
+def test_dockerfile_build_stage_copies_everything_the_sdist_builds_from() -> None:
+    """D61: the 1.0.0 image failed because the README metadata hook was not copied in."""
+    pyproject = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+    needed = {"pyproject.toml", *pyproject["tool"]["hatch"]["build"]["targets"]["sdist"]["include"]}
+    build_stage = (ROOT / "Dockerfile").read_text(encoding="utf-8").split(" AS runtime")[0]
+    copied: set[str] = set()
+    for line in build_stage.splitlines():
+        parts = line.split()
+        if parts[:1] == ["COPY"] and not any(p.startswith("--from") for p in parts):
+            copied.update(p.rstrip("/") for p in parts[1:-1])
+    missing = sorted(n for n in needed if n not in copied)
+    assert not missing, f"Dockerfile build stage does not copy {missing}"
+
+
+def test_release_workflow_can_rerun_docker_and_release_for_an_existing_tag() -> None:
+    """D61: release tags are immutable, so a failed image or release is re-run by dispatch."""
+    text = (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
+    wf = yaml.safe_load(text)
+    triggers = wf[True]  # PyYAML reads the bare key `on` as True
+    assert triggers["push"]["tags"] == ["v*"]
+    assert triggers["workflow_dispatch"]["inputs"]["version"]["required"] is True
+    jobs = wf["jobs"]
+    assert jobs["pypi"]["if"] == "github.event_name == 'push'", "dispatch must never upload to PyPI"
+    assert "needs.pypi.result == 'skipped'" in jobs["release"]["if"]
+    assert "needs.docker.result == 'success'" in jobs["release"]["if"]
+    assert "env.VERSION" in text and "inputs.version" in text
+
+
 def test_codeowners_names_the_repository_owner() -> None:
     owners = (ROOT / ".github" / "CODEOWNERS").read_text(encoding="utf-8").split()
     assert owners == ["*", "@aiagentpro"]
