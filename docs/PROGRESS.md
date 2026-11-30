@@ -26,7 +26,7 @@ E6 additions:
 - The npm Windows `.cmd` path and Windows CI are untested; arm64 Docker and `mcp serve` from the container were not tested locally.
 - The README demo is an SVG recorded by `scripts/gen_demo.py` (D48); the older `docs/demo.tape` GIF is not rendered (`vhs` not installed).
 - No live CDISC CORE run exists; benchmarks use the native engine and say so.
-- Whether `npx skills add aiagentpro/pharmaskills` supports per-skill selection is unverified.
+- `npx skills add aiagentpro/pharmaskills` supports per-skill selection (`--skill <id>`) and all skills (`--skill '*'`, `--all`); verified with an install on 2026-11-30, which also listed the repository on skills.sh.
 
 E5 additions:
 - Required-studies table (`reg/data/required_studies.yaml`): cells flagged `uncertain: true` (oncology durations, biologics immunogenicity and cross-reactivity, fertility timing, photosafety, carcinogenicity, juvenile studies, chronic durations) and topic-level citations for ICH M3(R2), S6(R1), S7A/B, S2(R1), S9 need verification.

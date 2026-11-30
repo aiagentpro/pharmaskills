@@ -66,8 +66,8 @@
 <!-- END HEADLINE -->
 
 ```bash
-uvx pharmaskills setup                    # installs the tools, 36 skills and the MCP server into every agent it finds
-npx skills add aiagentpro/pharmaskills    # or the 36 skills only, with the skills CLI (skills.sh)
+uvx pharmaskills setup                                # installs the tools, 36 skills and the MCP server into every agent it finds
+npx skills add aiagentpro/pharmaskills --skill '*'    # or all 36 skills only, with the skills CLI (skills.sh)
 ```
 
 > Everything PharmaSkills produces is a **draft** for qualified review. It is **not validated GxP
