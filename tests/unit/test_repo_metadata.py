@@ -364,3 +364,25 @@ def test_make_bench_calls_only_real_bench_commands() -> None:
     used = re.findall(r"pharmaskills bench (\w+)", recipe)
     assert used and set(used) <= set(bench.commands), used
     assert {"sdtm", "tools", "safety"} <= set(used)
+
+
+def test_readme_badges_point_at_every_distribution_channel() -> None:
+    """Discovery: each channel a visitor can install from has a badge in the README header."""
+    header = (ROOT / "README.md").read_text(encoding="utf-8").split("<b>Works with</b>")[0]
+    links = set(re.findall(r'<a href="([^"]+)"><img alt=', header))
+    expected = {
+        "https://pypi.org/project/pharmaskills/",
+        "https://www.npmjs.com/package/pharmaskills",
+        "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aiagentpro/pharmaskills",
+        "https://github.com/aiagentpro/pharmaskills/pkgs/container/pharmaskills",
+        DOCS_URL,
+    }
+    assert expected <= links, f"missing badges: {sorted(expected - links)}"
+    assert "img.shields.io/pypi/pyversions/pharmaskills" in header
+
+
+def test_readme_quick_start_shows_the_skills_cli_install() -> None:
+    """skills.sh lists a repository from `npx skills add` installs, so the README shows it."""
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    quick = readme.split("## Why PharmaSkills")[0]
+    assert "npx skills add aiagentpro/pharmaskills" in quick
