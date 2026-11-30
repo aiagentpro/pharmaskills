@@ -385,4 +385,19 @@ def test_readme_quick_start_shows_the_skills_cli_install() -> None:
     """skills.sh lists a repository from `npx skills add` installs, so the README shows it."""
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     quick = readme.split("## Why PharmaSkills")[0]
-    assert "npx skills add aiagentpro/pharmaskills" in quick
+    # the skills CLI lists every skill unticked; '*' installs all 36 without ticking each one
+    assert "npx skills add aiagentpro/pharmaskills --skill '*'" in quick
+
+
+def test_install_guide_shows_every_skills_cli_way_to_install_all_skills() -> None:
+    doc = (ROOT / "docs" / "install.md").read_text(encoding="utf-8")
+    for command in (
+        "npx skills add aiagentpro/pharmaskills --skill '*'",
+        "npx skills add aiagentpro/pharmaskills --skill '*' -a claude-code -y",
+        "npx skills add aiagentpro/pharmaskills --all",
+        "npx skills add aiagentpro/pharmaskills --skill '*' -g",
+        "npx skills add aiagentpro/pharmaskills --skill sdtm-mapper",
+    ):
+        assert command in doc, command
+    bare = re.findall(r"`npx skills add aiagentpro/pharmaskills`", doc)
+    assert not bare, "a bare `npx skills add` opens a list of 36 unticked skills"
