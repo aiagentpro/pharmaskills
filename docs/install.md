@@ -39,20 +39,39 @@ There are two parts. They are versioned together.
 | Tools package (uv) | `uv tool install pharmaskills` |
 | Tools package (pipx) | `pipx install pharmaskills` |
 | npm launcher | `npx pharmaskills ...` (for example `npx pharmaskills skills install --agent claude-code`) |
-| skills CLI (Codex, Claude Code, Cursor, Gemini CLI, OpenCode) | `npx skills add aiagentpro/pharmaskills` |
+| skills CLI (Codex, Claude Code, Cursor, Gemini CLI, OpenCode) | `npx skills add aiagentpro/pharmaskills --skill '*'` (see [below](#skills-cli)) |
 | Claude Code plugin marketplace | `/plugin marketplace add aiagentpro/pharmaskills` then `/plugin install pharmaskills` |
 | Docker (CLI and MCP server) | `docker run ghcr.io/aiagentpro/pharmaskills` |
 | MCP server config | `pharmaskills mcp install --client claude-code` |
+
+## Skills CLI
+
+The [skills CLI](https://skills.sh) (`npx skills`) installs the 36 skills only, without the tools
+package or the MCP server. Run without options, it lists the skills unticked and you would tick
+each one, so pass `--skill '*'` to take them all. Keep the quotes, or zsh expands the `*`.
+
+| Goal | Command |
+| --- | --- |
+| All skills, choose the agents | `npx skills add aiagentpro/pharmaskills --skill '*'` |
+| All skills into one agent, no prompts | `npx skills add aiagentpro/pharmaskills --skill '*' -a claude-code -y` |
+| All skills into every supported agent, no prompts | `npx skills add aiagentpro/pharmaskills --all` |
+| All skills for your user, every project | `npx skills add aiagentpro/pharmaskills --skill '*' -g` |
+| Some skills | `npx skills add aiagentpro/pharmaskills --skill sdtm-mapper --skill define-xml` |
+| See the list first | `npx skills add aiagentpro/pharmaskills --list` |
+
+The skills call the `pharmaskills` tools for anything that must be exact, so install the tools
+package too (`uv tool install pharmaskills`), or use `uvx pharmaskills setup`, which does both.
+Update later with `npx skills update`.
 
 ## Per agent
 
 | Agent | Skills install | MCP install |
 | --- | --- | --- |
-| Claude Code | `npx skills add aiagentpro/pharmaskills` or the plugin marketplace commands above | `pharmaskills mcp install --client claude-code` |
-| Codex | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client codex` |
-| Cursor | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client cursor` |
-| Gemini CLI | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client gemini-cli` |
-| OpenCode | `npx skills add aiagentpro/pharmaskills` | `pharmaskills mcp install --client opencode` |
+| Claude Code | `npx skills add aiagentpro/pharmaskills --skill '*' -a claude-code` or the plugin marketplace commands above | `pharmaskills mcp install --client claude-code` |
+| Codex | `npx skills add aiagentpro/pharmaskills --skill '*' -a codex` | `pharmaskills mcp install --client codex` |
+| Cursor | `npx skills add aiagentpro/pharmaskills --skill '*' -a cursor` | `pharmaskills mcp install --client cursor` |
+| Gemini CLI | `npx skills add aiagentpro/pharmaskills --skill '*' -a gemini-cli` | `pharmaskills mcp install --client gemini-cli` |
+| OpenCode | `npx skills add aiagentpro/pharmaskills --skill '*' -a opencode` | `pharmaskills mcp install --client opencode` |
 
 `pharmaskills mcp install` accepts `--scope project|user` and `--dry-run` (print the change
 only). The MCP client config formats for Codex (project scope) and OpenCode are flagged in the

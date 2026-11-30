@@ -11,6 +11,8 @@ skills and tools share the version number.
 - README badges for npm, Python versions, the official MCP Registry, the GHCR image and the docs
   site, and the `npx skills add aiagentpro/pharmaskills` install (skills.sh) in the quick start.
   [E8.S1]
+- The skills CLI install takes all 36 skills with `--skill '*'` (the CLI otherwise lists them
+  unticked); `docs/install.md` has a Skills CLI section with every way to install them. [E8.S1]
 
 ## [1.0.2] - 2026-11-29
 
