@@ -8,6 +8,9 @@ skills and tools share the version number.
 ### Added
 - `glama.json` names the maintainer of the Glama MCP directory listing, and
   `docs/assets/logo-512.png` is the square logo used as its thumbnail. [E8.S1]
+- README badges for npm, Python versions, the official MCP Registry, the GHCR image and the docs
+  site, and the `npx skills add aiagentpro/pharmaskills` install (skills.sh) in the quick start.
+  [E8.S1]
 
 ## [1.0.2] - 2026-11-29
 

@@ -16,6 +16,11 @@
 
 <p align="center">
   <a href="https://pypi.org/project/pharmaskills/"><img alt="PyPI" src="https://img.shields.io/pypi/v/pharmaskills.svg"></a>
+  <a href="https://www.npmjs.com/package/pharmaskills"><img alt="npm" src="https://img.shields.io/npm/v/pharmaskills.svg"></a>
+  <a href="https://pypi.org/project/pharmaskills/"><img alt="Python versions" src="https://img.shields.io/pypi/pyversions/pharmaskills.svg"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aiagentpro/pharmaskills"><img alt="Official MCP Registry: io.github.aiagentpro/pharmaskills" src="https://img.shields.io/badge/MCP%20Registry-listed-6f42c1.svg"></a>
+  <a href="https://github.com/aiagentpro/pharmaskills/pkgs/container/pharmaskills"><img alt="Docker image on GHCR" src="https://img.shields.io/badge/docker-ghcr.io-0e7490.svg"></a>
+  <a href="https://aiagentpro.github.io/pharmaskills/"><img alt="Documentation" src="https://img.shields.io/badge/docs-aiagentpro.github.io-1B365D.svg"></a>
   <a href="https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/aiagentpro/pharmaskills/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue.svg"></a>
   <a href="docs/benchmarks.md"><img alt="SDTM: 0 validation errors on two synthetic studies" src="https://img.shields.io/badge/SDTM-0%20errors%2C%20100%25%20record%20match-16a34a.svg"></a>
@@ -61,7 +66,8 @@
 <!-- END HEADLINE -->
 
 ```bash
-uvx pharmaskills setup     # installs the tools, 36 skills and the MCP server into every agent it finds
+uvx pharmaskills setup                    # installs the tools, 36 skills and the MCP server into every agent it finds
+npx skills add aiagentpro/pharmaskills    # or the 36 skills only, with the skills CLI (skills.sh)
 ```
 
 > Everything PharmaSkills produces is a **draft** for qualified review. It is **not validated GxP
